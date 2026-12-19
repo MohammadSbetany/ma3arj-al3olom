@@ -1,0 +1,95 @@
+slug: shamail
+parent: sunna
+title: الشمائل المحمدية
+sort: 62
+assistant_mode: topic
+source_pages:
+- 558
+- 558
+stages:
+- number: 1
+  title: الشمائل المحمدية
+  source_page: 558
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: shrh-shmayl-alnby-lltrmdhy
+      role: core
+      source_text: ۱- شرح شمائل النبي الله للترمذي للشيخ عبد الرزاق البدر. جمع الوسائل في شرح الشمائل للملا علي القاري.
+    - option: 2
+      resource: jma-alwsayl-fy-shrh-alshmayl
+      role: core
+      source_text: ۱- شرح شمائل النبي الله للترمذي للشيخ عبد الرزاق البدر. جمع الوسائل في شرح الشمائل للملا علي القاري.
+  - rule: all
+    items:
+    - option: 1
+      resource: ashrf-alwsayl-ila-fhm-alshmayl
+      role: core
+      source_text: '- أشرف الوسائل إلى فهم الشمائل لابن حجر الهيتمي.'
+  - rule: all
+    items:
+    - option: 1
+      resource: shrh-alshmayl-almhmdya
+      role: parallel
+      source_text: '- ويستمع أثناء ذلك إلى شرح الشيخ وليد المنيسي على الشمائل، أو غيره من الشروح المبثوثة على الشبكة. ومن أراد التوسع فيقرأ: المواهب اللدنية على الشمائل المحمدية للإمام الباجوري، وشرح الشمائل المحمدية للإمام المناوي.'
+    - option: 2
+      resource: almwahb-alldnya-ala-alshmayl-almhmdya
+      role: optional
+      source_text: '- ويستمع أثناء ذلك إلى شرح الشيخ وليد المنيسي على الشمائل، أو غيره من الشروح المبثوثة على الشبكة. ومن أراد التوسع فيقرأ: المواهب اللدنية على الشمائل المحمدية للإمام الباجوري، وشرح الشمائل المحمدية للإمام المناوي.'
+    - option: 3
+      resource: shrh-alshmayl-almhmdya-2
+      role: optional
+      source_text: '- ويستمع أثناء ذلك إلى شرح الشيخ وليد المنيسي على الشمائل، أو غيره من الشروح المبثوثة على الشبكة. ومن أراد التوسع فيقرأ: المواهب اللدنية على الشمائل المحمدية للإمام الباجوري، وشرح الشمائل المحمدية للإمام المناوي.'
+resources:
+- slug: shrh-shmayl-alnby-lltrmdhy
+  kind: book
+  title: شرح شمائل النبي للترمذي
+  author: عبد الرزاق البدر
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=12517
+- slug: jma-alwsayl-fy-shrh-alshmayl
+  kind: book
+  title: جمع الوسائل في شرح الشمائل
+  author: الملا علي القاري
+  rights: unknown
+  status: published
+  archive_org_id: 0575pdf1122
+  links:
+  - url: https://archive.org/download/0575pdf1122/0575%20-%20%D8%AC%D9%85%D8%B9%20%D8%A7%D9%84%D9%88%D8%B3%D8%A7%D8%A6%D9%84%20%D8%B4%D8%B1%D8%AD%20%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D8%A6%D9%84%20-%D8%A7%D9%84%D8%AA%D8%B1%D9%85%D8%B0%D9%8A%20-%20%D8%B9%D9%84%D9%8A%20%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D9%8A%20%D9%88%D8%A8%D9%87%D8%A7%D9%85%D8%B4%D9%87%20%D8%B4%D8%B1%D8%AD%20%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D8%A6%D9%84%20-%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%B1%D8%A4%D9%88%D9%81%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%88%D9%8A%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%B5%D9%8A%D8%BA%D8%A9%20%D8%A8%D9%8A%20%D8%AF%D9%8A%20%D8%A7%D9%81%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20pdf%20%20%20%20%201122.pdf
+- slug: ashrf-alwsayl-ila-fhm-alshmayl
+  kind: book
+  title: أشرف الوسائل إلى فهم الشمائل
+  author: ابن حجر الهيتمي
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/3378912438326868072.pdf
+- slug: shrh-alshmayl-almhmdya
+  kind: video_series
+  title: شرح الشمائل المحمدية
+  speaker: وليد المنيسي
+  rights: embed_only
+  status: draft
+  youtube_videos: []
+- slug: almwahb-alldnya-ala-alshmayl-almhmdya
+  kind: book
+  title: المواهب اللدنية على الشمائل المحمدية
+  author: الباجوري
+  rights: unknown
+  status: published
+  archive_org_id: FP95436
+  links:
+  - url: https://www.archive.org/download/FP95436/95436.pdf
+- slug: shrh-alshmayl-almhmdya-2
+  kind: book
+  title: شرح الشمائل المحمدية
+  author: المناوي
+  rights: unknown
+  status: published
+  link_note: بهامش «جمع الوسائل»
+  archive_org_id: 0575pdf1122
+  links:
+  - url: https://archive.org/download/0575pdf1122/0575%20-%20%D8%AC%D9%85%D8%B9%20%D8%A7%D9%84%D9%88%D8%B3%D8%A7%D8%A6%D9%84%20%D8%B4%D8%B1%D8%AD%20%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D8%A6%D9%84%20-%D8%A7%D9%84%D8%AA%D8%B1%D9%85%D8%B0%D9%8A%20-%20%D8%B9%D9%84%D9%8A%20%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D9%8A%20%D9%88%D8%A8%D9%87%D8%A7%D9%85%D8%B4%D9%87%20%D8%B4%D8%B1%D8%AD%20%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D8%A6%D9%84%20-%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%B1%D8%A4%D9%88%D9%81%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%88%D9%8A%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%B5%D9%8A%D8%BA%D8%A9%20%D8%A8%D9%8A%20%D8%AF%D9%8A%20%D8%A7%D9%81%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20pdf%20%20%20%20%201122.pdf

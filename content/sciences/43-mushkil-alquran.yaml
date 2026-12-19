@@ -1,0 +1,110 @@
+slug: mushkil-alquran
+parent: tafsir
+title: مشكل القرآن ومتشابهه
+sort: 36
+assistant_mode: topic
+source_pages:
+- 516
+- 517
+stages:
+- number: 1
+  title: مشكل القرآن ومتشابهه
+  source_page: 516
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: mshkl-alqran-alkrym
+      role: core
+      source_text: ١- مشكل القرآن الكريم.. بحث حول استشكال المفسرين لآيــات القرآن الكريم.. أسبابه وأنواعه وطرق دفعه للدكتور حمد المنصور. ط. دار ابن الجوزي.
+  - rule: all
+    items:
+    - option: 1
+      resource: tawyl-mshkl-alqran
+      role: core
+      source_text: ٢- تأويل مشكل القرآن للإمام ابن قتيبة.
+  - rule: all
+    items:
+    - option: 1
+      resource: dfa-iyham-aladtrab-an-ayat-alktab
+      role: core
+      source_text: ٣- دفع إيهام الاضطراب عن آيات الكتاب للعلامة محمد الأمين الشنقيطي.
+  - rule: all
+    items:
+    - option: 1
+      resource: tfsyr-ayat-ashklt-ala-kthyr-mn-alalma
+      role: core
+      source_text: ٤- تفسير آيات أشكلت على كثير من العلماء لشيخ الإسلام ابن تيمية. ه البرهان في توجيه متشابه القرآن لما فيه من الحجة والبيان أسرار التكرار في القرآن للإمام الكرماني.
+    - option: 2
+      resource: albrhan-fy-twjyh-mtshabh-alqran-asrar-altkrar-fy
+      role: core
+      source_text: ٤- تفسير آيات أشكلت على كثير من العلماء لشيخ الإسلام ابن تيمية. ه البرهان في توجيه متشابه القرآن لما فيه من الحجة والبيان أسرار التكرار في القرآن للإمام الكرماني.
+  - rule: all
+    items:
+    - option: 1
+      resource: kshf-almaany-fy-almtshabh-mn-almthany
+      role: core
+      source_text: ٦- كشف المعاني في المتشابه المثاني للإمام بدر الدين ابن جماعة، تحقيق ناصر القطامي، وأحسن منه كتاب «أنموذج جليل في أسئلة وأجوبة عن غرائب آي التنزيل» للإمام زين الدين الرازي الحنفي.
+    - option: 2
+      resource: anmwdhj-jlyl-fy-asyla-wajwba-an-ghrayb-ay-altnzy
+      role: core
+      source_text: ٦- كشف المعاني في المتشابه المثاني للإمام بدر الدين ابن جماعة، تحقيق ناصر القطامي، وأحسن منه كتاب «أنموذج جليل في أسئلة وأجوبة عن غرائب آي التنزيل» للإمام زين الدين الرازي الحنفي.
+resources:
+- slug: mshkl-alqran-alkrym
+  kind: book
+  title: مشكل القرآن الكريم
+  author: عبد الله بن حمد المنصور
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-مشكل-القران-الكريم-pdf
+- slug: tawyl-mshkl-alqran
+  kind: book
+  title: تأويل مشكل القرآن
+  author: ابن قتيبة
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/تأويل-مشكل-القرآن-ت-صقر-a2bf9cd85d9b4473abaf4427f54f5c72
+- slug: dfa-iyham-aladtrab-an-ayat-alktab
+  kind: book
+  title: دفع إيهام الاضطراب عن آيات الكتاب
+  author: محمد الأمين الشنقيطي
+  rights: unknown
+  status: published
+  archive_org_id: waq23404
+  links:
+  - url: https://www.archive.org/download/waq23404/23404.pdf
+- slug: tfsyr-ayat-ashklt-ala-kthyr-mn-alalma
+  kind: book
+  title: تفسير آيات أشكلت على كثير من العلماء
+  author: ابن تيمية
+  rights: unknown
+  status: published
+  archive_org_id: FPtao
+  links:
+  - url: https://archive.org/download/FPtao/tao.pdf
+- slug: albrhan-fy-twjyh-mtshabh-alqran-asrar-altkrar-fy
+  kind: book
+  title: البرهان في توجيه متشابه القرآن (أسرار التكرار في القرآن)
+  author: الكرماني
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/1626321625653000696.pdf
+- slug: kshf-almaany-fy-almtshabh-mn-almthany
+  kind: book
+  title: كشف المعاني في المتشابه من المثاني
+  author: بدر الدين ابن جماعة
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/1446447469589952375.pdf
+- slug: anmwdhj-jlyl-fy-asyla-wajwba-an-ghrayb-ay-altnzy
+  kind: book
+  title: أنموذج جليل في أسئلة وأجوبة عن غرائب آي التنزيل
+  author: زين الدين الرازي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/مسائل-الرازي-وأجوبتها-من-غرائب-آي-التنزيل-0214f12561e8444d9772d026dd4a919a

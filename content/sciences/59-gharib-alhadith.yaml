@@ -1,0 +1,81 @@
+slug: gharib-alhadith
+parent: sunna
+title: غريب الحديث
+sort: 51
+assistant_mode: topic
+source_pages:
+- 542
+- 542
+stages:
+- number: 1
+  title: غريب الحديث
+  source_page: 542
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: ghryb-alhdyth
+      role: core
+      source_text: ١- غريب الحديث للإمام الخطابي.
+  - rule: all
+    items:
+    - option: 1
+      resource: ghryb-alhdyth-2
+      role: core
+      source_text: ٢- غريب الحديث لأبي عبيد القاسم بن سلام.
+  - rule: all
+    items:
+    - option: 1
+      resource: alnhaya-fy-ghryb-alhdyth-walathr
+      role: core
+      source_text: ٣ - النهاية في غريب الحديث لابن الأثير، تحقيق أحمد الخراط، ط. وزارة الأوقاف القطرية، وهذا الكتاب يكفي طالب العلم في هذا العلم، فلا يقرأ سواه، وإذا أراد التوسع فيجعله أصلا ويأخذ حاجته من غيره؛ كالكتابين المذكورين قبله ومثلهما كتاب غريب الحديث للإمام ابن الجوزي والفائق في غريب الحديث والأثر للإمام الزمخشري وغير ذلك.
+    - option: 2
+      resource: ghryb-alhdyth-3
+      role: optional
+      source_text: ٣ - النهاية في غريب الحديث لابن الأثير، تحقيق أحمد الخراط، ط. وزارة الأوقاف القطرية، وهذا الكتاب يكفي طالب العلم في هذا العلم، فلا يقرأ سواه، وإذا أراد التوسع فيجعله أصلا ويأخذ حاجته من غيره؛ كالكتابين المذكورين قبله ومثلهما كتاب غريب الحديث للإمام ابن الجوزي والفائق في غريب الحديث والأثر للإمام الزمخشري وغير ذلك.
+    - option: 3
+      resource: alfayq-fy-ghryb-alhdyth-walathr
+      role: optional
+      source_text: ٣ - النهاية في غريب الحديث لابن الأثير، تحقيق أحمد الخراط، ط. وزارة الأوقاف القطرية، وهذا الكتاب يكفي طالب العلم في هذا العلم، فلا يقرأ سواه، وإذا أراد التوسع فيجعله أصلا ويأخذ حاجته من غيره؛ كالكتابين المذكورين قبله ومثلهما كتاب غريب الحديث للإمام ابن الجوزي والفائق في غريب الحديث والأثر للإمام الزمخشري وغير ذلك.
+resources:
+- slug: ghryb-alhdyth
+  kind: book
+  title: غريب الحديث
+  author: الخطابي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/غريب-الحديث-الخطابي-9699c3b95c1d4f849dc7e2f4c2c0ad08
+- slug: ghryb-alhdyth-2
+  kind: book
+  title: غريب الحديث
+  author: أبو عبيد القاسم بن سلام
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/غريب-الحديث--أبو-عبيد--ط-العلمية-d86e73b69b984c57a03cb7e7b6b53c42
+- slug: alnhaya-fy-ghryb-alhdyth-walathr
+  kind: book
+  title: النهاية في غريب الحديث والأثر
+  author: ابن الأثير
+  rights: unknown
+  status: published
+  archive_org_id: waq48472
+  links:
+  - url: https://www.archive.org/download/waq48472/48472.pdf
+- slug: ghryb-alhdyth-3
+  kind: book
+  title: غريب الحديث
+  author: ابن الجوزي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/غريب-الحديث--ابن-الجوزي-b4f91233b9e448479ee0352c3446137d
+- slug: alfayq-fy-ghryb-alhdyth-walathr
+  kind: book
+  title: الفائق في غريب الحديث والأثر
+  author: الزمخشري
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/الفائق-في-غريب-الحديث-bd678d7c30a0493eb3baf5f34696122c

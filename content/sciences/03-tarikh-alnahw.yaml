@@ -1,0 +1,109 @@
+slug: tarikh-alnahw
+parent: arabiyya
+title: تاريخ النحو والمدخل إلى دراسته
+sort: 1
+assistant_mode: topic
+source_pages:
+- 446
+- 447
+stages:
+- number: 1
+  title: تاريخ النحو والمدخل إلى دراسته
+  source_page: 446
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: mdkhl-ila-alm-allgha
+      role: core
+      source_text: ١- حضور سلسلة مدخل إلى علم اللغة للدكتور محمد العمري، وتقع في ست محاضرات منشورة عبر الشبكة.
+  - rule: all
+    items:
+    - option: 1
+      resource: tkwyn-almlka-allghwya
+      role: core
+      source_text: '- تكوين الملكة اللغوية للشيخ البشير عصام المراكشي.'
+  - rule: all
+    items:
+    - option: 1
+      resource: nshaa-alnhw-wtarykh-ashhr-alnhaa
+      role: core
+      source_text: ٣- نشأة النحو وتاريخ أشهر النحاة للشيخ محمد الطنطاوي، ويمكن أن يقدمه بسماع محاضرة الشيخ محمد رشيد التي لخص فيها مهمات الكتاب، وهي منشورة عبر الشبكة، ونبه فيها على جملة من التنبيهات النافعة.
+    - option: 2
+      resource: mhadra-tlkhys-mhmat-ktab-nshaa-alnhw
+      role: core
+      source_text: ٣- نشأة النحو وتاريخ أشهر النحاة للشيخ محمد الطنطاوي، ويمكن أن يقدمه بسماع محاضرة الشيخ محمد رشيد التي لخص فيها مهمات الكتاب، وهي منشورة عبر الشبكة، ونبه فيها على جملة من التنبيهات النافعة.
+  - rule: all
+    items:
+    - option: 1
+      resource: mrahl-ttwr-aldrs-alnhwy
+      role: core
+      source_text: '- مراحل تطور الدرس النحوي لعبد الله بن حمد الخثران.'
+  - rule: all
+    items:
+    - option: 1
+      resource: almdars-alnhwya
+      role: core
+      source_text: ه المدارس النحوية لشوقي ضيف. وأنصح كل دارس للعلم الشرعي أن يقرأ كتاب «حاجة العلوم الإسلامية إلى علم العربية للدكتور حسن يشو، ط. وزارة الأوقاف القطرية؛ فإنه مهم ويكثر من تطبيقات علم العربية في مختلف العلوم الشرعية، ولا يلزم البدء به، لكن الاطلاع عليه فضيلة.
+    - option: 2
+      resource: haja-alalwm-alislamya-ila-alm-alarbya
+      role: optional
+      source_text: ه المدارس النحوية لشوقي ضيف. وأنصح كل دارس للعلم الشرعي أن يقرأ كتاب «حاجة العلوم الإسلامية إلى علم العربية للدكتور حسن يشو، ط. وزارة الأوقاف القطرية؛ فإنه مهم ويكثر من تطبيقات علم العربية في مختلف العلوم الشرعية، ولا يلزم البدء به، لكن الاطلاع عليه فضيلة.
+resources:
+- slug: mdkhl-ila-alm-allgha
+  kind: video_series
+  title: مدخل إلى علم اللغة
+  speaker: محمد العمري
+  rights: embed_only
+  status: published
+  youtube_playlist: PLvC946dSaxGwZMMYKYqfIfLmSaS-xpIHY
+- slug: tkwyn-almlka-allghwya
+  kind: book
+  title: تكوين الملكة اللغوية
+  author: البشير عصام المراكشي
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=18260
+- slug: nshaa-alnhw-wtarykh-ashhr-alnhaa
+  kind: book
+  title: نشأة النحو وتاريخ أشهر النحاة
+  author: محمد الطنطاوي
+  rights: unknown
+  status: published
+  archive_org_id: FP1513
+  links:
+  - url: https://archive.org/download/FP1513/1513.pdf
+- slug: mhadra-tlkhys-mhmat-ktab-nshaa-alnhw
+  kind: video
+  title: محاضرة تلخيص مهمات كتاب نشأة النحو
+  speaker: محمد رشيد
+  rights: embed_only
+  status: published
+  youtube_videos:
+  - 0kiP6oloh6o
+- slug: mrahl-ttwr-aldrs-alnhwy
+  kind: book
+  title: مراحل تطور الدرس النحوي
+  author: عبد الله بن حمد الخثران
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/105818
+- slug: almdars-alnhwya
+  kind: book
+  title: المدارس النحوية
+  author: شوقي ضيف
+  rights: unknown
+  status: published
+  archive_org_id: waq8696
+  links:
+  - url: https://www.archive.org/download/waq8696/8696.pdf
+- slug: haja-alalwm-alislamya-ila-alm-alarbya
+  kind: book
+  title: حاجة العلوم الإسلامية إلى علم العربية
+  author: حسن يشو
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-حاجه-العلوم-الاسلاميه-الي-اللغه-العربيه-د-حسن-يشو-pdf

@@ -1,0 +1,150 @@
+slug: madkhal-alsunna
+parent: sunna
+title: مدخل إلى علم السنة والتدوين ودفع الشبهات عنها
+sort: 63
+assistant_mode: topic
+source_pages:
+- 558
+- 559
+stages:
+- number: 1
+  title: المرحلة الأولى
+  source_page: 558
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: tdwyn-alsna-alnbwya-nshath-wttwrh-mdkhl-ila-alm
+      role: core
+      source_text: ١- مدخل إلى علم السنة والتدوين للدكتور محمد مطر الزهراني.
+  - rule: all
+    items:
+    - option: 1
+      resource: bhwth-fy-tarykh-alsna-almshrfa
+      role: core
+      source_text: ٢- بحوث في تاريخ السنة المشرفة للدكتور أكرم ضياء العمري، وهذا كتاب نفيس.
+  - rule: all
+    items:
+    - option: 1
+      resource: alsna-qbl-altdwyn
+      role: core
+      source_text: ٣- السنة قبل التدوين للشيخ محمد عجاج الخطيب، وأصله رسالة ماجستير.
+  - rule: all
+    items:
+    - option: 1
+      resource: drasat-fy-alhdyth-alnbwy-wtarykh-tdwynh
+      role: core
+      source_text: 4- دراسات في الحديث النبوي وتاريخ تدوينه للدكتور محمد مصطفى الأعظمي.
+- number: 2
+  title: المرحلة الثانية
+  source_page: 559
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: hjya-alsna
+      role: core
+      source_text: -١- حجية السنة للدكتور عبد الغني عبد الخالق، وأصله رسالة دكتوراه.
+  - rule: all
+    items:
+    - option: 1
+      resource: alsna-wmkantha-fy-altshrya-alislamy
+      role: core
+      source_text: '- السنة ومكانتها في التشريع للدكتور مصطفى السباعي.'
+- number: 3
+  title: المرحلة الثالثة
+  source_page: 559
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: afy-alsna-shk
+      role: core
+      source_text: 'المرحلة الثالثة هذه المرحلة تتخصص في مناقشة الشبهات الواردة على السنة النبوية، مع تضمن كتب المرحلة الفائتة لطرف من ذلك، ومواد هذه المرحلة خمس: -١ أفي السنة شك ! للشيخ أحمد السيد ط. مركز الفكر المعاصر. - دفاع عن السنة ورد شُبه المستشرقين والكتاب المعاصرين للدكتور محمد بن محمد أبو شهبة.'
+    - option: 2
+      resource: dfaa-an-alsna-wrd-shbh-almstshrqyn-walktab-almaa
+      role: core
+      source_text: 'المرحلة الثالثة هذه المرحلة تتخصص في مناقشة الشبهات الواردة على السنة النبوية، مع تضمن كتب المرحلة الفائتة لطرف من ذلك، ومواد هذه المرحلة خمس: -١ أفي السنة شك ! للشيخ أحمد السيد ط. مركز الفكر المعاصر. - دفاع عن السنة ورد شُبه المستشرقين والكتاب المعاصرين للدكتور محمد بن محمد أبو شهبة.'
+  - rule: all
+    items:
+    - option: 1
+      resource: alsna-alnbwya-fy-ktabat-aada-alislam
+      role: core
+      source_text: ٣- السنة النبوية في كتابات أعداء الإسلام مناقشتها والرد عليها للدكتور عماد السيد الشربيني.
+  - rule: all
+    items:
+    - option: 1
+      resource: brnamj-snaaa-almhawr
+      role: core
+      source_text: '٤- قراءة ما تيسر من كتب برنامج «صناعة المحاور» التي أسهبت في الرد على طرف كبير من الشبهات المعاصرة المتعلقة بالسنة وغيرها من أركان الدين بطرح جيد، وكذلك الاستماع للمواد الصوتية الكثيرة الصادرة عنهم في هذا الجانب، ومن الخير الالتحاق بهذا البرنامج عبر الشبكة. ويحسن قراءة كتاب العصرانيون بين مزاعم التجديد وميادين التغريب» لمحمد حامد الناصر . ط . دار أنوار الخبير ، وهذا كتاب نفيس يرد على الشبهات المتعلقة بالسنة وغيرها. أما عن ترتيب أوراد التلقي لهذه العلوم؛ فإن طالب هذا العلم يجعل له وردين متوازيين: الأول للقراءة في شرح متون السنة وغريب الألفاظ، ويمضي في ذلك، والآخر يبدأ بعلم المصطلح ثم التخريج ثم دراسة الأسانيد ثم الجرح والتعديل، والأمر واسع فيما وراء ذلك.'
+    - option: 2
+      resource: alasranywn-byn-mzaam-altjdyd-wmyadyn-altghryb
+      role: core
+      source_text: '٤- قراءة ما تيسر من كتب برنامج «صناعة المحاور» التي أسهبت في الرد على طرف كبير من الشبهات المعاصرة المتعلقة بالسنة وغيرها من أركان الدين بطرح جيد، وكذلك الاستماع للمواد الصوتية الكثيرة الصادرة عنهم في هذا الجانب، ومن الخير الالتحاق بهذا البرنامج عبر الشبكة. ويحسن قراءة كتاب العصرانيون بين مزاعم التجديد وميادين التغريب» لمحمد حامد الناصر . ط . دار أنوار الخبير ، وهذا كتاب نفيس يرد على الشبهات المتعلقة بالسنة وغيرها. أما عن ترتيب أوراد التلقي لهذه العلوم؛ فإن طالب هذا العلم يجعل له وردين متوازيين: الأول للقراءة في شرح متون السنة وغريب الألفاظ، ويمضي في ذلك، والآخر يبدأ بعلم المصطلح ثم التخريج ثم دراسة الأسانيد ثم الجرح والتعديل، والأمر واسع فيما وراء ذلك.'
+resources:
+- slug: tdwyn-alsna-alnbwya-nshath-wttwrh-mdkhl-ila-alm
+  kind: book
+  title: تدوين السنة النبوية نشأته وتطوره (مدخل إلى علم السنة والتدوين)
+  author: محمد مطر الزهراني
+  rights: unknown
+  status: published
+  archive_org_id: fp29157_202604
+  links:
+  - url: https://archive.org/download/fp29157_202604/29157.pdf
+- slug: bhwth-fy-tarykh-alsna-almshrfa
+  kind: book
+  title: بحوث في تاريخ السنة المشرفة
+  author: أكرم ضياء العمري
+  rights: unknown
+  status: published
+  archive_org_id: FP17716
+  links:
+  - url: https://archive.org/download/FP17716/17716.pdf
+- slug: alsna-qbl-altdwyn
+  kind: book
+  title: السنة قبل التدوين
+  author: محمد عجاج الخطيب
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/السنة-قبل-التدوين-7fd84ddad09a4f329d1ae8b138026d4d
+- slug: drasat-fy-alhdyth-alnbwy-wtarykh-tdwynh
+  kind: book
+  title: دراسات في الحديث النبوي وتاريخ تدوينه
+  author: محمد مصطفى الأعظمي
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/148905
+- slug: hjya-alsna
+  kind: book
+  title: حجية السنة
+  author: عبد الغني عبد الخالق
+  rights: unknown
+  status: published
+  archive_org_id: fp55403_202507
+  links:
+  - url: https://archive.org/download/fp55403_202507/55403.pdf
+- slug: alsna-wmkantha-fy-altshrya-alislamy
+  kind: book
+  title: السنة ومكانتها في التشريع الإسلامي
+  author: مصطفى السباعي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/السنة-ومكانتها-في-التشريع-الإسلامي-ط-المكتب-الإسلامي-305e20974b50414cbe756d228815ad91
+- slug: dfaa-an-alsna-wrd-shbh-almstshrqyn-walktab-almaa
+  kind: book
+  title: دفاع عن السنة ورد شبه المستشرقين والكتاب المعاصرين
+  author: محمد أبو شهبة
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/دفاع-عن-السنة-ورد-شبه-المستشرقين-والكتاب-المعاصرين-ط-البحوث-34b6dfb687bd498aaca8bad0255cbd3e
+- slug: alsna-alnbwya-fy-ktabat-aada-alislam
+  kind: book
+  title: السنة النبوية في كتابات أعداء الإسلام
+  author: عماد السيد الشربيني
+  rights: unknown
+  status: draft
+  links: []

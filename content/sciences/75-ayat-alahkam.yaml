@@ -1,0 +1,55 @@
+slug: ayat-alahkam
+parent: fiqh
+title: آيات الأحكام
+sort: 66
+assistant_mode: explain_only
+source_pages:
+- 568
+- 568
+stages:
+- number: 1
+  title: آيات الأحكام
+  source_page: 568
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: tysyr-albyan-lahkam-alqran
+      role: core
+      source_text: -١- تيسير البيان لأحكام القرآن للإمام الموزعي الشافعي، وقد صدره مؤلفه بمقدمة أصولية لغوية نفيسة.
+  - rule: all
+    items:
+    - option: 1
+      resource: altfsyr-walbyan-lahkam-alqran
+      role: core
+      source_text: ٢- التفسير والبيان لأحكام القرآن للشيخ عبد العزيز الطريفي، وهو كتاب فذ. - روائع البيان تفسير آيات الأحكام للشيخ محمد علي الصابوني، وهذا أسهل الثلاثة لكنَّ الأولين أولى منه.
+    - option: 2
+      resource: rwaya-albyan-tfsyr-ayat-alahkam
+      role: core
+      source_text: ٢- التفسير والبيان لأحكام القرآن للشيخ عبد العزيز الطريفي، وهو كتاب فذ. - روائع البيان تفسير آيات الأحكام للشيخ محمد علي الصابوني، وهذا أسهل الثلاثة لكنَّ الأولين أولى منه.
+resources:
+- slug: tysyr-albyan-lahkam-alqran
+  kind: book
+  title: تيسير البيان لأحكام القرآن
+  author: الموزعي
+  madhhab: shafii
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/تيسير-البيان-لأحكام-القرآن-8212f7d049fe483aa17513bc5d2ff5fe
+- slug: altfsyr-walbyan-lahkam-alqran
+  kind: book
+  title: التفسير والبيان لأحكام القرآن
+  author: عبد العزيز الطريفي
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/open.php?book=15026
+- slug: rwaya-albyan-tfsyr-ayat-alahkam
+  kind: book
+  title: روائع البيان تفسير آيات الأحكام
+  author: محمد علي الصابوني
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/روائع-البيان-تفسير-آيات-الأحكام-7163e8e7af95421e8ab3c13557485d81

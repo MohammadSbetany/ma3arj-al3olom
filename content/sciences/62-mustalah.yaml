@@ -1,0 +1,281 @@
+slug: mustalah
+parent: sunna
+title: مصطلح الحديث
+sort: 54
+assistant_mode: topic
+source_pages:
+- 544
+- 545
+stages:
+- number: 1
+  title: المرحلة الأولى
+  source_page: 544
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: alqwl-almkhtsr-shrh-nkhba-alfkr
+      role: core
+      source_text: ١-القول المختصر شرح نخبة الفكر للدكتور عمر المقبل فرج الله عنه، ط. مكتبة دار المنهاج، وللشيخ شرح صوتي عليه منشور يقع في ست محاضرات. وإذا أراد التوسع قرأ نزهة النظر في توضيح نخبة الفكر للحافظ ابن حجر، ويستمع لشرح الشيخ الشريف حاتم العوني عليه، ويقع في تسعة وعشرين شريطًا، والوصية بذلك؛ إذ في هذا الكتاب ما لا ينبغي أن يفوت.
+    - option: 2
+      resource: shrh-nkhba-alfkr
+      role: parallel
+      source_text: ١-القول المختصر شرح نخبة الفكر للدكتور عمر المقبل فرج الله عنه، ط. مكتبة دار المنهاج، وللشيخ شرح صوتي عليه منشور يقع في ست محاضرات. وإذا أراد التوسع قرأ نزهة النظر في توضيح نخبة الفكر للحافظ ابن حجر، ويستمع لشرح الشيخ الشريف حاتم العوني عليه، ويقع في تسعة وعشرين شريطًا، والوصية بذلك؛ إذ في هذا الكتاب ما لا ينبغي أن يفوت.
+    - option: 3
+      resource: nzha-alnzr-fy-twdyh-nkhba-alfkr
+      role: optional
+      source_text: ١-القول المختصر شرح نخبة الفكر للدكتور عمر المقبل فرج الله عنه، ط. مكتبة دار المنهاج، وللشيخ شرح صوتي عليه منشور يقع في ست محاضرات. وإذا أراد التوسع قرأ نزهة النظر في توضيح نخبة الفكر للحافظ ابن حجر، ويستمع لشرح الشيخ الشريف حاتم العوني عليه، ويقع في تسعة وعشرين شريطًا، والوصية بذلك؛ إذ في هذا الكتاب ما لا ينبغي أن يفوت.
+    - option: 4
+      resource: shrh-nzha-alnzr
+      role: optional
+      source_text: ١-القول المختصر شرح نخبة الفكر للدكتور عمر المقبل فرج الله عنه، ط. مكتبة دار المنهاج، وللشيخ شرح صوتي عليه منشور يقع في ست محاضرات. وإذا أراد التوسع قرأ نزهة النظر في توضيح نخبة الفكر للحافظ ابن حجر، ويستمع لشرح الشيخ الشريف حاتم العوني عليه، ويقع في تسعة وعشرين شريطًا، والوصية بذلك؛ إذ في هذا الكتاب ما لا ينبغي أن يفوت.
+  - rule: all
+    items:
+    - option: 1
+      resource: almdkhl-ila-alm-alhdyth
+      role: core
+      source_text: ٢- مدخل إلى علم الحديث للشيخ طارق عوض الله، وهذا كتاب لا غنى عنه للمبتدئ، وبهذا وصفه مؤلفه، وهو كما قال.
+  - rule: all
+    items:
+    - option: 1
+      resource: nkhba-alfkr
+      role: memorize
+      source_text: ٣- حفظ متن نخبة الفكر للحافظ ابن حجر.
+- number: 2
+  title: المرحلة الثانية
+  source_page: 544
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: mqdma-abn-alslah
+      role: core
+      source_text: '١- مقدمة ابن الصلاح، وعليها نكت الحافظ العراقي والحافظ ابن حجر، تحقيق الشيخ طارق عوض الله ويستمع لزامًا للشرح الصوتي للشريف حاتم ، ٤٥ العوني، ويقع في مائة وعشرة دروس، وسماع هذا الشرح يُمَكِّنُكُ من ناصية هذا العلم، ويغنيك عن أكثر كتب هذا الفن، ولعل الشيخ قد حرره للنشر؛ فقد أعلنت دار فارس أنه سيصدر عنها شرح للشيخ على المقدمة اسمه: «التكميل والإيضاح لمقاصد کتاب ابن الصلاح».'
+    - option: 2
+      resource: altqyyd-waliydah-nkt-alaraqy
+      role: core
+      source_text: '١- مقدمة ابن الصلاح، وعليها نكت الحافظ العراقي والحافظ ابن حجر، تحقيق الشيخ طارق عوض الله ويستمع لزامًا للشرح الصوتي للشريف حاتم ، ٤٥ العوني، ويقع في مائة وعشرة دروس، وسماع هذا الشرح يُمَكِّنُكُ من ناصية هذا العلم، ويغنيك عن أكثر كتب هذا الفن، ولعل الشيخ قد حرره للنشر؛ فقد أعلنت دار فارس أنه سيصدر عنها شرح للشيخ على المقدمة اسمه: «التكميل والإيضاح لمقاصد کتاب ابن الصلاح».'
+    - option: 3
+      resource: alnkt-ala-ktab-abn-alslah
+      role: core
+      source_text: '١- مقدمة ابن الصلاح، وعليها نكت الحافظ العراقي والحافظ ابن حجر، تحقيق الشيخ طارق عوض الله ويستمع لزامًا للشرح الصوتي للشريف حاتم ، ٤٥ العوني، ويقع في مائة وعشرة دروس، وسماع هذا الشرح يُمَكِّنُكُ من ناصية هذا العلم، ويغنيك عن أكثر كتب هذا الفن، ولعل الشيخ قد حرره للنشر؛ فقد أعلنت دار فارس أنه سيصدر عنها شرح للشيخ على المقدمة اسمه: «التكميل والإيضاح لمقاصد کتاب ابن الصلاح».'
+    - option: 4
+      resource: shrh-mqdma-abn-alslah
+      role: parallel
+      source_text: '١- مقدمة ابن الصلاح، وعليها نكت الحافظ العراقي والحافظ ابن حجر، تحقيق الشيخ طارق عوض الله ويستمع لزامًا للشرح الصوتي للشريف حاتم ، ٤٥ العوني، ويقع في مائة وعشرة دروس، وسماع هذا الشرح يُمَكِّنُكُ من ناصية هذا العلم، ويغنيك عن أكثر كتب هذا الفن، ولعل الشيخ قد حرره للنشر؛ فقد أعلنت دار فارس أنه سيصدر عنها شرح للشيخ على المقدمة اسمه: «التكميل والإيضاح لمقاصد کتاب ابن الصلاح».'
+    - option: 5
+      resource: altkmyl-waliydah-lmqasd-ktab-abn-alslah
+      role: optional
+      source_text: '١- مقدمة ابن الصلاح، وعليها نكت الحافظ العراقي والحافظ ابن حجر، تحقيق الشيخ طارق عوض الله ويستمع لزامًا للشرح الصوتي للشريف حاتم ، ٤٥ العوني، ويقع في مائة وعشرة دروس، وسماع هذا الشرح يُمَكِّنُكُ من ناصية هذا العلم، ويغنيك عن أكثر كتب هذا الفن، ولعل الشيخ قد حرره للنشر؛ فقد أعلنت دار فارس أنه سيصدر عنها شرح للشيخ على المقدمة اسمه: «التكميل والإيضاح لمقاصد کتاب ابن الصلاح».'
+  - rule: all
+    items:
+    - option: 1
+      resource: aljama-lakhlaq-alrawy-wadab-alsama
+      role: core
+      source_text: '-٢- وأثناء هذه المرحلة والتي بعدها يقرأ: الجامع لأخلاق الراوي وآداب السامع للخطيب البغدادي، والكفاية في علم الرواية للخطيب البغدادي.'
+    - option: 2
+      resource: alkfaya-fy-alm-alrwaya
+      role: core
+      source_text: '-٢- وأثناء هذه المرحلة والتي بعدها يقرأ: الجامع لأخلاق الراوي وآداب السامع للخطيب البغدادي، والكفاية في علم الرواية للخطيب البغدادي.'
+- number: 3
+  title: المرحلة الثالثة
+  source_page: 545
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: fth-almghyth-bshrh-alfya-alhdyth
+      role: core
+      source_text: ١- فتح المغيث شرح ألفية الحديث للإمام السخاوي. ط. دار المنهاج، ولعله أنفس كتب هذا الفن، وللشيخ الحبيب د. بسام الصفدي وفقه الله تعليق عليه يتجدد. وإذا بلغ الطالب هذه المرحلة وانتهى من هذا الكتاب واشتهى التوسع .. فيمكن أن يتجول في بعض كتب المصطلح ليلتقط الزوائد من الفوائد؛ فيقرأ شرح الموقظة للذهبي للشريف حاتم العوني، ومنهج النقد في علم الحديث للدكتور نور الدين عتر، وتحرير علوم الحديث للشيخ عبد الله الجديع، وتدريب الراوي في شرح تقريب النواوي للإمام السيوطي، بالإضافة للكتب المعاصرة. هذا العلم إنما هو علم آلة فينبغي ألا يتوسع في كتبه النظرية على على حساب التطبيقات العملية.
+    - option: 2
+      resource: talyq-ala-fth-almghyth
+      role: optional
+      source_text: ١- فتح المغيث شرح ألفية الحديث للإمام السخاوي. ط. دار المنهاج، ولعله أنفس كتب هذا الفن، وللشيخ الحبيب د. بسام الصفدي وفقه الله تعليق عليه يتجدد. وإذا بلغ الطالب هذه المرحلة وانتهى من هذا الكتاب واشتهى التوسع .. فيمكن أن يتجول في بعض كتب المصطلح ليلتقط الزوائد من الفوائد؛ فيقرأ شرح الموقظة للذهبي للشريف حاتم العوني، ومنهج النقد في علم الحديث للدكتور نور الدين عتر، وتحرير علوم الحديث للشيخ عبد الله الجديع، وتدريب الراوي في شرح تقريب النواوي للإمام السيوطي، بالإضافة للكتب المعاصرة. هذا العلم إنما هو علم آلة فينبغي ألا يتوسع في كتبه النظرية على على حساب التطبيقات العملية.
+    - option: 3
+      resource: shrh-mwqza-aldhhby
+      role: optional
+      source_text: ١- فتح المغيث شرح ألفية الحديث للإمام السخاوي. ط. دار المنهاج، ولعله أنفس كتب هذا الفن، وللشيخ الحبيب د. بسام الصفدي وفقه الله تعليق عليه يتجدد. وإذا بلغ الطالب هذه المرحلة وانتهى من هذا الكتاب واشتهى التوسع .. فيمكن أن يتجول في بعض كتب المصطلح ليلتقط الزوائد من الفوائد؛ فيقرأ شرح الموقظة للذهبي للشريف حاتم العوني، ومنهج النقد في علم الحديث للدكتور نور الدين عتر، وتحرير علوم الحديث للشيخ عبد الله الجديع، وتدريب الراوي في شرح تقريب النواوي للإمام السيوطي، بالإضافة للكتب المعاصرة. هذا العلم إنما هو علم آلة فينبغي ألا يتوسع في كتبه النظرية على على حساب التطبيقات العملية.
+    - option: 4
+      resource: mnhj-alnqd-fy-alwm-alhdyth
+      role: optional
+      source_text: ١- فتح المغيث شرح ألفية الحديث للإمام السخاوي. ط. دار المنهاج، ولعله أنفس كتب هذا الفن، وللشيخ الحبيب د. بسام الصفدي وفقه الله تعليق عليه يتجدد. وإذا بلغ الطالب هذه المرحلة وانتهى من هذا الكتاب واشتهى التوسع .. فيمكن أن يتجول في بعض كتب المصطلح ليلتقط الزوائد من الفوائد؛ فيقرأ شرح الموقظة للذهبي للشريف حاتم العوني، ومنهج النقد في علم الحديث للدكتور نور الدين عتر، وتحرير علوم الحديث للشيخ عبد الله الجديع، وتدريب الراوي في شرح تقريب النواوي للإمام السيوطي، بالإضافة للكتب المعاصرة. هذا العلم إنما هو علم آلة فينبغي ألا يتوسع في كتبه النظرية على على حساب التطبيقات العملية.
+    - option: 5
+      resource: thryr-alwm-alhdyth
+      role: optional
+      source_text: ١- فتح المغيث شرح ألفية الحديث للإمام السخاوي. ط. دار المنهاج، ولعله أنفس كتب هذا الفن، وللشيخ الحبيب د. بسام الصفدي وفقه الله تعليق عليه يتجدد. وإذا بلغ الطالب هذه المرحلة وانتهى من هذا الكتاب واشتهى التوسع .. فيمكن أن يتجول في بعض كتب المصطلح ليلتقط الزوائد من الفوائد؛ فيقرأ شرح الموقظة للذهبي للشريف حاتم العوني، ومنهج النقد في علم الحديث للدكتور نور الدين عتر، وتحرير علوم الحديث للشيخ عبد الله الجديع، وتدريب الراوي في شرح تقريب النواوي للإمام السيوطي، بالإضافة للكتب المعاصرة. هذا العلم إنما هو علم آلة فينبغي ألا يتوسع في كتبه النظرية على على حساب التطبيقات العملية.
+    - option: 6
+      resource: tdryb-alrawy-fy-shrh-tqryb-alnwawy
+      role: optional
+      source_text: ١- فتح المغيث شرح ألفية الحديث للإمام السخاوي. ط. دار المنهاج، ولعله أنفس كتب هذا الفن، وللشيخ الحبيب د. بسام الصفدي وفقه الله تعليق عليه يتجدد. وإذا بلغ الطالب هذه المرحلة وانتهى من هذا الكتاب واشتهى التوسع .. فيمكن أن يتجول في بعض كتب المصطلح ليلتقط الزوائد من الفوائد؛ فيقرأ شرح الموقظة للذهبي للشريف حاتم العوني، ومنهج النقد في علم الحديث للدكتور نور الدين عتر، وتحرير علوم الحديث للشيخ عبد الله الجديع، وتدريب الراوي في شرح تقريب النواوي للإمام السيوطي، بالإضافة للكتب المعاصرة. هذا العلم إنما هو علم آلة فينبغي ألا يتوسع في كتبه النظرية على على حساب التطبيقات العملية.
+  - rule: all
+    items:
+    - option: 1
+      resource: almnhj-almqtrh-lfhm-almstlh
+      role: core
+      source_text: ٢- المنهج المقترح لفهم المصطلح.. دراسة تاريخية تأصيلية لمصطلح الحديث للشريف للشيخ الشريف حاتم العوني، وهو كتاب فذ، فـيـه حـس نقدي عال.
+resources:
+- slug: alqwl-almkhtsr-shrh-nkhba-alfkr
+  kind: book
+  title: القول المختصر شرح نخبة الفكر
+  author: عمر المقبل
+  rights: unknown
+  status: published
+  link_note: بعنوان «القول المختصر في توضيح نخبة الفكر»
+  links:
+  - url: https://www.noor-book.com/كتاب-القول-المختصر-في-توضيح-نخبه-الفكر-pdf
+- slug: shrh-nkhba-alfkr
+  kind: video_series
+  title: شرح نخبة الفكر
+  speaker: عمر المقبل
+  rights: embed_only
+  status: published
+  youtube_playlist: PL3D4qC-fOty3464s2Ov_cCeJ2OiOmvTSN
+- slug: nzha-alnzr-fy-twdyh-nkhba-alfkr
+  kind: book
+  title: نزهة النظر في توضيح نخبة الفكر
+  author: ابن حجر العسقلاني
+  rights: unknown
+  status: published
+  archive_org_id: waq56432
+  links:
+  - url: https://www.archive.org/download/waq56432/56432.pdf
+- slug: shrh-nzha-alnzr
+  kind: video_series
+  title: شرح نزهة النظر
+  speaker: الشريف حاتم العوني
+  rights: embed_only
+  status: published
+  youtube_playlist: PLMQtoa0AhxvJKtArOhKu-6XVUVvqJNF2y
+- slug: almdkhl-ila-alm-alhdyth
+  kind: book
+  title: المدخل إلى علم الحديث
+  author: طارق عوض الله
+  rights: unknown
+  status: published
+  archive_org_id: FP78491
+  links:
+  - url: https://archive.org/download/FP78491/78491.pdf
+- slug: nkhba-alfkr
+  kind: book
+  title: نخبة الفكر
+  author: ابن حجر العسقلاني
+  rights: unknown
+  status: published
+  link_note: ضمن شرحها «نزهة النظر»
+  archive_org_id: waq56432
+  links:
+  - url: https://www.archive.org/download/waq56432/56432.pdf
+- slug: mqdma-abn-alslah
+  kind: book
+  title: مقدمة ابن الصلاح
+  author: ابن الصلاح
+  rights: unknown
+  status: published
+  archive_org_id: fp48801_202508
+  links:
+  - url: https://archive.org/download/fp48801_202508/48801.pdf
+- slug: altqyyd-waliydah-nkt-alaraqy
+  kind: book
+  title: التقييد والإيضاح (نكت العراقي)
+  author: العراقي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/علوم-الحديث-وشرحه-التقييد-والإيضاح-والمصباح-على-مقدمة-ابن-الصلاح-ت-الطباخ-14592aeed0aa4849936eba6ed34deb4d
+- slug: alnkt-ala-ktab-abn-alslah
+  kind: book
+  title: النكت على كتاب ابن الصلاح
+  author: ابن حجر العسقلاني
+  rights: unknown
+  status: published
+  archive_org_id: FP1309
+  links:
+  - url: https://archive.org/download/FP1309/1309.pdf
+- slug: shrh-mqdma-abn-alslah
+  kind: video_series
+  title: شرح مقدمة ابن الصلاح
+  speaker: الشريف حاتم العوني
+  rights: embed_only
+  status: published
+  youtube_playlist: PLMQtoa0AhxvJ-jmciBlTKyLysJgwO0uFy
+- slug: altkmyl-waliydah-lmqasd-ktab-abn-alslah
+  kind: book
+  title: التكميل والإيضاح لمقاصد كتاب ابن الصلاح
+  author: الشريف حاتم العوني
+  rights: unknown
+  status: draft
+  links: []
+- slug: aljama-lakhlaq-alrawy-wadab-alsama
+  kind: book
+  title: الجامع لأخلاق الراوي وآداب السامع
+  author: الخطيب البغدادي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/الجامع-لأخلاق-الراوي-وآداب-السامع-ط-المعارف-fedfa34b14014ab6a147080c21f82c34
+- slug: alkfaya-fy-alm-alrwaya
+  kind: book
+  title: الكفاية في علم الرواية
+  author: الخطيب البغدادي
+  rights: unknown
+  status: published
+  archive_org_id: FP15224
+  links:
+  - url: https://archive.org/download/FP15224/15224.pdf
+- slug: fth-almghyth-bshrh-alfya-alhdyth
+  kind: book
+  title: فتح المغيث بشرح ألفية الحديث
+  author: السخاوي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/فتح-المغيث-بشرح-ألفية-الحديث-d008e751f4404e0cb9bb5da215730d35
+- slug: talyq-ala-fth-almghyth
+  kind: video_series
+  title: تعليق على فتح المغيث
+  speaker: بسام الصفدي
+  rights: embed_only
+  status: draft
+  youtube_videos: []
+- slug: shrh-mwqza-aldhhby
+  kind: book
+  title: شرح موقظة الذهبي
+  author: الشريف حاتم العوني
+  rights: unknown
+  status: published
+  archive_org_id: waq70507
+  links:
+  - url: https://www.archive.org/download/waq70507/70507.pdf
+- slug: mnhj-alnqd-fy-alwm-alhdyth
+  kind: book
+  title: منهج النقد في علوم الحديث
+  author: نور الدين عتر
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-منهج-النقد-في-علوم-الحديث-pdf
+- slug: thryr-alwm-alhdyth
+  kind: book
+  title: تحرير علوم الحديث
+  author: عبد الله الجديع
+  rights: unknown
+  status: published
+  archive_org_id: waq61705
+  links:
+  - url: https://www.archive.org/download/waq61705/61705.pdf
+- slug: tdryb-alrawy-fy-shrh-tqryb-alnwawy
+  kind: book
+  title: تدريب الراوي في شرح تقريب النواوي
+  author: السيوطي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/تدريب-الراوي-في-شرح-تقريب-النواوي-ت-عويضة-e2fc1d8f79424dff94310772f0034d75
+- slug: almnhj-almqtrh-lfhm-almstlh
+  kind: book
+  title: المنهج المقترح لفهم المصطلح
+  author: الشريف حاتم العوني
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/1924156709510364606.pdf

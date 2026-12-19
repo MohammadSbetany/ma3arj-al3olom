@@ -1,0 +1,347 @@
+slug: fatwa
+parent: fiqh
+title: الفتاوى وفقه الفتوى
+sort: 72
+assistant_mode: explain_only
+source_pages:
+- 577
+- 578
+stages:
+- number: 1
+  title: المرحلة الأولى
+  source_page: 577
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: alftwa-byn-alandbat-waltsyb
+      role: core
+      source_text: ١- الفتاوى بين الانضباط والتسيب للشيخ يوسف القرضاوي.
+  - rule: all
+    items:
+    - option: 1
+      resource: mythaq-alifta-almaasr
+      role: core
+      source_text: '٢- ميثاق الإفتاء المعاصر للشيخ محمد يسري إبراهيم. ط. دار اليسر. - الاستماع لمحاضرة شيخنا د. محمد الزحيلي بعنوان: إشكاليات الفتوى، وهي منشورة عبر الشبكة.'
+    - option: 2
+      resource: ishkalyat-alftwa
+      role: core
+      source_text: '٢- ميثاق الإفتاء المعاصر للشيخ محمد يسري إبراهيم. ط. دار اليسر. - الاستماع لمحاضرة شيخنا د. محمد الزحيلي بعنوان: إشكاليات الفتوى، وهي منشورة عبر الشبكة.'
+  - rule: all
+    items:
+    - option: 1
+      resource: alftya-almaasra-drasa-tasylya-ttbyqya
+      role: core
+      source_text: ٤- الفتيا المعاصرة.. دراسة تأصيلية تطبيقية في ضوء السياسة الشرعية للدكتور المزيني. ط. دار ابن الجوزي. وإذا أراد التوسع قرأ الفتاوى الشاذة للشيخ يوسف القرضاوي، وإرسال الشواظ على من تتبع الشواذ للشيخ صالح الشمراني، والنهج الأقوى في أركان الفتوى.. دراسة فقهية مقارنة لأحكام وآداب الفتوى والمفتي والمستفتي للدكتور أحمد العريني. ط. دار العاصمة، وصناعة الفتوى للشيخ عبد الله بن بيه.
+    - option: 2
+      resource: alftawa-alshadha
+      role: optional
+      source_text: ٤- الفتيا المعاصرة.. دراسة تأصيلية تطبيقية في ضوء السياسة الشرعية للدكتور المزيني. ط. دار ابن الجوزي. وإذا أراد التوسع قرأ الفتاوى الشاذة للشيخ يوسف القرضاوي، وإرسال الشواظ على من تتبع الشواذ للشيخ صالح الشمراني، والنهج الأقوى في أركان الفتوى.. دراسة فقهية مقارنة لأحكام وآداب الفتوى والمفتي والمستفتي للدكتور أحمد العريني. ط. دار العاصمة، وصناعة الفتوى للشيخ عبد الله بن بيه.
+    - option: 3
+      resource: irsal-alshwaz-ala-mn-ttba-alshwadh
+      role: optional
+      source_text: ٤- الفتيا المعاصرة.. دراسة تأصيلية تطبيقية في ضوء السياسة الشرعية للدكتور المزيني. ط. دار ابن الجوزي. وإذا أراد التوسع قرأ الفتاوى الشاذة للشيخ يوسف القرضاوي، وإرسال الشواظ على من تتبع الشواذ للشيخ صالح الشمراني، والنهج الأقوى في أركان الفتوى.. دراسة فقهية مقارنة لأحكام وآداب الفتوى والمفتي والمستفتي للدكتور أحمد العريني. ط. دار العاصمة، وصناعة الفتوى للشيخ عبد الله بن بيه.
+    - option: 4
+      resource: alnhj-alaqwa-fy-arkan-alftwa
+      role: optional
+      source_text: ٤- الفتيا المعاصرة.. دراسة تأصيلية تطبيقية في ضوء السياسة الشرعية للدكتور المزيني. ط. دار ابن الجوزي. وإذا أراد التوسع قرأ الفتاوى الشاذة للشيخ يوسف القرضاوي، وإرسال الشواظ على من تتبع الشواذ للشيخ صالح الشمراني، والنهج الأقوى في أركان الفتوى.. دراسة فقهية مقارنة لأحكام وآداب الفتوى والمفتي والمستفتي للدكتور أحمد العريني. ط. دار العاصمة، وصناعة الفتوى للشيخ عبد الله بن بيه.
+    - option: 5
+      resource: snaaa-alftwa-wfqh-alaqlyat
+      role: optional
+      source_text: ٤- الفتيا المعاصرة.. دراسة تأصيلية تطبيقية في ضوء السياسة الشرعية للدكتور المزيني. ط. دار ابن الجوزي. وإذا أراد التوسع قرأ الفتاوى الشاذة للشيخ يوسف القرضاوي، وإرسال الشواظ على من تتبع الشواذ للشيخ صالح الشمراني، والنهج الأقوى في أركان الفتوى.. دراسة فقهية مقارنة لأحكام وآداب الفتوى والمفتي والمستفتي للدكتور أحمد العريني. ط. دار العاصمة، وصناعة الفتوى للشيخ عبد الله بن بيه.
+- number: 2
+  title: المرحلة الثانية
+  source_page: 577
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: ftawa-alqady-hsyn
+      role: core
+      source_text: '١- قراءة ما تيسر من فتاوى فقهاء المذهب مثل : فتاوى القاضي حسين وفتاوى البغوي، وفتاوى ابن الصلاح وفتاوى النووي وفتاوى السبكي وفتاوى البلقيني وفتاوى الهيتمي وفتاوى الشهاب الرملي.'
+    - option: 2
+      resource: ftawa-albghwy
+      role: core
+      source_text: '١- قراءة ما تيسر من فتاوى فقهاء المذهب مثل : فتاوى القاضي حسين وفتاوى البغوي، وفتاوى ابن الصلاح وفتاوى النووي وفتاوى السبكي وفتاوى البلقيني وفتاوى الهيتمي وفتاوى الشهاب الرملي.'
+    - option: 3
+      resource: ftawa-abn-alslah
+      role: core
+      source_text: '١- قراءة ما تيسر من فتاوى فقهاء المذهب مثل : فتاوى القاضي حسين وفتاوى البغوي، وفتاوى ابن الصلاح وفتاوى النووي وفتاوى السبكي وفتاوى البلقيني وفتاوى الهيتمي وفتاوى الشهاب الرملي.'
+    - option: 4
+      resource: ftawa-alnwwy
+      role: core
+      source_text: '١- قراءة ما تيسر من فتاوى فقهاء المذهب مثل : فتاوى القاضي حسين وفتاوى البغوي، وفتاوى ابن الصلاح وفتاوى النووي وفتاوى السبكي وفتاوى البلقيني وفتاوى الهيتمي وفتاوى الشهاب الرملي.'
+    - option: 5
+      resource: ftawa-alsbky
+      role: core
+      source_text: '١- قراءة ما تيسر من فتاوى فقهاء المذهب مثل : فتاوى القاضي حسين وفتاوى البغوي، وفتاوى ابن الصلاح وفتاوى النووي وفتاوى السبكي وفتاوى البلقيني وفتاوى الهيتمي وفتاوى الشهاب الرملي.'
+    - option: 6
+      resource: ftawa-alblqyny
+      role: core
+      source_text: '١- قراءة ما تيسر من فتاوى فقهاء المذهب مثل : فتاوى القاضي حسين وفتاوى البغوي، وفتاوى ابن الصلاح وفتاوى النووي وفتاوى السبكي وفتاوى البلقيني وفتاوى الهيتمي وفتاوى الشهاب الرملي.'
+    - option: 7
+      resource: alftawa-alfqhya-alkbra
+      role: core
+    - option: 8
+      resource: ftawa-alrmly
+      role: core
+      source_text: '١- قراءة ما تيسر من فتاوى فقهاء المذهب مثل : فتاوى القاضي حسين وفتاوى البغوي، وفتاوى ابن الصلاح وفتاوى النووي وفتاوى السبكي وفتاوى البلقيني وفتاوى الهيتمي وفتاوى الشهاب الرملي.'
+  - rule: all
+    items:
+    - option: 1
+      resource: ftawa-alshbka-alislamya
+      role: core
+      source_text: '- فتاوى الشبكة الإسلامية، وهذه كثر بين يدي الطالب؛ لأنَّ فريق الفتوى اتبع منهج ذكر أقوال المذاهب وهو منضبط في الترجيح، وإذا لم تأخذ بترجيحهم استفدت مظان المسائل في كتب المذاهب؛ لأنهم يوردون نصوص الفقهاء في المسألة، ويعالجون كثيرًا من المسائل المعاصرة ويُخَرِّجُونَها على فقه المذاهب. المرحلة الثالثة:'
+- number: 3
+  title: المرحلة الثالثة
+  source_page: 578
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: ftawa-mstfa-alzrqa
+      role: core
+      source_text: '١-القراءة في كتب فتاوى العلماء المعاصرين، خاصة فتاوى الشيخ مصطفى الزرقا والشيخ ابن باز والشيخ ابن عثيمين والشيخ القرضاوي وصدرت بعنوان: فتاوى معاصرة، والشيخ محمد رشيد رضا، والشيخ محمد أبو زهرة.'
+    - option: 2
+      resource: mjmwa-ftawa-abn-baz
+      role: core
+      source_text: '١-القراءة في كتب فتاوى العلماء المعاصرين، خاصة فتاوى الشيخ مصطفى الزرقا والشيخ ابن باز والشيخ ابن عثيمين والشيخ القرضاوي وصدرت بعنوان: فتاوى معاصرة، والشيخ محمد رشيد رضا، والشيخ محمد أبو زهرة.'
+    - option: 3
+      resource: mjmwa-ftawa-wrsayl-alathymyn
+      role: core
+      source_text: '١-القراءة في كتب فتاوى العلماء المعاصرين، خاصة فتاوى الشيخ مصطفى الزرقا والشيخ ابن باز والشيخ ابن عثيمين والشيخ القرضاوي وصدرت بعنوان: فتاوى معاصرة، والشيخ محمد رشيد رضا، والشيخ محمد أبو زهرة.'
+    - option: 4
+      resource: ftawa-maasra
+      role: core
+      source_text: '١-القراءة في كتب فتاوى العلماء المعاصرين، خاصة فتاوى الشيخ مصطفى الزرقا والشيخ ابن باز والشيخ ابن عثيمين والشيخ القرضاوي وصدرت بعنوان: فتاوى معاصرة، والشيخ محمد رشيد رضا، والشيخ محمد أبو زهرة.'
+    - option: 5
+      resource: ftawa-alimam-mhmd-rshyd-rda
+      role: core
+      source_text: '١-القراءة في كتب فتاوى العلماء المعاصرين، خاصة فتاوى الشيخ مصطفى الزرقا والشيخ ابن باز والشيخ ابن عثيمين والشيخ القرضاوي وصدرت بعنوان: فتاوى معاصرة، والشيخ محمد رشيد رضا، والشيخ محمد أبو زهرة.'
+    - option: 6
+      resource: ftawa-alshykh-mhmd-abw-zhra
+      role: core
+      source_text: '١-القراءة في كتب فتاوى العلماء المعاصرين، خاصة فتاوى الشيخ مصطفى الزرقا والشيخ ابن باز والشيخ ابن عثيمين والشيخ القرضاوي وصدرت بعنوان: فتاوى معاصرة، والشيخ محمد رشيد رضا، والشيخ محمد أبو زهرة.'
+  - rule: all
+    items:
+    - option: 1
+      resource: mjmwa-alftawa
+      role: core
+      source_text: '- مجموع فتاوى شيخ الإسلام ابن تيمية، ويمكن الاقتصار على مجلدات الفقه منه، وهو غزير بالقواعد التي تهبك فهما عميقا للشريعة مع كثرة الاستشهاد بالوحي والاستنباط منه، وتحقيق المسائل.'
+resources:
+- slug: alftwa-byn-alandbat-waltsyb
+  kind: book
+  title: الفتوى بين الانضباط والتسيب
+  author: يوسف القرضاوي
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-الفتوي-بين-الانضباط-والتسيب-pdf
+- slug: mythaq-alifta-almaasr
+  kind: book
+  title: ميثاق الإفتاء المعاصر
+  author: محمد يسري إبراهيم
+  rights: unknown
+  status: draft
+  links: []
+- slug: ishkalyat-alftwa
+  kind: video
+  title: إشكاليات الفتوى
+  speaker: محمد الزحيلي
+  rights: embed_only
+  status: published
+  youtube_videos:
+  - KfiHNUjDDBU
+- slug: alftya-almaasra-drasa-tasylya-ttbyqya
+  kind: book
+  title: الفتيا المعاصرة دراسة تأصيلية تطبيقية
+  author: خالد المزيني
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=13735
+- slug: alftawa-alshadha
+  kind: book
+  title: الفتاوى الشاذة
+  author: يوسف القرضاوي
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/125598
+- slug: irsal-alshwaz-ala-mn-ttba-alshwadh
+  kind: book
+  title: إرسال الشواظ على من تتبع الشواذ
+  author: صالح الشمراني
+  rights: unknown
+  status: draft
+  links: []
+- slug: alnhj-alaqwa-fy-arkan-alftwa
+  kind: book
+  title: النهج الأقوى في أركان الفتوى
+  author: أحمد العريني
+  rights: unknown
+  status: draft
+  links: []
+- slug: snaaa-alftwa-wfqh-alaqlyat
+  kind: book
+  title: صناعة الفتوى وفقه الأقليات
+  author: عبد الله بن بيه
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/118483
+- slug: ftawa-alqady-hsyn
+  kind: book
+  title: فتاوى القاضي حسين
+  author: القاضي حسين
+  madhhab: shafii
+  rights: unknown
+  status: published
+  archive_org_id: nasai_yopmail_20180224_1542
+  links:
+  - url: https://archive.org/download/nasai_yopmail_20180224_1542/%D9%81%D8%AA%D8%A7%D9%88%D9%89%20%D8%A7%D9%84%D9%82%D8%A7%D8%B6%D9%8A%20%D8%AD%D8%B3%D9%8A%D9%86%20%D8%A8%D9%86%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B2%D9%8A.pdf
+- slug: ftawa-albghwy
+  kind: book
+  title: فتاوى البغوي
+  author: البغوي
+  madhhab: shafii
+  rights: unknown
+  status: published
+  archive_org_id: fatawa-albagawy
+  links:
+  - url: https://archive.org/download/fatawa-albagawy/%D9%81%D8%AA%D8%A7%D9%88%D9%89%20%D8%A7%D9%84%D8%A8%D8%BA%D9%88%D9%8A.pdf
+- slug: ftawa-abn-alslah
+  kind: book
+  title: فتاوى ابن الصلاح
+  author: ابن الصلاح
+  madhhab: shafii
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/فتاوى-ومسائل-ابن-الصلاح-في-التفسير-والحديث-والأصول-والفقه-ومعه-أدب-المفتي-والمستفتي-ت-قلعجي-0c7ce5aab12c4475a1ed77f1650ef5c5
+- slug: ftawa-alnwwy
+  kind: book
+  title: فتاوى النووي
+  author: النووي
+  madhhab: shafii
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/3329208075172467180.pdf
+- slug: ftawa-alsbky
+  kind: book
+  title: فتاوى السبكي
+  author: السبكي
+  madhhab: shafii
+  rights: unknown
+  status: published
+  links:
+  - label: ج1
+    url: https://s2.ketabonline.com/uploads/2020/04/3173314076924074784.pdf
+  - label: ج2
+    url: https://s2.ketabonline.com/uploads/2020/04/1515511355017440408.pdf
+- slug: ftawa-alblqyny
+  kind: book
+  title: فتاوى البلقيني
+  author: البلقيني
+  madhhab: shafii
+  rights: unknown
+  status: draft
+  links: []
+- slug: alftawa-alfqhya-alkbra
+  kind: book
+  title: الفتاوى الفقهية الكبرى
+  author: ابن حجر الهيتمي
+  madhhab: shafii
+  rights: unknown
+  status: published
+  links:
+  - label: ج1
+    url: https://s2.ketabonline.com/uploads/2020/04/71207401933355555.pdf
+  - label: ج2
+    url: https://s2.ketabonline.com/uploads/2020/04/547606118802418900.pdf
+  - label: ج3
+    url: https://s2.ketabonline.com/uploads/2020/04/412605154607571520.pdf
+  - label: ج4
+    url: https://s2.ketabonline.com/uploads/2020/04/1402757037869884585.pdf
+- slug: ftawa-alrmly
+  kind: book
+  title: فتاوى الرملي
+  author: شهاب الدين الرملي
+  madhhab: shafii
+  rights: unknown
+  status: published
+  link_note: بهامش «الفتاوى الفقهية الكبرى»
+  links:
+  - label: ج1
+    url: https://s2.ketabonline.com/uploads/2020/04/71207401933355555.pdf
+  - label: ج2
+    url: https://s2.ketabonline.com/uploads/2020/04/547606118802418900.pdf
+  - label: ج3
+    url: https://s2.ketabonline.com/uploads/2020/04/412605154607571520.pdf
+  - label: ج4
+    url: https://s2.ketabonline.com/uploads/2020/04/1402757037869884585.pdf
+- slug: ftawa-alshbka-alislamya
+  kind: article
+  title: فتاوى الشبكة الإسلامية
+  author: إسلام ويب
+  rights: link_only
+  status: published
+  links:
+  - url: https://www.islamweb.net/ar/fatwa/
+- slug: ftawa-mstfa-alzrqa
+  kind: book
+  title: فتاوى مصطفى الزرقا
+  author: مصطفى الزرقا
+  rights: unknown
+  status: draft
+  links: []
+- slug: mjmwa-ftawa-abn-baz
+  kind: book
+  title: مجموع فتاوى ابن باز
+  author: ابن باز
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/مجموع-فتاوى-ومقالات-متنوعة-e63fd8595828435f85eb4d13bf6936c5
+- slug: mjmwa-ftawa-wrsayl-alathymyn
+  kind: book
+  title: مجموع فتاوى ورسائل العثيمين
+  author: ابن عثيمين
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/مجموع-فتاوى-ورسائل-فضيلة-الشيخ-محمد-بن-صالح-العثيمين-cfc23a959ad24089ba194df249ad601e
+- slug: ftawa-maasra
+  kind: book
+  title: فتاوى معاصرة
+  author: يوسف القرضاوي
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/118115
+- slug: ftawa-alimam-mhmd-rshyd-rda
+  kind: book
+  title: فتاوى الإمام محمد رشيد رضا
+  author: محمد رشيد رضا
+  rights: unknown
+  status: published
+  archive_org_id: waq80271
+  links:
+  - url: https://www.archive.org/download/waq80271/80271.pdf
+- slug: ftawa-alshykh-mhmd-abw-zhra
+  kind: book
+  title: فتاوى الشيخ محمد أبو زهرة
+  author: محمد أبو زهرة
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/118083
+- slug: mjmwa-alftawa
+  kind: book
+  title: مجموع الفتاوى
+  author: ابن تيمية
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/مجموعة-فتاوى-ابن-تيمية-مجموع-الفتاوى-ط-العلمية-ae59ef817bc24d3990c06e66eba3c673

@@ -1,0 +1,40 @@
+import AxeBuilder from "@axe-core/playwright";
+import { expect, test } from "@playwright/test";
+
+const noOverflow = async (page: import("@playwright/test").Page) =>
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
+
+test("from home to a stage, with alternatives and extras", async ({ page }) => {
+  await page.goto("/");
+  await expect(page.locator("html")).toHaveAttribute("dir", "rtl");
+  await page.getByRole("link", { name: /^النحو/ }).first().click();
+  await expect(page.getByRole("heading", { level: 1, name: "النحو" })).toBeVisible();
+  await page.getByRole("link", { name: /المرحلة الأولى/ }).click();
+  await expect(page.getByText("اختر ١ من ٢")).toBeVisible();
+  await expect(page.getByText(/للتوسع \(/).first()).toBeVisible();
+  // the choice is remembered for a guest
+  const pick = page.getByRole("button", { name: "اختيار هذا" }).first();
+  await pick.click();
+  await page.reload();
+  await expect(page.getByRole("button", { name: "اختيارك" })).toBeVisible();
+  await noOverflow(page);
+});
+
+for (const path of ["/", "/science/nahw", "/science/kutub-altafsir", "/search?q=%D8%A7%D9%84%D9%86%D8%AD%D9%88", "/sources", "/login", "/learn/book/shrh-alajrwmya", "/learn/book/althfa-alsnya-shrh-almqdma-alajrwmya"]) {
+  for (const theme of ["light", "dark"] as const) {
+    test(`accessibility and width ${path} ${theme}`, async ({ page }) => {
+      await page.emulateMedia({ colorScheme: theme });
+      await page.goto(path);
+      await page.waitForTimeout(400);
+      const r = await new AxeBuilder({ page }).analyze();
+      expect(r.violations.map((v) => `${v.id}: ${v.nodes.slice(0, 3).map((n) => n.target).join(" | ")}`)).toEqual([]);
+      await noOverflow(page);
+    });
+  }
+}
+
+test("a hidden school is not reachable by address or search", async ({ page }) => {
+  for (const p of ["/science/fiqh-madhhabi", "/science/masail-alusul", "/learn/book/mnhaj-altalbyn"]) expect((await page.goto(p))?.status(), p).toBe(404);
+  await page.goto(`/search?q=${encodeURIComponent("منهاج الطالبين")}`);
+  await expect(page.getByRole("link", { name: /منهاج الطالبين/ })).toHaveCount(0);
+});

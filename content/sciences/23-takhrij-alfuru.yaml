@@ -1,0 +1,127 @@
+slug: takhrij-alfuru
+parent: usul-alfiqh
+title: تخريج الفروع على الأصول
+sort: 19
+assistant_mode: topic
+source_pages:
+- 479
+- 479
+stages:
+- number: 1
+  title: تخريج الفروع على الأصول
+  source_page: 479
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: alm-tkhryj-alfrwa-ala-alaswl-nzrya-wttbyqa
+      role: core
+      source_text: -١ علم تخريج الفروع على الأصول.. نظرية وتطبيقا للدكتور فيصل تليلاني، وصدر عن دار ابن حزم، وهو كتاب نفيس.
+  - rule: all
+    items:
+    - option: 1
+      resource: altkhryj-and-alfqha-walaswlyyn
+      role: core
+      source_text: ٢- التخريج عند الفقهاء والأصوليين. دراسة نظرية تطبيقية تأصيلية للدكتور يعقوب الباحسين. ط. مكتبة الرشد. شوشان.
+  - rule: all
+    items:
+    - option: 1
+      resource: tkhryj-alfrwa-ala-alaswl-drasa-tarykhya-wmnhjya
+      role: core
+      source_text: '- تخريج الفروع على الأصول.. دراسة تاريخية ومنهجية تطبيقية لعثمان'
+  - rule: all
+    items:
+    - option: 1
+      resource: altmhyd-fy-tkhryj-alfrwa-ala-alaswl
+      role: core
+      source_text: ٤- التمهيد في تخريج الفروع على الأصول للإمام الإسنوي بتحقيق وتعليق الشيخ محمد حسن هيتو ط. الرسالة.
+  - rule: all
+    items:
+    - option: 1
+      resource: tkhryj-alfrwa-ala-alaswl
+      role: core
+      source_text: -٥- تخريج الفروع على الأصول للإمام الزنجاني. أثر الاختلاف في القواعد الأصولية في اختلاف الفقهاء للدكتور مصطفى سعيد الخن.
+    - option: 2
+      resource: athr-alakhtlaf-fy-alqwaad-alaswlya-fy-akhtlaf-al
+      role: core
+      source_text: -٥- تخريج الفروع على الأصول للإمام الزنجاني. أثر الاختلاف في القواعد الأصولية في اختلاف الفقهاء للدكتور مصطفى سعيد الخن.
+  - rule: all
+    items:
+    - option: 1
+      resource: athr-aladla-almkhtlf-fyha-fy-alfqh-alislamy
+      role: core
+      source_text: '- أثر الأدلة المختلف فيها في الفقه الإسلامي للدكتور مصطفى البغا. ط. دار المصطفى. الأصول والفروع.. حقيقتهما والفرق بينهما والأحكام المتعلقة بهما للدكتور سعد الشثري. المبحث الثالث معارج علوم الغاية تقدم أنَّ علوم الغاية خمسة: تزكية النفس والتفسير والحديث والعقيدة والفقه، وهذا رَقْمُ معارجها كلُّ واحدٍ في مطلب:'
+    - option: 2
+      resource: alaswl-walfrwa-hqyqthma-walfrq-bynhma
+      role: core
+      source_text: '- أثر الأدلة المختلف فيها في الفقه الإسلامي للدكتور مصطفى البغا. ط. دار المصطفى. الأصول والفروع.. حقيقتهما والفرق بينهما والأحكام المتعلقة بهما للدكتور سعد الشثري. المبحث الثالث معارج علوم الغاية تقدم أنَّ علوم الغاية خمسة: تزكية النفس والتفسير والحديث والعقيدة والفقه، وهذا رَقْمُ معارجها كلُّ واحدٍ في مطلب:'
+resources:
+- slug: alm-tkhryj-alfrwa-ala-alaswl-nzrya-wttbyqa
+  kind: book
+  title: علم تخريج الفروع على الأصول نظرية وتطبيقا
+  author: فيصل تليلاني
+  rights: unknown
+  status: draft
+  links: []
+- slug: altkhryj-and-alfqha-walaswlyyn
+  kind: book
+  title: التخريج عند الفقهاء والأصوليين
+  author: يعقوب الباحسين
+  rights: unknown
+  status: published
+  archive_org_id: WAQ8631
+  links:
+  - url: https://archive.org/download/WAQ8631/8631.pdf
+- slug: tkhryj-alfrwa-ala-alaswl-drasa-tarykhya-wmnhjya
+  kind: book
+  title: تخريج الفروع على الأصول دراسة تاريخية ومنهجية تطبيقية
+  author: عثمان شوشان
+  rights: unknown
+  status: draft
+  links: []
+- slug: altmhyd-fy-tkhryj-alfrwa-ala-alaswl
+  kind: book
+  title: التمهيد في تخريج الفروع على الأصول
+  author: الإسنوي
+  madhhab: shafii
+  rights: unknown
+  status: published
+  archive_org_id: WAQtmtkosfr
+  links:
+  - url: https://archive.org/download/WAQtmtkosfr/2826.pdf
+- slug: tkhryj-alfrwa-ala-alaswl
+  kind: book
+  title: تخريج الفروع على الأصول
+  author: الزنجاني
+  madhhab: shafii
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/1930819603556062917.pdf
+- slug: athr-alakhtlaf-fy-alqwaad-alaswlya-fy-akhtlaf-al
+  kind: book
+  title: أثر الاختلاف في القواعد الأصولية في اختلاف الفقهاء
+  author: مصطفى الخن
+  rights: unknown
+  status: published
+  archive_org_id: WAQ15800
+  links:
+  - url: https://archive.org/download/WAQ15800/15800.pdf
+- slug: athr-aladla-almkhtlf-fyha-fy-alfqh-alislamy
+  kind: book
+  title: أثر الأدلة المختلف فيها في الفقه الإسلامي
+  author: مصطفى البغا
+  rights: unknown
+  status: published
+  links:
+  - label: تحميل PDF (مضغوط RAR)
+    url: https://saaid.org/book/downloadurl.php?type=rar&id=9143
+- slug: alaswl-walfrwa-hqyqthma-walfrq-bynhma
+  kind: book
+  title: الأصول والفروع حقيقتهما والفرق بينهما
+  author: سعد الشثري
+  rights: unknown
+  status: published
+  archive_org_id: waq64712
+  links:
+  - url: https://www.archive.org/download/waq64712/64712.pdf

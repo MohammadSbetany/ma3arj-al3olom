@@ -1,0 +1,502 @@
+slug: madhahib-muasira
+parent: aqida
+title: علم المذاهب المعاصرة
+sort: 26
+assistant_mode: topic
+source_pages:
+- 498
+- 501
+stages:
+- number: 1
+  title: المرحلة الأولى
+  source_page: 498
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: almdhahb-alfkrya
+      role: core
+      source_text: '١-الاستماع للمادة المرئية بعنوان: «المذاهب الفكرية» للدكتور فهد العجلان، وهي منشورة على الشبكة.'
+  - rule: all
+    items:
+    - option: 1
+      resource: dlyl-alaqwl-alhayra-fy-kshf-almdhahb-almaasra
+      role: core
+      source_text: ٢- دليل العقول الحائرة في كشف المذاهب المعاصرة للشيخ حامد العلي، وهو رسالة صغيرة.
+  - rule: all
+    items:
+    - option: 1
+      resource: kwashf-zywf-fy-almdhahb-alfkrya-almaasra
+      role: core
+      source_text: ٣- كواشف زيوف في المذاهب الفكرية المعاصرة للشيخ عبد الرحمن حبنكة الميداني. ط. دار القلم
+  - rule: all
+    items:
+    - option: 1
+      resource: mdhahb-fkrya-maasra
+      role: core
+      source_text: '- مذاهب فكرية معاصرة للأستاذ محمد قطب.'
+  - rule: all
+    items:
+    - option: 1
+      resource: almdhahb-alfkrya-almaasra
+      role: core
+      source_text: ه المذاهب الفكرية المعاصرة للدكتور غالب عواجي. ٦
+  - rule: all
+    items:
+    - option: 1
+      resource: ajnha-almkr-althlatha-wkhwafyha
+      role: core
+      source_text: '- أجنحة المكر الثلاثة وخوافيها.. التبشير - الاستشراق- الاستعمار للشيخ عبد الرحمن حبنكة الميداني. ومن أراد التوسع في مذهب معين.. فيرجع إلى موسوعة الرد على المذاهب الفكرية المعاصرة للشيخ علي بن نايف الشحود.'
+    - option: 2
+      resource: mwswaa-alrd-ala-almdhahb-alfkrya-almaasra
+      role: optional
+      source_text: '- أجنحة المكر الثلاثة وخوافيها.. التبشير - الاستشراق- الاستعمار للشيخ عبد الرحمن حبنكة الميداني. ومن أراد التوسع في مذهب معين.. فيرجع إلى موسوعة الرد على المذاهب الفكرية المعاصرة للشيخ علي بن نايف الشحود.'
+- number: 2
+  title: المرحلة الثانية
+  source_page: 498
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: sabghat-kyf-ntaaml-ma-alshbhat-alfkrya-almaasra
+      role: core
+      source_text: ١- سابغات.. كيف نتعامل مع الشبهات الفكرية المعاصرة؟ للشيخ أحمد السيد. ط. مركز تكوين.
+  - rule: all
+    items:
+    - option: 1
+      resource: kaml-alswra
+      role: core
+      source_text: ٢- كامل الصورة.. لتعزيز اليقين وتثبيت الثوابت للشيخ أحمد السيد. ط. مركز تكوين.
+  - rule: all
+    items:
+    - option: 1
+      resource: zahra-nqd-aldyn-fy-alflsfa-alhdytha
+      role: core
+      source_text: ٣- ظاهرة نقد الدين في الفلسفة الحديثة.. دراسة نقدية للدكتور سلطان العميري. معالم الحلوم من المنية إلى الإقامة
+- number: 3
+  title: 'المرحلة الثالثة: العلمانية'
+  source_page: 499
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: alaalmanya-taawn-alasr
+      role: core
+      source_text: ١- العالمانية طاعون العصر، كشف المصطلح وفضح الدلالة للدكتور سامي عامري. ط. مركز تكوين.
+  - rule: all
+    items:
+    - option: 1
+      resource: alalmanya-nshatha-wttwrha-watharha-fy-alhyaa-ali
+      role: core
+      source_text: ٢ - العلمانية.. نشأتها وتطورها وآثارها في الحياة الإسلامية المعاصرة للدكتور سفر الحوالي فرج الله عنه.
+- number: 4
+  title: 'المرحلة الثالثة: الليبرالية'
+  source_page: 499
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: ynbwa-alghwaya-alfkrya
+      role: core
+      source_text: ١- ينبوع الغواية الفكرية.. غلبة المزاج الليبرالي وأثره في تشكيل الفكر والتصورات للشيخ عبد الله العجيري. ط. مجلة البيان.
+  - rule: all
+    items:
+    - option: 1
+      resource: nqd-allybralya
+      role: core
+      source_text: ٢ - نقد الليبرالية للدكتور الطيب بوعزة.
+  - rule: all
+    items:
+    - option: 1
+      resource: hqyqa-allybralya-wmwqf-alislam-mnha
+      role: core
+      source_text: ٣- حقيقة الليبرالية وموقف الإسلام منها للدكتور عبد الرحيم السلمي. العقلية الليبرالية.. في رصف العقل ووصف النقل للشيخ عبد العزيز الطريفي فرج الله عنه، دار طيبة، وللشيخ عدة محاضرات في هذا الموضوع، وهي منشورة على الشبكة.
+    - option: 2
+      resource: alaqlya-allybralya-fy-rsf-alaql-wwsf-alnql
+      role: core
+      source_text: ٣- حقيقة الليبرالية وموقف الإسلام منها للدكتور عبد الرحيم السلمي. العقلية الليبرالية.. في رصف العقل ووصف النقل للشيخ عبد العزيز الطريفي فرج الله عنه، دار طيبة، وللشيخ عدة محاضرات في هذا الموضوع، وهي منشورة على الشبكة.
+    - option: 3
+      resource: mhadrat-fy-allybralya
+      role: core
+      source_text: ٣- حقيقة الليبرالية وموقف الإسلام منها للدكتور عبد الرحيم السلمي. العقلية الليبرالية.. في رصف العقل ووصف النقل للشيخ عبد العزيز الطريفي فرج الله عنه، دار طيبة، وللشيخ عدة محاضرات في هذا الموضوع، وهي منشورة على الشبكة.
+- number: 5
+  title: 'المرحلة الثالثة: المدارس العقلية عامة'
+  source_page: 499
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: slta-althqafa-alghalba
+      role: core
+      source_text: ١- سلطة الثقافة الغالبة للشيخ إبراهيم السكران.
+  - rule: all
+    items:
+    - option: 1
+      resource: malat-alkhtab-almdny
+      role: core
+      source_text: '- مآلات الخطاب المدني للشيخ إبراهيم السكران.'
+  - rule: all
+    items:
+    - option: 1
+      resource: altawyl-alhdathy-lltrath
+      role: core
+      source_text: -٣- التأويل الحداثي للتراث للشيخ إبراهيم السكران.
+  - rule: all
+    items:
+    - option: 1
+      resource: alatjahat-alaqlanya-alhdytha
+      role: core
+      source_text: '- الاتجاهات العقلانية الحديثة للدكتور ناصر العقل. ط. دار الفضيلة. 10 العصرانيون بين مزاعم التجديد وميادين التغريب لمحمد حامد الناصر. ط. دار أنوار الخبير، وهذا كتاب قيم.'
+    - option: 2
+      resource: alasranywn-byn-mzaam-altjdyd-wmyadyn-altghryb
+      role: core
+      source_text: '- الاتجاهات العقلانية الحديثة للدكتور ناصر العقل. ط. دار الفضيلة. 10 العصرانيون بين مزاعم التجديد وميادين التغريب لمحمد حامد الناصر. ط. دار أنوار الخبير، وهذا كتاب قيم.'
+  - rule: all
+    items:
+    - option: 1
+      resource: zkhrf-alqwl
+      role: core
+      source_text: '- زخرف القول.. معالجة لأبرز المقولات المؤسسة للانحراف الفكري المعاصر للدكتور فهد العجلان والشيخ عبد الله العجيري. ط. مركز تكوين. - النظريات العلمية الحديثة مسيرتها الفكرية وأسلوب الفكر التغريبي العربي في التعامل معها للدكتور حسن الأسمري. ومن أراد التوسع فينظر ما يصدر عن برنامج صناعة المحاور من مواد صوتية ومكتوبة؛ فإنهم اعتنوا بهذا الباب عناية حسنة، وكذلك الكتب الصادرة عن مركز دلائل.'
+    - option: 2
+      resource: alnzryat-alalmya-alhdytha-msyrtha-alfkrya
+      role: core
+      source_text: '- زخرف القول.. معالجة لأبرز المقولات المؤسسة للانحراف الفكري المعاصر للدكتور فهد العجلان والشيخ عبد الله العجيري. ط. مركز تكوين. - النظريات العلمية الحديثة مسيرتها الفكرية وأسلوب الفكر التغريبي العربي في التعامل معها للدكتور حسن الأسمري. ومن أراد التوسع فينظر ما يصدر عن برنامج صناعة المحاور من مواد صوتية ومكتوبة؛ فإنهم اعتنوا بهذا الباب عناية حسنة، وكذلك الكتب الصادرة عن مركز دلائل.'
+    - option: 3
+      resource: brnamj-snaaa-almhawr
+      role: optional
+      source_text: '- زخرف القول.. معالجة لأبرز المقولات المؤسسة للانحراف الفكري المعاصر للدكتور فهد العجلان والشيخ عبد الله العجيري. ط. مركز تكوين. - النظريات العلمية الحديثة مسيرتها الفكرية وأسلوب الفكر التغريبي العربي في التعامل معها للدكتور حسن الأسمري. ومن أراد التوسع فينظر ما يصدر عن برنامج صناعة المحاور من مواد صوتية ومكتوبة؛ فإنهم اعتنوا بهذا الباب عناية حسنة، وكذلك الكتب الصادرة عن مركز دلائل.'
+    - option: 4
+      resource: isdarat-mrkz-dlayl
+      role: optional
+- number: 6
+  title: 'المرحلة الثالثة: الإلحاد'
+  source_page: 500
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: mylyshya-alilhad
+      role: core
+      source_text: ١- ميليشيا الإلحاد.. مدخل لفهم الإلحاد الجديد للشيخ عبد الله العجيري. - شموع النهار .. إطلالة على الجدل الديني الإلحادي المعاصر في مسألة الوجود الإلهي للشيخ عبد الله العجيري. ط. مركز تكوين. - لا أعلم هويتي.. حوار بين متشكك ومتيقن للدكتور حسام الدين حامد.
+    - option: 2
+      resource: shmwa-alnhar
+      role: core
+      source_text: ١- ميليشيا الإلحاد.. مدخل لفهم الإلحاد الجديد للشيخ عبد الله العجيري. - شموع النهار .. إطلالة على الجدل الديني الإلحادي المعاصر في مسألة الوجود الإلهي للشيخ عبد الله العجيري. ط. مركز تكوين. - لا أعلم هويتي.. حوار بين متشكك ومتيقن للدكتور حسام الدين حامد.
+    - option: 3
+      resource: la-aalm-hwyty
+      role: core
+      source_text: ١- ميليشيا الإلحاد.. مدخل لفهم الإلحاد الجديد للشيخ عبد الله العجيري. - شموع النهار .. إطلالة على الجدل الديني الإلحادي المعاصر في مسألة الوجود الإلهي للشيخ عبد الله العجيري. ط. مركز تكوين. - لا أعلم هويتي.. حوار بين متشكك ومتيقن للدكتور حسام الدين حامد.
+  - rule: all
+    items:
+    - option: 1
+      resource: rhla-alyqyn
+      role: core
+      source_text: '- السلسلة المرئية رحلة «اليقين للدكتور إياد قنيبي، وقد تضمنت حلقات نفيسة في معالجة هذا الموضوع.'
+- number: 7
+  title: 'المرحلة الثالثة: الرد على الشبهات المتعلقة بالكتاب والسنة'
+  source_page: 500
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: alnba-alazym
+      role: core
+      source_text: ١- النبأ العظيم.. نظرات جديدة في القرآن الكريم للدكتور محمد عبد الله دراز، وأنصح بقراءة هذا الكتاب لكل طالب علم، سواء احتاج للرد على الشبهات أو لا، وأجود الطبعات التي اعتنى بها عبد الحميد الدخاخني. م- وحي المستشرقين للدكتور حسن ضياء عتر. الله.. حقائقه وخصائصه في الكتاب والسنة، نقض مزاعم
+    - option: 2
+      resource: why-allh-hqayqh-wkhsaysh-fy-alktab-walsna
+      role: core
+      source_text: ١- النبأ العظيم.. نظرات جديدة في القرآن الكريم للدكتور محمد عبد الله دراز، وأنصح بقراءة هذا الكتاب لكل طالب علم، سواء احتاج للرد على الشبهات أو لا، وأجود الطبعات التي اعتنى بها عبد الحميد الدخاخني. م- وحي المستشرقين للدكتور حسن ضياء عتر. الله.. حقائقه وخصائصه في الكتاب والسنة، نقض مزاعم
+  - rule: all
+    items:
+    - option: 1
+      resource: afy-alsna-shk
+      role: core
+      source_text: ٣- أفي السنة شك ! للشيخ أحمد السيد . ط مركز الفكر المعاصر، وكذلك کتاب «تثبيت حجية السنة ونقض أصول المنكرين له أيضًا.
+    - option: 2
+      resource: tthbyt-hjya-alsna-wnqd-aswl-almnkryn
+      role: core
+      source_text: ٣- أفي السنة شك ! للشيخ أحمد السيد . ط مركز الفكر المعاصر، وكذلك کتاب «تثبيت حجية السنة ونقض أصول المنكرين له أيضًا.
+resources:
+- slug: almdhahb-alfkrya
+  kind: video_series
+  title: المذاهب الفكرية
+  speaker: فهد العجلان
+  rights: embed_only
+  status: published
+  youtube_videos:
+  - 0AowEN2aDQk
+  - Iw4IdUH6ukA
+- slug: dlyl-alaqwl-alhayra-fy-kshf-almdhahb-almaasra
+  kind: book
+  title: دليل العقول الحائرة في كشف المذاهب المعاصرة
+  author: حامد العلي
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/135608
+- slug: kwashf-zywf-fy-almdhahb-alfkrya-almaasra
+  kind: book
+  title: كواشف زيوف في المذاهب الفكرية المعاصرة
+  author: عبد الرحمن حبنكة الميداني
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=9598
+- slug: mdhahb-fkrya-maasra
+  kind: book
+  title: مذاهب فكرية معاصرة
+  author: محمد قطب
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-مذاهب-فكرية-معاصرة-pdf
+- slug: almdhahb-alfkrya-almaasra
+  kind: book
+  title: المذاهب الفكرية المعاصرة
+  author: غالب عواجي
+  rights: unknown
+  status: published
+  links:
+  - label: تحميل PDF (مضغوط RAR)
+    url: https://saaid.org/book/downloadurl.php?type=rar&id=6705
+- slug: ajnha-almkr-althlatha-wkhwafyha
+  kind: book
+  title: أجنحة المكر الثلاثة وخوافيها
+  author: عبد الرحمن حبنكة الميداني
+  rights: unknown
+  status: published
+  archive_org_id: agmkthagmkth
+  links:
+  - url: https://archive.org/download/agmkthagmkth/agmkth.pdf
+- slug: mwswaa-alrd-ala-almdhahb-alfkrya-almaasra
+  kind: book
+  title: موسوعة الرد على المذاهب الفكرية المعاصرة
+  author: علي بن نايف الشحود
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/138197
+- slug: sabghat-kyf-ntaaml-ma-alshbhat-alfkrya-almaasra
+  kind: book
+  title: سابغات كيف نتعامل مع الشبهات الفكرية المعاصرة
+  author: أحمد السيد
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/134524
+- slug: kaml-alswra
+  kind: book
+  title: كامل الصورة
+  author: أحمد السيد
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=16563
+- slug: zahra-nqd-aldyn-fy-alflsfa-alhdytha
+  kind: book
+  title: ظاهرة نقد الدين في الفلسفة الحديثة
+  author: سلطان العميري
+  rights: unknown
+  status: published
+  link_note: بعنوان «ظاهرة نقد الدين في الفكر الغربي الحديث»
+  links:
+  - label: ج1
+    url: https://www.noor-book.com/كتاب-ظاهره-نقد-الدين-1-pdf
+  - label: ج2
+    url: https://www.noor-book.com/كتاب-ظاهره-نقد-الدين-في-الفكر-الغربي-الحديث-٢-pdf
+- slug: alaalmanya-taawn-alasr
+  kind: book
+  title: العالمانية طاعون العصر
+  author: سامي عامري
+  rights: unknown
+  status: published
+  archive_org_id: 2507181204FP
+  links:
+  - url: https://archive.org/download/2507181204FP/3aalamaniyah.pdf
+- slug: alalmanya-nshatha-wttwrha-watharha-fy-alhyaa-ali
+  kind: book
+  title: العلمانية نشأتها وتطورها وآثارها في الحياة الإسلامية المعاصرة
+  author: سفر الحوالي
+  rights: unknown
+  status: published
+  archive_org_id: fp67784_202503
+  links:
+  - url: https://archive.org/download/fp67784_202503/67784.pdf
+- slug: ynbwa-alghwaya-alfkrya
+  kind: book
+  title: ينبوع الغواية الفكرية
+  author: عبد الله العجيري
+  rights: unknown
+  status: published
+  archive_org_id: fp144766_202507
+  links:
+  - url: https://archive.org/download/fp144766_202507/144766.pdf
+- slug: nqd-allybralya
+  kind: book
+  title: نقد الليبرالية
+  author: الطيب بوعزة
+  rights: unknown
+  status: published
+  archive_org_id: fp145949_202507
+  links:
+  - url: https://archive.org/download/fp145949_202507/145949.pdf
+- slug: hqyqa-allybralya-wmwqf-alislam-mnha
+  kind: book
+  title: حقيقة الليبرالية وموقف الإسلام منها
+  author: عبد الرحيم السلمي
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-حقيقه-الليبراليه-وموقف-الاسلام-منها-pdf
+- slug: alaqlya-allybralya-fy-rsf-alaql-wwsf-alnql
+  kind: book
+  title: العقلية الليبرالية في رصف العقل ووصف النقل
+  author: عبد العزيز الطريفي
+  rights: unknown
+  status: published
+  archive_org_id: waq115944
+  links:
+  - url: https://www.archive.org/download/waq115944/115944.pdf
+- slug: mhadrat-fy-allybralya
+  kind: video
+  title: محاضرات في الليبرالية
+  speaker: عبد العزيز الطريفي
+  rights: embed_only
+  status: published
+  youtube_videos:
+  - t00nAO7S0Us
+- slug: slta-althqafa-alghalba
+  kind: book
+  title: سلطة الثقافة الغالبة
+  author: إبراهيم السكران
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-سلطه-الثقافه-الغالبه-pdf
+- slug: malat-alkhtab-almdny
+  kind: book
+  title: مآلات الخطاب المدني
+  author: إبراهيم السكران
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=3588
+- slug: altawyl-alhdathy-lltrath
+  kind: book
+  title: التأويل الحداثي للتراث
+  author: إبراهيم السكران
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/التأويل-الحداثي-للتراث-التقنيات-والاستمدادات-0c4ca4435d8c4bb8a79d727768ac6cae
+- slug: alatjahat-alaqlanya-alhdytha
+  kind: book
+  title: الاتجاهات العقلانية الحديثة
+  author: ناصر العقل
+  rights: unknown
+  status: published
+  archive_org_id: FP51988
+  links:
+  - url: https://archive.org/download/FP51988/51988.pdf
+- slug: alasranywn-byn-mzaam-altjdyd-wmyadyn-altghryb
+  kind: book
+  title: العصرانيون بين مزاعم التجديد وميادين التغريب
+  author: محمد حامد الناصر
+  rights: unknown
+  status: published
+  archive_org_id: FPamtmt
+  links:
+  - url: https://archive.org/download/FPamtmt/amtmt.pdf
+- slug: zkhrf-alqwl
+  kind: book
+  title: زخرف القول
+  author: فهد العجلان وعبد الله العجيري
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/open.php?book=16530
+- slug: alnzryat-alalmya-alhdytha-msyrtha-alfkrya
+  kind: book
+  title: النظريات العلمية الحديثة مسيرتها الفكرية
+  author: حسن الأسمري
+  rights: unknown
+  status: published
+  archive_org_id: FP137337
+  links:
+  - url: https://archive.org/download/FP137337/137337.pdf
+- slug: brnamj-snaaa-almhawr
+  kind: video_series
+  title: برنامج صناعة المحاور
+  rights: embed_only
+  status: published
+  youtube_playlist: PL4YZU7za2BTZLpYIO-lD5Mw0vWfpmCc0a
+- slug: isdarat-mrkz-dlayl
+  kind: article
+  title: إصدارات مركز دلائل
+  rights: link_only
+  status: draft
+  links: []
+- slug: mylyshya-alilhad
+  kind: book
+  title: ميليشيا الإلحاد
+  author: عبد الله العجيري
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-ميليشيا-الالحاد-للعجيري-pdf
+- slug: shmwa-alnhar
+  kind: book
+  title: شموع النهار
+  author: عبد الله العجيري
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=16800
+- slug: la-aalm-hwyty
+  kind: book
+  title: لا أعلم هويتي
+  author: حسام الدين حامد
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=14200
+- slug: rhla-alyqyn
+  kind: video_series
+  title: رحلة اليقين
+  speaker: إياد قنيبي
+  rights: embed_only
+  status: published
+  youtube_playlist: PL56IcDjrf3YJr__TEOJ2UOv3jCzht1_yc
+- slug: alnba-alazym
+  kind: book
+  title: النبأ العظيم
+  author: محمد عبد الله دراز
+  rights: unknown
+  status: published
+  archive_org_id: 2608102354FP
+  links:
+  - url: https://archive.org/download/2608102354FP/nbzm.pdf
+- slug: why-allh-hqayqh-wkhsaysh-fy-alktab-walsna
+  kind: book
+  title: وحي الله حقائقه وخصائصه في الكتاب والسنة
+  author: حسن ضياء الدين عتر
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-وحي-الله-حقائقه-وخصائصه-في-الكتاب-السنة-نقض-مزاعم-المستشرقين-pdf
+- slug: afy-alsna-shk
+  kind: book
+  title: أفي السنة شك؟
+  author: أحمد السيد
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=14421
+- slug: tthbyt-hjya-alsna-wnqd-aswl-almnkryn
+  kind: book
+  title: تثبيت حجية السنة ونقض أصول المنكرين
+  author: أحمد السيد
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=15588

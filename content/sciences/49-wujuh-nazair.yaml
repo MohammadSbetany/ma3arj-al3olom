@@ -1,0 +1,94 @@
+slug: wujuh-nazair
+parent: tafsir
+title: الوجوه والنظائر والكليات
+sort: 42
+assistant_mode: topic
+source_pages:
+- 521
+- 522
+stages:
+- number: 1
+  title: الوجوه والنظائر والكليات
+  source_page: 521
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: alwjwh-walnzayr-fy-alqran-alkrym
+      role: core
+      source_text: ١- الوجوه والنظائر في القرآن الكريم للدكتور سليمان القرعاوي، وهو موجز ،مفيد، تحدث فيه عن معنى الوجوه والنظائر والفرق بينهما وتاريخ هذا العلم.
+  - rule: all
+    items:
+    - option: 1
+      resource: fth-almnan-fy-shrh-hsn-albyan-fy-nzm-mshtrkat-al
+      role: core
+      source_text: ٢- فتح بحث المنان في شرح حسن البيان في نظم مشتركات القرآن» للدكتور وليد المنيسي، مع حفظ المتن.
+  - rule: all
+    items:
+    - option: 1
+      resource: alwjwh-walnzayr
+      role: core
+      source_text: '٣- الوجوه والنظائر في القرآن الكريم لأبي هلال العسكري، وتميز هذا الكتاب ببيان الأصل اللغوي للكلمة التي تجتمع عليه المعاني، وهو كتاب نفيس. وإذا أراد التوسع قرأ: الوجوه والنظائر لألفاظ الكتاب العزيز للإمام الدامغاني، ونزهة الأعين النواظر في علم الوجوه والنظائر لابن الجوزي، ولعل ما سبق يغني عنه. ما اتفق لفظه واختلف معناه من القرآن المجيد للإمام المبرد.'
+    - option: 2
+      resource: alwjwh-walnzayr-lalfaz-ktab-allh-alazyz
+      role: optional
+      source_text: '٣- الوجوه والنظائر في القرآن الكريم لأبي هلال العسكري، وتميز هذا الكتاب ببيان الأصل اللغوي للكلمة التي تجتمع عليه المعاني، وهو كتاب نفيس. وإذا أراد التوسع قرأ: الوجوه والنظائر لألفاظ الكتاب العزيز للإمام الدامغاني، ونزهة الأعين النواظر في علم الوجوه والنظائر لابن الجوزي، ولعل ما سبق يغني عنه. ما اتفق لفظه واختلف معناه من القرآن المجيد للإمام المبرد.'
+    - option: 3
+      resource: nzha-alaayn-alnwazr-fy-alm-alwjwh-walnzayr
+      role: optional
+      source_text: '٣- الوجوه والنظائر في القرآن الكريم لأبي هلال العسكري، وتميز هذا الكتاب ببيان الأصل اللغوي للكلمة التي تجتمع عليه المعاني، وهو كتاب نفيس. وإذا أراد التوسع قرأ: الوجوه والنظائر لألفاظ الكتاب العزيز للإمام الدامغاني، ونزهة الأعين النواظر في علم الوجوه والنظائر لابن الجوزي، ولعل ما سبق يغني عنه. ما اتفق لفظه واختلف معناه من القرآن المجيد للإمام المبرد.'
+    - option: 4
+      resource: ma-atfq-lfzh-wakhtlf-manah-mn-alqran-almjyd
+      role: core
+      source_text: '٣- الوجوه والنظائر في القرآن الكريم لأبي هلال العسكري، وتميز هذا الكتاب ببيان الأصل اللغوي للكلمة التي تجتمع عليه المعاني، وهو كتاب نفيس. وإذا أراد التوسع قرأ: الوجوه والنظائر لألفاظ الكتاب العزيز للإمام الدامغاني، ونزهة الأعين النواظر في علم الوجوه والنظائر لابن الجوزي، ولعل ما سبق يغني عنه. ما اتفق لفظه واختلف معناه من القرآن المجيد للإمام المبرد.'
+resources:
+- slug: alwjwh-walnzayr-fy-alqran-alkrym
+  kind: book
+  title: الوجوه والنظائر في القرآن الكريم
+  author: سليمان القرعاوي
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/68103
+- slug: fth-almnan-fy-shrh-hsn-albyan-fy-nzm-mshtrkat-al
+  kind: book
+  title: فتح المنان في شرح حسن البيان في نظم مشتركات القرآن
+  author: وليد المنيسي
+  rights: unknown
+  status: draft
+  links: []
+- slug: alwjwh-walnzayr
+  kind: book
+  title: الوجوه والنظائر
+  author: أبو هلال العسكري
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/768416356703771493.pdf
+- slug: alwjwh-walnzayr-lalfaz-ktab-allh-alazyz
+  kind: book
+  title: الوجوه والنظائر لألفاظ كتاب الله العزيز
+  author: الدامغاني
+  rights: unknown
+  status: published
+  archive_org_id: waq40786
+  links:
+  - url: https://www.archive.org/download/waq40786/40786.pdf
+- slug: nzha-alaayn-alnwazr-fy-alm-alwjwh-walnzayr
+  kind: book
+  title: نزهة الأعين النواظر في علم الوجوه والنظائر
+  author: ابن الجوزي
+  rights: unknown
+  status: published
+  archive_org_id: waq4124
+  links:
+  - url: https://www.archive.org/download/waq4124/4124.pdf
+- slug: ma-atfq-lfzh-wakhtlf-manah-mn-alqran-almjyd
+  kind: book
+  title: ما اتفق لفظه واختلف معناه من القرآن المجيد
+  author: المبرد
+  rights: unknown
+  status: published
+  archive_org_id: 4882pdf.
+  links:
+  - url: https://archive.org/download/4882pdf./4882%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20%20%20pdf%20%20%20%D9%85%D8%A7%20%D8%A7%D8%AA%D9%81%D9%82%20%D9%84%D9%81%D8%B8%D9%87%20%D9%88%D8%A7%D8%AE%D8%AA%D9%84%D9%81%20%D9%85%D8%B9%D9%86%D8%A7%D9%87.%20%D8%A7%D9%84%D9%85%D8%A8%D8%B1%D8%AF%20%D9%85%D8%AD%D9%82%D9%82.pdf

@@ -1,0 +1,162 @@
+slug: fiqh-allugha
+parent: arabiyya
+title: فقه اللغة
+sort: 5
+assistant_mode: topic
+source_pages:
+- 455
+- 455
+stages:
+- number: 1
+  title: المرحلة الأولى
+  source_page: 455
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: drasat-fy-fqh-allgha
+      role: core
+      source_text: -١ دراسات في فقه اللغة لصبحي صالح.
+  - rule: all
+    items:
+    - option: 1
+      resource: fqh-allgha-alarbya
+      role: core
+      source_text: '- فقه اللغة العربية لإبراهيم نجا، وهو من جزأين صغيرين، ويمكن الاكتفاء بالأول.'
+  - rule: all
+    items:
+    - option: 1
+      resource: fswl-fy-fqh-allgha
+      role: core
+      source_text: -٣- فصول في فقه اللغة لرمضان عبد التواب.
+  - rule: all
+    items:
+    - option: 1
+      resource: fqh-allgha
+      role: core
+      source_text: '- فقه اللغة لعلي عبد الواحد وافي.'
+- number: 2
+  title: المرحلة الثانية
+  source_page: 455
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: alsahby-fy-fqh-allgha
+      role: core
+      source_text: ١- الصاحبي في فقه اللغة لابن فارس
+  - rule: all
+    items:
+    - option: 1
+      resource: fy-fqh-allgha-alarbya
+      role: core
+      source_text: ٢- في فقه اللغة العربية للدكتور محمد بن يعقوب التركستاني، صدر عن دار الميمنة، وهو كتاب فذ.
+  - rule: all
+    items:
+    - option: 1
+      resource: almysr-fy-fqh-allgha-almtwr
+      role: core
+      source_text: ٣- الميسر في فقه اللغة المطور لمحمد محمد يونس علي.
+  - rule: all
+    items:
+    - option: 1
+      resource: allgha-alarbya-manaha-wmbnaha
+      role: core
+      source_text: ٤ - اللغة العربية معناها ومبناها لتمام حسان.
+- number: 3
+  title: المرحلة الثالثة
+  source_page: 455
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: almzhr-fy-alwm-allgha-wanwaaha
+      role: core
+      source_text: -۱ المزهر في علوم اللغة وأنواعها للإمام السيوطي.
+  - rule: all
+    items:
+    - option: 1
+      resource: alkhsays
+      role: core
+      source_text: ٢- الخصائص لأبي الفتح ابن جني.
+resources:
+- slug: drasat-fy-fqh-allgha
+  kind: book
+  title: دراسات في فقه اللغة
+  author: صبحي الصالح
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/874379876747106300.pdf
+- slug: fqh-allgha-alarbya
+  kind: book
+  title: فقه اللغة العربية
+  author: إبراهيم نجا
+  rights: unknown
+  status: draft
+  links: []
+- slug: fswl-fy-fqh-allgha
+  kind: book
+  title: فصول في فقه اللغة
+  author: رمضان عبد التواب
+  rights: unknown
+  status: published
+  link_note: مطبوع بعنوان «فصول في فقه العربية»
+  links:
+  - url: https://www.noor-book.com/كتاب-4394-كتاب-فصول-في-فقه-العربيه-رمضان-عبد-التواب-منسق-pdf
+- slug: fqh-allgha
+  kind: book
+  title: فقه اللغة
+  author: علي عبد الواحد وافي
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-فقه-اللغه-وافي-pdf
+- slug: alsahby-fy-fqh-allgha
+  kind: book
+  title: الصاحبي في فقه اللغة
+  author: ابن فارس
+  rights: unknown
+  status: published
+  archive_org_id: waq44071
+  links:
+  - url: https://www.archive.org/download/waq44071/44071.pdf
+- slug: fy-fqh-allgha-alarbya
+  kind: book
+  title: في فقه اللغة العربية
+  author: محمد بن يعقوب التركستاني
+  rights: unknown
+  status: draft
+  links: []
+- slug: almysr-fy-fqh-allgha-almtwr
+  kind: book
+  title: الميسر في فقه اللغة المطور
+  author: محمد محمد يونس علي
+  rights: unknown
+  status: draft
+  links: []
+- slug: allgha-alarbya-manaha-wmbnaha
+  kind: book
+  title: اللغة العربية معناها ومبناها
+  author: تمام حسان
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/1989357417812757146.pdf
+- slug: almzhr-fy-alwm-allgha-wanwaaha
+  kind: book
+  title: المزهر في علوم اللغة وأنواعها
+  author: السيوطي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/المزهر-في-علوم-اللغة-وأنواعها-b45fdfb0503d4ed991cdc5f3ee914a35
+- slug: alkhsays
+  kind: book
+  title: الخصائص
+  author: ابن جني
+  rights: unknown
+  status: published
+  archive_org_id: '2_20260211_20260211_2130'
+  links:
+  - url: https://archive.org/details/2_20260211_20260211_2130

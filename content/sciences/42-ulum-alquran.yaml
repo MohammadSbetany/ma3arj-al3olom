@@ -1,0 +1,334 @@
+slug: ulum-alquran
+parent: tafsir
+title: علوم القرآن
+sort: 35
+assistant_mode: topic
+source_pages:
+- 514
+- 516
+stages:
+- number: 1
+  title: المرحلة الأولى
+  source_page: 514
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: alwm-alqran-tarykhh-wtsnyf-anwaah
+      role: core
+      source_text: 'المرحلة الأولى: ۱ علوم القرآن .. تاريخه وتصنيف أنواعه للدكتور مساعد الطيار.'
+  - rule: all
+    items:
+    - option: 1
+      resource: mbahth-fy-alwm-alqran
+      role: core
+      source_text: '- مباحث في علوم القرآن للشيخ مناع القطان.'
+  - rule: all
+    items:
+    - option: 1
+      resource: almqdmat-alasasya-fy-alwm-alqran
+      role: core
+      source_text: '- المقدمات الأساسية في علوم القرآن للشيخ عبد الله الجديع.'
+  - rule: all
+    items:
+    - option: 1
+      resource: alghayat-alkbra-mn-alwm-alqran
+      role: core
+      source_text: '- ويستمع أثناء ذلك لبعض المحاضرات في هذا الجانب ومن ذلك: علوم محاضرة الدكتور عبد الرحمن الشهري بعنوان: الغايات الكبرى من القرآن، ودورة علوم القرآن للدكتور محمد الخضيري، وهي منشورة عبر الشبكة.'
+    - option: 2
+      resource: dwra-alwm-alqran
+      role: core
+      source_text: '- ويستمع أثناء ذلك لبعض المحاضرات في هذا الجانب ومن ذلك: علوم محاضرة الدكتور عبد الرحمن الشهري بعنوان: الغايات الكبرى من القرآن، ودورة علوم القرآن للدكتور محمد الخضيري، وهي منشورة عبر الشبكة.'
+- number: 2
+  title: المرحلة الثانية
+  source_page: 515
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: drasat-fy-alwm-alqran
+      role: core
+      source_text: ١- دراسات في علوم القرآن للدكتور فهد الرومي.
+  - rule: all
+    items:
+    - option: 1
+      resource: drasat-fy-alwm-alqran-2
+      role: core
+      source_text: '- دراسات في علوم القرآن للشيخ محمد بكر إسماعيل.'
+  - rule: all
+    items:
+    - option: 1
+      resource: rghba-altysyr-fy-shrh-mnzwma-alzmzmy-fy-altfsyr
+      role: core
+      source_text: ٣- رغبة التيسير في شرح منظومة الزمزمي في التفسير للشيخ عبد الكريم الخضير، وأصله دروس ألقيت ثم اعتنت بها مؤسسة معالم السنن وأخرجتها น محررةً في كتاب، وللشيخ مساعد الطيار شرحُ صوتي جيد عليها، ويقع في ستة دروس، وهو منشور ومفرغ.
+    - option: 2
+      resource: shrh-mnzwma-alzmzmy
+      role: core
+      source_text: ٣- رغبة التيسير في شرح منظومة الزمزمي في التفسير للشيخ عبد الكريم الخضير، وأصله دروس ألقيت ثم اعتنت بها مؤسسة معالم السنن وأخرجتها น محررةً في كتاب، وللشيخ مساعد الطيار شرحُ صوتي جيد عليها، ويقع في ستة دروس، وهو منشور ومفرغ.
+  - rule: all
+    items:
+    - option: 1
+      resource: alayat-almnswkha-fy-alqran-alkrym
+      role: core
+      source_text: '- الآيات المنسوخة في القرآن الكريم للدكتور عبد الله بن محمد الأمين الشنقيطي.'
+- number: 3
+  title: المرحلة الثالثة
+  source_page: 515
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: alitqan-fy-alwm-alqran
+      role: core
+      source_text: '١- الإتقان للسيوطي، وهو من طباعة الرسالة ناشرون، بتحقيق الشيخ شعيب الأرنؤوط، وللشيخ مساعد الطيار شرح صوتي عليه منشور، ويقع في أربعة وتسعين درسًا، وللشيخ مصطفى البحياوي بعض الدروس المرئية المنشورة عليه، وهي مفيدة، وقام الشيخ محمد بازمول بترتيب وتهذيب كتاب الإتقان، فيمكن الإفادة منه، وقام الشيخ صلاح الدين أرقه دان باختصاره والتعليق عليه، واسمه: مختصر الإتقان في علوم القرآن للسيوطي. ط. دار النفائس.'
+    - option: 2
+      resource: shrh-alitqan
+      role: parallel
+      source_text: '١- الإتقان للسيوطي، وهو من طباعة الرسالة ناشرون، بتحقيق الشيخ شعيب الأرنؤوط، وللشيخ مساعد الطيار شرح صوتي عليه منشور، ويقع في أربعة وتسعين درسًا، وللشيخ مصطفى البحياوي بعض الدروس المرئية المنشورة عليه، وهي مفيدة، وقام الشيخ محمد بازمول بترتيب وتهذيب كتاب الإتقان، فيمكن الإفادة منه، وقام الشيخ صلاح الدين أرقه دان باختصاره والتعليق عليه، واسمه: مختصر الإتقان في علوم القرآن للسيوطي. ط. دار النفائس.'
+    - option: 3
+      resource: drws-ala-alitqan
+      role: parallel
+      source_text: '١- الإتقان للسيوطي، وهو من طباعة الرسالة ناشرون، بتحقيق الشيخ شعيب الأرنؤوط، وللشيخ مساعد الطيار شرح صوتي عليه منشور، ويقع في أربعة وتسعين درسًا، وللشيخ مصطفى البحياوي بعض الدروس المرئية المنشورة عليه، وهي مفيدة، وقام الشيخ محمد بازمول بترتيب وتهذيب كتاب الإتقان، فيمكن الإفادة منه، وقام الشيخ صلاح الدين أرقه دان باختصاره والتعليق عليه، واسمه: مختصر الإتقان في علوم القرآن للسيوطي. ط. دار النفائس.'
+    - option: 4
+      resource: trtyb-wthdhyb-ktab-alitqan
+      role: optional
+      source_text: '١- الإتقان للسيوطي، وهو من طباعة الرسالة ناشرون، بتحقيق الشيخ شعيب الأرنؤوط، وللشيخ مساعد الطيار شرح صوتي عليه منشور، ويقع في أربعة وتسعين درسًا، وللشيخ مصطفى البحياوي بعض الدروس المرئية المنشورة عليه، وهي مفيدة، وقام الشيخ محمد بازمول بترتيب وتهذيب كتاب الإتقان، فيمكن الإفادة منه، وقام الشيخ صلاح الدين أرقه دان باختصاره والتعليق عليه، واسمه: مختصر الإتقان في علوم القرآن للسيوطي. ط. دار النفائس.'
+    - option: 5
+      resource: mkhtsr-alitqan-fy-alwm-alqran
+      role: optional
+      source_text: '١- الإتقان للسيوطي، وهو من طباعة الرسالة ناشرون، بتحقيق الشيخ شعيب الأرنؤوط، وللشيخ مساعد الطيار شرح صوتي عليه منشور، ويقع في أربعة وتسعين درسًا، وللشيخ مصطفى البحياوي بعض الدروس المرئية المنشورة عليه، وهي مفيدة، وقام الشيخ محمد بازمول بترتيب وتهذيب كتاب الإتقان، فيمكن الإفادة منه، وقام الشيخ صلاح الدين أرقه دان باختصاره والتعليق عليه، واسمه: مختصر الإتقان في علوم القرآن للسيوطي. ط. دار النفائس.'
+  - rule: all
+    items:
+    - option: 1
+      resource: albrhan-fy-alwm-alqran
+      role: core
+      source_text: ٢- البرهان في علوم القرآن للإمام الزركشي. وجمع الدكتور فضل عباس بينهما في كتابه إتقان البرهان في علوم القرآن»، جمع بينهما كذلك الشيخ حازم حيدر في كتابه «علوم القرآن بين البرهان والإتقان»، وأثبت في هذا الكتاب زبدة هذا العلم، وما انفرد به كل منهما وما اتفقا عليه، وهو كتاب نفيس.
+    - option: 2
+      resource: itqan-albrhan-fy-alwm-alqran
+      role: optional
+      source_text: ٢- البرهان في علوم القرآن للإمام الزركشي. وجمع الدكتور فضل عباس بينهما في كتابه إتقان البرهان في علوم القرآن»، جمع بينهما كذلك الشيخ حازم حيدر في كتابه «علوم القرآن بين البرهان والإتقان»، وأثبت في هذا الكتاب زبدة هذا العلم، وما انفرد به كل منهما وما اتفقا عليه، وهو كتاب نفيس.
+    - option: 3
+      resource: alwm-alqran-byn-albrhan-walitqan
+      role: optional
+      source_text: ٢- البرهان في علوم القرآن للإمام الزركشي. وجمع الدكتور فضل عباس بينهما في كتابه إتقان البرهان في علوم القرآن»، جمع بينهما كذلك الشيخ حازم حيدر في كتابه «علوم القرآن بين البرهان والإتقان»، وأثبت في هذا الكتاب زبدة هذا العلم، وما انفرد به كل منهما وما اتفقا عليه، وهو كتاب نفيس.
+  - rule: all
+    items:
+    - option: 1
+      resource: mnahl-alarfan-fy-alwm-alqran
+      role: core
+      source_text: ٣- مناهل العرفان في علوم القرآن للإمام الزرقاني.
+  - rule: all
+    items:
+    - option: 1
+      resource: alamthal-fy-alqran
+      role: core
+      source_text: ٤- ويقرأ بعد ذلك أو أثناء قراءته في كتب هذا العلم ما أفرد لبعض علوم القرآن، ومن ذلك الأمثال في القرآن لابن القيم والأمثال في القرآن الكريم للدكتور محمد جابر الفياض، وقصص القرآن الكريم للشيخ فضل عباس والمستفاد من قصص القرآن للدكتور عبد الكريم زيدان، ومناهج البحث والتأليف في القصص القرآني للدكتور أحمد نوفل، وغير ذلك كثير.
+    - option: 2
+      resource: alamthal-fy-alqran-alkrym
+      role: core
+      source_text: ٤- ويقرأ بعد ذلك أو أثناء قراءته في كتب هذا العلم ما أفرد لبعض علوم القرآن، ومن ذلك الأمثال في القرآن لابن القيم والأمثال في القرآن الكريم للدكتور محمد جابر الفياض، وقصص القرآن الكريم للشيخ فضل عباس والمستفاد من قصص القرآن للدكتور عبد الكريم زيدان، ومناهج البحث والتأليف في القصص القرآني للدكتور أحمد نوفل، وغير ذلك كثير.
+    - option: 3
+      resource: qss-alqran-alkrym
+      role: core
+      source_text: ٤- ويقرأ بعد ذلك أو أثناء قراءته في كتب هذا العلم ما أفرد لبعض علوم القرآن، ومن ذلك الأمثال في القرآن لابن القيم والأمثال في القرآن الكريم للدكتور محمد جابر الفياض، وقصص القرآن الكريم للشيخ فضل عباس والمستفاد من قصص القرآن للدكتور عبد الكريم زيدان، ومناهج البحث والتأليف في القصص القرآني للدكتور أحمد نوفل، وغير ذلك كثير.
+    - option: 4
+      resource: almstfad-mn-qss-alqran
+      role: core
+      source_text: ٤- ويقرأ بعد ذلك أو أثناء قراءته في كتب هذا العلم ما أفرد لبعض علوم القرآن، ومن ذلك الأمثال في القرآن لابن القيم والأمثال في القرآن الكريم للدكتور محمد جابر الفياض، وقصص القرآن الكريم للشيخ فضل عباس والمستفاد من قصص القرآن للدكتور عبد الكريم زيدان، ومناهج البحث والتأليف في القصص القرآني للدكتور أحمد نوفل، وغير ذلك كثير.
+    - option: 5
+      resource: mnahj-albhth-waltalyf-fy-alqss-alqrany
+      role: core
+      source_text: ٤- ويقرأ بعد ذلك أو أثناء قراءته في كتب هذا العلم ما أفرد لبعض علوم القرآن، ومن ذلك الأمثال في القرآن لابن القيم والأمثال في القرآن الكريم للدكتور محمد جابر الفياض، وقصص القرآن الكريم للشيخ فضل عباس والمستفاد من قصص القرآن للدكتور عبد الكريم زيدان، ومناهج البحث والتأليف في القصص القرآني للدكتور أحمد نوفل، وغير ذلك كثير.
+resources:
+- slug: alwm-alqran-tarykhh-wtsnyf-anwaah
+  kind: book
+  title: علوم القرآن تاريخه وتصنيف أنواعه
+  author: مساعد الطيار
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-علوم-القران-تاريخه-وتصنيف-انواعه-pdf
+- slug: mbahth-fy-alwm-alqran
+  kind: book
+  title: مباحث في علوم القرآن
+  author: مناع القطان
+  rights: unknown
+  status: published
+  archive_org_id: WAQmbolqumbolqu
+  links:
+  - url: https://archive.org/download/WAQmbolqumbolqu/mbolqu.pdf
+- slug: almqdmat-alasasya-fy-alwm-alqran
+  kind: book
+  title: المقدمات الأساسية في علوم القرآن
+  author: عبد الله الجديع
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/679904278716440142.pdf
+- slug: alghayat-alkbra-mn-alwm-alqran
+  kind: video
+  title: الغايات الكبرى من علوم القرآن
+  speaker: عبد الرحمن الشهري
+  rights: embed_only
+  status: published
+  youtube_videos:
+  - LgU166zZdSY
+- slug: dwra-alwm-alqran
+  kind: video_series
+  title: دورة علوم القرآن
+  speaker: محمد الخضيري
+  rights: embed_only
+  status: published
+  youtube_playlist: PLd_rnHIbEDodl_VAxSvUrtz1OdIZ1RCg4
+- slug: drasat-fy-alwm-alqran
+  kind: book
+  title: دراسات في علوم القرآن
+  author: فهد الرومي
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/1854673610135923458.pdf
+- slug: drasat-fy-alwm-alqran-2
+  kind: book
+  title: دراسات في علوم القرآن
+  author: محمد بكر إسماعيل
+  rights: unknown
+  status: draft
+  links: []
+- slug: rghba-altysyr-fy-shrh-mnzwma-alzmzmy-fy-altfsyr
+  kind: book
+  title: رغبة التيسير في شرح منظومة الزمزمي في التفسير
+  author: عبد الكريم الخضير
+  rights: unknown
+  status: published
+  link_note: بعنوان «شرح منظومة التفسير للزمزمي»
+  links:
+  - url: https://www.noor-book.com/كتاب-000282-شرح-منظومه-التفسير-للزمزمي-كتاب-بي-دي-اف-pdf
+- slug: shrh-mnzwma-alzmzmy
+  kind: video_series
+  title: شرح منظومة الزمزمي
+  speaker: مساعد الطيار
+  rights: embed_only
+  status: published
+  youtube_playlist: PLeoewyzAA_Z0
+- slug: alayat-almnswkha-fy-alqran-alkrym
+  kind: book
+  title: الآيات المنسوخة في القرآن الكريم
+  author: عبد الله بن محمد الأمين الشنقيطي
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-الايات-المنسوخه-في-القران-الكريم-pdf
+- slug: alitqan-fy-alwm-alqran
+  kind: book
+  title: الإتقان في علوم القرآن
+  author: السيوطي
+  rights: unknown
+  status: published
+  archive_org_id: FP105939
+  links:
+  - url: https://archive.org/download/FP105939/105939.pdf
+- slug: shrh-alitqan
+  kind: video_series
+  title: شرح الإتقان
+  speaker: مساعد الطيار
+  rights: embed_only
+  status: published
+  youtube_playlist: PLR4I2Sz-7ppaVZtQqxSXvOMybZZNeunxw
+- slug: drws-ala-alitqan
+  kind: video_series
+  title: دروس على الإتقان
+  speaker: مصطفى البحياوي
+  rights: embed_only
+  status: published
+  youtube_playlist: PLNRAI_pCPpY49hZ57DbqwmneJqp1AekFt
+- slug: trtyb-wthdhyb-ktab-alitqan
+  kind: book
+  title: ترتيب وتهذيب كتاب الإتقان
+  author: محمد بازمول
+  rights: unknown
+  status: published
+  link_note: بعنوان «تهذيب وترتيب الإتقان»
+  links:
+  - url: https://www.noor-book.com/كتاب-تهذيب-وترتيب-الإتقان-في-علوم-القرآن-للسيوطي-pdf-pdf
+- slug: mkhtsr-alitqan-fy-alwm-alqran
+  kind: book
+  title: مختصر الإتقان في علوم القرآن
+  author: صلاح الدين أرقه دان
+  rights: unknown
+  status: published
+  archive_org_id: FP51559
+  links:
+  - url: https://archive.org/download/FP51559/51559.pdf
+- slug: albrhan-fy-alwm-alqran
+  kind: book
+  title: البرهان في علوم القرآن
+  author: الزركشي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/البرهان-في-علوم-القرآن-ط-التراث-06e08628e96041bbba310910b5a4580d
+- slug: itqan-albrhan-fy-alwm-alqran
+  kind: book
+  title: إتقان البرهان في علوم القرآن
+  author: فضل عباس
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-إتقان-البرهان-في-علوم-القرآن-pdf
+- slug: alwm-alqran-byn-albrhan-walitqan
+  kind: book
+  title: علوم القرآن بين البرهان والإتقان
+  author: حازم حيدر
+  rights: unknown
+  status: published
+  archive_org_id: FP99233
+  links:
+  - url: https://archive.org/download/FP99233/99233.pdf
+- slug: mnahl-alarfan-fy-alwm-alqran
+  kind: book
+  title: مناهل العرفان في علوم القرآن
+  author: الزرقاني
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/مناهل-العرفان-في-علوم-القرآن-dff3573a595f4c4995d8c00b2079f320
+- slug: alamthal-fy-alqran
+  kind: book
+  title: الأمثال في القرآن
+  author: ابن القيم
+  rights: unknown
+  status: published
+  archive_org_id: FP60253
+  links:
+  - url: https://archive.org/download/FP60253/60253.pdf
+- slug: alamthal-fy-alqran-alkrym
+  kind: book
+  title: الأمثال في القرآن الكريم
+  author: محمد جابر الفياض
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-الامثال-في-القران-الكريم-pdf
+- slug: qss-alqran-alkrym
+  kind: book
+  title: قصص القرآن الكريم
+  author: فضل عباس
+  rights: unknown
+  status: draft
+  links: []
+- slug: almstfad-mn-qss-alqran
+  kind: book
+  title: المستفاد من قصص القرآن
+  author: عبد الكريم زيدان
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/87219
+- slug: mnahj-albhth-waltalyf-fy-alqss-alqrany
+  kind: book
+  title: مناهج البحث والتأليف في القصص القرآني
+  author: أحمد نوفل
+  rights: unknown
+  status: draft
+  links: []

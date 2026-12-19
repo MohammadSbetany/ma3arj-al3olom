@@ -1,0 +1,186 @@
+slug: fiqh-muasir
+parent: fiqh
+title: الفقه المعاصر
+sort: 71
+assistant_mode: explain_only
+source_pages:
+- 575
+- 577
+stages:
+- number: 1
+  title: المرحلة الأولى
+  source_page: 575
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: almdkhl-ldrasa-alnwazl-alfqhya
+      role: core
+      source_text: ١- المدخل لدراسة النوازل الفقهية للدكتور عبد الله الرشيد.
+  - rule: all
+    items:
+    - option: 1
+      resource: fqh-alnwazl-drasa-tasylya-ttbyqya
+      role: core
+      source_text: '- أصول النوازل للجيزاني ط دار ابن الجوزي، وهو كتاب يتضمن ثلاثة أبحاث تأصيلية في فقه النوازل مع الملخص العلمي لسبعمائة وثلاث وعشرين وثيقة.'
+  - rule: all
+    items:
+    - option: 1
+      resource: fqh-alnwazl
+      role: core
+      source_text: '-- ويستمع أثناء اشتغاله بذلك لعددٍ من الدورات العلمية المختصرة التي عُقدت في فقه النوازل، ومن ذلك : فقه النوازل لشيخنا د. فضل مراد، ودراسة النازلة الفقهية للدكتور فهد اليحيى، وقواعد في فقه النوازل للدكتور حسن البخاري، وثلاثتها منشورة مرئيا عبر الشبكة، والمحاضرات المفردة في ذلك كثيرة.'
+    - option: 2
+      resource: drasa-alnazla-alfqhya
+      role: core
+      source_text: '-- ويستمع أثناء اشتغاله بذلك لعددٍ من الدورات العلمية المختصرة التي عُقدت في فقه النوازل، ومن ذلك : فقه النوازل لشيخنا د. فضل مراد، ودراسة النازلة الفقهية للدكتور فهد اليحيى، وقواعد في فقه النوازل للدكتور حسن البخاري، وثلاثتها منشورة مرئيا عبر الشبكة، والمحاضرات المفردة في ذلك كثيرة.'
+    - option: 3
+      resource: qwaad-fy-fqh-alnwazl
+      role: core
+      source_text: '-- ويستمع أثناء اشتغاله بذلك لعددٍ من الدورات العلمية المختصرة التي عُقدت في فقه النوازل، ومن ذلك : فقه النوازل لشيخنا د. فضل مراد، ودراسة النازلة الفقهية للدكتور فهد اليحيى، وقواعد في فقه النوازل للدكتور حسن البخاري، وثلاثتها منشورة مرئيا عبر الشبكة، والمحاضرات المفردة في ذلك كثيرة.'
+- number: 2
+  title: المرحلة الثانية
+  source_page: 576
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: almqdma-fy-fqh-alasr
+      role: core
+      source_text: ١- المقدمة في فقه العصر لشيخنا د. فضل مراد، ويقع في مجلدين، ومادته مركزة، وإنَّه لمن مفاخر المؤلفات، والشيخ يشتغل بتدوين شرح يبسط فيه القول في المسائل. - وثائق النوازل للجيزاني ط. دار ابن الجوزي، ويقع في أربعة مجلدات، ويحتوي على كافة القرارات الصادرة عن ثمانية من المجامع الفقهية في النوازل المعاصرة حتى عام ١٤٣٧ . هـ.
+    - option: 2
+      resource: wthayq-alnwazl
+      role: core
+      source_text: ١- المقدمة في فقه العصر لشيخنا د. فضل مراد، ويقع في مجلدين، ومادته مركزة، وإنَّه لمن مفاخر المؤلفات، والشيخ يشتغل بتدوين شرح يبسط فيه القول في المسائل. - وثائق النوازل للجيزاني ط. دار ابن الجوزي، ويقع في أربعة مجلدات، ويحتوي على كافة القرارات الصادرة عن ثمانية من المجامع الفقهية في النوازل المعاصرة حتى عام ١٤٣٧ . هـ.
+  - rule: all
+    items:
+    - option: 1
+      resource: alfqh-almysr-mjldat-alnwazl
+      role: core
+      source_text: ٣- مسائل النوازل التي جاءت في المجلدات الخمسة الأخيرة من كتاب الفقه الميسر الذي سبق بيانه في معراج الفقه المقارن.
+- number: 3
+  title: المرحلة الثالثة
+  source_page: 576
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: bhwth-fy-qdaya-fqhya-maasra
+      role: core
+      source_text: ١- بحوث في قضايا فقهية معاصرة لمحمد تقي العثماني. ط. وزارة الأوقاف القطرية.
+  - rule: all
+    items:
+    - option: 1
+      resource: almwswaa-almysra-fy-fqh-alqdaya-almaasra
+      role: core
+      source_text: '- الموسوعة الميسرة في فقه القضايا المعاصرة إعداد مركز التميز البحثي في فقه القضايا المعاصرة، وهو كتاب فذ، يقع في خمسة آلاف صفحة، شمل المسائل المعاصرة في العبادات والمعاملات وفقه الأسرة والفقه الطبي وفقه الأقليات المسلمة والأطعمة واللباس والزينة والآداب والجنايات والقضاء والعلاقات الدولية. ويقرأ بعد ذلك ما يحتاجه مستفيدًا من مواقع الفتاوى والرسائل العلمية وكتب فقه النوازل وما يأتي في معراج فقه الاقتصاد، ويستفيد كذلك من الكتب التي أعادت عرض الأبواب الفقهية بما يشمل مهمات النوازل؛ ككتاب فقه الزكاة وفقه الجهاد للشيخ يوسف القرضاوي. مع التنبيه أنَّ معراج النوازل إنما هو لترتيب الدراسة، وإلا فيمكن للمتفقه متى أنجز المدخل لدراسة فقه النوازل أن يقرأ في الكتاب الذي يريد.'
+    - option: 2
+      resource: fqh-alzkaa
+      role: optional
+      source_text: '- الموسوعة الميسرة في فقه القضايا المعاصرة إعداد مركز التميز البحثي في فقه القضايا المعاصرة، وهو كتاب فذ، يقع في خمسة آلاف صفحة، شمل المسائل المعاصرة في العبادات والمعاملات وفقه الأسرة والفقه الطبي وفقه الأقليات المسلمة والأطعمة واللباس والزينة والآداب والجنايات والقضاء والعلاقات الدولية. ويقرأ بعد ذلك ما يحتاجه مستفيدًا من مواقع الفتاوى والرسائل العلمية وكتب فقه النوازل وما يأتي في معراج فقه الاقتصاد، ويستفيد كذلك من الكتب التي أعادت عرض الأبواب الفقهية بما يشمل مهمات النوازل؛ ككتاب فقه الزكاة وفقه الجهاد للشيخ يوسف القرضاوي. مع التنبيه أنَّ معراج النوازل إنما هو لترتيب الدراسة، وإلا فيمكن للمتفقه متى أنجز المدخل لدراسة فقه النوازل أن يقرأ في الكتاب الذي يريد.'
+    - option: 3
+      resource: fqh-aljhad
+      role: optional
+      source_text: '- الموسوعة الميسرة في فقه القضايا المعاصرة إعداد مركز التميز البحثي في فقه القضايا المعاصرة، وهو كتاب فذ، يقع في خمسة آلاف صفحة، شمل المسائل المعاصرة في العبادات والمعاملات وفقه الأسرة والفقه الطبي وفقه الأقليات المسلمة والأطعمة واللباس والزينة والآداب والجنايات والقضاء والعلاقات الدولية. ويقرأ بعد ذلك ما يحتاجه مستفيدًا من مواقع الفتاوى والرسائل العلمية وكتب فقه النوازل وما يأتي في معراج فقه الاقتصاد، ويستفيد كذلك من الكتب التي أعادت عرض الأبواب الفقهية بما يشمل مهمات النوازل؛ ككتاب فقه الزكاة وفقه الجهاد للشيخ يوسف القرضاوي. مع التنبيه أنَّ معراج النوازل إنما هو لترتيب الدراسة، وإلا فيمكن للمتفقه متى أنجز المدخل لدراسة فقه النوازل أن يقرأ في الكتاب الذي يريد.'
+resources:
+- slug: almdkhl-ldrasa-alnwazl-alfqhya
+  kind: book
+  title: المدخل لدراسة النوازل الفقهية
+  author: عبد الله الرشيد
+  rights: unknown
+  status: draft
+  links: []
+- slug: fqh-alnwazl-drasa-tasylya-ttbyqya
+  kind: book
+  title: فقه النوازل دراسة تأصيلية تطبيقية
+  author: محمد الجيزاني
+  rights: unknown
+  status: published
+  links:
+  - label: تحميل PDF (مضغوط RAR)
+    url: https://saaid.org/book/downloadurl.php?type=rar&id=5974
+- slug: fqh-alnwazl
+  kind: video_series
+  title: فقه النوازل
+  speaker: فضل مراد
+  rights: embed_only
+  status: published
+  link_note: الجزآن 1 و3
+  youtube_videos:
+  - IIdYg3tCbC8
+  - YZXsMcAIfOc
+- slug: drasa-alnazla-alfqhya
+  kind: video
+  title: دراسة النازلة الفقهية
+  speaker: فهد اليحيى
+  rights: embed_only
+  status: published
+  youtube_videos:
+  - cdwDovZqQpY
+- slug: qwaad-fy-fqh-alnwazl
+  kind: video_series
+  title: قواعد في فقه النوازل
+  speaker: حسن بخاري
+  rights: embed_only
+  status: published
+  youtube_videos:
+  - HbgkNLO7Tjg
+  - q55NwaXV5ug
+  - fK4VI59qPXo
+- slug: almqdma-fy-fqh-alasr
+  kind: book
+  title: المقدمة في فقه العصر
+  author: فضل مراد
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/1461835810064760533.pdf
+- slug: wthayq-alnwazl
+  kind: book
+  title: وثائق النوازل
+  author: محمد الجيزاني
+  rights: unknown
+  status: draft
+  links: []
+- slug: alfqh-almysr-mjldat-alnwazl
+  kind: book
+  title: الفقه الميسر (مجلدات النوازل)
+  author: عبد الله الطيار وآخرون
+  rights: unknown
+  status: published
+  link_note: الكتاب كاملا، ومنه مجلدات النوازل
+  links:
+  - url: https://www.noor-book.com/كتاب-الفقه-الميسر-pdf
+- slug: bhwth-fy-qdaya-fqhya-maasra
+  kind: book
+  title: بحوث في قضايا فقهية معاصرة
+  author: محمد تقي العثماني
+  rights: unknown
+  status: published
+  link_note: الجزء الأول
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/2211178592385097040.pdf
+- slug: almwswaa-almysra-fy-fqh-alqdaya-almaasra
+  kind: book
+  title: الموسوعة الميسرة في فقه القضايا المعاصرة
+  author: مركز التميز البحثي
+  rights: unknown
+  status: published
+  links:
+  - label: تحميل PDF (مضغوط RAR)
+    url: https://saaid.org/book/downloadurl.php?type=rar&id=13244
+- slug: fqh-alzkaa
+  kind: book
+  title: فقه الزكاة
+  author: يوسف القرضاوي
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-فقه-الزكاه-يوسف-القرضاوي-pdf
+- slug: fqh-aljhad
+  kind: book
+  title: فقه الجهاد
+  author: يوسف القرضاوي
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-فقه-الجهاد-دراسة-مقارنة-لأحكامه-وفلسفته-في-ضوء-القرآن-والسنة-pdf

@@ -39,3 +39,14 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local database, caches, private inputs
+/.data/
+/.cache/
+/content/source/
+/test-results/
+/playwright-report/
+__pycache__/
+.venv/
+!.env.example
+/evals/results/

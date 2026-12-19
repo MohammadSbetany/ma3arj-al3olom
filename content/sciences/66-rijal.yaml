@@ -1,0 +1,379 @@
+slug: rijal
+parent: sunna
+title: الطبقات والرجال
+sort: 58
+assistant_mode: topic
+source_pages:
+- 550
+- 552
+stages:
+- number: 1
+  title: المرحلة الأولى
+  source_page: 550
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: alm-alrjal-nshath-wttwrh-mn-alqrn-alawl-ila-nhay
+      role: core
+      source_text: ١- علم الرجال.. نشأته وتطوره من القرن الأول إلى نهاية القرن التاسع للدكتور محمد مطر الزهراني.
+  - rule: all
+    items:
+    - option: 1
+      resource: alm-tbqat-almhdthyn-ahmyth-wfwaydh
+      role: core
+      source_text: ٢- علم طبقات المحدثين.. أهميته وفوائده للمهندس أسعد سالم تيم. ط. مكتبة الرشد.
+  - rule: all
+    items:
+    - option: 1
+      resource: mdkhl-ila-alm-altbqat-and-almhdthyn
+      role: core
+      source_text: ٣- مدخل إلى علم الطبقات عند المحدثين لأبي إبراهيم محمد إلياس الفالوذه.
+  - rule: all
+    items:
+    - option: 1
+      resource: taryf-bashhr-alktb-almtbwaa-mn-ktb-aljrh-waltady
+      role: core
+      source_text: ٤- تعريف بأشهر الكتب المطبوعة من كتب الجرح والتعديل، للدكتور عبد العزيز العبد اللطيف، وهي مذكرة قيمة تذكر أهم الكتب ومناهج الأئمة فيها.
+- number: 2
+  title: المرحلة الثانية
+  source_page: 551
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: alkashf-fy-marfa-mn-lh-rwaya-fy-alktb-alsta
+      role: core
+      source_text: '- الكاشف في معرفة من له روايةٌ في الكتب الستة للإمام الذهبي.'
+  - rule: all
+    items:
+    - option: 1
+      resource: tqryb-althdhyb
+      role: core
+      source_text: ٢ تقريب التهذيب للحافظ ابن حجر.
+  - rule: all
+    items:
+    - option: 1
+      resource: thdhyb-althdhyb
+      role: core
+      source_text: ٣- تهذيب التهذيب للحافظ ابن حجر. ما تهذيب الكمال للإمام المزي، تحقيق الدكتور بشار معروف. ط. مؤسسة الرسالة.
+    - option: 2
+      resource: thdhyb-alkmal-fy-asma-alrjal
+      role: core
+      source_text: ٣- تهذيب التهذيب للحافظ ابن حجر. ما تهذيب الكمال للإمام المزي، تحقيق الدكتور بشار معروف. ط. مؤسسة الرسالة.
+- number: 3
+  title: المرحلة الثالثة
+  source_page: 551
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: althqat
+      role: core
+      source_text: '١- كتب الثقات من الرواة، مثل: الثقات لابن حبان ومعرفة الثقات للعجلي وتاريخ أسماء الثقات لابن شاهين، ويعتني الطالب بمعرفة منزلة النقاد من حيث الاعتدال والتشدد.'
+    - option: 2
+      resource: marfa-althqat
+      role: core
+      source_text: '١- كتب الثقات من الرواة، مثل: الثقات لابن حبان ومعرفة الثقات للعجلي وتاريخ أسماء الثقات لابن شاهين، ويعتني الطالب بمعرفة منزلة النقاد من حيث الاعتدال والتشدد.'
+    - option: 3
+      resource: tarykh-asma-althqat
+      role: core
+      source_text: '١- كتب الثقات من الرواة، مثل: الثقات لابن حبان ومعرفة الثقات للعجلي وتاريخ أسماء الثقات لابن شاهين، ويعتني الطالب بمعرفة منزلة النقاد من حيث الاعتدال والتشدد.'
+  - rule: all
+    items:
+    - option: 1
+      resource: aldafa-alkbyr
+      role: core
+      source_text: '- كتب الضعفاء والمجروحين، مثل: الضعفاء الكبير للعقيلي، والكامل في ضعفاء الرجال لابن عدي، والمجروحين من المحدثين لابن حبان، وطبقات المدلسين للحافظ ابن حجر، وكتب المراسيل.'
+    - option: 2
+      resource: alkaml-fy-dafa-alrjal
+      role: core
+      source_text: '- كتب الضعفاء والمجروحين، مثل: الضعفاء الكبير للعقيلي، والكامل في ضعفاء الرجال لابن عدي، والمجروحين من المحدثين لابن حبان، وطبقات المدلسين للحافظ ابن حجر، وكتب المراسيل.'
+    - option: 3
+      resource: almjrwhyn-mn-almhdthyn
+      role: core
+      source_text: '- كتب الضعفاء والمجروحين، مثل: الضعفاء الكبير للعقيلي، والكامل في ضعفاء الرجال لابن عدي، والمجروحين من المحدثين لابن حبان، وطبقات المدلسين للحافظ ابن حجر، وكتب المراسيل.'
+    - option: 4
+      resource: tbqat-almdlsyn
+      role: core
+      source_text: '- كتب الضعفاء والمجروحين، مثل: الضعفاء الكبير للعقيلي، والكامل في ضعفاء الرجال لابن عدي، والمجروحين من المحدثين لابن حبان، وطبقات المدلسين للحافظ ابن حجر، وكتب المراسيل.'
+  - rule: all
+    items:
+    - option: 1
+      resource: myzan-alaatdal
+      role: core
+      source_text: '٣ - التراجم العامة التي تجمع بين الثقات والضعفاء، مثل: ميزان الاعتدال وتاريخ الإسلام، وكلاهما للإمام الذهبي، والتاريخ الكبير للإمام البخاري، و تاریخ ابن عساكر، ولسان الميزان وتعجيل المنفعة بزوائد رجال الأئمة الأربعة، وكلاهما للحافظ ابن حجر، والجرح والتعديل لابن أبي حاتم، وتاريخ ابن معين برواياته المختلفة.'
+    - option: 2
+      resource: tarykh-alislam
+      role: core
+      source_text: '٣ - التراجم العامة التي تجمع بين الثقات والضعفاء، مثل: ميزان الاعتدال وتاريخ الإسلام، وكلاهما للإمام الذهبي، والتاريخ الكبير للإمام البخاري، و تاریخ ابن عساكر، ولسان الميزان وتعجيل المنفعة بزوائد رجال الأئمة الأربعة، وكلاهما للحافظ ابن حجر، والجرح والتعديل لابن أبي حاتم، وتاريخ ابن معين برواياته المختلفة.'
+    - option: 3
+      resource: altarykh-alkbyr
+      role: core
+      source_text: '٣ - التراجم العامة التي تجمع بين الثقات والضعفاء، مثل: ميزان الاعتدال وتاريخ الإسلام، وكلاهما للإمام الذهبي، والتاريخ الكبير للإمام البخاري، و تاریخ ابن عساكر، ولسان الميزان وتعجيل المنفعة بزوائد رجال الأئمة الأربعة، وكلاهما للحافظ ابن حجر، والجرح والتعديل لابن أبي حاتم، وتاريخ ابن معين برواياته المختلفة.'
+    - option: 4
+      resource: tarykh-dmshq
+      role: core
+      source_text: '٣ - التراجم العامة التي تجمع بين الثقات والضعفاء، مثل: ميزان الاعتدال وتاريخ الإسلام، وكلاهما للإمام الذهبي، والتاريخ الكبير للإمام البخاري، و تاریخ ابن عساكر، ولسان الميزان وتعجيل المنفعة بزوائد رجال الأئمة الأربعة، وكلاهما للحافظ ابن حجر، والجرح والتعديل لابن أبي حاتم، وتاريخ ابن معين برواياته المختلفة.'
+    - option: 5
+      resource: lsan-almyzan
+      role: core
+      source_text: '٣ - التراجم العامة التي تجمع بين الثقات والضعفاء، مثل: ميزان الاعتدال وتاريخ الإسلام، وكلاهما للإمام الذهبي، والتاريخ الكبير للإمام البخاري، و تاریخ ابن عساكر، ولسان الميزان وتعجيل المنفعة بزوائد رجال الأئمة الأربعة، وكلاهما للحافظ ابن حجر، والجرح والتعديل لابن أبي حاتم، وتاريخ ابن معين برواياته المختلفة.'
+    - option: 6
+      resource: tajyl-almnfaa-bzwayd-rjal-alayma-alarbaa
+      role: core
+      source_text: '٣ - التراجم العامة التي تجمع بين الثقات والضعفاء، مثل: ميزان الاعتدال وتاريخ الإسلام، وكلاهما للإمام الذهبي، والتاريخ الكبير للإمام البخاري، و تاریخ ابن عساكر، ولسان الميزان وتعجيل المنفعة بزوائد رجال الأئمة الأربعة، وكلاهما للحافظ ابن حجر، والجرح والتعديل لابن أبي حاتم، وتاريخ ابن معين برواياته المختلفة.'
+    - option: 7
+      resource: aljrh-waltadyl-2
+      role: core
+      source_text: '٣ - التراجم العامة التي تجمع بين الثقات والضعفاء، مثل: ميزان الاعتدال وتاريخ الإسلام، وكلاهما للإمام الذهبي، والتاريخ الكبير للإمام البخاري، و تاریخ ابن عساكر، ولسان الميزان وتعجيل المنفعة بزوائد رجال الأئمة الأربعة، وكلاهما للحافظ ابن حجر، والجرح والتعديل لابن أبي حاتم، وتاريخ ابن معين برواياته المختلفة.'
+    - option: 8
+      resource: tarykh-abn-mayn
+      role: core
+      source_text: '٣ - التراجم العامة التي تجمع بين الثقات والضعفاء، مثل: ميزان الاعتدال وتاريخ الإسلام، وكلاهما للإمام الذهبي، والتاريخ الكبير للإمام البخاري، و تاریخ ابن عساكر، ولسان الميزان وتعجيل المنفعة بزوائد رجال الأئمة الأربعة، وكلاهما للحافظ ابن حجر، والجرح والتعديل لابن أبي حاتم، وتاريخ ابن معين برواياته المختلفة.'
+  - rule: all
+    items:
+    - option: 1
+      resource: qra-alayn-fy-tlkhys-trajm-rjal-alshyhyn
+      role: optional
+      source_text: '٤- ومن أراد التوسع فليقرأ في الكتب التي أفردت الكلام في الرواة في كتب مفردة مثل: قرة العينين في تلخيص تراجم رجال الصحيحين للعلامة محمد بن علي آدم الأثيوبي، وتراجم رجال الدراقطني في سننه للشيخ مقبل الوادعي، وبلغة القاصي والداني في تراجم شيوخ الطبراني للشيخ حماد الأنصاري، وغير ذلك، وليعتن الطالب كذلك بضبط أسماء مشاهير الرواة، ومن الكتب التي اعتنت بهم معرفة الرواة المكثرين» للشيخ فهد العمار. حادي عشر: علم العلل'
+    - option: 2
+      resource: trajm-rjal-aldarqtny-fy-snnh
+      role: optional
+      source_text: '٤- ومن أراد التوسع فليقرأ في الكتب التي أفردت الكلام في الرواة في كتب مفردة مثل: قرة العينين في تلخيص تراجم رجال الصحيحين للعلامة محمد بن علي آدم الأثيوبي، وتراجم رجال الدراقطني في سننه للشيخ مقبل الوادعي، وبلغة القاصي والداني في تراجم شيوخ الطبراني للشيخ حماد الأنصاري، وغير ذلك، وليعتن الطالب كذلك بضبط أسماء مشاهير الرواة، ومن الكتب التي اعتنت بهم معرفة الرواة المكثرين» للشيخ فهد العمار. حادي عشر: علم العلل'
+    - option: 3
+      resource: blgha-alqasy-waldany-fy-trajm-shywkh-altbrany
+      role: optional
+      source_text: '٤- ومن أراد التوسع فليقرأ في الكتب التي أفردت الكلام في الرواة في كتب مفردة مثل: قرة العينين في تلخيص تراجم رجال الصحيحين للعلامة محمد بن علي آدم الأثيوبي، وتراجم رجال الدراقطني في سننه للشيخ مقبل الوادعي، وبلغة القاصي والداني في تراجم شيوخ الطبراني للشيخ حماد الأنصاري، وغير ذلك، وليعتن الطالب كذلك بضبط أسماء مشاهير الرواة، ومن الكتب التي اعتنت بهم معرفة الرواة المكثرين» للشيخ فهد العمار. حادي عشر: علم العلل'
+    - option: 4
+      resource: marfa-alrwaa-almkthryn
+      role: optional
+      source_text: '٤- ومن أراد التوسع فليقرأ في الكتب التي أفردت الكلام في الرواة في كتب مفردة مثل: قرة العينين في تلخيص تراجم رجال الصحيحين للعلامة محمد بن علي آدم الأثيوبي، وتراجم رجال الدراقطني في سننه للشيخ مقبل الوادعي، وبلغة القاصي والداني في تراجم شيوخ الطبراني للشيخ حماد الأنصاري، وغير ذلك، وليعتن الطالب كذلك بضبط أسماء مشاهير الرواة، ومن الكتب التي اعتنت بهم معرفة الرواة المكثرين» للشيخ فهد العمار. حادي عشر: علم العلل'
+resources:
+- slug: alm-alrjal-nshath-wttwrh-mn-alqrn-alawl-ila-nhay
+  kind: book
+  title: علم الرجال نشأته وتطوره من القرن الأول إلى نهاية القرن التاسع
+  author: محمد مطر الزهراني
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/1868787471853294812.pdf
+- slug: alm-tbqat-almhdthyn-ahmyth-wfwaydh
+  kind: book
+  title: علم طبقات المحدثين أهميته وفوائده
+  author: أسعد سالم تيم
+  rights: unknown
+  status: published
+  links:
+  - label: تحميل PDF (مضغوط RAR)
+    url: https://saaid.org/book/downloadurl.php?type=rar&id=8956
+- slug: mdkhl-ila-alm-altbqat-and-almhdthyn
+  kind: book
+  title: مدخل إلى علم الطبقات عند المحدثين
+  author: محمد إلياس الفالوذه
+  rights: unknown
+  status: published
+  archive_org_id: fp51003_202604
+  links:
+  - url: https://archive.org/download/fp51003_202604/51003.pdf
+- slug: taryf-bashhr-alktb-almtbwaa-mn-ktb-aljrh-waltady
+  kind: book
+  title: تعريف بأشهر الكتب المطبوعة من كتب الجرح والتعديل
+  author: عبد العزيز العبد اللطيف
+  rights: unknown
+  status: draft
+  links: []
+- slug: alkashf-fy-marfa-mn-lh-rwaya-fy-alktb-alsta
+  kind: book
+  title: الكاشف في معرفة من له رواية في الكتب الستة
+  author: الذهبي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/الكاشف-في-معرفة-من-له-رواية-في-الكتب-الستة-وحاشيته-8ec78036a3e94f26a6970f9690d67ecb
+- slug: tqryb-althdhyb
+  kind: book
+  title: تقريب التهذيب
+  author: ابن حجر العسقلاني
+  rights: unknown
+  status: published
+  archive_org_id: fp22198_202506
+  links:
+  - url: https://archive.org/download/fp22198_202506/22198.pdf
+- slug: thdhyb-althdhyb
+  kind: book
+  title: تهذيب التهذيب
+  author: ابن حجر العسقلاني
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/تهذيب-التهذيب-ط-الهند-573f9a7dbd8445eb8b07925a8f9b0c48
+- slug: thdhyb-alkmal-fy-asma-alrjal
+  kind: book
+  title: تهذيب الكمال في أسماء الرجال
+  author: المزي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/تهذيب-الكمال-في-أسماء-الرجال-a6ec361d13804de99635a5542892fad1
+- slug: althqat
+  kind: book
+  title: الثقات
+  author: ابن حبان
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/الثقات-ويليه-جامع-فهارس-الثقات-7a9a9993c6c64e6ea25ffdc42b523cb4
+- slug: marfa-althqat
+  kind: book
+  title: معرفة الثقات
+  author: العجلي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/معرفة-الثقات-من-رجال-أهل-العلم-والحديث-ومن-الضعفاء-وذكر-مذاهبهم-وأخبارهم-444183f2756342f9be12fbdd794d1540
+- slug: tarykh-asma-althqat
+  kind: book
+  title: تاريخ أسماء الثقات
+  author: ابن شاهين
+  rights: unknown
+  status: published
+  archive_org_id: waq25736
+  links:
+  - url: https://archive.org/download/waq25736/25736.pdf
+- slug: aldafa-alkbyr
+  kind: book
+  title: الضعفاء الكبير
+  author: العقيلي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/كتاب-الضعفاء-الكبير-ت-قلعجي-f9bb4d042aee44b68159f039c64e24f1
+- slug: alkaml-fy-dafa-alrjal
+  kind: book
+  title: الكامل في ضعفاء الرجال
+  author: ابن عدي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/الكامل-في-ضعفاء-الرجال-ff8345b2bdec4fd08f58ea65ff50efdd
+- slug: almjrwhyn-mn-almhdthyn
+  kind: book
+  title: المجروحين من المحدثين
+  author: ابن حبان
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/المجروحين-من-المحدثين-66f9076e88c946639610d442b0582193
+- slug: tbqat-almdlsyn
+  kind: book
+  title: طبقات المدلسين
+  author: ابن حجر العسقلاني
+  rights: unknown
+  status: published
+  archive_org_id: fp96914_202506
+  links:
+  - url: https://archive.org/download/fp96914_202506/96914.pdf
+- slug: myzan-alaatdal
+  kind: book
+  title: ميزان الاعتدال
+  author: الذهبي
+  rights: unknown
+  status: published
+  links:
+  - label: ج1
+    url: https://s2.ketabonline.com/uploads/2020/04/26402650165515000.pdf
+  - label: ج2
+    url: https://s2.ketabonline.com/uploads/2020/04/906436356905917500.pdf
+  - label: ج3
+    url: https://s2.ketabonline.com/uploads/2020/04/2559976970042261250.pdf
+  - label: ج4
+    url: https://s2.ketabonline.com/uploads/2020/04/3270197482727877000.pdf
+- slug: tarykh-alislam
+  kind: book
+  title: تاريخ الإسلام
+  author: الذهبي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/تاريخ-الإسلام--وذيله-631078ee5ca2442cbf648e9f02b2e085
+- slug: altarykh-alkbyr
+  kind: book
+  title: التاريخ الكبير
+  author: البخاري
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/التاريخ-الكبير-وفي-آخره-كتاب-الكنى-af98c9ed002041e58286a5f674d4b67b
+- slug: tarykh-dmshq
+  kind: book
+  title: تاريخ دمشق
+  author: ابن عساكر
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/تاريخ-مدينة-دمشق-تاريخ-دمشق-ccf0ac25c2b743fa8af57208c0d93feb
+- slug: lsan-almyzan
+  kind: book
+  title: لسان الميزان
+  author: ابن حجر العسقلاني
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/لسان-الميزان-ت-أبو-غدة-f1a488096d0b469cadcb9e3b2a56f914
+- slug: tajyl-almnfaa-bzwayd-rjal-alayma-alarbaa
+  kind: book
+  title: تعجيل المنفعة بزوائد رجال الأئمة الأربعة
+  author: ابن حجر العسقلاني
+  rights: unknown
+  status: published
+  archive_org_id: waq5879
+  links:
+  - url: https://www.archive.org/download/waq5879/5879.pdf
+- slug: aljrh-waltadyl-2
+  kind: book
+  title: الجرح والتعديل
+  author: ابن أبي حاتم
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/الجرح-والتعديل-320f02219a2649aba2883d405508d550
+- slug: tarykh-abn-mayn
+  kind: book
+  title: تاريخ ابن معين
+  author: يحيى بن معين
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/التاريخ-ليحيى-بن-معين-رواية-الدوري-eddae8ba13064507a299eb721b0900d1
+- slug: qra-alayn-fy-tlkhys-trajm-rjal-alshyhyn
+  kind: book
+  title: قرة العين في تلخيص تراجم رجال الصحيحين
+  author: محمد بن علي آدم الأثيوبي
+  rights: unknown
+  status: draft
+  links: []
+- slug: trajm-rjal-aldarqtny-fy-snnh
+  kind: book
+  title: تراجم رجال الدارقطني في سننه
+  author: مقبل الوادعي
+  rights: unknown
+  status: published
+  archive_org_id: waq43168
+  links:
+  - url: https://www.archive.org/download/waq43168/43168.pdf
+- slug: blgha-alqasy-waldany-fy-trajm-shywkh-altbrany
+  kind: book
+  title: بلغة القاصي والداني في تراجم شيوخ الطبراني
+  author: حماد الأنصاري
+  rights: unknown
+  status: draft
+  links: []
+- slug: marfa-alrwaa-almkthryn
+  kind: book
+  title: معرفة الرواة المكثرين
+  author: فهد العمار
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/179545

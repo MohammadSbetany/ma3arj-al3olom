@@ -1,0 +1,330 @@
+slug: tarikh-alfiqh
+parent: fiqh
+title: تاريخ الفقه والمدخل إلى دراسته
+sort: 64
+assistant_mode: explain_only
+source_pages:
+- 561
+- 563
+stages:
+- number: 1
+  title: المرحلة الأولى
+  source_page: 561
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: almdhahb-alfqhya-alarbaa-aymtha-atwarha-aswlha-a
+      role: core
+      source_text: ١- المذاهب الفقهية الأربعة أئمتها ،أطوارها، أصولها، آثارها تأليف وحدة البحث العلمي بإدارة الإفتاء الكويتية، وهو منشور على الشبكة.
+  - rule: all
+    items:
+    - option: 1
+      resource: mdkhl-ila-alm-alfqh
+      role: core
+      source_text: '- الاستماع لدورة «مدخل إلى علم الفقه» للشيخ محمد عبد الواحد الحنبلي، وتقع في خمس محاضرات مرئية، وهي منشورة عبر الشبكة، وهي نفيسة لا ينبغي أن تفوت.'
+  - rule: all
+    items:
+    - option: 1
+      resource: almdkhl-ila-drasa-almdhahb-alfqhya
+      role: core
+      source_text: -¿ المدخل إلى علم الفقه لعلى جمعة. تاريخ الفقه الإسلامي للشيخ عمر الأشقر ط. دار النفائس.
+    - option: 2
+      resource: tarykh-alfqh-alislamy
+      role: core
+      source_text: -¿ المدخل إلى علم الفقه لعلى جمعة. تاريخ الفقه الإسلامي للشيخ عمر الأشقر ط. دار النفائس.
+  - rule: all
+    items:
+    - option: 1
+      resource: almdkhl-ldrasa-alqran-walsna-walalwm-alislamya
+      role: core
+      source_text: ه المدخل لدراسة القرآن والسنة والعلوم الإسلامية للدكتور شعبان إسماعيل. وإذا أراد التوسع قرأ الفكر السامي في تاريخ الفقه الإسلامي للحجوي، و تاريخ التشريع الإسلامي للخضري، وعما من عمدة كتب هذا العلم، ويقرأ ما كتبه الشيخ محمد أبو زهرة عن الأئمة الأربعة ومذاهبهم وأصولهم، فقد أفرد كتابًا في ذلك، وما كتبه كذلك عن تاريخ المذاهب الفقهية. لكل إمام كـ
+    - option: 2
+      resource: alfkr-alsamy-fy-tarykh-alfqh-alislamy
+      role: optional
+      source_text: ه المدخل لدراسة القرآن والسنة والعلوم الإسلامية للدكتور شعبان إسماعيل. وإذا أراد التوسع قرأ الفكر السامي في تاريخ الفقه الإسلامي للحجوي، و تاريخ التشريع الإسلامي للخضري، وعما من عمدة كتب هذا العلم، ويقرأ ما كتبه الشيخ محمد أبو زهرة عن الأئمة الأربعة ومذاهبهم وأصولهم، فقد أفرد كتابًا في ذلك، وما كتبه كذلك عن تاريخ المذاهب الفقهية. لكل إمام كـ
+    - option: 3
+      resource: tarykh-altshrya-alislamy
+      role: optional
+      source_text: ه المدخل لدراسة القرآن والسنة والعلوم الإسلامية للدكتور شعبان إسماعيل. وإذا أراد التوسع قرأ الفكر السامي في تاريخ الفقه الإسلامي للحجوي، و تاريخ التشريع الإسلامي للخضري، وعما من عمدة كتب هذا العلم، ويقرأ ما كتبه الشيخ محمد أبو زهرة عن الأئمة الأربعة ومذاهبهم وأصولهم، فقد أفرد كتابًا في ذلك، وما كتبه كذلك عن تاريخ المذاهب الفقهية. لكل إمام كـ
+    - option: 4
+      resource: alshafay-hyath-wasrh-arawh-wfqhh-wktbh-an-bqya-a
+      role: optional
+    - option: 5
+      resource: tarykh-almdhahb-alislamya
+      role: optional
+      source_text: ه المدخل لدراسة القرآن والسنة والعلوم الإسلامية للدكتور شعبان إسماعيل. وإذا أراد التوسع قرأ الفكر السامي في تاريخ الفقه الإسلامي للحجوي، و تاريخ التشريع الإسلامي للخضري، وعما من عمدة كتب هذا العلم، ويقرأ ما كتبه الشيخ محمد أبو زهرة عن الأئمة الأربعة ومذاهبهم وأصولهم، فقد أفرد كتابًا في ذلك، وما كتبه كذلك عن تاريخ المذاهب الفقهية. لكل إمام كـ
+- number: 2
+  title: المرحلة الثانية
+  source_page: 562
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: almdhhb-and-alshafaya
+      role: core
+      source_text: ١- المذهب عند الشافعية، وهو بحث منشور ، للشيخ محمد إبراهيم أحمد
+  - rule: all
+    items:
+    - option: 1
+      resource: almdhhb-alshafay-drasa-an-ahm-mstlhath-washhr-ms
+      role: core
+      source_text: ٢- المذهب الشافعي.. دراسة عن أهم مصطلحاته وأشهر مصنفاته ومراتب الترجيح فيه للشيخ محمد طارق مغربية.
+  - rule: all
+    items:
+    - option: 1
+      resource: almdkhl-ila-mdhhb-alimam-alshafay
+      role: core
+      source_text: ٣- المدخل إلى مذهب الإمام الشافعي للدكتور أكرم القواسمي، واختصرته في نحو خمسين صفحة مع إثراء لبعض أفكاره، وألقيته في خمس محاضرات صوتية منشورة على قناة التليغرام الشخصية (۱). الكاف. المعتمد عند الشافعية بين النظرية والتطبيق للدكتور محمد عمر
+    - option: 2
+      resource: shrh-mkhtsr-almdkhl-ila-mdhhb-alimam-alshafay
+      role: core
+      note: 5 محاضرات
+      source_text: ٣- المدخل إلى مذهب الإمام الشافعي للدكتور أكرم القواسمي، واختصرته في نحو خمسين صفحة مع إثراء لبعض أفكاره، وألقيته في خمس محاضرات صوتية منشورة على قناة التليغرام الشخصية (۱). الكاف. المعتمد عند الشافعية بين النظرية والتطبيق للدكتور محمد عمر
+    - option: 3
+      resource: almatmd-and-alshafaya-drasa-nzrya-ttbyqya
+      role: core
+      source_text: ٣- المدخل إلى مذهب الإمام الشافعي للدكتور أكرم القواسمي، واختصرته في نحو خمسين صفحة مع إثراء لبعض أفكاره، وألقيته في خمس محاضرات صوتية منشورة على قناة التليغرام الشخصية (۱). الكاف. المعتمد عند الشافعية بين النظرية والتطبيق للدكتور محمد عمر
+  - rule: all
+    items:
+    - option: 1
+      resource: abqrya-alimam-alshafay
+      role: core
+      source_text: -٥- عبقرية الإمام الشافعي.. المدد والمداد للشيخ مشاري الشثري، صادر عن مركز البيان للبحوث والدراسات.
+  - rule: all
+    items:
+    - option: 1
+      resource: nhaya-almtlb-fy-draya-almdhhb-mqdma-abd-alazym-a
+      role: core
+      source_text: ٦- مقدمة الدكتور عبد العظيم الديب على نهاية المطلب في دراية المذهب للإمام الجويني. (۱) وهي باسم «محمد بن محمد الأسطل». معراج العلوم من الامنية الى العامة
+- number: 3
+  title: المرحلة الثالثة
+  source_page: 563
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: alfwayd-almkya-fyma-yhtajh-tlba-alshafaya
+      role: core
+      source_text: ١- الفوائد المكية فيما يحتاجه طلبة الشافعية للشيخ العلامة علوي السقاف ط. دار الفاروق، وللمؤلف نفسه اختصارُ عليه ط دار البشائر بتحقيق الدكتور يوسف المرعشلي. - الفوائد المدنية فيمن يفتى بقوله من الأئمة الشافعية للعلامة محمد بن سليمان الكردي.
+    - option: 2
+      resource: alfwayd-almdnya-fymn-yfta-bqwlh-mn-ayma-alshafay
+      role: core
+      source_text: ١- الفوائد المكية فيما يحتاجه طلبة الشافعية للشيخ العلامة علوي السقاف ط. دار الفاروق، وللمؤلف نفسه اختصارُ عليه ط دار البشائر بتحقيق الدكتور يوسف المرعشلي. - الفوائد المدنية فيمن يفتى بقوله من الأئمة الشافعية للعلامة محمد بن سليمان الكردي.
+  - rule: all
+    items:
+    - option: 1
+      resource: altmdhhb-drasa-tasylya
+      role: core
+      source_text: ٣- التمذهب .. دراسة تأصيلية للمسائل المتعلقة بالتمذهب للشيخ عبد الفتاح اليافعي المقدي.
+  - rule: all
+    items:
+    - option: 1
+      resource: tbsra-almhtaj-bma-khfy-mn-mstlh-almnhaj
+      role: core
+      source_text: '- تبصرة المحتاج بما خفي من مصطلح المنهاج لعرفات عبد الرحمن'
+  - rule: all
+    items:
+    - option: 1
+      resource: drasa-shhya-lmstlhat-almdhahb-alarbaa-alfqhya
+      role: core
+      source_text: ه دراسة شهية لمصطلحات المذاهب الأربعة الفقهية للمليباري.
+  - rule: all
+    items:
+    - option: 1
+      resource: almdkhl-alfqhy-alaam
+      role: core
+      source_text: -٦- المدخل الفقهي العام للشيخ مصطفى الزرقا، وهو كتاب نفيس يخدم طالب الفقه والأصول والمعتني بالمعاملات والقانون وغير ذلك، وهو أعم مما نحن فيه؛ لأنه يعتني بنفس المسائل، لكنه نافع فيما نقصد إليه هنا. وأنبه هنا إلى أن العلماء تختلف أنظارهم في جملة من مسائل التمذهب، وقد أشار الشيخ محمد عبد الواحد الحنبلي إلى جملة من المفاهيم المهمة التي ينبغي للمتفقه أن يحيط بها في صدر نشأته العلمية، فليحرص على سماع المحاضرات، وقد فرّغها أحد الكرماء ورتبتها، ولعلي أنشرها قريبًا.
+resources:
+- slug: almdhahb-alfqhya-alarbaa-aymtha-atwarha-aswlha-a
+  kind: book
+  title: المذاهب الفقهية الأربعة أئمتها أطوارها أصولها آثارها
+  author: وحدة البحث العلمي بإدارة الإفتاء الكويتية
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-المذاهب-الفقهية-الأربعة--أئمتها-أطوارها-أصولها-آثارها-pdf
+- slug: mdkhl-ila-alm-alfqh
+  kind: video_series
+  title: مدخل إلى علم الفقه
+  speaker: محمد عبد الواحد الحنبلي
+  rights: embed_only
+  status: published
+  youtube_videos:
+  - VMIN8bvW0Zg
+  - o_pETSbcd3k
+  - ZK8pd6YZYVc
+  - F-NaG72BCsA
+  - F_rCzT6CLVs
+- slug: almdkhl-ila-drasa-almdhahb-alfqhya
+  kind: book
+  title: المدخل إلى دراسة المذاهب الفقهية
+  author: علي جمعة
+  rights: unknown
+  status: published
+  archive_org_id: WAQ143993
+  links:
+  - url: https://archive.org/download/WAQ143993/143993.pdf
+- slug: tarykh-alfqh-alislamy
+  kind: book
+  title: تاريخ الفقه الإسلامي
+  author: عمر الأشقر
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=10394
+- slug: almdkhl-ldrasa-alqran-walsna-walalwm-alislamya
+  kind: book
+  title: المدخل لدراسة القرآن والسنة والعلوم الإسلامية
+  author: شعبان إسماعيل
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-المدخل-لدراسه-القران-و-السنه-و-العلوم-الاسلاميه-pdf
+- slug: alfkr-alsamy-fy-tarykh-alfqh-alislamy
+  kind: book
+  title: الفكر السامي في تاريخ الفقه الإسلامي
+  author: الحجوي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/الفكر-السامي-في-تاريخ-الفقه-الإسلامي--طبعة-نادرة-جدا-3688ca32203f4b65a551d8f98faea789
+- slug: tarykh-altshrya-alislamy
+  kind: book
+  title: تاريخ التشريع الإسلامي
+  author: الخضري
+  rights: unknown
+  status: published
+  archive_org_id: '20210210_20210210_0310'
+  links:
+  - url: https://archive.org/download/20210210_20210210_0310/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D8%A7%D9%84%D8%AA%D8%B4%D8%B1%D9%8A%D8%B9%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D8%AE%D8%B6%D8%B1%D9%8A.pdf
+- slug: alshafay-hyath-wasrh-arawh-wfqhh-wktbh-an-bqya-a
+  kind: book
+  title: الشافعي حياته وعصره آراؤه وفقهه (وكتبه عن بقية الأئمة الأربعة)
+  author: محمد أبو زهرة
+  madhhab: shafii
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-الشافعي-حياته-وعصره-اراؤه-وفقهه-محمد-ابو-زهره-pdf
+- slug: tarykh-almdhahb-alislamya
+  kind: book
+  title: تاريخ المذاهب الإسلامية
+  author: محمد أبو زهرة
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/133909
+- slug: almdhhb-and-alshafaya
+  kind: book
+  title: المذهب عند الشافعية
+  author: محمد إبراهيم أحمد علي
+  madhhab: shafii
+  rights: unknown
+  status: published
+  link_note: ضمن «المذهب عند الحنفية والمالكية والشافعية والحنابلة»
+  links:
+  - url: https://waqfeya.net/books/المذهب-عند-الحنفية-والمالكية-والشافعية-والحنابلة-2a079a38141a4d46830501b5acd1ce55
+- slug: almdhhb-alshafay-drasa-an-ahm-mstlhath-washhr-ms
+  kind: book
+  title: المذهب الشافعي دراسة عن أهم مصطلحاته وأشهر مصنفاته
+  author: محمد طارق مغربية
+  madhhab: shafii
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-المذهب-الشافعي-دراسه-عن-اهم-مصطلحاته-واشهر-مصنفاته-ومراتب-الترجيح-فيه-pdf
+- slug: almdkhl-ila-mdhhb-alimam-alshafay
+  kind: book
+  title: المدخل إلى مذهب الإمام الشافعي
+  author: أكرم القواسمي
+  madhhab: shafii
+  rights: unknown
+  status: published
+  archive_org_id: FP61564
+  links:
+  - url: https://archive.org/download/FP61564/61564.pdf
+- slug: shrh-mkhtsr-almdkhl-ila-mdhhb-alimam-alshafay
+  kind: video_series
+  title: شرح مختصر المدخل إلى مذهب الإمام الشافعي
+  speaker: محمد بن محمد الأسطل
+  madhhab: shafii
+  rights: embed_only
+  status: draft
+  youtube_videos: []
+- slug: almatmd-and-alshafaya-drasa-nzrya-ttbyqya
+  kind: book
+  title: المعتمد عند الشافعية دراسة نظرية تطبيقية
+  author: محمد عمر الكاف
+  madhhab: shafii
+  rights: unknown
+  status: draft
+  links: []
+- slug: abqrya-alimam-alshafay
+  kind: book
+  title: عبقرية الإمام الشافعي
+  author: مشاري الشثري
+  madhhab: shafii
+  rights: unknown
+  status: draft
+  links: []
+- slug: nhaya-almtlb-fy-draya-almdhhb-mqdma-abd-alazym-a
+  kind: book
+  title: نهاية المطلب في دراية المذهب (مقدمة عبد العظيم الديب)
+  author: الجويني
+  madhhab: shafii
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/نهاية-المطلب-في-دراية-المذهب-a54d69e02df74eefa8974890eff53854
+- slug: alfwayd-almkya-fyma-yhtajh-tlba-alshafaya
+  kind: book
+  title: الفوائد المكية فيما يحتاجه طلبة الشافعية
+  author: علوي السقاف
+  madhhab: shafii
+  rights: unknown
+  status: published
+  archive_org_id: AAlexandrina-431146
+  links:
+  - url: https://archive.org/download/AAlexandrina-431146/431146_%D8%A7%D9%84%D9%81%D9%88%D8%A7%D8%A6%D8%AF_%D8%A7%D9%84%D9%85%D9%83%D9%8A%D8%A9_%D9%81%D9%8A%D9%85%D8%A7_%D9%8A%D8%AD%D8%AA%D8%A7%D8%AC%D9%87_%D8%B7%D9%84%D8%A8%D8%A9_%D8%A7%D9%84%D8%B4%D8%A7%D9%81%D8%B9%D9%8A%D8%A9_%D9%85%D9%86_%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A6%D9%84_%D9%88_%D8%A7%D9%84%D9%83%D9%84%D9%8A%D8%A9.pdf
+- slug: alfwayd-almdnya-fymn-yfta-bqwlh-mn-ayma-alshafay
+  kind: book
+  title: الفوائد المدنية فيمن يفتى بقوله من أئمة الشافعية
+  author: محمد بن سليمان الكردي
+  madhhab: shafii
+  rights: unknown
+  status: published
+  archive_org_id: FwdMadani
+  links:
+  - url: https://archive.org/download/FwdMadani/Alfawaed.pdf
+- slug: altmdhhb-drasa-tasylya
+  kind: book
+  title: التمذهب دراسة تأصيلية
+  author: عبد الفتاح اليافعي
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/126293
+- slug: tbsra-almhtaj-bma-khfy-mn-mstlh-almnhaj
+  kind: book
+  title: تبصرة المحتاج بما خفي من مصطلح المنهاج
+  author: عرفات المقدي
+  madhhab: shafii
+  rights: unknown
+  status: draft
+  links: []
+- slug: drasa-shhya-lmstlhat-almdhahb-alarbaa-alfqhya
+  kind: book
+  title: دراسة شهية لمصطلحات المذاهب الأربعة الفقهية
+  author: المليباري
+  rights: unknown
+  status: draft
+  links: []
+- slug: almdkhl-alfqhy-alaam
+  kind: book
+  title: المدخل الفقهي العام
+  author: مصطفى الزرقا
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-المدخل-الفقهي-العام-pdf

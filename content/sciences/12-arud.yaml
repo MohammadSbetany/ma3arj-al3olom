@@ -1,0 +1,100 @@
+slug: arud
+parent: arabiyya
+title: العروض والقوافي
+sort: 10
+assistant_mode: topic
+source_pages:
+- 460
+- 460
+stages:
+- number: 1
+  title: المرحلة الأولى
+  source_page: 460
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: myzan-aldhhb-fy-snaaa-shar-alarb
+      role: core
+      source_text: -١ ميزان الذهب في صناعة شعر العرب للسيد الهامشي. - أهدى سبيل إلى علمي الخليل لمحمود مصطفى.
+    - option: 2
+      resource: ahda-sbyl-ila-almy-alkhlyl
+      role: core
+      source_text: -١ ميزان الذهب في صناعة شعر العرب للسيد الهامشي. - أهدى سبيل إلى علمي الخليل لمحمود مصطفى.
+  - rule: all
+    items:
+    - option: 1
+      resource: shfa-alghlyl-fy-alm-alkhlyl
+      role: core
+      source_text: ٣- شفاء الغليل في علم الخليل لمحمد بن علي المحلي، وهو كتاب تعليمي نافع. كن شاعرًا للأستاذ عمر مخلوف.
+    - option: 2
+      resource: kn-shaara
+      role: core
+      source_text: ٣- شفاء الغليل في علم الخليل لمحمد بن علي المحلي، وهو كتاب تعليمي نافع. كن شاعرًا للأستاذ عمر مخلوف.
+- number: 2
+  title: المرحلة الثانية
+  source_page: 460
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: shrh-mnzwma-mjdd-alawafy-mn-rsmy-alarwd-walqwafy
+      role: core
+      source_text: ١- الاستماع للشرح الصوتي للشيخ عصام البشير على منظومة مجدد العوافي من رسمي العروض والقوافي لمحمد بن عبد الله العلوي الشنقيطي، واشتغل الشيخ بتدوين شرح مكتوب لها لا أدري هل تم أو لا؟.
+  - rule: all
+    items:
+    - option: 1
+      resource: alkafy-fy-alarwd-walqwafy
+      role: core
+      source_text: '٢- الكافي في العروض والقوافي للخطيب التبريزي، وفيه خلاصة علم من تَقَدَّمَه، ويصلح أن يكون تأصيلا لهذا الفن. وبعد ذلك يصرف الهمة في الدربة والتمرينات والتطبيقات. حادي عشر: الخط والإملاء'
+resources:
+- slug: myzan-aldhhb-fy-snaaa-shar-alarb
+  kind: book
+  title: ميزان الذهب في صناعة شعر العرب
+  author: أحمد الهاشمي
+  rights: unknown
+  status: published
+  archive_org_id: mzssamzssa
+  links:
+  - url: https://archive.org/download/mzssamzssa/mzssa.pdf
+- slug: ahda-sbyl-ila-almy-alkhlyl
+  kind: book
+  title: أهدى سبيل إلى علمي الخليل
+  author: محمود مصطفى
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=18021
+- slug: shfa-alghlyl-fy-alm-alkhlyl
+  kind: book
+  title: شفاء الغليل في علم الخليل
+  author: محمد بن علي المحلي
+  rights: unknown
+  status: published
+  archive_org_id: shefaa-ghalel1
+  links:
+  - url: https://archive.org/download/shefaa-ghalel1/shefaa-ghalel.pdf
+- slug: kn-shaara
+  kind: book
+  title: كن شاعرًا
+  author: عمر خلوف
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-كن-شاعرًا-pdf
+- slug: shrh-mnzwma-mjdd-alawafy-mn-rsmy-alarwd-walqwafy
+  kind: video_series
+  title: شرح منظومة مجدد العوافي من رسمي العروض والقوافي
+  speaker: البشير عصام المراكشي
+  rights: embed_only
+  status: published
+  youtube_playlist: PLB1u8z2WoO6bacjufsXSkA8kEaqjBPl-h
+- slug: alkafy-fy-alarwd-walqwafy
+  kind: book
+  title: الكافي في العروض والقوافي
+  author: الخطيب التبريزي
+  rights: unknown
+  status: published
+  archive_org_id: FP60235
+  links:
+  - url: https://archive.org/download/FP60235/60235.pdf

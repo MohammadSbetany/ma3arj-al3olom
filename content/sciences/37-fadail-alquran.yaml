@@ -1,0 +1,82 @@
+slug: fadail-alquran
+parent: tafsir
+title: فضائل القرآن وآداب حملته
+sort: 30
+assistant_mode: topic
+source_pages:
+- 506
+- 506
+stages:
+- number: 1
+  title: فضائل القرآن وآداب حملته
+  source_page: 506
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: mkhtsr-akhlaq-hmla-alqran-llajry
+      role: core
+      source_text: ۱- مختصر أخلاق حملة القرآن للإمام الآجري للشيخ خالد السبت.
+  - rule: all
+    items:
+    - option: 1
+      resource: altbyan-fy-adab-hmla-alqran
+      role: core
+      source_text: ٢- التبيان في آداب حملة القرآن للإمام النووي.
+  - rule: all
+    items:
+    - option: 1
+      resource: fdayl-alqran
+      role: core
+      source_text: '- فضائل القرآن لأبي عبيد. ط. المغربية.'
+  - rule: all
+    items:
+    - option: 1
+      resource: shrh-ktab-fdayl-alqran-mn-shyh-albkhary
+      role: core
+      source_text: '- شرح كتاب فضائل القرآن من صحيح البخاري، ويمكن الاطلاع على کتاب فضائل القرآن لابن كثير .'
+    - option: 2
+      resource: fdayl-alqran-2
+      role: optional
+      source_text: '- شرح كتاب فضائل القرآن من صحيح البخاري، ويمكن الاطلاع على کتاب فضائل القرآن لابن كثير .'
+resources:
+- slug: mkhtsr-akhlaq-hmla-alqran-llajry
+  kind: book
+  title: مختصر أخلاق حملة القرآن للآجري
+  author: خالد السبت
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=14730
+- slug: altbyan-fy-adab-hmla-alqran
+  kind: book
+  title: التبيان في آداب حملة القرآن
+  author: النووي
+  rights: unknown
+  status: published
+  archive_org_id: tahqtahq
+  links:
+  - url: https://archive.org/download/tahqtahq/tahq.pdf
+- slug: fdayl-alqran
+  kind: book
+  title: فضائل القرآن
+  author: أبو عبيد القاسم بن سلام
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/فضائل-القرآن-ومعالمه-وآدابه-dc5842c7403247cca5d55d7596135a94
+- slug: shrh-ktab-fdayl-alqran-mn-shyh-albkhary
+  kind: book
+  title: شرح كتاب فضائل القرآن من صحيح البخاري
+  rights: unknown
+  status: draft
+  links: []
+- slug: fdayl-alqran-2
+  kind: book
+  title: فضائل القرآن
+  author: ابن كثير
+  rights: unknown
+  status: published
+  archive_org_id: FP27724
+  links:
+  - url: https://archive.org/download/FP27724/27724.pdf

@@ -1,0 +1,464 @@
+slug: mutun-alsunna
+parent: sunna
+title: متون السنة
+sort: 49
+assistant_mode: topic
+source_pages:
+- 536
+- 539
+stages:
+- number: 1
+  title: المرحلة الأولى
+  source_page: 536
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: alarbawn-alnwwya
+      role: core
+      source_text: ١- الأربعون النووية للإمام النووي. رياض الصالحين للإمام النووي.
+    - option: 2
+      resource: ryad-alsalhyn
+      role: core
+      source_text: ١- الأربعون النووية للإمام النووي. رياض الصالحين للإمام النووي.
+  - rule: all
+    items:
+    - option: 1
+      resource: aladhkar
+      role: core
+      source_text: '- الأذكار للإمام النووي.'
+  - rule: all
+    items:
+    - option: 1
+      resource: aladb-almfrd
+      role: core
+      source_text: ٤- الأدب المفرد للإمام البخاري، تحقيق محمد فؤاد عبد الباقي، وعليه أحكام الشيخ الألباني. ط. دار البشائر. معالم السنة النبوية للشيخ صالح الشامي، وهذا كتاب عظيم الفكرة والنفع.
+    - option: 2
+      resource: maalm-alsna-alnbwya
+      role: core
+      source_text: ٤- الأدب المفرد للإمام البخاري، تحقيق محمد فؤاد عبد الباقي، وعليه أحكام الشيخ الألباني. ط. دار البشائر. معالم السنة النبوية للشيخ صالح الشامي، وهذا كتاب عظيم الفكرة والنفع.
+  - rule: all
+    items:
+    - option: 1
+      resource: alsraj-almnyr-fy-trtyb-ahadyth-shyh-aljama-alsgh
+      role: core
+      source_text: -٦- السراج المنير في ترتيب أحاديث صحيح الجامع الصغير.. رتبه وعلق عليه عصام موسى هادي ط. دار الصديق ومؤسسة الريان. عمدة الأحكام من كلام خير الأنام للإمام عبد الغني المقدسي.
+    - option: 2
+      resource: amda-alahkam-mn-klam-khyr-alanam
+      role: core
+      source_text: -٦- السراج المنير في ترتيب أحاديث صحيح الجامع الصغير.. رتبه وعلق عليه عصام موسى هادي ط. دار الصديق ومؤسسة الريان. عمدة الأحكام من كلام خير الأنام للإمام عبد الغني المقدسي.
+  - rule: all
+    items:
+    - option: 1
+      resource: blwgh-almram-mn-adla-alahkam
+      role: core
+      source_text: '- بلوغ المرام من أدلة الأحكام للحافظ ابن حجر. الترغيب والترهيب من الحديث الشريف للحافظ المنذري، وعليه أحكام الشيخ الألباني.'
+    - option: 2
+      resource: altrghyb-waltrhyb
+      role: core
+      source_text: '- بلوغ المرام من أدلة الأحكام للحافظ ابن حجر. الترغيب والترهيب من الحديث الشريف للحافظ المنذري، وعليه أحكام الشيخ الألباني.'
+  - rule: all
+    items:
+    - option: 1
+      resource: slsla-alahadyth-alshyha
+      role: core
+      source_text: ١٠ - السلسلة الصحيحة للشيخ الألباني. ط. دار المعارف، وتقع في مجلد واحد. الكتاب
+  - rule: all
+    items:
+    - option: 1
+      resource: jama-alaswl-altsaa-mn-alsna-almthra
+      role: core
+      source_text: ١١- جامع الأصول التسعة من السنة المطهرة للشيخ صالح الشامي، وهذا عامة أحاديث الكتب التسعة، وهو جهد ضخم، ويخدم غير جمع المتخصص إذا أراد أن يقتصر على كتاب واحد، أما المتخصص فيمكن أن يتجاوزه إلى المرحلة الثانية.
+- number: 2
+  title: المرحلة الثانية
+  source_page: 537
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: shyh-albkhary
+      role: core
+      source_text: ١- صحيح البخاري، ط دار التأصيل من منشورات وزارة الأوقاف القطرية، وهي طبعة بديعة، أو يقرأ ط. دار العلوم الإنسانية – دمشق، وهي قام الدكتور مصطفى البغا بالتعليق اليسير على الأحاديث فيها في الحاشية، بحيث تقل حاجة النظر في الشروح أثناء قراءة المتن. J- صحيح مسلم. ط. دار التأصيل. التي
+    - option: 2
+      resource: shyh-mslm
+      role: core
+      source_text: ١- صحيح البخاري، ط دار التأصيل من منشورات وزارة الأوقاف القطرية، وهي طبعة بديعة، أو يقرأ ط. دار العلوم الإنسانية – دمشق، وهي قام الدكتور مصطفى البغا بالتعليق اليسير على الأحاديث فيها في الحاشية، بحيث تقل حاجة النظر في الشروح أثناء قراءة المتن. J- صحيح مسلم. ط. دار التأصيل. التي
+  - rule: all
+    items:
+    - option: 1
+      resource: snn-aby-dawd
+      role: core
+      source_text: '- سنن أبي داود. ط. دار التأصيل.'
+  - rule: all
+    items:
+    - option: 1
+      resource: jama-altrmdhy
+      role: core
+      source_text: ٤- جامع الترمذي. ط. دار التأصيل. ه سنن النسائي. ط. دار التأصيل.
+    - option: 2
+      resource: snn-alnsayy
+      role: core
+      source_text: ٤- جامع الترمذي. ط. دار التأصيل. ه سنن النسائي. ط. دار التأصيل.
+  - rule: all
+    items:
+    - option: 1
+      resource: snn-abn-majh
+      role: core
+      source_text: -٦- سنن ابن ماجه ط دار التأصيل.
+  - rule: all
+    items:
+    - option: 1
+      resource: mwta-malk
+      role: core
+      source_text: ٧- موطأ مالك.
+  - rule: all
+    items:
+    - option: 1
+      resource: snn-aldarmy
+      role: core
+      source_text: '- سنن الدارمي.'
+- number: 3
+  title: المرحلة الثالثة
+  source_page: 538
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: shyh-abn-khzyma
+      role: core
+      source_text: ١- صحيح ابن خزيمة. J- صحيح ابن حبان.
+    - option: 2
+      resource: shyh-abn-hban
+      role: core
+      source_text: ١- صحيح ابن خزيمة. J- صحيح ابن حبان.
+  - rule: all
+    items:
+    - option: 1
+      resource: alsnn-alkbra
+      role: core
+      source_text: '- السنن الكبرى للإمام البيهقي، وهذا الكتـاب مـــن أكــبر كتب أحاديث الأحكام.'
+  - rule: all
+    items:
+    - option: 1
+      resource: marfa-alsnn-walathar
+      role: core
+      source_text: ٤- معرفة السنن والآثار للإمام البيهقي، وهذا كتاب نفيس، ويعظم انتفاع طلبة الشافعية به.
+  - rule: all
+    items:
+    - option: 1
+      resource: msnd-alimam-ahmd
+      role: core
+      source_text: ه مسند الإمام أحمد ط. دار المنهاج أو الرسالة.
+  - rule: all
+    items:
+    - option: 1
+      resource: almajm-alsghyr
+      role: core
+      source_text: ٦- المعجم الصغير للإمام الطبراني. المعجم الأوسط للإمام الطبراني. المعجم الكبير للإمام الطبراني.
+    - option: 2
+      resource: almajm-alawst
+      role: core
+      source_text: ٦- المعجم الصغير للإمام الطبراني. المعجم الأوسط للإمام الطبراني. المعجم الكبير للإمام الطبراني.
+    - option: 3
+      resource: almajm-alkbyr
+      role: core
+      source_text: ٦- المعجم الصغير للإمام الطبراني. المعجم الأوسط للإمام الطبراني. المعجم الكبير للإمام الطبراني.
+  - rule: all
+    items:
+    - option: 1
+      resource: msnd-albzar-albhr-alzkhar
+      role: core
+      source_text: '- البحر الزخار المعروف بمسند البزار.'
+  - rule: all
+    items:
+    - option: 1
+      resource: snn-aldarqtny
+      role: core
+      source_text: ١٠- سنن الدارقطني، وهذا يعظم انتفاع المتفقه به.
+  - rule: all
+    items:
+    - option: 1
+      resource: msnf-abn-aby-shyba
+      role: core
+      source_text: ١١- مصنف ابن أبي شيبة.
+  - rule: all
+    items:
+    - option: 1
+      resource: msnf-abd-alrzaq
+      role: core
+      source_text: ۱ - مصنف عبد الرزاق. والترتيب مقصود لكنه ليس بلازم، فيمكن أن تبدأ بطرف يسير من المرحلة الأولى ثم تشرع في قراءة الصحيحين وبقية الأصول. أما بالنسبة للحفظ؛ فإنَّ عموم الطلبة والدعاة يحرصون على حفظ الأربعين النووية ورياض الصالحين، أما طالب العلم فيحفظ بعد ذلك عمدة الأحكام ثم بلوغ المرام، ثم يشرع في حفظ الكتب الستة وما بعدها وفق مشروع الشيخ يحيى اليحيى؛ فيحفظ الطالب المتفق عليه بين البخاري ومسلم، ثم مفردات البخاري ثم مفردات ،مسلم ، ثم زوائد أبي داود عليهما، ثم زوائد الترمذي على ما سبق، ثم زوائد النسائي على ما سبق كله، ثم زوائد ابن ماجه على ما سبق كله، وهكذا يمضي في بقية عيون كتب السنة إذا توفرت همته (۱) .
+- number: 4
+  title: حفظ السنة
+  source_page: 539
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: brnamj-hfz-alsna-aljma-byn-alshyhyn-walzwayd
+      role: core
+      source_text: ۱ - مصنف عبد الرزاق. والترتيب مقصود لكنه ليس بلازم، فيمكن أن تبدأ بطرف يسير من المرحلة الأولى ثم تشرع في قراءة الصحيحين وبقية الأصول. أما بالنسبة للحفظ؛ فإنَّ عموم الطلبة والدعاة يحرصون على حفظ الأربعين النووية ورياض الصالحين، أما طالب العلم فيحفظ بعد ذلك عمدة الأحكام ثم بلوغ المرام، ثم يشرع في حفظ الكتب الستة وما بعدها وفق مشروع الشيخ يحيى اليحيى؛ فيحفظ الطالب المتفق عليه بين البخاري ومسلم، ثم مفردات البخاري ثم مفردات ،مسلم ، ثم زوائد أبي داود عليهما، ثم زوائد الترمذي على ما سبق، ثم زوائد النسائي على ما سبق كله، ثم زوائد ابن ماجه على ما سبق كله، وهكذا يمضي في بقية عيون كتب السنة إذا توفرت همته (۱) .
+resources:
+- slug: alarbawn-alnwwya
+  kind: book
+  title: الأربعون النووية
+  author: النووي
+  rights: unknown
+  status: published
+  archive_org_id: FP52927
+  links:
+  - url: https://archive.org/download/FP52927/52927.pdf
+- slug: ryad-alsalhyn
+  kind: book
+  title: رياض الصالحين
+  author: النووي
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=13076
+- slug: aladhkar
+  kind: book
+  title: الأذكار
+  author: النووي
+  rights: unknown
+  status: published
+  archive_org_id: FP16894
+  links:
+  - url: https://archive.org/download/FP16894/16894.pdf
+- slug: aladb-almfrd
+  kind: book
+  title: الأدب المفرد
+  author: البخاري
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/الأدب-المفرد-ت-الزهيري-f11235f877de445896eea8f612112024
+- slug: maalm-alsna-alnbwya
+  kind: book
+  title: معالم السنة النبوية
+  author: صالح الشامي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/معالم-السنة-النبوية-0fb7aa1c919d4e25891ce02102ca47a0
+- slug: alsraj-almnyr-fy-trtyb-ahadyth-shyh-aljama-alsgh
+  kind: book
+  title: السراج المنير في ترتيب أحاديث صحيح الجامع الصغير
+  author: عصام موسى هادي
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=13705
+- slug: amda-alahkam-mn-klam-khyr-alanam
+  kind: book
+  title: عمدة الأحكام من كلام خير الأنام
+  author: عبد الغني المقدسي
+  rights: unknown
+  status: published
+  archive_org_id: waq19948
+  links:
+  - url: https://www.archive.org/download/waq19948/19948.pdf
+- slug: blwgh-almram-mn-adla-alahkam
+  kind: book
+  title: بلوغ المرام من أدلة الأحكام
+  author: ابن حجر العسقلاني
+  rights: unknown
+  status: published
+  archive_org_id: fp65696_202506
+  links:
+  - url: https://archive.org/download/fp65696_202506/65696.pdf
+- slug: altrghyb-waltrhyb
+  kind: book
+  title: الترغيب والترهيب
+  author: المنذري
+  rights: unknown
+  status: published
+  archive_org_id: FP62454
+  links:
+  - url: https://archive.org/download/FP62454/62454.pdf
+- slug: slsla-alahadyth-alshyha
+  kind: book
+  title: سلسلة الأحاديث الصحيحة
+  author: الألباني
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/سلسلة-الأحاديث-الصحيحة-وشيء-من-فقهها-وفوائدها-السلسلة-الصحيحة-55878d074b044688bbdb9217f8105559
+- slug: jama-alaswl-altsaa-mn-alsna-almthra
+  kind: book
+  title: جامع الأصول التسعة من السنة المطهرة
+  author: صالح الشامي
+  rights: unknown
+  status: draft
+  links: []
+- slug: shyh-albkhary
+  kind: book
+  title: صحيح البخاري
+  author: البخاري
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/صحيح-البخاري--ط-ليدن-7303b30ee8f349a793bdf21d936305b1
+- slug: shyh-mslm
+  kind: book
+  title: صحيح مسلم
+  author: مسلم بن الحجاج
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/صحيح-مسلم-ط-طيبة-e9d64a2031be42adad617cf253992a7a
+- slug: snn-aby-dawd
+  kind: book
+  title: سنن أبي داود
+  author: أبو داود
+  rights: unknown
+  status: published
+  archive_org_id: FP98580
+  links:
+  - url: https://archive.org/download/FP98580/98580.pdf
+- slug: jama-altrmdhy
+  kind: book
+  title: جامع الترمذي
+  author: الترمذي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/سنن-الترمذي-الجامع-الكبير-ت-معروف-b46449c49646479c944f598bf5112113
+- slug: snn-alnsayy
+  kind: book
+  title: سنن النسائي
+  author: النسائي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/سنن-النسائي-ط-المكنز-51dd02b7af984187a083e752cc9f5c4f
+- slug: snn-abn-majh
+  kind: book
+  title: سنن ابن ماجه
+  author: ابن ماجه
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/سنن-ابن-ماجه--ط-المكنز-e1716b22050f4081b6b041bff093c878
+- slug: mwta-malk
+  kind: book
+  title: موطأ مالك
+  author: مالك بن أنس
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/موطأ-مالك-ت-عبد-الباقي-226ec7f550e84bc092b6c4a06a3f5bc6
+- slug: snn-aldarmy
+  kind: book
+  title: سنن الدارمي
+  author: الدارمي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/سنن-الدارمي-ت-دهمان-1532d05ff9b14ab2a82031b54518f80d
+- slug: shyh-abn-khzyma
+  kind: book
+  title: صحيح ابن خزيمة
+  author: ابن خزيمة
+  rights: unknown
+  status: published
+  archive_org_id: waq61667
+  links:
+  - url: https://www.archive.org/download/waq61667/61667.pdf
+- slug: shyh-abn-hban
+  kind: book
+  title: صحيح ابن حبان
+  author: ابن حبان
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/صحيح-ابن-حبان-المسند-الصحيح-على-التقاسيم-والأنواع-ca22b4b016a94b42b0b199bd300a8e64
+- slug: alsnn-alkbra
+  kind: book
+  title: السنن الكبرى
+  author: البيهقي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/السنن-الكبرى-سنن-البيهقي-الكبرى-ط-العلمية-ad5516a3cffb42f182f7a4cda7dcf4ab
+- slug: marfa-alsnn-walathar
+  kind: book
+  title: معرفة السنن والآثار
+  author: البيهقي
+  madhhab: shafii
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/معرفة-السنن-والآثار-السنن-الوسطى-ت-قلعجي-b6dd3d2d2f5748f0a271f8af24ef5599
+- slug: msnd-alimam-ahmd
+  kind: book
+  title: مسند الإمام أحمد
+  author: أحمد بن حنبل
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/مسند-الإمام-أحمد-بن-حنبل-ت-الأرناؤوط-cb3e4ea97f7e4b19ab344fecbcd2bb71
+- slug: almajm-alsghyr
+  kind: book
+  title: المعجم الصغير
+  author: الطبراني
+  rights: unknown
+  status: published
+  link_note: ضمن «الروض الداني إلى المعجم الصغير»
+  links:
+  - url: https://waqfeya.net/books/الروض-الداني-إلى-المعجم-الصغير-للطبراني-0bdb317ea79841c9b68ff84317872a12
+- slug: almajm-alawst
+  kind: book
+  title: المعجم الأوسط
+  author: الطبراني
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/المعجم-الأوسط-للطبراني-معجم-الطبراني-الأوسط-4d2a5a82c2ce4b10b670db147a125163
+- slug: almajm-alkbyr
+  kind: book
+  title: المعجم الكبير
+  author: الطبراني
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/المعجم-الكبير-معجم-الطبراني-الكبير-8b8b7f62f7044981b961ac586114dda5
+- slug: msnd-albzar-albhr-alzkhar
+  kind: book
+  title: مسند البزار (البحر الزخار)
+  author: البزار
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/البحر-الزخار-المعروف-بمسند-البزار-8cb07b9ee42641369914751c80363fbd
+- slug: snn-aldarqtny
+  kind: book
+  title: سنن الدارقطني
+  author: الدارقطني
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/سنن-الدارقطني-ط-المعرفة-e52c1bf6cc994a12959a62beb32baa26
+- slug: msnf-abn-aby-shyba
+  kind: book
+  title: مصنف ابن أبي شيبة
+  author: ابن أبي شيبة
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/مصنف-ابن-أبي-شيبة-ت-عوامة-8eecdcb81f7648dc8ef7a57ad7d64c9d
+- slug: msnf-abd-alrzaq
+  kind: book
+  title: مصنف عبد الرزاق
+  author: عبد الرزاق الصنعاني
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/المصنف-مصنف-عبد-الرزاق-ط-التأصيل-b6bce786375a425d83bf9c2cf7a756e9
+- slug: brnamj-hfz-alsna-aljma-byn-alshyhyn-walzwayd
+  kind: article
+  title: برنامج حفظ السنة (الجمع بين الصحيحين والزوائد)
+  author: يحيى اليحيى
+  rights: link_only
+  status: published
+  links:
+  - url: https://mtafsir.net/threads/%D8%AA%D8%B9%D8%B1%D9%8A%D9%81-%D8%A8%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%AD%D9%81%D8%B8-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D9%84%D9%84%D8%B4%D9%8A%D8%AE-%D9%8A%D8%AD%D9%8A%D9%89-%D8%A7%D9%84%D9%8A%D8%AD%D9%8A%D9%89-%D9%88%D9%85%D9%86%D9%87%D8%AC%D9%87-%D9%81%D9%8A-%D8%A7%D8%AE%D8%AA%D9%8A%D8%A7%D8%B1-%D8%A7%D9%84%D8%A3%D8%AD%D8%A7%D8%AF%D9%8A%D8%AB-%D9%88%D9%83%D8%AA%D8%A8%D9%87-%D8%A7%D9%84%D9%85%D8%B9%D8%AA%D9%85%D8%AF%D8%A9.46379/latest

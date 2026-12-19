@@ -1,0 +1,550 @@
+slug: iqtisad
+parent: fiqh
+title: الاقتصاد الإسلامي
+sort: 74
+assistant_mode: explain_only
+source_pages:
+- 580
+- 583
+stages:
+- number: 1
+  title: المرحلة الأولى
+  source_page: 580
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: aswl-alaqtsad-alislamy
+      role: core
+      source_text: ١- أصول الاقتصاد الإسلامي لرفيق المصري. م
+  - rule: all
+    items:
+    - option: 1
+      resource: ma-la-ysa-altajr-jhlh
+      role: core
+      source_text: ٢- ما لا يسع التاجر جهله للدكتور عبد الله المصلح والدكتور صلاح الصاوي.
+  - rule: all
+    items:
+    - option: 1
+      resource: fqh-almaamlat-alhdytha
+      role: core
+      source_text: '- فقه المعاملات الحديثة للدكتور عبد الوهاب أبو سليمان. رتاج المعاملات لفهد الحمود.'
+    - option: 2
+      resource: rtaj-almaamlat
+      role: core
+      source_text: '- فقه المعاملات الحديثة للدكتور عبد الوهاب أبو سليمان. رتاج المعاملات لفهد الحمود.'
+  - rule: all
+    items:
+    - option: 1
+      resource: hqyba-alqrh-daghy-alaqtsadya
+      role: core
+      source_text: ه - حقيبة القره داغي الاقتصادية ط. دار النداء، وتقع في اثني عشر مجلدا، لكنها جمعت مؤلفات الشيخ في حقيبة واحدة، ويمكن البدء بها لاستقلال موضوعاتها عن بعض، وتحدث فيها عن مدخل عام للاقتصاد الإسلامي، والمعاملات المالية والتطبيقات المعاصرة، وفقه البنوك، وفقه البنوك وفقه الزكاة وتطبيقاتها المعاصرة وغير ذلك.
+    - option: 2
+      resource: mhadrat-fy-alaqtsad-alislamy
+      role: core
+      source_text: ه - حقيبة القره داغي الاقتصادية ط. دار النداء، وتقع في اثني عشر مجلدا، لكنها جمعت مؤلفات الشيخ في حقيبة واحدة، ويمكن البدء بها لاستقلال موضوعاتها عن بعض، وتحدث فيها عن مدخل عام للاقتصاد الإسلامي، والمعاملات المالية والتطبيقات المعاصرة، وفقه البنوك، وفقه البنوك وفقه الزكاة وتطبيقاتها المعاصرة وغير ذلك.
+  - rule: all
+    items:
+    - option: 1
+      resource: mhadrat-fy-alaqtsad-alislamy-2
+      role: core
+      source_text: ٦- ويجتهد المتفقه في الاستماع لبعض المحاضرات والدورات العلمية في هذا العلم، وهي كثيرة على الشبكة من مثل محاضرات الشيخ علي القره داغي والشيخ علي السالوس
+- number: 2
+  title: المرحلة الثانية
+  source_page: 581
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: almaayyr-alshraya
+      role: core
+      source_text: ١- المعايير الشرعية الصادر عن هيئة المحاسبة والمراجعة للمؤسسات المالية الإسلامية، التي تم اعتمادها حتى صفر ١٤٣٩ هـ نوفمبر ٢٠١٧م، وللشيخ علي القره داغي شرح مرئي على بعض المعايير منشور على الشبكة، وكذلك ما تم بثه من شرح مرئي لبعض المعايير بإشراف نادي الاقتصاد الإسلامي.
+    - option: 2
+      resource: shrh-almaayyr-alshraya
+      role: core
+      source_text: ١- المعايير الشرعية الصادر عن هيئة المحاسبة والمراجعة للمؤسسات المالية الإسلامية، التي تم اعتمادها حتى صفر ١٤٣٩ هـ نوفمبر ٢٠١٧م، وللشيخ علي القره داغي شرح مرئي على بعض المعايير منشور على الشبكة، وكذلك ما تم بثه من شرح مرئي لبعض المعايير بإشراف نادي الاقتصاد الإسلامي.
+    - option: 3
+      resource: shrh-almaayyr-alshraya-2
+      role: core
+      source_text: ١- المعايير الشرعية الصادر عن هيئة المحاسبة والمراجعة للمؤسسات المالية الإسلامية، التي تم اعتمادها حتى صفر ١٤٣٩ هـ نوفمبر ٢٠١٧م، وللشيخ علي القره داغي شرح مرئي على بعض المعايير منشور على الشبكة، وكذلك ما تم بثه من شرح مرئي لبعض المعايير بإشراف نادي الاقتصاد الإسلامي.
+  - rule: all
+    items:
+    - option: 1
+      resource: mstjdat-almaamlat-almalya
+      role: core
+      source_text: '- مستجدات المعاملات المالية للدكتور عجيل النشمي. - أساسيات العمل المصرفي الإسلامي لأشرف دوابة. د. دار السلام.'
+    - option: 2
+      resource: asasyat-alaml-almsrfy-alislamy
+      role: core
+      source_text: '- مستجدات المعاملات المالية للدكتور عجيل النشمي. - أساسيات العمل المصرفي الإسلامي لأشرف دوابة. د. دار السلام.'
+  - rule: all
+    items:
+    - option: 1
+      resource: alqdaya-alfqhya-almaasra-walaqtsad-alislamy
+      role: core
+      source_text: ٤- القضايا الفقهية المعاصرة والاقتصاد الإسلامي لعلي السالوس. ه - المعاملات المالية المعاصرة في الفقه الإسلامي للدكتور محمد عثمان شبير.
+    - option: 2
+      resource: almaamlat-almalya-almaasra-fy-alfqh-alislamy
+      role: core
+      source_text: ٤- القضايا الفقهية المعاصرة والاقتصاد الإسلامي لعلي السالوس. ه - المعاملات المالية المعاصرة في الفقه الإسلامي للدكتور محمد عثمان شبير.
+  - rule: all
+    items:
+    - option: 1
+      resource: drasa-shraya-lahm-alaqwd-almalya-almsthdtha
+      role: core
+      source_text: -٦- دراسة شرعية أهم العقود المالية المستحدثة للشيخ محمد مصطفى الشنقيطي. دار القلم. قضايا فقهية معاصرة في المال والاقتصاد للدكتور نزيه حماد. ط.
+    - option: 2
+      resource: qdaya-fqhya-maasra-fy-almal-walaqtsad
+      role: core
+      source_text: -٦- دراسة شرعية أهم العقود المالية المستحدثة للشيخ محمد مصطفى الشنقيطي. دار القلم. قضايا فقهية معاصرة في المال والاقتصاد للدكتور نزيه حماد. ط.
+- number: 3
+  title: المرحلة الثالثة
+  source_page: 581
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: alaqwd-almsmaa-fy-alfqh-alislamy-aqd-albya
+      role: core
+      source_text: ١- العقود المسماة في الفقه الإسلامي عقد البيع» للشيخ مصطفى الزرقا. ط. دار القلم.
+  - rule: all
+    items:
+    - option: 1
+      resource: almdkhl-ila-nzrya-alaltzam-alaama-fy-alfqh-alisl
+      role: core
+      source_text: ٢- المدخل إلى نظرية الالتزام العامة في الفقه الإسلامي للشيخ مصطفى الزرقا. ط. دار القلم.
+  - rule: all
+    items:
+    - option: 1
+      resource: almlkya-wnzrya-alaqd
+      role: core
+      source_text: ٣- الملكية ونظرية العقد للشيخ محمد أبو زهرة.
+  - rule: all
+    items:
+    - option: 1
+      resource: fqh-albya-walastythaq-walttbyq-almaasr
+      role: core
+      source_text: ٤- فقه البيع والاستيثاق والتطبيق المعاصر للدكتور علي السالوس، ولمن أراد التوسع فيقرأ كتاب فقه البيوع على المذاهب الأربعة مع تطبيقاته المعاصرة لمحمد تقي العثماني.
+    - option: 2
+      resource: fqh-albywa-ala-almdhahb-alarbaa
+      role: optional
+      source_text: ٤- فقه البيع والاستيثاق والتطبيق المعاصر للدكتور علي السالوس، ولمن أراد التوسع فيقرأ كتاب فقه البيوع على المذاهب الأربعة مع تطبيقاته المعاصرة لمحمد تقي العثماني.
+  - rule: all
+    items:
+    - option: 1
+      resource: bya-altqsyt-wahkamh
+      role: core
+      source_text: -٥ بيع التقسيط وأحكامه للشيخ سليمان التركي.
+  - rule: all
+    items:
+    - option: 1
+      resource: drasat-fy-aswl-almdaynat-fy-alfqh-alislamy
+      role: core
+      source_text: -٦- دراسة في أصول المداينات في الفقه الإسلامي للدكتور نزيه حماد.
+  - rule: all
+    items:
+    - option: 1
+      resource: bya-aldyn-wttbyqath-almaasra-fy-alfqh-alislamy
+      role: core
+      source_text: -۷ بيع الدين وتطبيقاته المعاصرة في الفقه الإسلامي لأسامة اللاحم. الخيار وأثره في العقود للدكتور عبد الستار أبو غدة، وأصله رسالة دكتوراه.
+    - option: 2
+      resource: alkhyar-wathrh-fy-alaqwd
+      role: core
+      source_text: -۷ بيع الدين وتطبيقاته المعاصرة في الفقه الإسلامي لأسامة اللاحم. الخيار وأثره في العقود للدكتور عبد الستار أبو غدة، وأصله رسالة دكتوراه.
+  - rule: all
+    items:
+    - option: 1
+      resource: aqd-alastsnaa-aw-aqd-almqawla-fy-alfqh-alislamy
+      role: core
+      source_text: ٩- عقد الاستصناع أو عقد المقاولة في الفقه الإسلامي للدكتور كاسب البدران.
+  - rule: all
+    items:
+    - option: 1
+      resource: alghrr-fy-alaqwd-watharh-fy-alttbyqat-almaasra
+      role: core
+      source_text: ١٠- الغرر في العقود وآثاره في التطبيقات المعاصرة للدكتور الصديق الأمين الضرير، وأصله محاضرة.
+  - rule: all
+    items:
+    - option: 1
+      resource: mbda-alrda-fy-alaqwd
+      role: core
+      source_text: ١١- مبدأ الرضا في العقود للشيخ علي القره داغي.
+  - rule: all
+    items:
+    - option: 1
+      resource: nzrya-aldman
+      role: core
+      source_text: ١٢- نظرية الضمان للدكتور وهبة الزحيلي
+  - rule: all
+    items:
+    - option: 1
+      resource: aljama-fy-aswl-alrba
+      role: core
+      source_text: ١٣- الجامع في أصول الربا للدكتور رفيق المصري. ط. دار القلم والدار الشامية.
+  - rule: all
+    items:
+    - option: 1
+      resource: alrba-walmaamlat-almsrfya-fy-nzr-alshryaa-alisla
+      role: core
+      source_text: ١٤ - الربا والمعاملات المصرفية في نظر الشريعة الإسلامية للدكتور عمر المترك.
+  - rule: all
+    items:
+    - option: 1
+      resource: almnfaa-fy-alqrd
+      role: core
+      source_text: ١٥ - المنفعة في القرض لعبد الله العمراني.
+  - rule: all
+    items:
+    - option: 1
+      resource: alhyaza-fy-alaqwd-fy-alfqh-alislamy
+      role: core
+      source_text: ١٦- الحيازة في العقود في الفقه الإسلامي لنزيه حماد.
+  - rule: all
+    items:
+    - option: 1
+      resource: alghsh-wathrh-fy-alaqwd
+      role: core
+      source_text: ۱۷ - الغش وأثره في العقود للدكتور عبد الله السلمي.
+  - rule: all
+    items:
+    - option: 1
+      resource: almysr-walqmar
+      role: core
+      source_text: ۱۸ - الميسر والقمار للدكتور رفيق المصري.
+  - rule: all
+    items:
+    - option: 1
+      resource: alhyl-alfqhya-fy-almaamlat-almalya
+      role: core
+      source_text: ١٩ - الحيل الفقهية في المعاملات المالية للشيخ محمد بن إبراهيم.
+  - rule: all
+    items:
+    - option: 1
+      resource: alastthmar-ahkamh-wdwabth-fy-alfqh-alislamy
+      role: core
+      source_text: ٢٠ - الاستثمار أحكامه وضوابطه في الفقه الإسلامي لقطب مصطفى سانو. ومن
+  - rule: all
+    items:
+    - option: 1
+      resource: altwrq-almsrfy
+      role: core
+      source_text: '٢١- التورق المصرفي لرياض رشود، ط. وزارة الأوقاف القطرية. أراد المزيد فأحيله على مقالتين كتبهما الدكتور عبد العزيز الدغيثر، الأولى بعنوان: أهم الكتب التأسيسية في فقه المعاملات، وهي منشورة على موقع الألوكة، والأخرى بعنوان كتب تأسيسية في المعاملات المالية، وهي منشورة على موقع صيد الفوائد.'
+    - option: 2
+      resource: ahm-alktb-altasysya-fy-fqh-almaamlat
+      role: optional
+      source_text: '٢١- التورق المصرفي لرياض رشود، ط. وزارة الأوقاف القطرية. أراد المزيد فأحيله على مقالتين كتبهما الدكتور عبد العزيز الدغيثر، الأولى بعنوان: أهم الكتب التأسيسية في فقه المعاملات، وهي منشورة على موقع الألوكة، والأخرى بعنوان كتب تأسيسية في المعاملات المالية، وهي منشورة على موقع صيد الفوائد.'
+    - option: 3
+      resource: ktb-tasysya-fy-almaamlat-almalya
+      role: optional
+      source_text: '٢١- التورق المصرفي لرياض رشود، ط. وزارة الأوقاف القطرية. أراد المزيد فأحيله على مقالتين كتبهما الدكتور عبد العزيز الدغيثر، الأولى بعنوان: أهم الكتب التأسيسية في فقه المعاملات، وهي منشورة على موقع الألوكة، والأخرى بعنوان كتب تأسيسية في المعاملات المالية، وهي منشورة على موقع صيد الفوائد.'
+resources:
+- slug: aswl-alaqtsad-alislamy
+  kind: book
+  title: أصول الاقتصاد الإسلامي
+  author: رفيق المصري
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-اصول-الاقتصاد-الاسلامي-1283-pdf
+- slug: ma-la-ysa-altajr-jhlh
+  kind: book
+  title: ما لا يسع التاجر جهله
+  author: عبد الله المصلح وصلاح الصاوي
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/120218
+- slug: fqh-almaamlat-alhdytha
+  kind: book
+  title: فقه المعاملات الحديثة
+  author: عبد الوهاب أبو سليمان
+  rights: unknown
+  status: draft
+  links: []
+- slug: rtaj-almaamlat
+  kind: book
+  title: رتاج المعاملات
+  author: فهد الحمود
+  rights: unknown
+  status: draft
+  links: []
+- slug: hqyba-alqrh-daghy-alaqtsadya
+  kind: book
+  title: حقيبة القره داغي الاقتصادية
+  author: علي القره داغي
+  rights: unknown
+  status: draft
+  links: []
+- slug: mhadrat-fy-alaqtsad-alislamy
+  kind: video
+  title: محاضرات في الاقتصاد الإسلامي
+  speaker: علي القره داغي
+  rights: embed_only
+  status: published
+  youtube_videos:
+  - 5anJ_qVZ584
+- slug: mhadrat-fy-alaqtsad-alislamy-2
+  kind: video
+  title: محاضرات في الاقتصاد الإسلامي
+  speaker: علي السالوس
+  rights: embed_only
+  status: published
+  youtube_videos:
+  - CvVSaz2zsYs
+- slug: almaayyr-alshraya
+  kind: book
+  title: المعايير الشرعية
+  author: أيوفي (هيئة المحاسبة والمراجعة)
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/122257
+- slug: shrh-almaayyr-alshraya
+  kind: video_series
+  title: شرح المعايير الشرعية
+  speaker: علي القره داغي
+  rights: embed_only
+  status: published
+  youtube_playlist: PLTS335LK158dqlSjWApciN_LYyy2JEtfZ
+- slug: shrh-almaayyr-alshraya-2
+  kind: video_series
+  title: شرح المعايير الشرعية
+  speaker: نادي الاقتصاد الإسلامي
+  rights: embed_only
+  status: published
+  youtube_playlist: PL7Qjm8IhMyhQacKKkOxAhzYbzd_cLKTXp
+- slug: mstjdat-almaamlat-almalya
+  kind: book
+  title: مستجدات المعاملات المالية
+  author: عجيل النشمي
+  rights: unknown
+  status: draft
+  links: []
+- slug: asasyat-alaml-almsrfy-alislamy
+  kind: book
+  title: أساسيات العمل المصرفي الإسلامي
+  author: أشرف دوابة
+  rights: unknown
+  status: draft
+  links: []
+- slug: alqdaya-alfqhya-almaasra-walaqtsad-alislamy
+  kind: book
+  title: القضايا الفقهية المعاصرة والاقتصاد الإسلامي
+  author: علي السالوس
+  rights: unknown
+  status: published
+  archive_org_id: WAQmqfmei
+  links:
+  - url: https://archive.org/download/WAQmqfmei/mqfmei.pdf
+- slug: almaamlat-almalya-almaasra-fy-alfqh-alislamy
+  kind: book
+  title: المعاملات المالية المعاصرة في الفقه الإسلامي
+  author: محمد عثمان شبير
+  rights: unknown
+  status: published
+  archive_org_id: FP125636
+  links:
+  - url: https://archive.org/download/FP125636/125636.pdf
+- slug: drasa-shraya-lahm-alaqwd-almalya-almsthdtha
+  kind: book
+  title: دراسة شرعية لأهم العقود المالية المستحدثة
+  author: محمد مصطفى الشنقيطي
+  rights: unknown
+  status: draft
+  links: []
+- slug: qdaya-fqhya-maasra-fy-almal-walaqtsad
+  kind: book
+  title: قضايا فقهية معاصرة في المال والاقتصاد
+  author: نزيه حماد
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-قضايا-فقهية-معاصرة-فى-المال-والإقتصاد-pdf
+- slug: alaqwd-almsmaa-fy-alfqh-alislamy-aqd-albya
+  kind: book
+  title: 'العقود المسماة في الفقه الإسلامي: عقد البيع'
+  author: مصطفى الزرقا
+  rights: unknown
+  status: draft
+  links: []
+- slug: almdkhl-ila-nzrya-alaltzam-alaama-fy-alfqh-alisl
+  kind: book
+  title: المدخل إلى نظرية الالتزام العامة في الفقه الإسلامي
+  author: مصطفى الزرقا
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-المدخل-إلى-نظرية-الإلتزام-العامة-في-الفقه-الإسلامي-pdf
+- slug: almlkya-wnzrya-alaqd
+  kind: book
+  title: الملكية ونظرية العقد
+  author: محمد أبو زهرة
+  rights: unknown
+  status: published
+  archive_org_id: FP152767
+  links:
+  - url: https://archive.org/download/FP152767/152767.pdf
+- slug: fqh-albya-walastythaq-walttbyq-almaasr
+  kind: book
+  title: فقه البيع والاستيثاق والتطبيق المعاصر
+  author: علي السالوس
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=11158
+- slug: fqh-albywa-ala-almdhahb-alarbaa
+  kind: book
+  title: فقه البيوع على المذاهب الأربعة
+  author: محمد تقي العثماني
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/123706
+- slug: bya-altqsyt-wahkamh
+  kind: book
+  title: بيع التقسيط وأحكامه
+  author: سليمان التركي
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-بيع-التقسيط-واحكامه-سليمان-بن-تركي-التركي-pdf
+- slug: drasat-fy-aswl-almdaynat-fy-alfqh-alislamy
+  kind: book
+  title: دراسات في أصول المداينات في الفقه الإسلامي
+  author: نزيه حماد
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/126016
+- slug: bya-aldyn-wttbyqath-almaasra-fy-alfqh-alislamy
+  kind: book
+  title: بيع الدين وتطبيقاته المعاصرة في الفقه الإسلامي
+  author: أسامة اللاحم
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/119750
+- slug: alkhyar-wathrh-fy-alaqwd
+  kind: book
+  title: الخيار وأثره في العقود
+  author: عبد الستار أبو غدة
+  rights: unknown
+  status: draft
+  links: []
+- slug: aqd-alastsnaa-aw-aqd-almqawla-fy-alfqh-alislamy
+  kind: book
+  title: عقد الاستصناع أو عقد المقاولة في الفقه الإسلامي
+  author: كاسب البدران
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-عقد-الاستصناع-او-عقد-المقاوله-في-الفقه-الاسلامي-دراسه-مقارنه-pdf
+- slug: alghrr-fy-alaqwd-watharh-fy-alttbyqat-almaasra
+  kind: book
+  title: الغرر في العقود وآثاره في التطبيقات المعاصرة
+  author: الصديق الأمين الضرير
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-الغرر-في-العقود-وآثاره-في-التطبيقات-المعاصرة-pdf
+- slug: mbda-alrda-fy-alaqwd
+  kind: book
+  title: مبدأ الرضا في العقود
+  author: علي القره داغي
+  rights: unknown
+  status: published
+  archive_org_id: FP20203
+  links:
+  - url: https://archive.org/download/FP20203/20203.pdf
+- slug: nzrya-aldman
+  kind: book
+  title: نظرية الضمان
+  author: وهبة الزحيلي
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-نظريه-الضمان-pdf
+- slug: aljama-fy-aswl-alrba
+  kind: book
+  title: الجامع في أصول الربا
+  author: رفيق المصري
+  rights: unknown
+  status: published
+  archive_org_id: FP71410
+  links:
+  - url: https://archive.org/download/FP71410/71410.pdf
+- slug: alrba-walmaamlat-almsrfya-fy-nzr-alshryaa-alisla
+  kind: book
+  title: الربا والمعاملات المصرفية في نظر الشريعة الإسلامية
+  author: عمر المترك
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/الربا-والمعاملات-المصرفية-في-نظر-الشريعة-الإسلامية-86b27aea22a5439f922b2ea8c3220b7c
+- slug: almnfaa-fy-alqrd
+  kind: book
+  title: المنفعة في القرض
+  author: عبد الله العمراني
+  rights: unknown
+  status: draft
+  links: []
+- slug: alhyaza-fy-alaqwd-fy-alfqh-alislamy
+  kind: book
+  title: الحيازة في العقود في الفقه الإسلامي
+  author: نزيه حماد
+  rights: unknown
+  status: draft
+  links: []
+- slug: alghsh-wathrh-fy-alaqwd
+  kind: book
+  title: الغش وأثره في العقود
+  author: عبد الله السلمي
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-الغش-واثره-في-العقود-د-عبد-الله-السلمي-pdf
+- slug: almysr-walqmar
+  kind: book
+  title: الميسر والقمار
+  author: رفيق المصري
+  rights: unknown
+  status: draft
+  links: []
+- slug: alhyl-alfqhya-fy-almaamlat-almalya
+  kind: book
+  title: الحيل الفقهية في المعاملات المالية
+  author: محمد بن إبراهيم
+  rights: unknown
+  status: draft
+  links: []
+- slug: alastthmar-ahkamh-wdwabth-fy-alfqh-alislamy
+  kind: book
+  title: الاستثمار أحكامه وضوابطه في الفقه الإسلامي
+  author: قطب مصطفى سانو
+  rights: unknown
+  status: draft
+  links: []
+- slug: altwrq-almsrfy
+  kind: book
+  title: التورق المصرفي
+  author: رياض الرشود
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/2007238459065432324.pdf
+- slug: ahm-alktb-altasysya-fy-fqh-almaamlat
+  kind: article
+  title: أهم الكتب التأسيسية في فقه المعاملات
+  author: عبد العزيز الدغيثر
+  rights: link_only
+  status: published
+  links:
+  - url: https://www.alukah.net/sharia/12588/165582/الكتب-التأسيسية-في-فقه-المعاملات-المالية/
+- slug: ktb-tasysya-fy-almaamlat-almalya
+  kind: article
+  title: كتب تأسيسية في المعاملات المالية
+  author: عبد العزيز الدغيثر
+  rights: link_only
+  status: published
+  links:
+  - url: https://new.saaid.org/Doat/aldgithr/d193.pdf

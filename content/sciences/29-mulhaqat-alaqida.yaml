@@ -1,0 +1,155 @@
+slug: mulhaqat-alaqida
+parent: aqida
+title: ملحقات علم العقيدة
+sort: 23
+assistant_mode: topic
+source_pages:
+- 491
+- 492
+stages:
+- number: 1
+  title: باب الإمامة
+  source_page: 491
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: alimama-alazma-and-ahl-alsna-waljmaaa
+      role: core
+      source_text: 'أولاً: باب الإمامة: ويكفي في هذا الباب قراءة كتاب الإمامة العظمى عند أهل السنة والجماعة لعبد الله الدميجي. ط. دار طيبة. وللباب تعلق بما تقدم في كتب السياسة الشرعية فانظرها إن شئت.'
+- number: 2
+  title: باب الصحابة رضي الله عنهم
+  source_page: 491
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: aqyda-ahl-alsna-waljmaaa-fy-alshaba-alkram
+      role: core
+      source_text: -۱- عقيدة أهل السنة والجماعة في الصحابة الكرام للدكتور ناصر الشيخ رسالة دكتوراه، وهذا يكفي في فهم هذا الباب، والكتابان الآتيان لمن رام التوسع.
+  - rule: all
+    items:
+    - option: 1
+      resource: alaqyda-fy-ahl-albyt-byn-alifrat-waltfryt
+      role: optional
+      source_text: '- العقيدة في آل البيت بين الإفراط والتفريط للدكتور السحيمي. ط. مكتبة الإمام البخاري.'
+  - rule: all
+    items:
+    - option: 1
+      resource: mwswaa-aldfaa-an-alshaba-mwqf-alshyaa-alathny-as
+      role: optional
+      source_text: ٣- موسوعة الدفاع عن الصحابة وموقف الشيعة الاثني عشرية من صحابة رسول الله صلى الله عليه وسلم للدكتور عبد القادر صوفي.
+- number: 3
+  title: باب الكرامات
+  source_page: 491
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: kramat-alawlya-drasa-aqdya
+      role: core
+      source_text: ۱-كرامات الأولياء.. دراسة عقدية في ضوء عقيدة أهل السنة والجماعة للدكتور عبد الله العنقري. ط. دار التوحيد.
+  - rule: all
+    items:
+    - option: 1
+      resource: qaada-fy-almajzat-walkramat
+      role: core
+      source_text: ٢- قاعدة في المعجزات والكرامات لابن تيمية، تحقيق حماد سلامة.
+- number: 4
+  title: باب الأخلاق
+  source_page: 492
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: khlq-almslm
+      role: core
+      source_text: -۱ خلق المسلم للشيخ محمد الغزالي.
+  - rule: all
+    items:
+    - option: 1
+      resource: mwswaa-alakhlaq
+      role: core
+      source_text: ٢ - موسوعة الأخلاق الصادرة عن القسم العلمي بمؤسسة الدرر السنية بإشراف الشيخ علوي السقاف، وتقع في أربعة أجزاء، ط. وزارة الأوقاف القطرية. - الآداب الشرعية لابن مفلح، تحقيق شعيب الأرنؤوط وعمر القيام. ط. وزارة الأوقاف القطرية.
+    - option: 2
+      resource: aladab-alshraya
+      role: core
+      source_text: ٢ - موسوعة الأخلاق الصادرة عن القسم العلمي بمؤسسة الدرر السنية بإشراف الشيخ علوي السقاف، وتقع في أربعة أجزاء، ط. وزارة الأوقاف القطرية. - الآداب الشرعية لابن مفلح، تحقيق شعيب الأرنؤوط وعمر القيام. ط. وزارة الأوقاف القطرية.
+resources:
+- slug: alimama-alazma-and-ahl-alsna-waljmaaa
+  kind: book
+  title: الإمامة العظمى عند أهل السنة والجماعة
+  author: عبد الله الدميجي
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=10427
+- slug: aqyda-ahl-alsna-waljmaaa-fy-alshaba-alkram
+  kind: book
+  title: عقيدة أهل السنة والجماعة في الصحابة الكرام
+  author: ناصر الشيخ
+  rights: unknown
+  status: published
+  archive_org_id: FPaqsahab
+  links:
+  - url: https://archive.org/download/FPaqsahab/aqsahab.pdf
+- slug: alaqyda-fy-ahl-albyt-byn-alifrat-waltfryt
+  kind: book
+  title: العقيدة في أهل البيت بين الإفراط والتفريط
+  author: سليمان السحيمي
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=13171
+- slug: mwswaa-aldfaa-an-alshaba-mwqf-alshyaa-alathny-as
+  kind: book
+  title: موسوعة الدفاع عن الصحابة (موقف الشيعة الاثني عشرية من الصحابة)
+  author: عبد القادر صوفي
+  rights: unknown
+  status: published
+  archive_org_id: waq39010
+  links:
+  - url: https://www.archive.org/download/waq39010/39010.pdf
+- slug: kramat-alawlya-drasa-aqdya
+  kind: book
+  title: كرامات الأولياء دراسة عقدية
+  author: عبد الله العنقري
+  rights: unknown
+  status: published
+  link_note: بعنوان «كرامات الأولياء في ضوء عقيدة أهل السنة والجماعة»
+  links:
+  - url: https://www.noor-book.com/كتاب-كرامات-الأولياء-في-ضوء-عقيدة-أهل-السنة-والجماعة-pdf
+- slug: qaada-fy-almajzat-walkramat
+  kind: book
+  title: قاعدة في المعجزات والكرامات
+  author: ابن تيمية
+  rights: unknown
+  status: published
+  archive_org_id: waq50062
+  links:
+  - url: https://www.archive.org/download/waq50062/50062.pdf
+- slug: khlq-almslm
+  kind: book
+  title: خلق المسلم
+  author: محمد الغزالي
+  rights: unknown
+  status: published
+  links:
+  - label: تحميل PDF (مضغوط RAR)
+    url: https://saaid.org/book/downloadurl.php?type=rar&id=8495
+- slug: mwswaa-alakhlaq
+  kind: book
+  title: موسوعة الأخلاق
+  author: الدرر السنية
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/open.php?book=14443
+- slug: aladab-alshraya
+  kind: book
+  title: الآداب الشرعية
+  author: ابن مفلح
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/الآداب-الشرعية-ت-الأرناؤوط-ad090e441ebc4226877b3c7299ebfdd1

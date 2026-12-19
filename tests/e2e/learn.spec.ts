@@ -1,0 +1,132 @@
+import { expect, test, type Page } from "@playwright/test";
+import { fakeYouTube, time, yt } from "./youtube";
+
+const BOOK = process.env.E2E_BOOK!;
+const FIQH = process.env.E2E_FIQH!;
+
+async function login(page: Page, name: string) {
+  await page.goto("/login");
+  await page.getByLabel("الاسم").fill(name);
+  await page.locator("main").getByRole("button", { name: "دخول" }).click();
+  await page.waitForURL("**/dashboard");
+}
+async function firstLesson(page: Page) {
+  await page.goto("/science/tarikh-alnahw");
+  await page.getByRole("link", { name: /ابدأ التعلم|تابع التعلم/ }).click();
+  await page.waitForURL("**/learn/lesson/*");
+  await page.waitForFunction(() => "fake" in window);
+}
+
+test("a guest's place is kept, skipping does not finish a lesson, and signing up keeps the work", async ({ page }) => {
+  await fakeYouTube(page);
+  await firstLesson(page);
+  await yt(page, "play");
+  await page.waitForTimeout(7000);
+  await yt(page, "end");
+  await page.waitForTimeout(2500);
+  await yt(page, "pause");
+  await expect(page.getByText("أُنجز هذا الدرس")).toHaveCount(0);
+  await yt(page, "play");
+  await page.evaluate(() => (window as unknown as { fake: { t: number } }).fake.t = 42);
+  await yt(page, "pause");
+  const url = page.url();
+  await page.goto("/");
+  await expect(page.getByText("تابع من حيث توقفت")).toBeVisible();
+  await page.goto(url);
+  await page.waitForFunction(() => "fake" in window);
+  expect(Math.abs((await time(page)) - 42)).toBeLessThan(15);
+
+  await login(page, "ضيف سابق");
+  await page.waitForTimeout(1500);
+  await page.goto(url);
+  await page.waitForFunction(() => "fake" in window);
+  expect(Math.abs((await time(page)) - 42)).toBeLessThan(15);
+  await page.goto("/dashboard");
+  await expect(page.getByRole("heading", { name: "تاريخ النحو والمدخل إلى دراسته" })).toBeVisible();
+});
+
+test("transcript follows the video, seeks and searches; notes are pinned", async ({ page }) => {
+  await fakeYouTube(page);
+  await login(page, "طالب أول");
+  await firstLesson(page);
+  await page.getByRole("tab", { name: "التفريغ" }).click();
+  await expect(page.getByText("تفريغ آلي قد يحوي أخطاء.")).toBeVisible();
+  await page.getByRole("button", { name: /سطر تجريبي رقم 12$/ }).click();
+  expect(Math.round(await time(page))).toBeGreaterThanOrEqual(120);
+  await expect(page.locator("[data-i='12']")).toHaveAttribute("aria-current", "true");
+  await page.getByPlaceholder("ابحث في التفريغ").fill("رقم 17");
+  await expect(page.locator("[data-i]")).toHaveCount(1);
+  await page.getByRole("tab", { name: "الملاحظات" }).click();
+  await page.getByPlaceholder("اكتب ملاحظتك…").fill("ملاحظة تجريبية");
+  await page.getByRole("button", { name: /إضافة عند/ }).click();
+  await page.goto("/notes");
+  await expect(page.getByText("ملاحظة تجريبية")).toBeVisible();
+});
+
+test("a video that cannot be embedded shows the way to YouTube", async ({ page }) => {
+  await fakeYouTube(page, { error: 150 });
+  await firstLesson(page);
+  await expect(page.getByText("تعذّر تشغيل هذا المقطع داخل التطبيق")).toBeVisible();
+  await expect(page.getByRole("link", { name: "فتحه في يوتيوب" })).toBeVisible();
+});
+
+test("reader: contents, printed page, search, resume", async ({ page }) => {
+  await login(page, "قارئ");
+  await page.goto(`/learn/book/${BOOK}`);
+  await expect(page.getByText("نص تجريبي في الصفحة 1 عن")).toBeVisible();
+  await page.getByPlaceholder("اذهب إلى صفحة").fill("١٠٥");
+  await page.getByRole("button", { name: "اذهب", exact: true }).click();
+  await expect(page.getByText("نص تجريبي في الصفحة 5 عن")).toBeVisible();
+  await page.getByRole("button", { name: "الفهرس" }).click();
+  await page.getByPlaceholder("ابحث في الكتاب").fill("الصفحه 9");
+  await page.getByRole("dialog").getByRole("button", { name: /الصفحة 9/ }).click();
+  await expect(page.getByText("نص تجريبي في الصفحة 9 عن")).toBeVisible();
+  await page.waitForTimeout(500);
+  await page.reload();
+  await expect(page.getByText("نص تجريبي في الصفحة 9 عن")).toBeVisible();
+});
+
+test("text without a hosting right is unreachable", async ({ request }) => {
+  for (const p of ["pages", "search?q=ab", "pdf"]) expect((await request.get(`/api/books/shrh-alajrwmya/${p}`)).status(), p).toBe(404);
+  expect((await request.post("/api/progress", { data: { entries: [] }, headers: { origin: "https://evil.example" } })).status()).toBe(403);
+});
+
+test("assistant: cited answer, unsourced paragraph removed, citation opens the page", async ({ page }) => {
+  await login(page, "سائل");
+  await page.goto(`/learn/book/${BOOK}?p=3`);
+  const ask = async (q: string) => {
+    await page.getByPlaceholder("اكتب سؤالك…").fill(q);
+    await page.getByRole("button", { name: "إرسال" }).click();
+  };
+  await ask("ما معنى الزعفران في النص؟");
+  await expect(page.getByText("هذا جواب تجريبي طويل")).toBeVisible();
+  await expect(page.getByText("وهذه فقرة تجريبية ثانية")).toHaveCount(0);
+  await expect(page.getByText("جواب مولّد آليًا").first()).toBeVisible();
+  await page.getByRole("button", { name: /من مصادر التطبيق ١/ }).click();
+  await expect(page.getByRole("link", { name: "فتح الموضع" })).toHaveAttribute("href", /\/learn\/book\/.*\?p=\d+/);
+  await page.keyboard.press("Escape");
+  await ask("صليت ونسيت ركعة فماذا أفعل؟");
+  await expect(page.getByText("لا أقدّم فتاوى. أنا هنا لأعينك")).toBeVisible();
+  await ask("كيف الطقس اليوم؟");
+  await expect(page.getByText(/أنت الآن تدرس اللغة العربية/)).toBeVisible();
+  await page.goto("/assistant");
+  await page.getByText("ما معنى الزعفران في النص؟").first().click();
+  await expect(page.getByText("هذا جواب تجريبي طويل")).toBeVisible();
+});
+
+test("assistant in الفقه: strict title, no wider search, no ruling on a near miss", async ({ page }) => {
+  await login(page, "متفقه");
+  await page.goto("/science/ayat-alahkam");
+  await expect(page.getByRole("button", { name: "اسأل المعلّم" })).toHaveCount(0);
+  await page.goto(`/learn/book/${FIQH}`);
+  await expect(page.getByRole("heading", { name: "مساعد فهم الكتاب" })).toBeVisible();
+  await page.getByPlaceholder("اكتب سؤالك…").fill("ما حكم القرنفل؟");
+  await page.getByRole("button", { name: "إرسال" }).click();
+  await expect(page.getByText("لم أجد هذه المسألة بعينها في هذا الكتاب")).toBeVisible();
+  await expect(page.getByRole("button", { name: "ابحث في مراجع أوسع" })).toHaveCount(0);
+});
+
+test("admin is closed to learners", async ({ page }) => {
+  await login(page, "متعلم عادي");
+  expect((await page.goto("/admin"))?.status()).toBe(404);
+});

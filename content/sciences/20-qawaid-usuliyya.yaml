@@ -1,0 +1,79 @@
+slug: qawaid-usuliyya
+parent: usul-alfiqh
+title: القواعد الأصولية
+sort: 16
+assistant_mode: topic
+madhhab: shafii
+source_pages:
+- 475
+- 475
+stages:
+- number: 1
+  title: القواعد الأصولية
+  source_page: 475
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: alqwaad-alaswlya-fy-ktab-alrsala
+      role: core
+      source_text: ١- القواعد الأصولية في كتاب الرسالة لمحسن خلف سليمان. العتيبي.
+  - rule: all
+    items:
+    - option: 1
+      resource: alqwaad-altasylya-dlyl-almtfqhyn-ila-dbt-almaarf
+      role: core
+      source_text: '- القواعد التأصيلية دليل المتفقهين إلى ضبط المعارف الفقهية لأحمد'
+  - rule: all
+    items:
+    - option: 1
+      resource: almdkhl-ila-aswl-alimam-alshafay-aw-tkhryj-alqwa
+      role: core
+      source_text: ٣- المدخل إلى أصول الإمام الشافعي أو تخريج القواعد الأصولية من تحفة المحتاج بشرح المنهاج للدكتور مرتضى الداغستاني.
+  - rule: all
+    items:
+    - option: 1
+      resource: alqwaad-alaswlya-and-alshafaya-fy-mbahth-alijmaa
+      role: core
+      source_text: ٤- القواعد الأصولية عند الشافعية في مباحث الإجماع لمحمد المسعودي.
+  - rule: all
+    items:
+    - option: 1
+      resource: qwata-aladla-fy-alaswl
+      role: core
+      source_text: ه قواطع الأدلة في الأصول للإمام ،السمعاني، فله عناية حسنة بالقواعد الأصولية، وهو كتاب فذ في الجملة، ولم يرهق القارئ بالخوض في مسائل الكلام.
+resources:
+- slug: alqwaad-alaswlya-fy-ktab-alrsala
+  kind: book
+  title: القواعد الأصولية في كتاب الرسالة
+  author: محسن خلف سليمان
+  madhhab: shafii
+  rights: unknown
+  status: draft
+  links: []
+- slug: alqwaad-altasylya-dlyl-almtfqhyn-ila-dbt-almaarf
+  kind: book
+  title: القواعد التأصيلية دليل المتفقهين إلى ضبط المعارف الفقهية
+  author: أحمد العتيبي
+  rights: unknown
+  status: published
+  archive_org_id: WAQ57068
+  links:
+  - url: https://archive.org/download/WAQ57068/57068.pdf
+- slug: almdkhl-ila-aswl-alimam-alshafay-aw-tkhryj-alqwa
+  kind: book
+  title: المدخل إلى أصول الإمام الشافعي أو تخريج القواعد الأصولية من تحفة المحتاج
+  author: مرتضى الداغستاني
+  madhhab: shafii
+  rights: unknown
+  status: draft
+  links: []
+- slug: alqwaad-alaswlya-and-alshafaya-fy-mbahth-alijmaa
+  kind: book
+  title: القواعد الأصولية عند الشافعية في مباحث الإجماع
+  author: محمد المسعودي
+  madhhab: shafii
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/128040

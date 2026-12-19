@@ -1,0 +1,187 @@
+slug: manahij-almufassirin
+parent: tafsir
+title: مناهج المفسرين
+sort: 41
+assistant_mode: topic
+source_pages:
+- 520
+- 521
+stages:
+- number: 1
+  title: المرحلة الأولى
+  source_page: 520
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: alqwl-almkhtsr-almbyn-fy-mnahj-almfsryn
+      role: core
+      source_text: ١- القول المختصر المبين في مناهج المفسرين للشيخ محمد محمود النجدي.
+  - rule: all
+    items:
+    - option: 1
+      resource: taryf-aldarsyn-bmnahj-almfsryn
+      role: core
+      source_text: '- تعريف الدارسين بمناهج المفسرين للدكتور صلاح الخالدي.'
+  - rule: all
+    items:
+    - option: 1
+      resource: mnahj-watjahat-almfsryn
+      role: core
+      source_text: '٣- -٣ ويستمع الطالب أثناء ذلك إلى المحاضرات المبثوثة في هذا الجانب مثل: مناهج واتجاهات المفسرين للدكتور مساعد الطيار، ومناهج المفسرين للشيخ صالح آل الشيخ.'
+    - option: 2
+      resource: mnahj-almfsryn
+      role: core
+      source_text: '٣- -٣ ويستمع الطالب أثناء ذلك إلى المحاضرات المبثوثة في هذا الجانب مثل: مناهج واتجاهات المفسرين للدكتور مساعد الطيار، ومناهج المفسرين للشيخ صالح آل الشيخ.'
+- number: 2
+  title: المرحلة الثانية
+  source_page: 521
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: mnahj-almfsryn-mn-alasr-alawl-ila-alasr-alhdyth
+      role: core
+      source_text: '١- مناهج المفسرين من العصر الأول إلى العصر الحديث للدكتور محمود النقراشي. وإذا أراد التوسع قرأ: بهجة الناظرين في مناهج المفسرين للدكتور توفيق علوان، ومناهج المفسرين للشيخ خليل رجب حمدان الكبيسي. التفسير والمفسرون للدكتور محمد حسين الذهبي.'
+    - option: 2
+      resource: bhja-alnazryn-fy-mnahj-almfsryn
+      role: optional
+      source_text: '١- مناهج المفسرين من العصر الأول إلى العصر الحديث للدكتور محمود النقراشي. وإذا أراد التوسع قرأ: بهجة الناظرين في مناهج المفسرين للدكتور توفيق علوان، ومناهج المفسرين للشيخ خليل رجب حمدان الكبيسي. التفسير والمفسرون للدكتور محمد حسين الذهبي.'
+    - option: 3
+      resource: mnahj-almfsryn-2
+      role: optional
+      source_text: '١- مناهج المفسرين من العصر الأول إلى العصر الحديث للدكتور محمود النقراشي. وإذا أراد التوسع قرأ: بهجة الناظرين في مناهج المفسرين للدكتور توفيق علوان، ومناهج المفسرين للشيخ خليل رجب حمدان الكبيسي. التفسير والمفسرون للدكتور محمد حسين الذهبي.'
+    - option: 4
+      resource: altfsyr-walmfsrwn
+      role: core
+      source_text: '١- مناهج المفسرين من العصر الأول إلى العصر الحديث للدكتور محمود النقراشي. وإذا أراد التوسع قرأ: بهجة الناظرين في مناهج المفسرين للدكتور توفيق علوان، ومناهج المفسرين للشيخ خليل رجب حمدان الكبيسي. التفسير والمفسرون للدكتور محمد حسين الذهبي.'
+- number: 3
+  title: المرحلة الثالثة
+  source_page: 521
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: almfsrwn-byn-altawyl-walithbat-fy-ayat-alsfat
+      role: core
+      source_text: ١- المفسرون بين التأويل والإثبات في آيات الصفات للغمراوي.
+  - rule: all
+    items:
+    - option: 1
+      resource: altfsyr-almqarn-drasa-tasylya
+      role: core
+      source_text: '٢- العناية ببعض الموضوعات المتصلة بهذا العلم، ومن ذلك: التفسير المقارن.. دراسة تأصيلية للدكتور مصطفى المشني، وهو بحث منشور عبر الشبكة، والدخيل في التفسير للشيخ إبراهيم عبد الرحمن خليفة، والاتجاهات المنحرفة في تفسير القرآن الكريم.. دوافعها ودفعها للدكتور محمد حسين الذهبي، والإسرائيليات والموضوعات في كتب التفسير للدكتور محمد أبو شهبة.'
+    - option: 2
+      resource: aldkhyl-fy-altfsyr
+      role: core
+      source_text: '٢- العناية ببعض الموضوعات المتصلة بهذا العلم، ومن ذلك: التفسير المقارن.. دراسة تأصيلية للدكتور مصطفى المشني، وهو بحث منشور عبر الشبكة، والدخيل في التفسير للشيخ إبراهيم عبد الرحمن خليفة، والاتجاهات المنحرفة في تفسير القرآن الكريم.. دوافعها ودفعها للدكتور محمد حسين الذهبي، والإسرائيليات والموضوعات في كتب التفسير للدكتور محمد أبو شهبة.'
+    - option: 3
+      resource: alatjahat-almnhrfa-fy-tfsyr-alqran-alkrym
+      role: core
+      source_text: '٢- العناية ببعض الموضوعات المتصلة بهذا العلم، ومن ذلك: التفسير المقارن.. دراسة تأصيلية للدكتور مصطفى المشني، وهو بحث منشور عبر الشبكة، والدخيل في التفسير للشيخ إبراهيم عبد الرحمن خليفة، والاتجاهات المنحرفة في تفسير القرآن الكريم.. دوافعها ودفعها للدكتور محمد حسين الذهبي، والإسرائيليات والموضوعات في كتب التفسير للدكتور محمد أبو شهبة.'
+    - option: 4
+      resource: alisrayylyat-walmwdwaat-fy-ktb-altfsyr
+      role: core
+      source_text: '٢- العناية ببعض الموضوعات المتصلة بهذا العلم، ومن ذلك: التفسير المقارن.. دراسة تأصيلية للدكتور مصطفى المشني، وهو بحث منشور عبر الشبكة، والدخيل في التفسير للشيخ إبراهيم عبد الرحمن خليفة، والاتجاهات المنحرفة في تفسير القرآن الكريم.. دوافعها ودفعها للدكتور محمد حسين الذهبي، والإسرائيليات والموضوعات في كتب التفسير للدكتور محمد أبو شهبة.'
+resources:
+- slug: alqwl-almkhtsr-almbyn-fy-mnahj-almfsryn
+  kind: book
+  title: القول المختصر المبين في مناهج المفسرين
+  author: محمد محمود النجدي
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-000099-القول-المختصر-المبين-في-مناهج-المفسرين-كتاب-بي-دي-اف-pdf
+- slug: taryf-aldarsyn-bmnahj-almfsryn
+  kind: book
+  title: تعريف الدارسين بمناهج المفسرين
+  author: صلاح الخالدي
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=15912
+- slug: mnahj-watjahat-almfsryn
+  kind: video_series
+  title: مناهج واتجاهات المفسرين
+  speaker: مساعد الطيار
+  rights: embed_only
+  status: published
+  link_note: الأجزاء 1 و2 و4
+  youtube_videos:
+  - _UTQy15TwZ0
+  - YNvMekflXqg
+  - nJumOCv2hZ8
+- slug: mnahj-almfsryn
+  kind: video_series
+  title: مناهج المفسرين
+  speaker: صالح آل الشيخ
+  rights: embed_only
+  status: published
+  youtube_videos:
+  - yLcHeXZQeKs
+  - 2np-k113ifM
+- slug: mnahj-almfsryn-mn-alasr-alawl-ila-alasr-alhdyth
+  kind: book
+  title: مناهج المفسرين من العصر الأول إلى العصر الحديث
+  author: محمود النقراشي
+  rights: unknown
+  status: published
+  link_note: الجزء الأول
+  archive_org_id: waq51947
+  links:
+  - url: https://www.archive.org/download/waq51947/51947.pdf
+- slug: bhja-alnazryn-fy-mnahj-almfsryn
+  kind: book
+  title: بهجة الناظرين في مناهج المفسرين
+  author: توفيق علوان
+  rights: unknown
+  status: draft
+  links: []
+- slug: mnahj-almfsryn-2
+  kind: book
+  title: مناهج المفسرين
+  author: خليل رجب حمدان الكبيسي
+  rights: unknown
+  status: draft
+  links: []
+- slug: almfsrwn-byn-altawyl-walithbat-fy-ayat-alsfat
+  kind: book
+  title: المفسرون بين التأويل والإثبات في آيات الصفات
+  author: محمد المغراوي
+  rights: unknown
+  status: published
+  archive_org_id: FPmftaisaysf
+  links:
+  - url: https://archive.org/download/FPmftaisaysf/mftaisaysf.pdf
+- slug: altfsyr-almqarn-drasa-tasylya
+  kind: book
+  title: التفسير المقارن دراسة تأصيلية
+  author: مصطفى المشني
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/89723
+- slug: aldkhyl-fy-altfsyr
+  kind: book
+  title: الدخيل في التفسير
+  author: إبراهيم عبد الرحمن خليفة
+  rights: unknown
+  status: draft
+  links: []
+- slug: alatjahat-almnhrfa-fy-tfsyr-alqran-alkrym
+  kind: book
+  title: الاتجاهات المنحرفة في تفسير القرآن الكريم
+  author: محمد حسين الذهبي
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-الإتجاهات-المنحرفة-في-تفسير-القرآن-الكريم-دوافعها-ودفعها-pdf
+- slug: alisrayylyat-walmwdwaat-fy-ktb-altfsyr
+  kind: book
+  title: الإسرائيليات والموضوعات في كتب التفسير
+  author: محمد أبو شهبة
+  rights: unknown
+  status: published
+  archive_org_id: fp33613_202507
+  links:
+  - url: https://archive.org/download/fp33613_202507/33613.pdf

@@ -1,0 +1,238 @@
+slug: tarikh-alusul
+parent: usul-alfiqh
+title: تاريخ علم أصول الفقه والمدخل إلى دراسته
+sort: 14
+assistant_mode: topic
+source_pages:
+- 468
+- 470
+stages:
+- number: 1
+  title: تاريخ علم أصول الفقه والمدخل إلى دراسته
+  source_page: 468
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: alsbl-almrdya-ltlb-alalwm-alshraya
+      role: optional
+      source_text: المطلب الثالث معراج أصول الفقه أكتفي ببيان معراج أصول الفقه على المذهب الشافعي، وكذلك أفعل في الفقه؛ لأنه المتداول في بلادنا وما حولها، ولأنَّ عِدَّة علوم الفقه وأصوله تسعة عشر علما، وكل علم تضمن ثلاث مراحل، وسَطْرُ سُلَّم لكلِّ مذهب سيحتل مساحة كبيرةً من الكتاب. لكن أتباع كل مذهب يمكنهم الاستفادة من منهج العرض وطريقة التقسيم؛ لينسجوا على منواله، وكذلك من بعض الكتب التي وردت فيه من غيره؛ لأني آويت كتبا ذات نفاسة في غير سلم الفقه المذهبي وأصوله مما ينبغي لأتباع كل مذهب أن يطلعوا عليها، كما أنَّ ثمة علوما تتقارب فيها معارج الطلب على أي مذهب درِست؛ كعلم المقاصد وتاريخ أصول الفقه والسياسة الشرعية والفقه المقارن والفقه المعاصر. وقد ألفيت الشيخ أحمد سالم أثبت خطةً لكل مذهب في كتابه «السبل المرضية،
+  - rule: all
+    items:
+    - option: 1
+      resource: almnhjya-fy-drasa-aswl-alfqh
+      role: core
+      source_text: -١- الاستماع لمحاضرة (المنهجية في دراسة أصول الفقه للشيخ العلامة مولود السريري، ثم محاضرة خارطة علم أصول الفقه للدكتور عامر بهجت.
+    - option: 2
+      resource: kharta-alm-aswl-alfqh
+      role: core
+      source_text: -١- الاستماع لمحاضرة (المنهجية في دراسة أصول الفقه للشيخ العلامة مولود السريري، ثم محاضرة خارطة علم أصول الفقه للدكتور عامر بهجت.
+  - rule: all
+    items:
+    - option: 1
+      resource: aswl-alfqh-alnshaa-walttwr
+      role: core
+      source_text: ٢- أصول الفقه .. النشأة والتطور للدكتور يعقوب الباحسين.
+  - rule: all
+    items:
+    - option: 1
+      resource: tarykh-alm-aswl-alfqh
+      role: core
+      source_text: -۳ تاريخ علم أصول الفقه للدكتور محمود عبد الرحمن صدر عن دار اليسر.
+  - rule: all
+    items:
+    - option: 1
+      resource: ttwr-alm-aswl-alfqh-wtjddh
+      role: core
+      source_text: ٤- تطور علم أصول الفقه وتجدده وتأثره بالمباحث الكلامية للدكتور عبد السلام بلاجي، ط. دار ابن حزم، وهذا كتاب مهم.
+  - rule: all
+    items:
+    - option: 1
+      resource: aswl-alfqh-tarykhh-wrjalh
+      role: core
+      source_text: ه أصول الفقه .. تاريخه ورجاله لشعبان محمد إسماعيل.
+  - rule: all
+    items:
+    - option: 1
+      resource: almdkhl-ila-aswl-alimam-alshafay
+      role: core
+      source_text: ٦- المدخل إلى أصول الإمام الشافعي للدكتور مرتضى الداغستاني، ويمكن تقديمه.
+  - rule: all
+    items:
+    - option: 1
+      resource: alfkr-alaswly-drasa-thlylya-nqdya
+      role: core
+      source_text: '- الفكر الأصولي.. دراسة تحليلية نقدية للدكتور عبد الوهاب أبو سليمان. منهجية الإمام محمد بن إدريس الشافعي في الفقه وأصوله.. تأصيل وتحليل للدكتور عبد الوهاب أبو سليمان. -۹- منهج البحث في أصول الفقه للدكتور عبد الوهاب أبو سليمان. ط. دار ابن حزم والمكتبة المكية.'
+    - option: 2
+      resource: mnhjya-alimam-mhmd-bn-idrys-alshafay-fy-alfqh-wa
+      role: core
+      source_text: '- الفكر الأصولي.. دراسة تحليلية نقدية للدكتور عبد الوهاب أبو سليمان. منهجية الإمام محمد بن إدريس الشافعي في الفقه وأصوله.. تأصيل وتحليل للدكتور عبد الوهاب أبو سليمان. -۹- منهج البحث في أصول الفقه للدكتور عبد الوهاب أبو سليمان. ط. دار ابن حزم والمكتبة المكية.'
+    - option: 3
+      resource: mnhj-albhth-fy-aswl-alfqh
+      role: core
+      source_text: '- الفكر الأصولي.. دراسة تحليلية نقدية للدكتور عبد الوهاب أبو سليمان. منهجية الإمام محمد بن إدريس الشافعي في الفقه وأصوله.. تأصيل وتحليل للدكتور عبد الوهاب أبو سليمان. -۹- منهج البحث في أصول الفقه للدكتور عبد الوهاب أبو سليمان. ط. دار ابن حزم والمكتبة المكية.'
+  - rule: all
+    items:
+    - option: 1
+      resource: alm-aswl-alfqh-mn-altdwyn-ila-nhaya-alqrn-alraba
+      role: core
+      source_text: ١٠- علم أصول الفقه من التدوين إلى القرن الرابع للضويحي.
+  - rule: all
+    items:
+    - option: 1
+      resource: mdkhl-ila-drasa-alm-aswl-alfqh
+      role: core
+      source_text: '-١١- الاستماع أثناء ذلك لجملة من المحاضرات التمهيدية لهذا العلم والدورات المتخصصة فيه منها : مدخل إلى دراسة علم أصول الفقه» للدكتور ٤٧ عياض السلمي، و منهجية القراءة في كتب أصول الفقه للدكتور يعقوب الباحسين، و «التعريف بعلم أصول الفقه للشيخ فريد الأنصاري، ودورة «المدخل لدراسة أصول الفقه للشيخ حسن البخاري، وتقع في أربع عشرة محاضرة صوتية، والسلسلة نافعة لكل طالب علم من غير نظر إلى مذهبه، ودورة «المدخل إلى أصول الفقه للدكتور عامر بهجت، وتقع في تسعة دروس، منشورة عبر الشبكة ومفرغة.'
+    - option: 2
+      resource: mnhjya-alqra-a-fy-ktb-aswl-alfqh
+      role: core
+      source_text: '-١١- الاستماع أثناء ذلك لجملة من المحاضرات التمهيدية لهذا العلم والدورات المتخصصة فيه منها : مدخل إلى دراسة علم أصول الفقه» للدكتور ٤٧ عياض السلمي، و منهجية القراءة في كتب أصول الفقه للدكتور يعقوب الباحسين، و «التعريف بعلم أصول الفقه للشيخ فريد الأنصاري، ودورة «المدخل لدراسة أصول الفقه للشيخ حسن البخاري، وتقع في أربع عشرة محاضرة صوتية، والسلسلة نافعة لكل طالب علم من غير نظر إلى مذهبه، ودورة «المدخل إلى أصول الفقه للدكتور عامر بهجت، وتقع في تسعة دروس، منشورة عبر الشبكة ومفرغة.'
+    - option: 3
+      resource: altaryf-balm-aswl-alfqh
+      role: core
+      source_text: '-١١- الاستماع أثناء ذلك لجملة من المحاضرات التمهيدية لهذا العلم والدورات المتخصصة فيه منها : مدخل إلى دراسة علم أصول الفقه» للدكتور ٤٧ عياض السلمي، و منهجية القراءة في كتب أصول الفقه للدكتور يعقوب الباحسين، و «التعريف بعلم أصول الفقه للشيخ فريد الأنصاري، ودورة «المدخل لدراسة أصول الفقه للشيخ حسن البخاري، وتقع في أربع عشرة محاضرة صوتية، والسلسلة نافعة لكل طالب علم من غير نظر إلى مذهبه، ودورة «المدخل إلى أصول الفقه للدكتور عامر بهجت، وتقع في تسعة دروس، منشورة عبر الشبكة ومفرغة.'
+    - option: 4
+      resource: almdkhl-ldrasa-aswl-alfqh
+      role: core
+      source_text: '-١١- الاستماع أثناء ذلك لجملة من المحاضرات التمهيدية لهذا العلم والدورات المتخصصة فيه منها : مدخل إلى دراسة علم أصول الفقه» للدكتور ٤٧ عياض السلمي، و منهجية القراءة في كتب أصول الفقه للدكتور يعقوب الباحسين، و «التعريف بعلم أصول الفقه للشيخ فريد الأنصاري، ودورة «المدخل لدراسة أصول الفقه للشيخ حسن البخاري، وتقع في أربع عشرة محاضرة صوتية، والسلسلة نافعة لكل طالب علم من غير نظر إلى مذهبه، ودورة «المدخل إلى أصول الفقه للدكتور عامر بهجت، وتقع في تسعة دروس، منشورة عبر الشبكة ومفرغة.'
+    - option: 5
+      resource: almdkhl-ila-aswl-alfqh
+      role: core
+      source_text: '-١١- الاستماع أثناء ذلك لجملة من المحاضرات التمهيدية لهذا العلم والدورات المتخصصة فيه منها : مدخل إلى دراسة علم أصول الفقه» للدكتور ٤٧ عياض السلمي، و منهجية القراءة في كتب أصول الفقه للدكتور يعقوب الباحسين، و «التعريف بعلم أصول الفقه للشيخ فريد الأنصاري، ودورة «المدخل لدراسة أصول الفقه للشيخ حسن البخاري، وتقع في أربع عشرة محاضرة صوتية، والسلسلة نافعة لكل طالب علم من غير نظر إلى مذهبه، ودورة «المدخل إلى أصول الفقه للدكتور عامر بهجت، وتقع في تسعة دروس، منشورة عبر الشبكة ومفرغة.'
+resources:
+- slug: alsbl-almrdya-ltlb-alalwm-alshraya
+  kind: book
+  title: السبل المرضية لطلب العلوم الشرعية
+  author: أحمد سالم
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=14477
+- slug: almnhjya-fy-drasa-aswl-alfqh
+  kind: video
+  title: المنهجية في دراسة أصول الفقه
+  speaker: مولود السريري
+  rights: embed_only
+  status: published
+  youtube_videos:
+  - pIkkIxcjDuY
+- slug: kharta-alm-aswl-alfqh
+  kind: video
+  title: خارطة علم أصول الفقه
+  speaker: عامر بهجت
+  rights: embed_only
+  status: published
+  youtube_videos:
+  - 8Vn78ZgiNUM
+- slug: aswl-alfqh-alnshaa-walttwr
+  kind: book
+  title: أصول الفقه النشأة والتطور
+  author: يعقوب الباحسين
+  rights: unknown
+  status: draft
+  links: []
+- slug: tarykh-alm-aswl-alfqh
+  kind: book
+  title: تاريخ علم أصول الفقه
+  author: محمود عبد الرحمن
+  rights: unknown
+  status: draft
+  links: []
+- slug: ttwr-alm-aswl-alfqh-wtjddh
+  kind: book
+  title: تطور علم أصول الفقه وتجدده
+  author: عبد السلام بلاجي
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-تطورعلم-اصول-الفقه-وتجدده-وتاثره-بالمباحث-الكلاميه-الدكتور-عبد-السلام-بلاجي-pdf
+- slug: aswl-alfqh-tarykhh-wrjalh
+  kind: book
+  title: أصول الفقه تاريخه ورجاله
+  author: شعبان محمد إسماعيل
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-0445-اصول-الفقه-تاريخه-ورجاله-شعبان-محمد-اسماعيل-pdf
+- slug: almdkhl-ila-aswl-alimam-alshafay
+  kind: book
+  title: المدخل إلى أصول الإمام الشافعي
+  author: مرتضى الداغستاني
+  madhhab: shafii
+  rights: unknown
+  status: draft
+  links: []
+- slug: alfkr-alaswly-drasa-thlylya-nqdya
+  kind: book
+  title: الفكر الأصولي دراسة تحليلية نقدية
+  author: عبد الوهاب أبو سليمان
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/131681
+- slug: mnhjya-alimam-mhmd-bn-idrys-alshafay-fy-alfqh-wa
+  kind: book
+  title: منهجية الإمام محمد بن إدريس الشافعي في الفقه وأصوله
+  author: عبد الوهاب أبو سليمان
+  madhhab: shafii
+  rights: unknown
+  status: published
+  link_note: مطبوع مع «منهج البحث في أصول الفقه»
+  links:
+  - url: https://ebook.univeyes.com/124476
+- slug: mnhj-albhth-fy-aswl-alfqh
+  kind: book
+  title: منهج البحث في أصول الفقه
+  author: عبد الوهاب أبو سليمان
+  rights: unknown
+  status: published
+  link_note: مطبوع مع «منهجية الإمام الشافعي»
+  links:
+  - url: https://ebook.univeyes.com/124476
+- slug: alm-aswl-alfqh-mn-altdwyn-ila-nhaya-alqrn-alraba
+  kind: book
+  title: علم أصول الفقه من التدوين إلى نهاية القرن الرابع
+  author: أحمد الضويحي
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/125938
+- slug: mdkhl-ila-drasa-alm-aswl-alfqh
+  kind: video
+  title: مدخل إلى دراسة علم أصول الفقه
+  speaker: عياض السلمي
+  rights: embed_only
+  status: published
+  youtube_videos:
+  - f5gv9gBEkME
+- slug: mnhjya-alqra-a-fy-ktb-aswl-alfqh
+  kind: video
+  title: منهجية القراءة في كتب أصول الفقه
+  speaker: يعقوب الباحسين
+  rights: embed_only
+  status: published
+  youtube_videos:
+  - 3oOxc18AzfI
+- slug: altaryf-balm-aswl-alfqh
+  kind: video
+  title: التعريف بعلم أصول الفقه
+  speaker: فريد الأنصاري
+  rights: embed_only
+  status: published
+  link_note: الجزء 1 من 5
+  youtube_videos:
+  - 3qCs7Xj8N0g
+- slug: almdkhl-ldrasa-aswl-alfqh
+  kind: video_series
+  title: المدخل لدراسة أصول الفقه
+  speaker: حسن بخاري
+  rights: embed_only
+  status: published
+  youtube_playlist: PLHrRbdXRN507urp95Pu-9oNrFVh0jESdo
+- slug: almdkhl-ila-aswl-alfqh
+  kind: video_series
+  title: المدخل إلى أصول الفقه
+  speaker: عامر بهجت
+  rights: embed_only
+  status: published
+  youtube_playlist: PLsf2FZwVKc8j2YHdgn8e_9kzs9-RqCYLb

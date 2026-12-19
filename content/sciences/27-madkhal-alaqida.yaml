@@ -1,0 +1,56 @@
+slug: madkhal-alaqida
+parent: aqida
+title: مدخل إلى دراسة علم العقيدة
+sort: 21
+assistant_mode: topic
+source_pages:
+- 485
+- 485
+stages:
+- number: 1
+  title: مدخل إلى دراسة علم العقيدة
+  source_page: 485
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: qanwn-altasys-alaqdy
+      role: core
+      source_text: ١-قانون التأسيس العقدي.. مقدمات منهجية ومداخل تأصيلية لدراسة علم العقيدة للدكتور سلطان العميري، وقد صدر عن مركز تكوين.
+  - rule: all
+    items:
+    - option: 1
+      resource: mdkhl-ldrasa-alaqyda-alislamya
+      role: core
+      source_text: '- مدخل لدراسة العقيدة الإسلامية للدكتور عثمان ضميرية. ط. مكتبة السوادي.'
+  - rule: all
+    items:
+    - option: 1
+      resource: tarykh-tdwyn-alaqyda-alslfya
+      role: core
+      source_text: ٣- تاريخ تدوين العقيدة السلفية للدكتور عبد السلام العبد الكريم، وفيه سرد لكتب العقيدة. ط. دار المنهاج ودار التوحيد بالمغرب.
+resources:
+- slug: qanwn-altasys-alaqdy
+  kind: book
+  title: قانون التأسيس العقدي
+  author: سلطان العميري
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-قانون-التأسيس-العقدي-سلطان-العميري-pdf
+- slug: mdkhl-ldrasa-alaqyda-alislamya
+  kind: book
+  title: مدخل لدراسة العقيدة الإسلامية
+  author: عثمان ضميرية
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/2513785782934716532.pdf
+- slug: tarykh-tdwyn-alaqyda-alslfya
+  kind: book
+  title: تاريخ تدوين العقيدة السلفية
+  author: عبد السلام العبد الكريم
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-تاريخ-تدوين-العقيده-السلفيه-pdf

@@ -1,0 +1,422 @@
+slug: nahw
+parent: arabiyya
+title: النحو
+sort: 2
+assistant_mode: topic
+source_pages:
+- 447
+- 450
+stages:
+- number: 1
+  title: المرحلة الأولى
+  source_page: 447
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: mharat-althlyl-alnhwy
+      role: core
+      source_text: ١- حضور سلسلة مهارات التحليل النحوي للدكتور محمد العمري، وهي منشورة على اليوتيوب، وهي من أفضل ما يستفتح به طالب العلم دراسة النحو، وتقضي هذه السلسلة على هاجس الصعوبة تجاه علم النحو. م الدين
+  - rule: all
+    items:
+    - option: 1
+      resource: althfa-alsnya-shrh-almqdma-alajrwmya
+      role: core
+      source_text: '- التحفة السنية شرح المقدمة الآجرومية للشيخ محمد محيي عبد الحميد، ويقرأ بالتوازي معه شرح ابن عثيمين على الآجرومية؛ لأنه مبسط العبارة والمعاني، ويستمع لشرح متن الآجرومية للشيخ محمد رشيد، ويقع في سبعة عشر درسًا، ولو استغلق عليه شيء من كتاب التحفة فيستعين بكتاب «الحلل الذهبية شرح التحفة السنية لمحمد الصغير المقطري.'
+    - option: 2
+      resource: shrh-alajrwmya
+      role: core
+      source_text: '- التحفة السنية شرح المقدمة الآجرومية للشيخ محمد محيي عبد الحميد، ويقرأ بالتوازي معه شرح ابن عثيمين على الآجرومية؛ لأنه مبسط العبارة والمعاني، ويستمع لشرح متن الآجرومية للشيخ محمد رشيد، ويقع في سبعة عشر درسًا، ولو استغلق عليه شيء من كتاب التحفة فيستعين بكتاب «الحلل الذهبية شرح التحفة السنية لمحمد الصغير المقطري.'
+    - option: 3
+      resource: shrh-mtn-alajrwmya
+      role: parallel
+      source_text: '- التحفة السنية شرح المقدمة الآجرومية للشيخ محمد محيي عبد الحميد، ويقرأ بالتوازي معه شرح ابن عثيمين على الآجرومية؛ لأنه مبسط العبارة والمعاني، ويستمع لشرح متن الآجرومية للشيخ محمد رشيد، ويقع في سبعة عشر درسًا، ولو استغلق عليه شيء من كتاب التحفة فيستعين بكتاب «الحلل الذهبية شرح التحفة السنية لمحمد الصغير المقطري.'
+    - option: 4
+      resource: alhll-aldhhbya-shrh-althfa-alsnya
+      role: optional
+      source_text: '- التحفة السنية شرح المقدمة الآجرومية للشيخ محمد محيي عبد الحميد، ويقرأ بالتوازي معه شرح ابن عثيمين على الآجرومية؛ لأنه مبسط العبارة والمعاني، ويستمع لشرح متن الآجرومية للشيخ محمد رشيد، ويقع في سبعة عشر درسًا، ولو استغلق عليه شيء من كتاب التحفة فيستعين بكتاب «الحلل الذهبية شرح التحفة السنية لمحمد الصغير المقطري.'
+  - rule: choose
+    choose_n: 1
+    items:
+    - option: 1
+      resource: mtn-alajrwmya
+      role: memorize
+      source_text: '- التحفة السنية شرح المقدمة الآجرومية للشيخ محمد محيي عبد الحميد، ويقرأ بالتوازي معه شرح ابن عثيمين على الآجرومية؛ لأنه مبسط العبارة والمعاني، ويستمع لشرح متن الآجرومية للشيخ محمد رشيد، ويقع في سبعة عشر درسًا، ولو استغلق عليه شيء من كتاب التحفة فيستعين بكتاب «الحلل الذهبية شرح التحفة السنية لمحمد الصغير المقطري.'
+    - option: 2
+      resource: nzm-alajrwmya
+      role: memorize
+      source_text: '- حفظ متن الآجرومية، ويمكن حفظ نظم عبيد ربه الشنقيطي له لمن آثر النظم، وحيث اعتمده فيسمع شرحه المختصر للشيخ البشير عصام المراكشي. ويمكن لمن أراد التوسع هنا أن يقرأ شرح الشيخ حسن الكفراوي على المقدمة الآجرومية، وهذا يمكن تجاوزه لكن الوصية به؛ لأنَّه يضبط لطالب العلم أصول الإعراب، وكثير من الطلبة يعاني ضعف ملكة الإعراب، فيعينه هذا الكتاب إعانة حسنة، لكن لا يقفز إليه قبل إنجاز ما تقدمه.'
+    - option: 2
+      resource: shrh-nzm-alajrwmya-labyd-rbh
+      role: core
+      source_text: '- حفظ متن الآجرومية، ويمكن حفظ نظم عبيد ربه الشنقيطي له لمن آثر النظم، وحيث اعتمده فيسمع شرحه المختصر للشيخ البشير عصام المراكشي. ويمكن لمن أراد التوسع هنا أن يقرأ شرح الشيخ حسن الكفراوي على المقدمة الآجرومية، وهذا يمكن تجاوزه لكن الوصية به؛ لأنَّه يضبط لطالب العلم أصول الإعراب، وكثير من الطلبة يعاني ضعف ملكة الإعراب، فيعينه هذا الكتاب إعانة حسنة، لكن لا يقفز إليه قبل إنجاز ما تقدمه.'
+  - rule: all
+    items:
+    - option: 1
+      resource: shrh-almqdma-alajrwmya
+      role: optional
+      source_text: '- حفظ متن الآجرومية، ويمكن حفظ نظم عبيد ربه الشنقيطي له لمن آثر النظم، وحيث اعتمده فيسمع شرحه المختصر للشيخ البشير عصام المراكشي. ويمكن لمن أراد التوسع هنا أن يقرأ شرح الشيخ حسن الكفراوي على المقدمة الآجرومية، وهذا يمكن تجاوزه لكن الوصية به؛ لأنَّه يضبط لطالب العلم أصول الإعراب، وكثير من الطلبة يعاني ضعف ملكة الإعراب، فيعينه هذا الكتاب إعانة حسنة، لكن لا يقفز إليه قبل إنجاز ما تقدمه.'
+- number: 2
+  title: المرحلة الثانية
+  source_page: 448
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: ma-ystshhd-bh-fy-allgha-walnhw-walsrf
+      role: core
+      source_text: '١- يبدأ هذه المرحلة بالاستماع لمحاضرتي الشيخ محمد رشيد بعنوان: ما يستشهد به في اللغة والنحو والصرف»، يشرح فيهما إحدى مقدمات كتاب خزانة الأدب لعبد القادر البغدادي، وفيه يبين أصول أدلة النحو حتى لا تأخذ أحكام النحو وأنت لا تدري من أين جاءت. الدین'
+    - option: 2
+      resource: khzana-aladb
+      role: optional
+      source_text: '١- يبدأ هذه المرحلة بالاستماع لمحاضرتي الشيخ محمد رشيد بعنوان: ما يستشهد به في اللغة والنحو والصرف»، يشرح فيهما إحدى مقدمات كتاب خزانة الأدب لعبد القادر البغدادي، وفيه يبين أصول أدلة النحو حتى لا تأخذ أحكام النحو وأنت لا تدري من أين جاءت. الدین'
+  - rule: all
+    items:
+    - option: 1
+      resource: shrh-qtr-alnda
+      role: core
+      source_text: ٢- شرح قطر الندى لابن هشام بتحقيق الشيخ محمد محيي عبد الحميد، وأفضل طبعة لهذا الكتاب طبعة مؤسسة الرسالة بتحقيق نسيم بلعيد؛ فقد صحح فيها ما فات الشيخ محمد محيي الدين وأثبت تعليقاته. ويقرأ قبله أو بالتوازي معه شرح الشيخ عبد الله الفوزان على قطر الندى، ويستمع لشرح الدكتور سليمان العيوني على قطر الندى، ويقع في ستة وعشرين شريطًا، وشرح الشيخ رشدي القلم على شرح ابن هشام نفسه، ويقع في ثلاثة وأربعين شريطاً.
+    - option: 2
+      resource: shrh-qtr-alnda-tajyl-alnda
+      role: core
+      source_text: ٢- شرح قطر الندى لابن هشام بتحقيق الشيخ محمد محيي عبد الحميد، وأفضل طبعة لهذا الكتاب طبعة مؤسسة الرسالة بتحقيق نسيم بلعيد؛ فقد صحح فيها ما فات الشيخ محمد محيي الدين وأثبت تعليقاته. ويقرأ قبله أو بالتوازي معه شرح الشيخ عبد الله الفوزان على قطر الندى، ويستمع لشرح الدكتور سليمان العيوني على قطر الندى، ويقع في ستة وعشرين شريطًا، وشرح الشيخ رشدي القلم على شرح ابن هشام نفسه، ويقع في ثلاثة وأربعين شريطاً.
+    - option: 3
+      resource: shrh-qtr-alnda-2
+      role: parallel
+      source_text: ٢- شرح قطر الندى لابن هشام بتحقيق الشيخ محمد محيي عبد الحميد، وأفضل طبعة لهذا الكتاب طبعة مؤسسة الرسالة بتحقيق نسيم بلعيد؛ فقد صحح فيها ما فات الشيخ محمد محيي الدين وأثبت تعليقاته. ويقرأ قبله أو بالتوازي معه شرح الشيخ عبد الله الفوزان على قطر الندى، ويستمع لشرح الدكتور سليمان العيوني على قطر الندى، ويقع في ستة وعشرين شريطًا، وشرح الشيخ رشدي القلم على شرح ابن هشام نفسه، ويقع في ثلاثة وأربعين شريطاً.
+    - option: 4
+      resource: shrh-qtr-alnda-labn-hsham
+      role: parallel
+      source_text: ٢- شرح قطر الندى لابن هشام بتحقيق الشيخ محمد محيي عبد الحميد، وأفضل طبعة لهذا الكتاب طبعة مؤسسة الرسالة بتحقيق نسيم بلعيد؛ فقد صحح فيها ما فات الشيخ محمد محيي الدين وأثبت تعليقاته. ويقرأ قبله أو بالتوازي معه شرح الشيخ عبد الله الفوزان على قطر الندى، ويستمع لشرح الدكتور سليمان العيوني على قطر الندى، ويقع في ستة وعشرين شريطًا، وشرح الشيخ رشدي القلم على شرح ابن هشام نفسه، ويقع في ثلاثة وأربعين شريطاً.
+- number: 3
+  title: المرحلة الثالثة
+  source_page: 449
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: shrh-abn-aqyl-ala-alfya-abn-malk
+      role: core
+      source_text: ١- شرح ابن عقيل على ألفية ابن مالك بتحقيق الشيخ محمد محيي الدين عبد الحميد، ويستمع بالتوازي إلى الشرح الصوتي للدكتور سليمان العيوني للألفية، وهو شرح نفيس، ويعتمد كثيرًا على شرح المرادي وابن عقيل، ويمكن الاستفادة من شرح الشيخ عبد الله الفوزان دليل السالك عند الحاجة. حفظ ألفية ابن مالك. محيي
+    - option: 2
+      resource: shrh-alfya-abn-malk
+      role: parallel
+      source_text: ١- شرح ابن عقيل على ألفية ابن مالك بتحقيق الشيخ محمد محيي الدين عبد الحميد، ويستمع بالتوازي إلى الشرح الصوتي للدكتور سليمان العيوني للألفية، وهو شرح نفيس، ويعتمد كثيرًا على شرح المرادي وابن عقيل، ويمكن الاستفادة من شرح الشيخ عبد الله الفوزان دليل السالك عند الحاجة. حفظ ألفية ابن مالك. محيي
+    - option: 3
+      resource: dlyl-alsalk-ila-alfya-abn-malk
+      role: optional
+      source_text: ١- شرح ابن عقيل على ألفية ابن مالك بتحقيق الشيخ محمد محيي الدين عبد الحميد، ويستمع بالتوازي إلى الشرح الصوتي للدكتور سليمان العيوني للألفية، وهو شرح نفيس، ويعتمد كثيرًا على شرح المرادي وابن عقيل، ويمكن الاستفادة من شرح الشيخ عبد الله الفوزان دليل السالك عند الحاجة. حفظ ألفية ابن مالك. محيي
+  - rule: all
+    items:
+    - option: 1
+      resource: alfya-abn-malk
+      role: memorize
+      source_text: -٣- أوضح المسالك إلى ألفية ابن مالك لابن هشام بتحقيق الشيخ محمد الدين عبد الحميد، ولا يغني عنه شرح ابن عقيل، لكن قراءة ابن عقيل يمكن أن تصاحب حفظ المنظومة وسماع شرح العيوني؛ وذلك أن تعليقات الشيخ محمد محيي الدين عبد الحميد نفيسة لا ينبغي أن تفوت، وهي زاخرة بالعلة النحوية، وإذا استغلق من الكتاب شيء فيستعان بكتاب الشيخ خالد الأزهري التصريح على التوضيح ، وما أذكر أني احتجت شيئًا إلا وجدت بغيتي فيه.
+    - option: 2
+      resource: awdh-almsalk-ila-alfya-abn-malk
+      role: core
+      source_text: -٣- أوضح المسالك إلى ألفية ابن مالك لابن هشام بتحقيق الشيخ محمد الدين عبد الحميد، ولا يغني عنه شرح ابن عقيل، لكن قراءة ابن عقيل يمكن أن تصاحب حفظ المنظومة وسماع شرح العيوني؛ وذلك أن تعليقات الشيخ محمد محيي الدين عبد الحميد نفيسة لا ينبغي أن تفوت، وهي زاخرة بالعلة النحوية، وإذا استغلق من الكتاب شيء فيستعان بكتاب الشيخ خالد الأزهري التصريح على التوضيح ، وما أذكر أني احتجت شيئًا إلا وجدت بغيتي فيه.
+    - option: 3
+      resource: altsryh-ala-altwdyh
+      role: optional
+      source_text: -٣- أوضح المسالك إلى ألفية ابن مالك لابن هشام بتحقيق الشيخ محمد الدين عبد الحميد، ولا يغني عنه شرح ابن عقيل، لكن قراءة ابن عقيل يمكن أن تصاحب حفظ المنظومة وسماع شرح العيوني؛ وذلك أن تعليقات الشيخ محمد محيي الدين عبد الحميد نفيسة لا ينبغي أن تفوت، وهي زاخرة بالعلة النحوية، وإذا استغلق من الكتاب شيء فيستعان بكتاب الشيخ خالد الأزهري التصريح على التوضيح ، وما أذكر أني احتجت شيئًا إلا وجدت بغيتي فيه.
+- number: 4
+  title: المرحلة الرابعة
+  source_page: 449
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: shrh-mwsl-altlab-ila-qwaad-aliarab
+      role: core
+      source_text: ١- شرح موصل الطلاب إلى قواعد الإعراب لابن هشام للشيخ خالد الأزهري، ويمكن أن يُقَدِّمَ بين يديه كتاب الإعراب عن نظم قواعد الإعراب» للشيخ عبد الله الفوزان، ط. دار ابن الجوزي والنظم هو لابن ظهيرة الشافعي.
+    - option: 2
+      resource: aliarab-an-nzm-qwaad-aliarab
+      role: core
+      source_text: ١- شرح موصل الطلاب إلى قواعد الإعراب لابن هشام للشيخ خالد الأزهري، ويمكن أن يُقَدِّمَ بين يديه كتاب الإعراب عن نظم قواعد الإعراب» للشيخ عبد الله الفوزان، ط. دار ابن الجوزي والنظم هو لابن ظهيرة الشافعي.
+  - rule: all
+    items:
+    - option: 1
+      resource: maany-alnhw
+      role: core
+      source_text: ٢- معاني النحو للشيخ فاضل سامرائي، وهو كتاب نفيس يُثَور النحو ومعانيه في ساحة التطبيق والاستنباط والتمثيل من كلام الوحي، مع التنبيه على أن الكتاب يتخلله اجتهادات قد لا يوافق عليها.
+  - rule: all
+    items:
+    - option: 1
+      resource: mghny-allbyb-an-ktb-alaaaryb
+      role: core
+      source_text: ٣- مغني اللبيب عن كتب الأعاريب لابن هشام تحقيق وشرح الشيخ محمد محيي الدين عبد الحميد.
+  - rule: all
+    items:
+    - option: 1
+      resource: alkwakb-aldrya-shrh-mtmma-alajrwmya
+      role: core
+      source_text: ٤- الكواكب الدرية شرح المقدمة الآجرومية» للإمام الأهدل، وهذا الكتاب يعتني بكثرة التقسيمات والعلل النحوية والتمثيل الإعرابي، وهو كالشارح لكتاب الفواكه الجنية شرح متممة الآجرومية للإمام الفاكهي، لكنَّ كتاب الفاكهي دقيق العبارة، فيستعان عليه بشرح الشيخ رشدي القلم له في مائة درس، وما سمعت شرحًا للشيخ رشدي القلم في النحو أحسن منه. ه- شرح الأشموني على الألفية؛ فإنه شرح بالغ النفاسة.
+    - option: 2
+      resource: alfwakh-aljnya-shrh-mtmma-alajrwmya
+      role: core
+      source_text: ٤- الكواكب الدرية شرح المقدمة الآجرومية» للإمام الأهدل، وهذا الكتاب يعتني بكثرة التقسيمات والعلل النحوية والتمثيل الإعرابي، وهو كالشارح لكتاب الفواكه الجنية شرح متممة الآجرومية للإمام الفاكهي، لكنَّ كتاب الفاكهي دقيق العبارة، فيستعان عليه بشرح الشيخ رشدي القلم له في مائة درس، وما سمعت شرحًا للشيخ رشدي القلم في النحو أحسن منه. ه- شرح الأشموني على الألفية؛ فإنه شرح بالغ النفاسة.
+    - option: 3
+      resource: shrh-alfwakh-aljnya
+      role: core
+      note: 100 درس
+      source_text: ٤- الكواكب الدرية شرح المقدمة الآجرومية» للإمام الأهدل، وهذا الكتاب يعتني بكثرة التقسيمات والعلل النحوية والتمثيل الإعرابي، وهو كالشارح لكتاب الفواكه الجنية شرح متممة الآجرومية للإمام الفاكهي، لكنَّ كتاب الفاكهي دقيق العبارة، فيستعان عليه بشرح الشيخ رشدي القلم له في مائة درس، وما سمعت شرحًا للشيخ رشدي القلم في النحو أحسن منه. ه- شرح الأشموني على الألفية؛ فإنه شرح بالغ النفاسة.
+    - option: 4
+      resource: shrh-alashmwny-ala-alfya-abn-malk
+      role: core
+      source_text: ٤- الكواكب الدرية شرح المقدمة الآجرومية» للإمام الأهدل، وهذا الكتاب يعتني بكثرة التقسيمات والعلل النحوية والتمثيل الإعرابي، وهو كالشارح لكتاب الفواكه الجنية شرح متممة الآجرومية للإمام الفاكهي، لكنَّ كتاب الفاكهي دقيق العبارة، فيستعان عليه بشرح الشيخ رشدي القلم له في مائة درس، وما سمعت شرحًا للشيخ رشدي القلم في النحو أحسن منه. ه- شرح الأشموني على الألفية؛ فإنه شرح بالغ النفاسة.
+  - rule: all
+    items:
+    - option: 1
+      resource: ahmrar-abn-bwna-ala-alalfya
+      role: core
+      source_text: '- احمرار ابن بونا على الألفية؛ لأنه استدرك الأبواب التي لم تُذكر فيها، وهذا من اهتمامات السادة الشناقطة.'
+resources:
+- slug: mharat-althlyl-alnhwy
+  kind: video_series
+  title: مهارات التحليل النحوي
+  speaker: محمد العمري
+  rights: embed_only
+  status: published
+  youtube_playlist: PLvC946dSaxGw7H2HudnVSG9Ro8kCeyCXw
+- slug: althfa-alsnya-shrh-almqdma-alajrwmya
+  kind: book
+  title: التحفة السنية شرح المقدمة الآجرومية
+  author: محمد محيي الدين عبد الحميد
+  rights: unknown
+  status: published
+  archive_org_id: WAQ86779
+  links:
+  - url: https://archive.org/download/WAQ86779/86779.pdf
+- slug: shrh-alajrwmya
+  kind: book
+  title: شرح الآجرومية
+  author: ابن عثيمين
+  rights: unknown
+  status: published
+  archive_org_id: fp69921_202604
+  links:
+  - url: https://archive.org/download/fp69921_202604/69921.pdf
+- slug: shrh-mtn-alajrwmya
+  kind: video_series
+  title: شرح متن الآجرومية
+  speaker: محمد رشيد
+  rights: embed_only
+  status: published
+  youtube_playlist: PLkfzuFndEs6z9sLsLhTeDtpDORyXm1kZ9
+- slug: alhll-aldhhbya-shrh-althfa-alsnya
+  kind: book
+  title: الحلل الذهبية شرح التحفة السنية
+  author: محمد الصغير المقطري
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-1301-كتاب-الحلل-الذهبيه-علي-التحفه-السنيه-المقطري-pdf
+- slug: mtn-alajrwmya
+  kind: book
+  title: متن الآجرومية
+  author: ابن آجروم
+  rights: unknown
+  status: published
+  archive_org_id: waqmamme
+  links:
+  - url: https://www.archive.org/download/waqmamme/mamme.pdf
+- slug: nzm-alajrwmya
+  kind: book
+  title: نظم الآجرومية
+  author: عبيد ربه الشنقيطي
+  rights: unknown
+  status: published
+  link_note: المتن ضمن شرحه «فتح رب البرية» للحازمي
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/422044371536613555.pdf
+- slug: shrh-nzm-alajrwmya-labyd-rbh
+  kind: video_series
+  title: شرح نظم الآجرومية لعبيد ربه
+  speaker: البشير عصام المراكشي
+  rights: embed_only
+  status: published
+  youtube_playlist: PLB1u8z2WoO6b_tgfolXV6rW3lnG9MQpB5
+- slug: shrh-almqdma-alajrwmya
+  kind: book
+  title: شرح المقدمة الآجرومية
+  author: حسن الكفراوي
+  rights: unknown
+  status: published
+  archive_org_id: fp144441_202604
+  links:
+  - url: https://archive.org/download/fp144441_202604/144441.pdf
+- slug: ma-ystshhd-bh-fy-allgha-walnhw-walsrf
+  kind: video_series
+  title: ما يستشهد به في اللغة والنحو والصرف
+  speaker: محمد رشيد
+  rights: embed_only
+  status: published
+  youtube_videos:
+  - 1DgZKaqTJoo
+  - 81xWp5DxqCQ
+- slug: khzana-aladb
+  kind: book
+  title: خزانة الأدب
+  author: عبد القادر البغدادي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/خزانة-الأدب-ولب-لباب-لسان-العرب-ت-هارون-b4b19097de584ddf978faa2430b27c2e
+- slug: shrh-qtr-alnda
+  kind: book
+  title: شرح قطر الندى
+  author: ابن هشام
+  rights: unknown
+  status: published
+  archive_org_id: FP66094
+  links:
+  - url: https://archive.org/download/FP66094/66094.pdf
+- slug: shrh-qtr-alnda-tajyl-alnda
+  kind: book
+  title: شرح قطر الندى (تعجيل الندى)
+  author: عبد الله الفوزان
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=1867
+- slug: shrh-qtr-alnda-2
+  kind: video_series
+  title: شرح قطر الندى
+  speaker: سليمان العيوني
+  rights: embed_only
+  status: published
+  youtube_playlist: PLo5R_noFITeAa08zqsa2hc3zR_o9JdWfQ
+- slug: shrh-qtr-alnda-labn-hsham
+  kind: video_series
+  title: شرح قطر الندى لابن هشام
+  speaker: رشدي القلم
+  rights: embed_only
+  status: published
+  youtube_playlist: PLQtPEQcFOMBbQU_OnjSMukXgxVf_ob504
+- slug: shrh-abn-aqyl-ala-alfya-abn-malk
+  kind: book
+  title: شرح ابن عقيل على ألفية ابن مالك
+  author: ابن عقيل
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/شرح-ابن-عقيل-ومعه-كتاب-منحة-الجليل-بتحقيق-شرح-ابن-عقيل-5692953458254d2294e4215b1e58e77b
+- slug: shrh-alfya-abn-malk
+  kind: video_series
+  title: شرح ألفية ابن مالك
+  speaker: سليمان العيوني
+  rights: embed_only
+  status: published
+  youtube_playlist: PLwlXp17rLNq_TM2HXcozHZvwy4BTKy7pE
+- slug: dlyl-alsalk-ila-alfya-abn-malk
+  kind: book
+  title: دليل السالك إلى ألفية ابن مالك
+  author: عبد الله الفوزان
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/دليل-السالك-شرح-ألفية-ابن-مالك-d04fb4753d064e5ca02f4364fa8b9421
+- slug: alfya-abn-malk
+  kind: book
+  title: ألفية ابن مالك
+  author: ابن مالك
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/842841217485621002.pdf
+- slug: awdh-almsalk-ila-alfya-abn-malk
+  kind: book
+  title: أوضح المسالك إلى ألفية ابن مالك
+  author: ابن هشام
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/أوضح-المسالك-إلى-ألفية-ابن-مالك-ت-عبد-الحميد-64dac6f5806b4097a6019077f03a18e4
+- slug: altsryh-ala-altwdyh
+  kind: book
+  title: التصريح على التوضيح
+  author: خالد الأزهري
+  rights: unknown
+  status: published
+  links:
+  - label: ج1
+    url: https://s2.ketabonline.com/uploads/2020/04/1359025367419256416.pdf
+  - label: ج2
+    url: https://s2.ketabonline.com/uploads/2020/04/708815932020008016.pdf
+- slug: shrh-mwsl-altlab-ila-qwaad-aliarab
+  kind: book
+  title: شرح موصل الطلاب إلى قواعد الإعراب
+  author: خالد الأزهري
+  rights: unknown
+  status: published
+  archive_org_id: a1572n
+  links:
+  - url: https://archive.org/download/a1572n/a1572n.pdf
+- slug: aliarab-an-nzm-qwaad-aliarab
+  kind: book
+  title: الإعراب عن نظم قواعد الإعراب
+  author: عبد الله الفوزان
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-الإعراب-عن-نظم-قواعد-الإعراب-pdf
+- slug: maany-alnhw
+  kind: book
+  title: معاني النحو
+  author: فاضل السامرائي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/معاني-النحو-8b87a688bab548a2b0dfb761e6e338df
+- slug: mghny-allbyb-an-ktb-alaaaryb
+  kind: book
+  title: مغني اللبيب عن كتب الأعاريب
+  author: ابن هشام
+  rights: unknown
+  status: published
+  archive_org_id: s_alshair_hotmail_20160312_1425
+  links:
+  - url: https://archive.org/download/s_alshair_hotmail_20160312_1425/%D9%85%D8%BA%D9%86%D9%8A%20%D8%A7%D9%84%D9%84%D8%A8%D9%8A%D8%A8%20%D8%AA%D8%AD%D9%82%D9%8A%D9%82%20%D8%A7%D9%84%D8%B4%D8%A7%D8%B9%D8%B1.pdf
+- slug: alkwakb-aldrya-shrh-mtmma-alajrwmya
+  kind: book
+  title: الكواكب الدرية شرح متممة الآجرومية
+  author: الأهدل
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/23086
+- slug: alfwakh-aljnya-shrh-mtmma-alajrwmya
+  kind: book
+  title: الفواكه الجنية شرح متممة الآجرومية
+  author: الفاكهي
+  rights: unknown
+  status: published
+  archive_org_id: hm4320
+  links:
+  - url: https://archive.org/download/hm4320/hm4320.pdf
+- slug: shrh-alfwakh-aljnya
+  kind: video_series
+  title: شرح الفواكه الجنية
+  speaker: رشدي القلم
+  rights: embed_only
+  status: draft
+  youtube_videos: []
+- slug: shrh-alashmwny-ala-alfya-abn-malk
+  kind: book
+  title: شرح الأشموني على ألفية ابن مالك
+  author: الأشموني
+  rights: unknown
+  status: published
+  archive_org_id: waq104752
+  links:
+  - url: https://www.archive.org/download/waq104752/104752.pdf
+- slug: ahmrar-abn-bwna-ala-alalfya
+  kind: book
+  title: احمرار ابن بونا على الألفية
+  author: ابن بونا الشنقيطي
+  rights: unknown
+  status: published
+  archive_org_id: AlfyatIbnMalikIhmirarIbnBouna
+  links:
+  - url: https://archive.org/download/AlfyatIbnMalikIhmirarIbnBouna/02-Alfyat_Ibn_Malik_Ihmirar_Ibn_Bouna.pdf

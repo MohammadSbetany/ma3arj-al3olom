@@ -1,0 +1,108 @@
+slug: imla
+parent: arabiyya
+title: الخط والإملاء
+sort: 11
+assistant_mode: topic
+source_pages:
+- 461
+- 461
+stages:
+- number: 1
+  title: الخط والإملاء
+  source_page: 461
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: qwaad-alimla
+      role: core
+      source_text: ۱- قواعد الإملاء لعبد السلام هارون، وهناك شرح مرئي له منشور على الشبكة للسيد أحمد إبراهيم.
+    - option: 2
+      resource: shrh-qwaad-alimla-labd-alslam-harwn
+      role: core
+      source_text: ۱- قواعد الإملاء لعبد السلام هارون، وهناك شرح مرئي له منشور على الشبكة للسيد أحمد إبراهيم.
+  - rule: all
+    items:
+    - option: 1
+      resource: alm-alktaba-alarbya
+      role: core
+      source_text: ٢- علم الكتابة العربية للدكتور غانم الحمد.
+  - rule: all
+    items:
+    - option: 1
+      resource: mwswaa-qwaad-alktaba-alarbya
+      role: core
+      source_text: '- موسوعة قواعد الكتابة العربية للدكتور عبد اللطيف الخطيب، ويقع في مجلدين.'
+  - rule: all
+    items:
+    - option: 1
+      resource: sfha-alfsha-ala-fysbwk
+      role: core
+      source_text: ٤- ومن كان من الشناقطة أو ارتحل إليهم فليجتهد في أخذ هذا الفن عن شيخنا محمد يسلم غالي الشنقيطي من مشايخ مركز تكوين العلماء؛ فإنَّ له طريقةً فذةً ما رأيتها لأحدٍ في تدريس هذا الفن، وكتب في ذلك شذرات ونشرها على صفحة «الفصحى» التي يديرها على الفيس بوك، وعسى أن يجود وقته لتدوين كتاب في ذلك أو يشرحها شرحًا مسجلا على الأقل. واعلم أخي طالب العلم - أنَّ علم الإملاء يحتاج فيه الناظر إلى تأصيل، فلو قرأ شرح باب الخط من الشافية الذي في آخرها لأدرك شيئًا من ذلك، ولو نظر في كتاب المطالع النصرية للعلامة نصر الهوريني لحَصَّل خيرًا؛ فإنه لخص آراء المتقدمين من شرح الهمع وغيره، وهو كافٍ في تصور قواعد هذا العلم. مع التنويه أن هذا العلم لا يكفي فيه قراءة الكتب؛ بل يحتاج إلى صحبة أستاذ عارف به، وهو مهم لا ينبغي أ
+    - option: 2
+      resource: shrh-bab-alkht-mn-alshafya
+      role: optional
+      source_text: ٤- ومن كان من الشناقطة أو ارتحل إليهم فليجتهد في أخذ هذا الفن عن شيخنا محمد يسلم غالي الشنقيطي من مشايخ مركز تكوين العلماء؛ فإنَّ له طريقةً فذةً ما رأيتها لأحدٍ في تدريس هذا الفن، وكتب في ذلك شذرات ونشرها على صفحة «الفصحى» التي يديرها على الفيس بوك، وعسى أن يجود وقته لتدوين كتاب في ذلك أو يشرحها شرحًا مسجلا على الأقل. واعلم أخي طالب العلم - أنَّ علم الإملاء يحتاج فيه الناظر إلى تأصيل، فلو قرأ شرح باب الخط من الشافية الذي في آخرها لأدرك شيئًا من ذلك، ولو نظر في كتاب المطالع النصرية للعلامة نصر الهوريني لحَصَّل خيرًا؛ فإنه لخص آراء المتقدمين من شرح الهمع وغيره، وهو كافٍ في تصور قواعد هذا العلم. مع التنويه أن هذا العلم لا يكفي فيه قراءة الكتب؛ بل يحتاج إلى صحبة أستاذ عارف به، وهو مهم لا ينبغي أ
+    - option: 3
+      resource: almtala-alnsrya
+      role: optional
+      source_text: ٤- ومن كان من الشناقطة أو ارتحل إليهم فليجتهد في أخذ هذا الفن عن شيخنا محمد يسلم غالي الشنقيطي من مشايخ مركز تكوين العلماء؛ فإنَّ له طريقةً فذةً ما رأيتها لأحدٍ في تدريس هذا الفن، وكتب في ذلك شذرات ونشرها على صفحة «الفصحى» التي يديرها على الفيس بوك، وعسى أن يجود وقته لتدوين كتاب في ذلك أو يشرحها شرحًا مسجلا على الأقل. واعلم أخي طالب العلم - أنَّ علم الإملاء يحتاج فيه الناظر إلى تأصيل، فلو قرأ شرح باب الخط من الشافية الذي في آخرها لأدرك شيئًا من ذلك، ولو نظر في كتاب المطالع النصرية للعلامة نصر الهوريني لحَصَّل خيرًا؛ فإنه لخص آراء المتقدمين من شرح الهمع وغيره، وهو كافٍ في تصور قواعد هذا العلم. مع التنويه أن هذا العلم لا يكفي فيه قراءة الكتب؛ بل يحتاج إلى صحبة أستاذ عارف به، وهو مهم لا ينبغي أ
+resources:
+- slug: qwaad-alimla
+  kind: book
+  title: قواعد الإملاء
+  author: عبد السلام هارون
+  rights: unknown
+  status: published
+  archive_org_id: 2508090909FP
+  links:
+  - url: https://archive.org/download/2508090909FP/kwem.pdf
+- slug: shrh-qwaad-alimla-labd-alslam-harwn
+  kind: video
+  title: شرح قواعد الإملاء لعبد السلام هارون
+  speaker: السيد أحمد إبراهيم
+  rights: embed_only
+  status: published
+  link_note: الجزء الأول
+  youtube_videos:
+  - iQU1xAdSt4M
+- slug: alm-alktaba-alarbya
+  kind: book
+  title: علم الكتابة العربية
+  author: غانم قدوري الحمد
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-علم-الكتابه-العربيه-pdf
+- slug: mwswaa-qwaad-alktaba-alarbya
+  kind: book
+  title: موسوعة قواعد الكتابة العربية
+  author: عبد اللطيف الخطيب
+  rights: unknown
+  status: draft
+  links: []
+- slug: sfha-alfsha-ala-fysbwk
+  kind: article
+  title: صفحة «الفصحى» على فيسبوك
+  author: محمد يسلم غالي الشنقيطي
+  rights: link_only
+  status: draft
+  links: []
+- slug: shrh-bab-alkht-mn-alshafya
+  kind: book
+  title: شرح باب الخط من الشافية
+  author: الرضي الأستراباذي
+  rights: unknown
+  status: published
+  archive_org_id: '20201214_20201214_1635'
+  links:
+  - url: https://archive.org/download/20201214_20201214_1635/%D8%B4%D8%B1%D8%AD%20%D8%B4%D8%A7%D9%81%D9%8A%D8%A9%20%D8%A7%D8%A8%D9%86%20%D8%A7%D9%84%D8%AD%D8%A7%D8%AC%D8%A8%20%D9%84%D9%84%D8%B1%D8%B6%D9%8A%20%D9%85%D8%B9%20%D8%B4%D8%B1%D8%AD%20%D8%A7%D9%84%D8%B4%D9%88%D8%A7%D9%87%D8%AF%20%D9%84%D9%84%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF%D9%8A.pdf
+- slug: almtala-alnsrya
+  kind: book
+  title: المطالع النصرية
+  author: نصر الهوريني
+  rights: unknown
+  status: published
+  archive_org_id: FP66944
+  links:
+  - url: https://archive.org/download/FP66944/66944.pdf

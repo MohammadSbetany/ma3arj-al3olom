@@ -1,0 +1,705 @@
+slug: qiraat
+parent: tafsir
+title: علم القراءات
+sort: 46
+assistant_mode: topic
+source_pages:
+- 527
+- 531
+stages:
+- number: 1
+  title: المرحلة الأولى
+  source_page: 527
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: mqdmat-fy-alm-alqra-at
+      role: core
+      source_text: ١- مقدمات في علم القراءات للشيخ القضاة وآخرين. القراءات القرآنية.. تاریخها ،ثبوتها ،حجيتها، وأحكامها للدكتور عبد الحليم قابة.
+    - option: 2
+      resource: alqra-at-alqranya-tarykhha-thbwtha-hjytha-wahkam
+      role: core
+      source_text: ١- مقدمات في علم القراءات للشيخ القضاة وآخرين. القراءات القرآنية.. تاریخها ،ثبوتها ،حجيتها، وأحكامها للدكتور عبد الحليم قابة.
+  - rule: all
+    items:
+    - option: 1
+      resource: almdkhl-ila-altaryf-balmshf-alshryf
+      role: core
+      source_text: '- المدخل إلى التعريف بالمصحف الشريف للدكتور حازم سعيد حيدر.'
+  - rule: all
+    items:
+    - option: 1
+      resource: alwafy-fy-shrh-alshatbya
+      role: core
+      source_text: '٤- الوافي في شرح الشاطبية للشيخ عبد الفتاح القاضي، ومن الشروح النفيسة على الشاطبية : فتح الوصيد للسخاوي والدرة الفريدة للهمذاني واللآلئ الفريدة للفاسي.'
+    - option: 2
+      resource: fth-alwsyd-fy-shrh-alqsyd
+      role: optional
+      source_text: '٤- الوافي في شرح الشاطبية للشيخ عبد الفتاح القاضي، ومن الشروح النفيسة على الشاطبية : فتح الوصيد للسخاوي والدرة الفريدة للهمذاني واللآلئ الفريدة للفاسي.'
+    - option: 3
+      resource: aldra-alfryda-fy-shrh-alqsyda
+      role: optional
+      source_text: '٤- الوافي في شرح الشاطبية للشيخ عبد الفتاح القاضي، ومن الشروح النفيسة على الشاطبية : فتح الوصيد للسخاوي والدرة الفريدة للهمذاني واللآلئ الفريدة للفاسي.'
+    - option: 4
+      resource: allaly-alfryda-fy-shrh-alqsyda
+      role: optional
+      source_text: '٤- الوافي في شرح الشاطبية للشيخ عبد الفتاح القاضي، ومن الشروح النفيسة على الشاطبية : فتح الوصيد للسخاوي والدرة الفريدة للهمذاني واللآلئ الفريدة للفاسي.'
+  - rule: all
+    items:
+    - option: 1
+      resource: ghyth-alnfa-fy-alqra-at-alsba
+      role: optional
+      source_text: ه بعد دراسة الشاطبية يبدأ الطالب بعرض ختمة كاملة بالقراءات السبع على شيخ متقن مدقق مجاز، ومن الكتب المعينة على القراءة بجمع القراءات السبع من طريق الشاطبية غيث النفع للصفاقسي والبدور الزاهرة للشيخ عبد الفتاح القاضي، وقطر من غيث النفع في أصول وكلمات القراءات السبع للدكتور محمد نبهان ،مصري، والمنح الإلهية في جمع القراءات السبع من طريق الشاطبية للشيخ خالد الحافظ والتحفة المرضية للشيخ محمد إبراهيم محمد سالم.
+    - option: 2
+      resource: albdwr-alzahra-fy-alqra-at-alashr-almtwatra
+      role: optional
+      source_text: ه بعد دراسة الشاطبية يبدأ الطالب بعرض ختمة كاملة بالقراءات السبع على شيخ متقن مدقق مجاز، ومن الكتب المعينة على القراءة بجمع القراءات السبع من طريق الشاطبية غيث النفع للصفاقسي والبدور الزاهرة للشيخ عبد الفتاح القاضي، وقطر من غيث النفع في أصول وكلمات القراءات السبع للدكتور محمد نبهان ،مصري، والمنح الإلهية في جمع القراءات السبع من طريق الشاطبية للشيخ خالد الحافظ والتحفة المرضية للشيخ محمد إبراهيم محمد سالم.
+    - option: 3
+      resource: qtr-mn-ghyth-alnfa
+      role: optional
+      source_text: ه بعد دراسة الشاطبية يبدأ الطالب بعرض ختمة كاملة بالقراءات السبع على شيخ متقن مدقق مجاز، ومن الكتب المعينة على القراءة بجمع القراءات السبع من طريق الشاطبية غيث النفع للصفاقسي والبدور الزاهرة للشيخ عبد الفتاح القاضي، وقطر من غيث النفع في أصول وكلمات القراءات السبع للدكتور محمد نبهان ،مصري، والمنح الإلهية في جمع القراءات السبع من طريق الشاطبية للشيخ خالد الحافظ والتحفة المرضية للشيخ محمد إبراهيم محمد سالم.
+    - option: 4
+      resource: almnh-alilhya-fy-jma-alqra-at-alsba-mn-tryq-alsh
+      role: optional
+      source_text: ه بعد دراسة الشاطبية يبدأ الطالب بعرض ختمة كاملة بالقراءات السبع على شيخ متقن مدقق مجاز، ومن الكتب المعينة على القراءة بجمع القراءات السبع من طريق الشاطبية غيث النفع للصفاقسي والبدور الزاهرة للشيخ عبد الفتاح القاضي، وقطر من غيث النفع في أصول وكلمات القراءات السبع للدكتور محمد نبهان ،مصري، والمنح الإلهية في جمع القراءات السبع من طريق الشاطبية للشيخ خالد الحافظ والتحفة المرضية للشيخ محمد إبراهيم محمد سالم.
+    - option: 5
+      resource: althfa-almrdya-mn-tryq-alshatbya
+      role: optional
+      source_text: ه بعد دراسة الشاطبية يبدأ الطالب بعرض ختمة كاملة بالقراءات السبع على شيخ متقن مدقق مجاز، ومن الكتب المعينة على القراءة بجمع القراءات السبع من طريق الشاطبية غيث النفع للصفاقسي والبدور الزاهرة للشيخ عبد الفتاح القاضي، وقطر من غيث النفع في أصول وكلمات القراءات السبع للدكتور محمد نبهان ،مصري، والمنح الإلهية في جمع القراءات السبع من طريق الشاطبية للشيخ خالد الحافظ والتحفة المرضية للشيخ محمد إبراهيم محمد سالم.
+  prerequisites:
+  - stage: tajwid/2
+    kind: required
+    note: يذكر المؤلف أن البدء بالقراءات يكون بعد المرحلة الثانية من التجويد (ص 532)
+- number: 2
+  title: المرحلة الثانية
+  source_page: 527
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: aliydah-lmtn-aldra-fy-alqra-at-althlath
+      role: core
+      source_text: '١- الإيضاح لمتن الدرة في القراءات الثلاث المتممة للقراءات العشر للإمام ابن الجزري تأليف الشيخ عبد الفتاح القاضي تحقيق عبد القيوم السندي، ومن الشروح : شرح الزبيدي وشرح النويري وشرح الشيخ المرصفي. بعد دراسة الطالب للدرة يبدأ بعرض ختمةٍ كاملة بالقراءات الثلاث على شيخ متقن مدقق مجاز، وإن تيسر له أن يقرأ بعد ذلك ختمة بالعشر الصغرى فحسن جدا، ، ومن الكتب المعينة على القراءة بجمع القراءات الثلاث من طريق الدرة عبير من التحبير للشيخ محمد نبهان مصري.'
+    - option: 2
+      resource: shrh-aldra-almdya
+      role: optional
+      source_text: '١- الإيضاح لمتن الدرة في القراءات الثلاث المتممة للقراءات العشر للإمام ابن الجزري تأليف الشيخ عبد الفتاح القاضي تحقيق عبد القيوم السندي، ومن الشروح : شرح الزبيدي وشرح النويري وشرح الشيخ المرصفي. بعد دراسة الطالب للدرة يبدأ بعرض ختمةٍ كاملة بالقراءات الثلاث على شيخ متقن مدقق مجاز، وإن تيسر له أن يقرأ بعد ذلك ختمة بالعشر الصغرى فحسن جدا، ، ومن الكتب المعينة على القراءة بجمع القراءات الثلاث من طريق الدرة عبير من التحبير للشيخ محمد نبهان مصري.'
+    - option: 3
+      resource: shrh-aldra-almdya-2
+      role: optional
+      source_text: '١- الإيضاح لمتن الدرة في القراءات الثلاث المتممة للقراءات العشر للإمام ابن الجزري تأليف الشيخ عبد الفتاح القاضي تحقيق عبد القيوم السندي، ومن الشروح : شرح الزبيدي وشرح النويري وشرح الشيخ المرصفي. بعد دراسة الطالب للدرة يبدأ بعرض ختمةٍ كاملة بالقراءات الثلاث على شيخ متقن مدقق مجاز، وإن تيسر له أن يقرأ بعد ذلك ختمة بالعشر الصغرى فحسن جدا، ، ومن الكتب المعينة على القراءة بجمع القراءات الثلاث من طريق الدرة عبير من التحبير للشيخ محمد نبهان مصري.'
+    - option: 4
+      resource: shrh-aldra-almdya-3
+      role: optional
+      source_text: '١- الإيضاح لمتن الدرة في القراءات الثلاث المتممة للقراءات العشر للإمام ابن الجزري تأليف الشيخ عبد الفتاح القاضي تحقيق عبد القيوم السندي، ومن الشروح : شرح الزبيدي وشرح النويري وشرح الشيخ المرصفي. بعد دراسة الطالب للدرة يبدأ بعرض ختمةٍ كاملة بالقراءات الثلاث على شيخ متقن مدقق مجاز، وإن تيسر له أن يقرأ بعد ذلك ختمة بالعشر الصغرى فحسن جدا، ، ومن الكتب المعينة على القراءة بجمع القراءات الثلاث من طريق الدرة عبير من التحبير للشيخ محمد نبهان مصري.'
+    - option: 5
+      resource: abyr-mn-althbyr
+      role: optional
+      source_text: '١- الإيضاح لمتن الدرة في القراءات الثلاث المتممة للقراءات العشر للإمام ابن الجزري تأليف الشيخ عبد الفتاح القاضي تحقيق عبد القيوم السندي، ومن الشروح : شرح الزبيدي وشرح النويري وشرح الشيخ المرصفي. بعد دراسة الطالب للدرة يبدأ بعرض ختمةٍ كاملة بالقراءات الثلاث على شيخ متقن مدقق مجاز، وإن تيسر له أن يقرأ بعد ذلك ختمة بالعشر الصغرى فحسن جدا، ، ومن الكتب المعينة على القراءة بجمع القراءات الثلاث من طريق الدرة عبير من التحبير للشيخ محمد نبهان مصري.'
+- number: 3
+  title: المرحلة الثالثة
+  source_page: 528
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: hlya-alsfra-albrra-fyma-zadth-altyba-ala-alshatb
+      role: core
+      source_text: ١- حلية السفرة البررة فيما زادته الطيبة على الشاطبية والدرة للشيخ مؤمن السكندري.
+  - rule: all
+    items:
+    - option: 1
+      resource: shrh-tyba-alnshr-fy-alqra-at-alashr
+      role: core
+      source_text: ٢- شرح طيبة النشر في القراءات العشر للإمام أحمد ابن الجزري «ابن الناظم»، تحقيق الشيخ عادل الرفاعي
+  - rule: all
+    items:
+    - option: 1
+      resource: alnshr-fy-alqra-at-alashr
+      role: core
+      source_text: '- النشر في القراءات العشر لابن الجزري ط. مجمع السالم الجكني، ويدمن النظر فيه، ويقرؤه مرةً بعد مرة. الملك فهد، تحقيق'
+  - rule: all
+    items:
+    - option: 1
+      resource: albshra-fy-tysyr-alqra-at-alashr-alkbra
+      role: optional
+      source_text: '- بعد دراسة الطالب للطيبة يبدأ بعرض ختمةٍ كاملة بالقراءات العشر الكبرى على شيخ متقن مدقق مجاز، ومن الكتب المعينة على القراءة بجمع القراءات العشر من طريق طيبة النشر : البشرى في تيسير القراءات العشر الكبرى للدكتور محمد نبهان مصري، وفريدة الدهر في جمع وتأصيل القراءات العشر للشيخ محمد إبراهيم محمد سالم. القراءات الشاذة وتوجيهها من لغة العرب للشيخ عبد الفتاح القاضي.'
+    - option: 2
+      resource: fryda-aldhr-fy-tasyl-wjma-alqra-at-alashr
+      role: optional
+      source_text: '- بعد دراسة الطالب للطيبة يبدأ بعرض ختمةٍ كاملة بالقراءات العشر الكبرى على شيخ متقن مدقق مجاز، ومن الكتب المعينة على القراءة بجمع القراءات العشر من طريق طيبة النشر : البشرى في تيسير القراءات العشر الكبرى للدكتور محمد نبهان مصري، وفريدة الدهر في جمع وتأصيل القراءات العشر للشيخ محمد إبراهيم محمد سالم. القراءات الشاذة وتوجيهها من لغة العرب للشيخ عبد الفتاح القاضي.'
+    - option: 3
+      resource: alqra-at-alshadha-wtwjyhha-mn-lgha-alarb
+      role: core
+      source_text: '- بعد دراسة الطالب للطيبة يبدأ بعرض ختمةٍ كاملة بالقراءات العشر الكبرى على شيخ متقن مدقق مجاز، ومن الكتب المعينة على القراءة بجمع القراءات العشر من طريق طيبة النشر : البشرى في تيسير القراءات العشر الكبرى للدكتور محمد نبهان مصري، وفريدة الدهر في جمع وتأصيل القراءات العشر للشيخ محمد إبراهيم محمد سالم. القراءات الشاذة وتوجيهها من لغة العرب للشيخ عبد الفتاح القاضي.'
+  - rule: all
+    items:
+    - option: 1
+      resource: mward-albrra-ala-alfwayd-almatbra
+      role: core
+      source_text: '٦- موارد البررة على الفوائد المعتبرة في الأحرف الأربعة الزائدة على العشرة للإمام محمد بن أحمد المتولي، تحقيق علي بن سعد الغامدي. ويندرج في علم القراءات بعض العلوم المتفرعة عنه، وهي:'
+- number: 4
+  title: علم أسانيد القراءات
+  source_page: 529
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: asanyd-alqra-at-wmnhj-alqra-fy-drastha
+      role: core
+      source_text: ١- أسانيد القراءات ومنهج القراء في دراستها للدكتور أحمــد بــن سعد المطيري.
+  - rule: all
+    items:
+    - option: 1
+      resource: jama-asanyd-abn-aljzry
+      role: core
+      source_text: '- جامع أسانيد ابن الجزري، وفيه بيان أهمية الإسناد وقيمته والرحلة في طلب الأسانيد وغير ذلك.'
+- number: 5
+  title: علم طبقات القراء وتراجمهم
+  source_page: 529
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: marfa-alqra-alkbar
+      role: core
+      source_text: ١- معرفة القراء الكبار للإمام الذهبي
+  - rule: all
+    items:
+    - option: 1
+      resource: ghaya-alnhaya-fy-tbqat-alqra
+      role: core
+      source_text: '- غاية النهاية للإمام ابن الجزري.'
+- number: 6
+  title: علم الوقف والابتداء
+  source_page: 529
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: alwqf-walabtda-wslthma-balmana-fy-alqran-alkrym
+      role: core
+      source_text: ١- الوقف والابتداء وصلتهما بالمعنى في القرآن الكريم لعبد الكريم صالح. الاختلاف في وقوف القرآن الكريم للشيخ عادل السنيد.
+    - option: 2
+      resource: alakhtlaf-fy-wqwf-alqran-alkrym
+      role: core
+      source_text: ١- الوقف والابتداء وصلتهما بالمعنى في القرآن الكريم لعبد الكريم صالح. الاختلاف في وقوف القرآن الكريم للشيخ عادل السنيد.
+  - rule: all
+    items:
+    - option: 1
+      resource: mnar-alhda-fy-byan-alwqf-walabtda
+      role: core
+      source_text: -- منار الهدى في بيان الوقف والابتداء للعلامة الأشموني.
+  - rule: all
+    items:
+    - option: 1
+      resource: alwqf-walabtda-fy-alqran-alkrym-wslth-brsm-almsh
+      role: core
+      source_text: ٤- الوقف والابتداء في القرآن الكريم وصلته المصحف والقراءات برسم والإعراب للدكتور ياسين جاسم المحيمد . ط . وزارة الأوقاف القطرية.
+- number: 7
+  title: علم التحريرات
+  source_page: 529
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: tamlat-hwl-thryrat-alalma-llqra-at-almtwatra
+      role: core
+      source_text: ١- تأملات حول تحريرات العلماء للقراءات المتواترة للشيخ عبد الرازق
+  - rule: all
+    items:
+    - option: 1
+      resource: mkhtsr-blwgh-alamnya-shrh-ithaf-albrya
+      role: core
+      source_text: ٢- مختصر بلوغ الأمنية في شرح إتحاف البرية بتحريرات الشاطبية للشيخ بن علي موسى. علي الضباع.
+  - rule: all
+    items:
+    - option: 1
+      resource: alfth-alrhmany
+      role: core
+      source_text: '- الفتح الرحماني للشيخ الجمزوري، تحقيق عبد الرازق علي موسى. حل المشكلات وتوضيح التحريرات في القراءات للشيخ محمد الخليجي. شرح تنقيح فتح الكريم في تحرير أوجه القرآن العظيم للشيخ أحمد الزيات.'
+    - option: 2
+      resource: hl-almshklat-wtwdyh-althryrat-fy-alqra-at
+      role: core
+      source_text: '- الفتح الرحماني للشيخ الجمزوري، تحقيق عبد الرازق علي موسى. حل المشكلات وتوضيح التحريرات في القراءات للشيخ محمد الخليجي. شرح تنقيح فتح الكريم في تحرير أوجه القرآن العظيم للشيخ أحمد الزيات.'
+    - option: 3
+      resource: shrh-tnqyh-fth-alkrym-fy-thryr-awjh-alqran-alazy
+      role: core
+      source_text: '- الفتح الرحماني للشيخ الجمزوري، تحقيق عبد الرازق علي موسى. حل المشكلات وتوضيح التحريرات في القراءات للشيخ محمد الخليجي. شرح تنقيح فتح الكريم في تحرير أوجه القرآن العظيم للشيخ أحمد الزيات.'
+  - rule: all
+    items:
+    - option: 1
+      resource: alrwd-alndyr-fy-thryr-awjh-alktab-almnyr
+      role: core
+      source_text: -٦- الروض النضير في تحرير أوجه الكتاب المنير للإمام محمد بن المتولي، تحقيق خالد أبو الجود. الإزميري. أحمد بدائع البرهان على عمدة العرفان في تحرير أوجـه القــرآن للإمام
+    - option: 2
+      resource: bdaya-albrhan-ala-amda-alarfan
+      role: core
+      source_text: -٦- الروض النضير في تحرير أوجه الكتاب المنير للإمام محمد بن المتولي، تحقيق خالد أبو الجود. الإزميري. أحمد بدائع البرهان على عمدة العرفان في تحرير أوجـه القــرآن للإمام
+  - rule: all
+    items:
+    - option: 1
+      resource: shrh-mqrb-althryr-llnshr-walthbyr
+      role: core
+      source_text: '- شرح مقرب التحرير للنشر والتحبير للعلامة الخليجي، تحقيق عبد الغفار الدروبي.'
+- number: 8
+  title: توجيه القراءات
+  source_page: 530
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: qlayd-alfkr-fy-twjyh-alqra-at-alashr
+      role: core
+      source_text: ١- قلائد الفكر في توجيه القراءات العشر للشيخين محمد الصادق قمحاوي وقاسم الدجوي.
+  - rule: all
+    items:
+    - option: 1
+      resource: almghny-fy-twjyh-alqra-at-alashr-almtwatra
+      role: core
+      source_text: ٢- المغني في توجيه القراءات العشر المتواترة للدكتور محمــد سالم محيسن.
+  - rule: all
+    items:
+    - option: 1
+      resource: alkshf-an-wjwh-alqra-at-alsba-wallha
+      role: core
+      source_text: ٣- الكشف عن وجوه القراءات السبع وعللها للإمام مكي بن أبي طالب القيسي تحقيق محيي الدين رمضان.
+  - rule: all
+    items:
+    - option: 1
+      resource: twjyh-mshkl-alqra-at-alashrya-alfrshya
+      role: core
+      source_text: ٤- توجيه مشكل القراءات العشرية الفرشية لغة وتفسيرًا وإعرابا للشيخ عبد العزيز الحربي.
+  - rule: all
+    items:
+    - option: 1
+      resource: altwjyh-alblaghy-llqra-at-alqranya
+      role: core
+      source_text: ه التوجيه البلاغي للقراءات القرآنية للدكتور أحمد سعد محمد.
+  - rule: all
+    items:
+    - option: 1
+      resource: alaswl-alnhwya-walsrfya-fy-alhja-laby-aly-alfars
+      role: core
+      source_text: -٦- الأصول النحوية والصرفية في الحجة لأبي علي الفارسي محمد عبد الله قاسم.
+  - rule: all
+    items:
+    - option: 1
+      resource: hja-alqra-at
+      role: core
+      source_text: '- حجة القراءات لابن زنجلة، تحقيق سعيد الأفغاني. للدكتور'
+  - rule: all
+    items:
+    - option: 1
+      resource: almhtsb
+      role: core
+      source_text: '- المحتسب للإمام ابن جني، تحقيق علي النجدي ناصف وزميليه.'
+  - rule: all
+    items:
+    - option: 1
+      resource: almwdh-fy-wjwh-alqra-at-wallha
+      role: core
+      source_text: -۹- المُوضَح في وجوه القراءات وعللها للإمام نصر بن علي الشيرازي، تحقيق الدكتور عمر الكبيسي، وهذا الكتاب وكتاب الكشف للقيسي هما عمدة كتب هذا العلم، فتحصل الكفاية بهما.
+  - rule: all
+    items:
+    - option: 1
+      resource: aldr-almswn-fy-alwm-alktab-almknwn
+      role: optional
+      source_text: ١٠- ويقرأ في الدر المصون للسمين الحلبي؛ فإنَّ له عناية وافية بالتوجيه خاصة اللغوي.
+resources:
+- slug: mqdmat-fy-alm-alqra-at
+  kind: book
+  title: مقدمات في علم القراءات
+  author: محمد أحمد مفلح القضاة وآخرون
+  rights: unknown
+  status: published
+  archive_org_id: moqmoq
+  links:
+  - url: https://www.archive.org/download/moqmoq/moq.pdf
+- slug: alqra-at-alqranya-tarykhha-thbwtha-hjytha-wahkam
+  kind: book
+  title: القراءات القرآنية تاريخها ثبوتها حجيتها وأحكامها
+  author: عبد الحليم قابة
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/94851
+- slug: almdkhl-ila-altaryf-balmshf-alshryf
+  kind: book
+  title: المدخل إلى التعريف بالمصحف الشريف
+  author: حازم سعيد حيدر
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/مدخل-إلى-التعريف-بالمصحف-الشريف-88d09a989fbd4d3ca94f6aa597995ec7
+- slug: alwafy-fy-shrh-alshatbya
+  kind: book
+  title: الوافي في شرح الشاطبية
+  author: عبد الفتاح القاضي
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=12757
+- slug: fth-alwsyd-fy-shrh-alqsyd
+  kind: book
+  title: فتح الوصيد في شرح القصيد
+  author: السخاوي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/فتح-الوصيد-في-شرح-القصيد-b2956c1f6ec9430c91be7aadff4c8808
+- slug: aldra-alfryda-fy-shrh-alqsyda
+  kind: book
+  title: الدرة الفريدة في شرح القصيدة
+  author: المنتجب الهمذاني
+  rights: unknown
+  status: draft
+  links: []
+- slug: allaly-alfryda-fy-shrh-alqsyda
+  kind: book
+  title: اللآلئ الفريدة في شرح القصيدة
+  author: الفاسي
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/94653
+- slug: ghyth-alnfa-fy-alqra-at-alsba
+  kind: book
+  title: غيث النفع في القراءات السبع
+  author: الصفاقسي
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/3130037336147588327.pdf
+- slug: albdwr-alzahra-fy-alqra-at-alashr-almtwatra
+  kind: book
+  title: البدور الزاهرة في القراءات العشر المتواترة
+  author: عبد الفتاح القاضي
+  rights: unknown
+  status: published
+  archive_org_id: emhaemha
+  links:
+  - url: https://www.archive.org/download/emhaemha/bzqam.pdf
+- slug: qtr-mn-ghyth-alnfa
+  kind: book
+  title: قطر من غيث النفع
+  author: محمد نبهان مصري
+  rights: unknown
+  status: draft
+  links: []
+- slug: almnh-alilhya-fy-jma-alqra-at-alsba-mn-tryq-alsh
+  kind: book
+  title: المنح الإلهية في جمع القراءات السبع من طريق الشاطبية
+  author: خالد الحافظ
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/المنح-الإلهية-في-جمع-القراءات-السبع-من-طريق-الشاطبية-25be5e2b8e1a4f6880f89507285a9b18
+- slug: althfa-almrdya-mn-tryq-alshatbya
+  kind: book
+  title: التحفة المرضية من طريق الشاطبية
+  author: محمد إبراهيم محمد سالم
+  rights: unknown
+  status: draft
+  links: []
+- slug: aliydah-lmtn-aldra-fy-alqra-at-althlath
+  kind: book
+  title: الإيضاح لمتن الدرة في القراءات الثلاث
+  author: عبد الفتاح القاضي
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=9641
+- slug: shrh-aldra-almdya
+  kind: book
+  title: شرح الدرة المضية
+  author: الزبيدي
+  rights: unknown
+  status: published
+  archive_org_id: newi77_yahoo
+  links:
+  - url: https://archive.org/download/newi77_yahoo/%D8%A7%D9%84%D8%A5%D9%8A%D8%B6%D8%A7%D8%AD%20%D8%B4%D8%B1%D8%AD%20%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85%20%D8%A7%D9%84%D8%B2%D8%A8%D9%8A%D8%AF%D9%8A%20%D9%85%D8%AA%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A9.pdf
+- slug: shrh-aldra-almdya-2
+  kind: book
+  title: شرح الدرة المضية
+  author: النويري
+  rights: unknown
+  status: draft
+  links: []
+- slug: shrh-aldra-almdya-3
+  kind: book
+  title: شرح الدرة المضية
+  author: المرصفي
+  rights: unknown
+  status: draft
+  links: []
+- slug: abyr-mn-althbyr
+  kind: book
+  title: عبير من التحبير
+  author: محمد نبهان مصري
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-عبير-من-التحبير-في-القراءات-الثلاث-المتممه-للقراءات-العشر-ابو-جعفر-ويعقوب-وخلف-العاشر-pdf
+- slug: hlya-alsfra-albrra-fyma-zadth-altyba-ala-alshatb
+  kind: book
+  title: حلية السفرة البررة فيما زادته الطيبة على الشاطبية والدرة
+  author: مؤمن السكندري
+  rights: unknown
+  status: draft
+  links: []
+- slug: shrh-tyba-alnshr-fy-alqra-at-alashr
+  kind: book
+  title: شرح طيبة النشر في القراءات العشر
+  author: أحمد ابن الجزري (ابن الناظم)
+  rights: unknown
+  status: published
+  archive_org_id: FP66525
+  links:
+  - url: https://archive.org/download/FP66525/66525.pdf
+- slug: alnshr-fy-alqra-at-alashr
+  kind: book
+  title: النشر في القراءات العشر
+  author: ابن الجزري
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/النشر-في-القراءات-العشر-34bf7b29b70541bab438687f8efbf181
+- slug: albshra-fy-tysyr-alqra-at-alashr-alkbra
+  kind: book
+  title: البشرى في تيسير القراءات العشر الكبرى
+  author: محمد نبهان مصري
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-البشرى-في-تيسير-القراءات-العشر-الكبرى-pdf
+- slug: fryda-aldhr-fy-tasyl-wjma-alqra-at-alashr
+  kind: book
+  title: فريدة الدهر في تأصيل وجمع القراءات العشر
+  author: محمد إبراهيم محمد سالم
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/فريدة-الدهر-في-تأصيل-وجمع-القراءات-العشر-f1936564c15c446db27e7480015d929b
+- slug: alqra-at-alshadha-wtwjyhha-mn-lgha-alarb
+  kind: book
+  title: القراءات الشاذة وتوجيهها من لغة العرب
+  author: عبد الفتاح القاضي
+  rights: unknown
+  status: published
+  archive_org_id: emhaemha
+  links:
+  - url: https://www.archive.org/download/emhaemha/qstla.pdf
+- slug: mward-albrra-ala-alfwayd-almatbra
+  kind: book
+  title: موارد البررة على الفوائد المعتبرة
+  author: محمد بن أحمد المتولي
+  rights: unknown
+  status: published
+  archive_org_id: a2475n
+  links:
+  - url: https://archive.org/download/a2475n/a2475n.pdf
+- slug: asanyd-alqra-at-wmnhj-alqra-fy-drastha
+  kind: book
+  title: أسانيد القراءات ومنهج القراء في دراستها
+  author: أحمد بن سعد المطيري
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/92033
+- slug: jama-asanyd-abn-aljzry
+  kind: book
+  title: جامع أسانيد ابن الجزري
+  author: ابن الجزري
+  rights: unknown
+  status: published
+  archive_org_id: a951n_201906
+  links:
+  - url: https://archive.org/download/a951n_201906/a951n.pdf
+- slug: marfa-alqra-alkbar
+  kind: book
+  title: معرفة القراء الكبار
+  author: الذهبي
+  rights: unknown
+  status: published
+  archive_org_id: FP45895
+  links:
+  - url: https://archive.org/download/FP45895/45895.pdf
+- slug: ghaya-alnhaya-fy-tbqat-alqra
+  kind: book
+  title: غاية النهاية في طبقات القراء
+  author: ابن الجزري
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/غاية-النهاية-في-طبقات-القرآء--ط-العلمية-a9d07e0404634574ac477cd689567103
+- slug: alwqf-walabtda-wslthma-balmana-fy-alqran-alkrym
+  kind: book
+  title: الوقف والابتداء وصلتهما بالمعنى في القرآن الكريم
+  author: عبد الكريم صالح
+  rights: unknown
+  status: draft
+  links: []
+- slug: alakhtlaf-fy-wqwf-alqran-alkrym
+  kind: book
+  title: الاختلاف في وقوف القرآن الكريم
+  author: عادل السنيد
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/87865
+- slug: mnar-alhda-fy-byan-alwqf-walabtda
+  kind: book
+  title: منار الهدى في بيان الوقف والابتداء
+  author: الأشموني
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/1978243886538881422.pdf
+- slug: alwqf-walabtda-fy-alqran-alkrym-wslth-brsm-almsh
+  kind: book
+  title: الوقف والابتداء في القرآن الكريم وصلته برسم المصحف والقراءات والإعراب
+  author: ياسين جاسم المحيمد
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/86063
+- slug: tamlat-hwl-thryrat-alalma-llqra-at-almtwatra
+  kind: book
+  title: تأملات حول تحريرات العلماء للقراءات المتواترة
+  author: عبد الرازق بن علي موسى
+  rights: unknown
+  status: draft
+  links: []
+- slug: mkhtsr-blwgh-alamnya-shrh-ithaf-albrya
+  kind: book
+  title: مختصر بلوغ الأمنية شرح إتحاف البرية
+  author: علي الضباع
+  rights: unknown
+  status: published
+  archive_org_id: Eidh416_gmail_20180122_0745
+  links:
+  - url: https://archive.org/download/Eidh416_gmail_20180122_0745/%D9%85%D8%AE%D8%AA%D8%B5%D8%B1%20%D8%A8%D9%84%D9%88%D8%BA%20%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A%D8%A9.pdf
+- slug: alfth-alrhmany
+  kind: book
+  title: الفتح الرحماني
+  author: الجمزوري
+  rights: unknown
+  status: published
+  archive_org_id: '543534_202005'
+  links:
+  - url: https://archive.org/download/543534_202005/543534.pdf
+- slug: hl-almshklat-wtwdyh-althryrat-fy-alqra-at
+  kind: book
+  title: حل المشكلات وتوضيح التحريرات في القراءات
+  author: محمد الخليجي
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/85198
+- slug: shrh-tnqyh-fth-alkrym-fy-thryr-awjh-alqran-alazy
+  kind: book
+  title: شرح تنقيح فتح الكريم في تحرير أوجه القرآن العظيم
+  author: أحمد الزيات
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-شرح-تنقيح-فتح-الكريم-في-تحرير-اوجه-القران-العظيم-للزيات-pdf
+- slug: alrwd-alndyr-fy-thryr-awjh-alktab-almnyr
+  kind: book
+  title: الروض النضير في تحرير أوجه الكتاب المنير
+  author: محمد بن أحمد المتولي
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-الروض-النضير-في-تحرير-اوجه-الكتاب-المنير-pdf
+- slug: bdaya-albrhan-ala-amda-alarfan
+  kind: book
+  title: بدائع البرهان على عمدة العرفان
+  author: الإزميري
+  rights: unknown
+  status: draft
+  links: []
+- slug: shrh-mqrb-althryr-llnshr-walthbyr
+  kind: book
+  title: شرح مقرب التحرير للنشر والتحبير
+  author: الخليجي
+  rights: unknown
+  status: published
+  archive_org_id: waq109943
+  links:
+  - url: https://www.archive.org/download/waq109943/109943.pdf
+- slug: qlayd-alfkr-fy-twjyh-alqra-at-alashr
+  kind: book
+  title: قلائد الفكر في توجيه القراءات العشر
+  author: محمد الصادق قمحاوي وقاسم الدجوي
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/183292
+- slug: almghny-fy-twjyh-alqra-at-alashr-almtwatra
+  kind: book
+  title: المغني في توجيه القراءات العشر المتواترة
+  author: محمد سالم محيسن
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-المغني-في-توجيه-القراءات-العشر-المُتواترة-pdf
+- slug: alkshf-an-wjwh-alqra-at-alsba-wallha
+  kind: book
+  title: الكشف عن وجوه القراءات السبع وعللها
+  author: مكي بن أبي طالب
+  rights: unknown
+  status: published
+  archive_org_id: Kitab-Al-kashf
+  links:
+  - url: https://archive.org/download/Kitab-Al-kashf/%D8%A7%D9%84%D9%83%D8%B4%D9%81%20%D8%B9%D9%86%20%D9%88%D8%AC%D9%88%D9%87%20%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B3%D8%A8%D8%B9%20%D9%88%D8%B9%D9%84%D9%84%D9%87%D8%A7%20%D9%88%D8%AD%D8%AC%D8%AC%D9%87%D8%A7.pdf
+- slug: twjyh-mshkl-alqra-at-alashrya-alfrshya
+  kind: book
+  title: توجيه مشكل القراءات العشرية الفرشية
+  author: عبد العزيز الحربي
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/91001
+- slug: altwjyh-alblaghy-llqra-at-alqranya
+  kind: book
+  title: التوجيه البلاغي للقراءات القرآنية
+  author: أحمد سعد محمد
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-التوجيه-البلاغي-للقراءات-القرانيه-pdf
+- slug: alaswl-alnhwya-walsrfya-fy-alhja-laby-aly-alfars
+  kind: book
+  title: الأصول النحوية والصرفية في الحجة لأبي علي الفارسي
+  author: محمد عبد الله قاسم
+  rights: unknown
+  status: draft
+  links: []
+- slug: hja-alqra-at
+  kind: book
+  title: حجة القراءات
+  author: ابن زنجلة
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/1777926402387421959.pdf
+- slug: almhtsb
+  kind: book
+  title: المحتسب
+  author: ابن جني
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/المحتسب-في-تبيين-وجوه-شواذ-القراءات-والإيضاح-عنها-49987d74f671409ab88a567ad61861b8
+- slug: almwdh-fy-wjwh-alqra-at-wallha
+  kind: book
+  title: الموضح في وجوه القراءات وعللها
+  author: نصر بن علي الشيرازي
+  rights: unknown
+  status: published
+  archive_org_id: WAQ123319
+  links:
+  - url: https://archive.org/download/WAQ123319/123319.pdf

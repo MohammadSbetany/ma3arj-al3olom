@@ -1,0 +1,427 @@
+slug: adab
+parent: arabiyya
+title: علم الأدب
+sort: 9
+assistant_mode: topic
+source_pages:
+- 458
+- 460
+stages:
+- number: 1
+  title: المرحلة الأولى
+  source_page: 458
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: jwahr-aladb-fy-adbyat-winsha-lgha-alarb
+      role: core
+      source_text: ١- جواهر الأدب في أدبيات وإنشاء لغة العرب للسيد أحمد الهاشمي.
+  - rule: all
+    items:
+    - option: 1
+      resource: shrh-almalqat-alsba
+      role: core
+      source_text: ٢- شرح المعلقات السبع للزوزني، ويستمع بالتوازي لشرح الشيخ محمد رشيد على المعلقات وإذا أراد التوسع فيستمع للشرح النفيس على شرح التبريزي للمعلقات للدكتور فخر الدين قباوة، وله تحقيق له، والشرح منشور عبر الشبكة. حفظ المعلقات السبع.
+    - option: 2
+      resource: shrh-almalqat
+      role: parallel
+      source_text: ٢- شرح المعلقات السبع للزوزني، ويستمع بالتوازي لشرح الشيخ محمد رشيد على المعلقات وإذا أراد التوسع فيستمع للشرح النفيس على شرح التبريزي للمعلقات للدكتور فخر الدين قباوة، وله تحقيق له، والشرح منشور عبر الشبكة. حفظ المعلقات السبع.
+    - option: 3
+      resource: shrh-almalqat-lltbryzy
+      role: optional
+      source_text: ٢- شرح المعلقات السبع للزوزني، ويستمع بالتوازي لشرح الشيخ محمد رشيد على المعلقات وإذا أراد التوسع فيستمع للشرح النفيس على شرح التبريزي للمعلقات للدكتور فخر الدين قباوة، وله تحقيق له، والشرح منشور عبر الشبكة. حفظ المعلقات السبع.
+    - option: 4
+      resource: almalqat-alsba
+      role: memorize
+      source_text: ٢- شرح المعلقات السبع للزوزني، ويستمع بالتوازي لشرح الشيخ محمد رشيد على المعلقات وإذا أراد التوسع فيستمع للشرح النفيس على شرح التبريزي للمعلقات للدكتور فخر الدين قباوة، وله تحقيق له، والشرح منشور عبر الشبكة. حفظ المعلقات السبع.
+- number: 2
+  title: المرحلة الثانية
+  source_page: 458
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: almntkhb-mn-adb-alarb
+      role: core
+      source_text: ١- المنتخب من أدب العرب، لخمسة كتاب وأحمد أمين وعلي الجارم وعبد العزيز البشري وأحمد ضيف. أحمد الاسكندري
+  - rule: all
+    items:
+    - option: 1
+      resource: alwsyt-fy-aladb-alarby-wtarykhh
+      role: core
+      source_text: ٢- الوسيط في الأدب العربي وتاريخه لأحمد الاسكندري ومصطفى العناني
+  - rule: all
+    items:
+    - option: 1
+      resource: almfsl-fy-tarykh-aladb-alarby
+      role: core
+      source_text: '- المفصل في تاريخ الأدب العربي لعلي الجارم وأصحابه.'
+  - rule: all
+    items:
+    - option: 1
+      resource: jmhra-khtb-alarb
+      role: core
+      source_text: ٤- جمهرة خطب العرب وجمهرة رسائل العرب وكلاهما لأحمد زكي صفوت، وهما كتابان عظيمان في تكوين الملكة اللغوية. ه- قراءة ما تيسر من أعمال الأديب المصري مصطفى لطفي المنفلوطي؛ كالفضيلة والنظرات.
+    - option: 2
+      resource: jmhra-rsayl-alarb
+      role: core
+      source_text: ٤- جمهرة خطب العرب وجمهرة رسائل العرب وكلاهما لأحمد زكي صفوت، وهما كتابان عظيمان في تكوين الملكة اللغوية. ه- قراءة ما تيسر من أعمال الأديب المصري مصطفى لطفي المنفلوطي؛ كالفضيلة والنظرات.
+    - option: 3
+      resource: alfdyla
+      role: core
+    - option: 4
+      resource: alnzrat
+      role: core
+      source_text: ٤- جمهرة خطب العرب وجمهرة رسائل العرب وكلاهما لأحمد زكي صفوت، وهما كتابان عظيمان في تكوين الملكة اللغوية. ه- قراءة ما تيسر من أعمال الأديب المصري مصطفى لطفي المنفلوطي؛ كالفضيلة والنظرات.
+- number: 3
+  title: المرحلة الثالثة
+  source_page: 459
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: aswl-nqd-alshar
+      role: core
+      source_text: ١- حضور سلسلة «أصول نقد الشعر للشيخ محمد رشيد، وتقع في عشرة (( دروس، وهي دروس قوية تصنع أساسًا فكريا عميقا لدراسة الشعر.
+  - rule: all
+    items:
+    - option: 1
+      resource: shrh-shar-amr-bn-aby-rbyaa
+      role: core
+      source_text: ٢- شرح شعر عمر بن أبي ربيعة وأبي فراس الحمداني وغيرهما للشيخ محمد رشيد، ويطلع كذلك على القصائد المشهورة للمتنبي وأبي نواس وأبي تمام وأضرابهم. وحي القلم لمصطفى صادق الرافعي. فيض الخاطر لأحمد أمين.
+    - option: 2
+      resource: shrh-shar-aby-fras-alhmdany
+      role: core
+      source_text: ٢- شرح شعر عمر بن أبي ربيعة وأبي فراس الحمداني وغيرهما للشيخ محمد رشيد، ويطلع كذلك على القصائد المشهورة للمتنبي وأبي نواس وأبي تمام وأضرابهم. وحي القلم لمصطفى صادق الرافعي. فيض الخاطر لأحمد أمين.
+    - option: 3
+      resource: why-alqlm
+      role: core
+      source_text: ٢- شرح شعر عمر بن أبي ربيعة وأبي فراس الحمداني وغيرهما للشيخ محمد رشيد، ويطلع كذلك على القصائد المشهورة للمتنبي وأبي نواس وأبي تمام وأضرابهم. وحي القلم لمصطفى صادق الرافعي. فيض الخاطر لأحمد أمين.
+    - option: 4
+      resource: fyd-alkhatr
+      role: core
+      source_text: ٢- شرح شعر عمر بن أبي ربيعة وأبي فراس الحمداني وغيرهما للشيخ محمد رشيد، ويطلع كذلك على القصائد المشهورة للمتنبي وأبي نواس وأبي تمام وأضرابهم. وحي القلم لمصطفى صادق الرافعي. فيض الخاطر لأحمد أمين.
+  - rule: all
+    items:
+    - option: 1
+      resource: albyan-waltbyyn
+      role: core
+      source_text: ه البيان والتبين للجاحظ .
+  - rule: all
+    items:
+    - option: 1
+      resource: adb-alkatb
+      role: core
+      source_text: 1- أدب الكاتب لابن قتيبة.
+- number: 4
+  title: المرحلة الرابعة
+  source_page: 459
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: ashaar-alshara-alsta-aljahlyyn
+      role: core
+      source_text: ۱- دواوين الشعراء الستة الجاهليين للأعلم الشنتمري.
+  - rule: all
+    items:
+    - option: 1
+      resource: shrh-dywan-alhmasa
+      role: core
+      source_text: ٢- شرح ديوان الحماسة لأبي تمام لأحمد المرزوقي.
+  - rule: all
+    items:
+    - option: 1
+      resource: nhaya-alarb-fy-fnwn-aladb
+      role: core
+      source_text: '-٣- نهاية الأرب في فنون الأدب للنويري. ثم يقرأ ما شاء من رياض الأدب، ويستعين المتخصص بالخطة التي رسمها الشيخ محمد رشيد في محاضرة له بعنوان: بماذا أبدأ في دراسة الشعر القديم وحفظه»، وهي منشورة عبر الشبكة. ومن كان مهتمًا بتنمية ملكة الأدب ومعالجة النصوص وتحليلها فيقرأ الشعر والشعراء لابن قتيبة، والعمدة في محاسن الشعر وآدابه لابن رشيق القيرواني، والموشح في مآخذ العلماء على الشعراء للمرزباني، ونمط صعب ونمط مخيف لمحمود شاكر، وقراءة في الأدب القديم للدكتور محمد أبو موسى.'
+    - option: 2
+      resource: bmadha-abda-fy-drasa-alshar-alqdym-whfzh
+      role: core
+      note: محاضرة
+      source_text: '-٣- نهاية الأرب في فنون الأدب للنويري. ثم يقرأ ما شاء من رياض الأدب، ويستعين المتخصص بالخطة التي رسمها الشيخ محمد رشيد في محاضرة له بعنوان: بماذا أبدأ في دراسة الشعر القديم وحفظه»، وهي منشورة عبر الشبكة. ومن كان مهتمًا بتنمية ملكة الأدب ومعالجة النصوص وتحليلها فيقرأ الشعر والشعراء لابن قتيبة، والعمدة في محاسن الشعر وآدابه لابن رشيق القيرواني، والموشح في مآخذ العلماء على الشعراء للمرزباني، ونمط صعب ونمط مخيف لمحمود شاكر، وقراءة في الأدب القديم للدكتور محمد أبو موسى.'
+    - option: 3
+      resource: alshar-walshara
+      role: optional
+      source_text: '-٣- نهاية الأرب في فنون الأدب للنويري. ثم يقرأ ما شاء من رياض الأدب، ويستعين المتخصص بالخطة التي رسمها الشيخ محمد رشيد في محاضرة له بعنوان: بماذا أبدأ في دراسة الشعر القديم وحفظه»، وهي منشورة عبر الشبكة. ومن كان مهتمًا بتنمية ملكة الأدب ومعالجة النصوص وتحليلها فيقرأ الشعر والشعراء لابن قتيبة، والعمدة في محاسن الشعر وآدابه لابن رشيق القيرواني، والموشح في مآخذ العلماء على الشعراء للمرزباني، ونمط صعب ونمط مخيف لمحمود شاكر، وقراءة في الأدب القديم للدكتور محمد أبو موسى.'
+    - option: 4
+      resource: alamda-fy-mhasn-alshar-wadabh
+      role: optional
+      source_text: '-٣- نهاية الأرب في فنون الأدب للنويري. ثم يقرأ ما شاء من رياض الأدب، ويستعين المتخصص بالخطة التي رسمها الشيخ محمد رشيد في محاضرة له بعنوان: بماذا أبدأ في دراسة الشعر القديم وحفظه»، وهي منشورة عبر الشبكة. ومن كان مهتمًا بتنمية ملكة الأدب ومعالجة النصوص وتحليلها فيقرأ الشعر والشعراء لابن قتيبة، والعمدة في محاسن الشعر وآدابه لابن رشيق القيرواني، والموشح في مآخذ العلماء على الشعراء للمرزباني، ونمط صعب ونمط مخيف لمحمود شاكر، وقراءة في الأدب القديم للدكتور محمد أبو موسى.'
+    - option: 5
+      resource: almwshh-fy-makhdh-alalma-ala-alshara
+      role: optional
+      source_text: '-٣- نهاية الأرب في فنون الأدب للنويري. ثم يقرأ ما شاء من رياض الأدب، ويستعين المتخصص بالخطة التي رسمها الشيخ محمد رشيد في محاضرة له بعنوان: بماذا أبدأ في دراسة الشعر القديم وحفظه»، وهي منشورة عبر الشبكة. ومن كان مهتمًا بتنمية ملكة الأدب ومعالجة النصوص وتحليلها فيقرأ الشعر والشعراء لابن قتيبة، والعمدة في محاسن الشعر وآدابه لابن رشيق القيرواني، والموشح في مآخذ العلماء على الشعراء للمرزباني، ونمط صعب ونمط مخيف لمحمود شاكر، وقراءة في الأدب القديم للدكتور محمد أبو موسى.'
+    - option: 6
+      resource: nmt-sab-wnmt-mkhyf
+      role: optional
+      source_text: '-٣- نهاية الأرب في فنون الأدب للنويري. ثم يقرأ ما شاء من رياض الأدب، ويستعين المتخصص بالخطة التي رسمها الشيخ محمد رشيد في محاضرة له بعنوان: بماذا أبدأ في دراسة الشعر القديم وحفظه»، وهي منشورة عبر الشبكة. ومن كان مهتمًا بتنمية ملكة الأدب ومعالجة النصوص وتحليلها فيقرأ الشعر والشعراء لابن قتيبة، والعمدة في محاسن الشعر وآدابه لابن رشيق القيرواني، والموشح في مآخذ العلماء على الشعراء للمرزباني، ونمط صعب ونمط مخيف لمحمود شاكر، وقراءة في الأدب القديم للدكتور محمد أبو موسى.'
+    - option: 7
+      resource: qra-a-fy-aladb-alqdym
+      role: optional
+      source_text: '-٣- نهاية الأرب في فنون الأدب للنويري. ثم يقرأ ما شاء من رياض الأدب، ويستعين المتخصص بالخطة التي رسمها الشيخ محمد رشيد في محاضرة له بعنوان: بماذا أبدأ في دراسة الشعر القديم وحفظه»، وهي منشورة عبر الشبكة. ومن كان مهتمًا بتنمية ملكة الأدب ومعالجة النصوص وتحليلها فيقرأ الشعر والشعراء لابن قتيبة، والعمدة في محاسن الشعر وآدابه لابن رشيق القيرواني، والموشح في مآخذ العلماء على الشعراء للمرزباني، ونمط صعب ونمط مخيف لمحمود شاكر، وقراءة في الأدب القديم للدكتور محمد أبو موسى.'
+resources:
+- slug: jwahr-aladb-fy-adbyat-winsha-lgha-alarb
+  kind: book
+  title: جواهر الأدب في أدبيات وإنشاء لغة العرب
+  author: أحمد الهاشمي
+  rights: unknown
+  status: published
+  links:
+  - label: ج1
+    url: https://s2.ketabonline.com/uploads/2020/04/397102190230594454.pdf
+  - label: ج2
+    url: https://s2.ketabonline.com/uploads/2020/04/1821579409466912356.pdf
+- slug: shrh-almalqat-alsba
+  kind: book
+  title: شرح المعلقات السبع
+  author: الزوزني
+  rights: unknown
+  status: published
+  archive_org_id: ar120vieux87
+  links:
+  - url: https://archive.org/download/ar120vieux87/%D8%A7%D9%84%D8%B2%D9%88%D8%B2%D9%86%D9%8A-%D8%B4%D8%B1%D8%AD%20%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B3%D8%A8%D8%B9.pdf
+- slug: shrh-almalqat
+  kind: video_series
+  title: شرح المعلقات
+  speaker: محمد رشيد
+  rights: embed_only
+  status: published
+  link_note: شرح معلقتي زهير ولبيد
+  youtube_videos:
+  - aU4j2WBnmpk
+  - l8Eq6yS67_E
+  - HKJez7dYx_w
+  - 5E7zixXrESg
+  - ehwWoFPTg1w
+  - huB92TWhcYE
+  - Eu-kldI2qQg
+  - bRDdfDXbbFE
+  - fYKGNXv2VzM
+  - AXxzS_dsvSw
+  - QuiKlVzgvDc
+  - TO9XJhp4bh0
+  - 7bP6FuX-cnM
+  - KbsPIwMaSLs
+  - Ggd5mQEySi0
+  - gu609Gwt7CI
+  - XrGmFEkos_s
+  - 7hy96J-ktzA
+  - 329OadJFyCo
+  - yHgT8P830cc
+  - G6esPMgnjZ0
+  - C7A9wlWvaQk
+  - Wa0IZbIYg54
+  - Xsw72iqLMjc
+  - lpCmydzRiJU
+  - F4UgOBWzmnc
+- slug: shrh-almalqat-lltbryzy
+  kind: video_series
+  title: شرح المعلقات للتبريزي
+  speaker: فخر الدين قباوة
+  rights: embed_only
+  status: published
+  youtube_playlist: PLFigL5L6-q2UfwC5imprAPmUpbNiFnHSx
+- slug: almalqat-alsba
+  kind: book
+  title: المعلقات السبع
+  rights: unknown
+  status: published
+  link_note: مع حواشٍ من شرح الزوزني
+  archive_org_id: fp134459_202603
+  links:
+  - url: https://archive.org/download/fp134459_202603/134459.pdf
+- slug: almntkhb-mn-adb-alarb
+  kind: book
+  title: المنتخب من أدب العرب
+  author: أحمد الإسكندري وآخرون
+  rights: unknown
+  status: published
+  archive_org_id: '20240115_20240115_1057'
+  links:
+  - url: https://archive.org/download/20240115_20240115_1057/%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AE%D8%A8%20%D9%85%D9%86%20%D8%A3%D8%AF%D8%A8%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%20%28%20%D8%A3%D8%B1%D8%A8%D8%B9%D8%A9%20%D8%A3%D8%AC%D8%B2%D8%A7%D8%A1%20%29%20%D8%8C%20%D8%A3%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%20%D9%88%20%D8%A3%D8%AD%D9%85%D8%AF%20%D8%A3%D9%85%D9%8A%D9%86%20%D9%88%20%D8%B9%D9%84%D9%8A%20%D8%A7%D9%84%D8%AC%D8%A7%D8%B1%D9%85%20%D9%88%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D8%A7%D9%84%D8%A8%D8%B4%D8%B1%D9%8A.pdf
+- slug: alwsyt-fy-aladb-alarby-wtarykhh
+  kind: book
+  title: الوسيط في الأدب العربي وتاريخه
+  author: أحمد الإسكندري ومصطفى العناني
+  rights: unknown
+  status: published
+  archive_org_id: ar120vieux59
+  links:
+  - url: https://archive.org/download/ar120vieux59/%D8%A3%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D8%A3%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%20%D9%88%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%B9%D9%86%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D9%88%D8%B3%D9%8A%D8%B7%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A3%D8%AF%D8%A8%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%20%D9%88%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%87.pdf
+- slug: almfsl-fy-tarykh-aladb-alarby
+  kind: book
+  title: المفصل في تاريخ الأدب العربي
+  author: علي الجارم وأصحابه
+  rights: unknown
+  status: published
+  links:
+  - label: ج1
+    url: https://www.noor-book.com/كتاب-المفصل-في-تاريخ-الادب-العربي-v-1-pdf
+  - label: ج2
+    url: https://www.noor-book.com/كتاب-المفصل-في-تاريخ-الادب-العربي-v-2-pdf
+- slug: jmhra-khtb-alarb
+  kind: book
+  title: جمهرة خطب العرب
+  author: أحمد زكي صفوت
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/جمهرة-خطب-العرب-في-عصور-العربية-الزاهرة-faebfa85ce174d63a7641b66ad469600
+- slug: jmhra-rsayl-alarb
+  kind: book
+  title: جمهرة رسائل العرب
+  author: أحمد زكي صفوت
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/جمهرة-رسائل-العرب-في-عصور-العربية-الزاهرة-0debf496561346c0a9bd4bf1a11d3f89
+- slug: alfdyla
+  kind: book
+  title: الفضيلة
+  author: مصطفى لطفي المنفلوطي
+  rights: unknown
+  status: published
+  archive_org_id: elshandawily12725
+  links:
+  - url: https://archive.org/download/elshandawily12725/%D8%A7%D9%84%D9%81%D8%B6%D9%8A%D9%84%D8%A9-%20%D9%85%D8%B5%D8%B7%D9%81%D9%8A%20%D9%84%D8%B7%D9%81%D9%8A%20%D8%A7%D9%84%D9%85%D9%86%D9%81%D9%84%D9%88%D8%B7%D9%8A.pdf
+- slug: alnzrat
+  kind: book
+  title: النظرات
+  author: مصطفى لطفي المنفلوطي
+  rights: unknown
+  status: published
+  archive_org_id: NazaratFP
+  links:
+  - url: https://archive.org/download/NazaratFP/Nazarat.pdf
+- slug: aswl-nqd-alshar
+  kind: video_series
+  title: أصول نقد الشعر
+  speaker: محمد رشيد
+  rights: embed_only
+  status: published
+  youtube_playlist: PL2-FkZlJhxqUGgBzBNcA8TGudMttVXLmY
+- slug: shrh-shar-amr-bn-aby-rbyaa
+  kind: video_series
+  title: شرح شعر عمر بن أبي ربيعة
+  speaker: محمد رشيد
+  rights: embed_only
+  status: published
+  youtube_playlist: PLkfzuFndEs6zv41W0rE4q48AxVwTH0pRB
+- slug: shrh-shar-aby-fras-alhmdany
+  kind: video_series
+  title: شرح شعر أبي فراس الحمداني
+  speaker: محمد رشيد
+  rights: embed_only
+  status: published
+  youtube_playlist: PL2-FkZlJhxqUbNE9RmQD9PbignyakPN4J
+- slug: why-alqlm
+  kind: book
+  title: وحي القلم
+  author: مصطفى صادق الرافعي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/وحي-القلم-ط-العصرية-b080fa55d8b64fa097cc78844ca63503
+- slug: fyd-alkhatr
+  kind: book
+  title: فيض الخاطر
+  author: أحمد أمين
+  rights: unknown
+  status: published
+  archive_org_id: faydkhater
+  links:
+  - url: https://archive.org/details/faydkhater
+- slug: albyan-waltbyyn
+  kind: book
+  title: البيان والتبيين
+  author: الجاحظ
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/البيان-والتبيين-ط-الخانجي-ت-هارون-bdeff69f7de34543b4a2125bb91b2275
+- slug: adb-alkatb
+  kind: book
+  title: أدب الكاتب
+  author: ابن قتيبة
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/أدب-الكاتب-c6e3576a01744a4ca8df896e4237bb5d
+- slug: ashaar-alshara-alsta-aljahlyyn
+  kind: book
+  title: أشعار الشعراء الستة الجاهليين
+  author: الأعلم الشنتمري
+  rights: unknown
+  status: published
+  archive_org_id: ar102arab42
+  links:
+  - url: https://archive.org/download/ar102arab42/%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%85%20%D8%A7%D9%84%D8%B4%D9%86%D8%AA%D9%85%D8%B1%D9%8A-%D8%A3%D8%B4%D8%B9%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D8%A7%D8%A1%20%D8%A7%D9%84%D8%B3%D8%AA%D8%A9%20%D8%A7%D9%84%D8%AC%D8%A7%D9%87%D9%84%D9%8A%D9%8A%D9%86.pdf
+- slug: shrh-dywan-alhmasa
+  kind: book
+  title: شرح ديوان الحماسة
+  author: المرزوقي
+  rights: unknown
+  status: published
+  archive_org_id: WAQ73795_411
+  links:
+  - url: https://archive.org/download/WAQ73795_411/73795.pdf
+- slug: nhaya-alarb-fy-fnwn-aladb
+  kind: book
+  title: نهاية الأرب في فنون الأدب
+  author: النويري
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/نهاية-الأرب-في-فنون-الأدب--ط-العلمية-266af6bfe47e4eedb2d00b208afe9207
+- slug: bmadha-abda-fy-drasa-alshar-alqdym-whfzh
+  kind: video_series
+  title: بماذا أبدأ في دراسة الشعر القديم وحفظه
+  speaker: محمد رشيد
+  rights: embed_only
+  status: draft
+  youtube_videos: []
+- slug: alshar-walshara
+  kind: book
+  title: الشعر والشعراء
+  author: ابن قتيبة
+  rights: unknown
+  status: published
+  archive_org_id: FP145516
+  links:
+  - url: https://archive.org/download/FP145516/145516.pdf
+- slug: alamda-fy-mhasn-alshar-wadabh
+  kind: book
+  title: العمدة في محاسن الشعر وآدابه
+  author: ابن رشيق القيرواني
+  rights: unknown
+  status: published
+  archive_org_id: '20240829_20240829_1437'
+  links:
+  - url: https://archive.org/download/20240829_20240829_1437/%D8%A7%D9%84%D8%B9%D9%85%D8%AF%D8%A9_%D9%81%D9%8A_%D9%85%D8%AD%D8%A7%D8%B3%D9%86_%D8%A7%D9%84%D8%B4%D8%B9%D8%B1_%D9%88%D8%A2%D8%AF%D8%A7%D8%A8%D9%87_%D9%88%D9%86%D9%82%D8%AF%D9%87_%D8%A7%D8%A8%D9%86_%D8%B1%D8%B4%D9%8A%D9%82_%D8%A7%D9%84%D9%82%D9%8A%D8%B1%D9%88%D8%A7%D9%86%D9%8A.pdf
+- slug: almwshh-fy-makhdh-alalma-ala-alshara
+  kind: book
+  title: الموشح في مآخذ العلماء على الشعراء
+  author: المرزباني
+  rights: unknown
+  status: published
+  archive_org_id: waq71182
+  links:
+  - url: https://archive.org/download/waq71182/71182.pdf
+- slug: nmt-sab-wnmt-mkhyf
+  kind: book
+  title: نمط صعب ونمط مخيف
+  author: محمود شاكر
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/24849
+- slug: qra-a-fy-aladb-alqdym
+  kind: book
+  title: قراءة في الأدب القديم
+  author: محمد محمد أبو موسى
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/قراءة-في-الأدب-القديم-2403df374d3a40e2a285a566763f54c1

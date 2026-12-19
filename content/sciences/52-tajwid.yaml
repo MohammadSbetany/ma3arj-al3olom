@@ -1,0 +1,288 @@
+slug: tajwid
+parent: tafsir
+title: أحكام التلاوة والتجويد
+sort: 45
+assistant_mode: topic
+source_pages:
+- 525
+- 526
+stages:
+- number: 1
+  title: المرحلة الأولى
+  source_page: 525
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: thqyq-almnal-bshrh-thfa-alatfal
+      role: core
+      source_text: ١- تحقيق المنال بشرح تحفة الأطفال للشيخ سليمان
+  - rule: all
+    items:
+    - option: 1
+      resource: altjwyd-almysr
+      role: core
+      source_text: ٢- التجويد الميسر الصادر عن مجمع الملك فهد، وهو من إعداد جماعة من العلماء واعلم أنه لا بد من تلقي أحكام التجويد على شيخ متقن، بالإضافة إلى كثرة الاستماع للمصاحف المرتلة، وأوصي بالسماع للشيخ الحصري والمنشاوي ومحمد أيوب.
+    - option: 2
+      resource: almshf-almrtl
+      role: core
+    - option: 3
+      resource: almshf-almrtl-2
+      role: core
+    - option: 4
+      resource: almshf-almrtl-3
+      role: core
+- number: 2
+  title: المرحلة الثانية
+  source_page: 525
+  groups:
+  - rule: choose
+    choose_n: 1
+    items:
+    - option: 1
+      resource: shrh-almqdma-aljzrya
+      role: core
+      source_text: ١- شرح المقدمة الجزرية للدكتور غانم قدوري الحمد، أو الفوائد التجويدية في شرح المقدمة الجزرية لموسى عبد الرازق.
+    - option: 2
+      resource: alfwayd-altjwydya-fy-shrh-almqdma-aljzrya
+      role: core
+      source_text: ١- شرح المقدمة الجزرية للدكتور غانم قدوري الحمد، أو الفوائد التجويدية في شرح المقدمة الجزرية لموسى عبد الرازق.
+  - rule: all
+    items:
+    - option: 1
+      resource: drws-ahkam-altlawa-waltjwyd
+      role: core
+      source_text: ٢- الاستماع لدروس أحكام التلاوة والتجويد للشيخ أيمن سويد، وهي منشورة عبر الشبكة.
+  - rule: choose
+    choose_n: 1
+    items:
+    - option: 1
+      resource: ghaya-almryd-fy-alm-altjwyd
+      role: core
+      source_text: ٣- غاية المريد في علم التجويد لعطية قابل صقر، أو المغني في علم التجويد للدكتور عبد الرحمن الجمل.
+    - option: 2
+      resource: almghny-fy-alm-altjwyd
+      role: core
+      source_text: ٣- غاية المريد في علم التجويد لعطية قابل صقر، أو المغني في علم التجويد للدكتور عبد الرحمن الجمل.
+  - rule: all
+    items:
+    - option: 1
+      resource: altnbyh-ala-allhn-aljly-wallhn-alkhfy
+      role: core
+      source_text: '- التنبيه على اللحن الخفي واللحن الجلي للإمام السعيدي، تحقيق غانم قدوري الحمد.'
+  - rule: all
+    items:
+    - option: 1
+      resource: byan-alaywb-alty-yjb-an-yjtnbha-alqra
+      role: core
+      source_text: ه بيان العيوب التي يجب أن يجتنبها القراء للإمام ابن البَنَّاء الحنبلي، تحقيق الدكتور غانم قدوري الحمد.
+  - rule: all
+    items:
+    - option: 1
+      resource: allhn-fy-qra-a-alqran-alkrym
+      role: core
+      source_text: '- اللحن في قراءة القرآن الكريم للشيخ علي بن سعد الغامدي. وإذا أراد التوسع قرأ التمهيد في علم التجويد للإمام ابن الجزري، تحقيق الدكتور غانم قدوري الحمد، والعميد في علم التجويد للشيخ محمود بن علي بسة المصري.'
+    - option: 2
+      resource: altmhyd-fy-alm-altjwyd
+      role: optional
+      source_text: '- اللحن في قراءة القرآن الكريم للشيخ علي بن سعد الغامدي. وإذا أراد التوسع قرأ التمهيد في علم التجويد للإمام ابن الجزري، تحقيق الدكتور غانم قدوري الحمد، والعميد في علم التجويد للشيخ محمود بن علي بسة المصري.'
+    - option: 3
+      resource: alamyd-fy-alm-altjwyd
+      role: optional
+      source_text: '- اللحن في قراءة القرآن الكريم للشيخ علي بن سعد الغامدي. وإذا أراد التوسع قرأ التمهيد في علم التجويد للإمام ابن الجزري، تحقيق الدكتور غانم قدوري الحمد، والعميد في علم التجويد للشيخ محمود بن علي بسة المصري.'
+- number: 3
+  title: المرحلة الثالثة
+  source_page: 526
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: shrh-qsyda-aby-mzahm-alkhaqany
+      role: core
+      source_text: -١- شرح رائية الخاقاني للإمام أبي عمرو الداني، تحقيق غازي العمري. - الرعاية لتجويد القراءة وتحقيق لفظ التلاوة للإمام مكي بن أبي طالب، تحقيق الدكتور أحمد فرحات
+    - option: 2
+      resource: alraaya-ltjwyd-alqra-a-wthqyq-lfz-altlawa
+      role: core
+      source_text: -١- شرح رائية الخاقاني للإمام أبي عمرو الداني، تحقيق غازي العمري. - الرعاية لتجويد القراءة وتحقيق لفظ التلاوة للإمام مكي بن أبي طالب، تحقيق الدكتور أحمد فرحات
+  - rule: all
+    items:
+    - option: 1
+      resource: hdaya-alqary-ila-tjwyd-klam-albary
+      role: core
+      source_text: ٣- هداية القاري إلى تجويد كلام الباري للشيخ عبد الفتاح المَرْصَفِي وهو كتاب نفيس لا يستغني عنه طالب هذا الفن.
+  - rule: all
+    items:
+    - option: 1
+      resource: althdyd-fy-alitqan-waltjwyd
+      role: core
+      source_text: ٤- التحديد في الإتقان والتجويد للإمام الداني، تحقيق غانم قدوري الحمد. الدراسات الصوتية عند علماء التجويد للدكتور غانم قدوري الحمد.
+    - option: 2
+      resource: aldrasat-alswtya-and-alma-altjwyd
+      role: core
+      source_text: ٤- التحديد في الإتقان والتجويد للإمام الداني، تحقيق غانم قدوري الحمد. الدراسات الصوتية عند علماء التجويد للدكتور غانم قدوري الحمد.
+  - rule: all
+    items:
+    - option: 1
+      resource: jhd-almql
+      role: core
+      source_text: ٦- جهد المقل للإمام المرعشي وهذا الكتاب نافع أيضًا لطلبة علم القراءات وعلم اللغة.
+resources:
+- slug: thqyq-almnal-bshrh-thfa-alatfal
+  kind: book
+  title: تحقيق المنال بشرح تحفة الأطفال
+  author: سليمان الحربي
+  rights: unknown
+  status: draft
+  links: []
+- slug: altjwyd-almysr
+  kind: book
+  title: التجويد الميسر
+  author: مجمع الملك فهد
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=15074
+- slug: almshf-almrtl
+  kind: video_series
+  title: المصحف المرتل
+  speaker: محمود خليل الحصري
+  rights: embed_only
+  status: published
+  youtube_playlist: PL7itay8SQqIoasovUdBVxHKOiPL8mkt5G
+- slug: almshf-almrtl-2
+  kind: video_series
+  title: المصحف المرتل
+  speaker: محمد صديق المنشاوي
+  rights: embed_only
+  status: published
+  youtube_playlist: PLqO5zpIdMQf-68yQ9nXc_bYmJQRFQj7sc
+- slug: almshf-almrtl-3
+  kind: video_series
+  title: المصحف المرتل
+  speaker: محمد أيوب
+  rights: embed_only
+  status: published
+  youtube_playlist: PL_vt78Wjpa8QCaVYmATX6WAatoN4d-pgV
+- slug: shrh-almqdma-aljzrya
+  kind: book
+  title: شرح المقدمة الجزرية
+  author: غانم قدوري الحمد
+  rights: unknown
+  status: draft
+  links: []
+- slug: alfwayd-altjwydya-fy-shrh-almqdma-aljzrya
+  kind: book
+  title: الفوائد التجويدية في شرح المقدمة الجزرية
+  author: عبد الرازق موسى
+  rights: unknown
+  status: draft
+  links: []
+- slug: drws-ahkam-altlawa-waltjwyd
+  kind: video_series
+  title: دروس أحكام التلاوة والتجويد
+  speaker: أيمن سويد
+  rights: embed_only
+  status: published
+  youtube_playlist: PLJi21Zen45zQfA0unCRScc_PuUSh02gjl
+- slug: ghaya-almryd-fy-alm-altjwyd
+  kind: book
+  title: غاية المريد في علم التجويد
+  author: عطية قابل نصر
+  rights: unknown
+  status: published
+  archive_org_id: FP46034
+  links:
+  - url: https://archive.org/download/FP46034/46034.pdf
+- slug: almghny-fy-alm-altjwyd
+  kind: book
+  title: المغني في علم التجويد
+  author: عبد الرحمن الجمل
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-المغني-في-علم-التجويد-pdf
+- slug: altnbyh-ala-allhn-aljly-wallhn-alkhfy
+  kind: book
+  title: التنبيه على اللحن الجلي واللحن الخفي
+  author: السعيدي
+  rights: unknown
+  status: published
+  archive_org_id: mahmouedss_yahoo_201706
+  links:
+  - url: https://archive.org/download/mahmouedss_yahoo_201706/%D8%A7%D9%84%D8%AA%D9%86%D8%A8%D9%8A%D9%87%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D8%AD%D9%86%20%D8%A7%D9%84%D8%AC%D9%84%D9%8A%20%D9%88%D8%A7%D9%84%D9%84%D8%AD%D9%86%20%D8%A7%D9%84%D8%AE%D9%81%D9%8A%20%D9%84%D9%84%D8%B3%D8%B9%D9%8A%D8%AF%D9%8A%20%D8%AA%20%D8%BA%D8%A7%D9%86%D9%85%20%D9%82%D8%AF%D9%88%D8%B1%D9%8A.pdf
+- slug: byan-alaywb-alty-yjb-an-yjtnbha-alqra
+  kind: book
+  title: بيان العيوب التي يجب أن يجتنبها القراء
+  author: ابن البناء الحنبلي
+  rights: unknown
+  status: published
+  archive_org_id: 0560Pdf
+  links:
+  - url: https://archive.org/download/0560Pdf/0560%20%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%D9%83%D8%AA%D8%A7%D8%A8%20%20%20%20pdf%20%20%20%D8%A8%D9%8A%D8%A7%D9%86%20%D8%A7%D9%84%D8%B9%D9%8A%D9%88%D8%A8%20%D8%A7%D9%84%D8%AA%D9%8A%20%D9%8A%D8%AC%D8%A8%20%D8%A3%D9%86%20%D9%8A%D8%AC%D8%AA%D9%86%D8%A8%D9%87%D8%A7%20%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1.pdf
+- slug: allhn-fy-qra-a-alqran-alkrym
+  kind: book
+  title: اللحن في قراءة القرآن الكريم
+  author: علي بن سعد الغامدي
+  rights: unknown
+  status: draft
+  links: []
+- slug: altmhyd-fy-alm-altjwyd
+  kind: book
+  title: التمهيد في علم التجويد
+  author: ابن الجزري
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/2893611978602021880.pdf
+- slug: alamyd-fy-alm-altjwyd
+  kind: book
+  title: العميد في علم التجويد
+  author: محمود بن علي بسة المصري
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/97673
+- slug: shrh-qsyda-aby-mzahm-alkhaqany
+  kind: book
+  title: شرح قصيدة أبي مزاحم الخاقاني
+  author: أبو عمرو الداني
+  rights: unknown
+  status: published
+  archive_org_id: sa71mir_gmail_201602
+  links:
+  - url: https://archive.org/details/sa71mir_gmail_201602
+- slug: alraaya-ltjwyd-alqra-a-wthqyq-lfz-altlawa
+  kind: book
+  title: الرعاية لتجويد القراءة وتحقيق لفظ التلاوة
+  author: مكي بن أبي طالب
+  rights: unknown
+  status: published
+  archive_org_id: alfirdwsiy2018_gmail_1090_201809
+  links:
+  - url: https://archive.org/download/alfirdwsiy2018_gmail_1090_201809/%D8%A7%D9%84%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9%20%D9%84%D8%AA%D8%AC%D9%88%D9%8A%D8%AF%20%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A9%20%D9%88%D8%AA%D8%AD%D9%82%D9%8A%D9%82%20%D9%84%D9%81%D8%B8%20%D8%A7%D9%84%D8%AA%D9%84%D8%A7%D9%88%D8%A9%20%D9%84%D9%85%D9%83%D9%8A%20%D8%A8%D9%86%20%D8%A3%D8%A8%D9%8A%20%D8%B7%D8%A7%D9%84%D8%A8%20%D8%A7%D9%84%D9%82%D9%8A%D8%B3%D9%8A%20%20%D9%83%D8%AA%D8%A7%D8%A8%20%20%20%D8%A7%D9%82%D8%B1%D8%A7%20%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%201090.pdf
+- slug: hdaya-alqary-ila-tjwyd-klam-albary
+  kind: book
+  title: هداية القاري إلى تجويد كلام الباري
+  author: عبد الفتاح المرصفي
+  rights: unknown
+  status: published
+  archive_org_id: FP31087
+  links:
+  - url: https://archive.org/download/FP31087/31087.pdf
+- slug: althdyd-fy-alitqan-waltjwyd
+  kind: book
+  title: التحديد في الإتقان والتجويد
+  author: أبو عمرو الداني
+  rights: unknown
+  status: published
+  archive_org_id: 56488waq
+  links:
+  - url: https://www.archive.org/download/56488waq/56488.pdf
+- slug: aldrasat-alswtya-and-alma-altjwyd
+  kind: book
+  title: الدراسات الصوتية عند علماء التجويد
+  author: غانم قدوري الحمد
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-الدراسات-الصوتيه-عند-علماء-التجويد-pdf

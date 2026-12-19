@@ -1,0 +1,47 @@
+slug: ishtiqaq
+parent: arabiyya
+title: الاشتقاق
+sort: 7
+assistant_mode: topic
+source_pages:
+- 457
+- 457
+stages:
+- number: 1
+  title: الاشتقاق
+  source_page: 457
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: alashtqaq
+      role: core
+      source_text: -١ الاشتقاق لعبد الله أمين.
+  - rule: all
+    items:
+    - option: 1
+      resource: mqayys-allgha
+      role: core
+      source_text: ٢- مقاييس اللغة لابن فارس.
+  - rule: all
+    items:
+    - option: 1
+      resource: almajm-alashtqaqy-almwsl
+      role: core
+      source_text: ٣- المعجم الاشتقاقي المؤصل لمحمد حسن جبل. علم
+resources:
+- slug: alashtqaq
+  kind: book
+  title: الاشتقاق
+  author: عبد الله أمين
+  rights: unknown
+  status: draft
+  links: []
+- slug: almajm-alashtqaqy-almwsl
+  kind: book
+  title: المعجم الاشتقاقي المؤصل
+  author: محمد حسن جبل
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/2897886916002108888.pdf

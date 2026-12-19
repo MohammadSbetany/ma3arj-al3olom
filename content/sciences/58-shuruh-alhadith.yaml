@@ -1,0 +1,364 @@
+slug: shuruh-alhadith
+parent: sunna
+title: شروح كتب الحديث
+sort: 50
+assistant_mode: topic
+source_pages:
+- 539
+- 541
+stages:
+- number: 1
+  title: المرحلة الأولى
+  source_page: 539
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: shrh-alarbayn-alnwwya
+      role: core
+      source_text: ١- شرح الأربعين النووية لابن عثيمين.
+  - rule: all
+    items:
+    - option: 1
+      resource: fdl-allh-alsmd-fy-twdyh-aladb-almfrd
+      role: core
+      source_text: '- فضل الله الصمد في توضيح الأدب المفرد لفضل الله الجيلاني.'
+- number: 2
+  title: المرحلة الثانية
+  source_page: 539
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: dlyl-alfalhyn-ltrq-ryad-alsalhyn
+      role: core
+      source_text: ١- دليل الفالحين لطرق رياض الصالحين لمحمد بن علان الصديقي، وهذا كتاب نفيس.
+  - rule: all
+    items:
+    - option: 1
+      resource: fyd-alqdyr-shrh-aljama-alsghyr
+      role: core
+      source_text: ٢- فيض القدير شرح الجامع الصغير للإمام المناوي، ويكتفي به، وحيث أراد التوسع فيقرأ «التنوير شرح الجامع الصغير للإمام الصنعاني، تحقيق الدكتور (۱) انظر التعريف ببرنامج حفظ السنة للشيخ ومنهجه في اختيار الأحاديث وكتبه المعتمدة عبر الشبكة. محمد إسحاق إبراهيم.
+    - option: 2
+      resource: altnwyr-shrh-aljama-alsghyr
+      role: optional
+      source_text: ٢- فيض القدير شرح الجامع الصغير للإمام المناوي، ويكتفي به، وحيث أراد التوسع فيقرأ «التنوير شرح الجامع الصغير للإمام الصنعاني، تحقيق الدكتور (۱) انظر التعريف ببرنامج حفظ السنة للشيخ ومنهجه في اختيار الأحاديث وكتبه المعتمدة عبر الشبكة. محمد إسحاق إبراهيم.
+- number: 3
+  title: المرحلة الثالثة
+  source_page: 540
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: shrh-alnwwy-ala-mslm-almnhaj
+      role: core
+      source_text: '١- منهاج المحدثين وسبيل طالبيه المحققين في شرح صحيح أبي الحسين مسلم بن الحجاج القشيري للإمام النووي المشهور بشرح النووي على مسلم ط. دار المنهاج القويم تحقيق الدكتور مازن السرساوي، أو ط. مؤسسة المختار، تحقيق رضوان رضوان المفهم وإذا أراد التوسع فيقرأ إكمال المُعلم شرح مسلم للقاضي عياض، أو لما أُشكل من كتاب تلخيص مسلم لأبي العباس القرطبي، تحقيق وتعليق: محي الدين ديب مستو وآخرين أو فتح المنعم شرح صحيح مسلم للدكتور موسى شاهين، وهو كتاب معاصر سهل، حسن الترتيب كثير الفوائد، أو البحر المحيط الثجاج في شرح صحيح الإمام مسلم بن الحجاج للعلامة محمد بن علي آدم الأثيوبي. ط. دار ابن الجوزي.'
+    - option: 2
+      resource: ikmal-almalm-bfwayd-mslm
+      role: optional
+      source_text: '١- منهاج المحدثين وسبيل طالبيه المحققين في شرح صحيح أبي الحسين مسلم بن الحجاج القشيري للإمام النووي المشهور بشرح النووي على مسلم ط. دار المنهاج القويم تحقيق الدكتور مازن السرساوي، أو ط. مؤسسة المختار، تحقيق رضوان رضوان المفهم وإذا أراد التوسع فيقرأ إكمال المُعلم شرح مسلم للقاضي عياض، أو لما أُشكل من كتاب تلخيص مسلم لأبي العباس القرطبي، تحقيق وتعليق: محي الدين ديب مستو وآخرين أو فتح المنعم شرح صحيح مسلم للدكتور موسى شاهين، وهو كتاب معاصر سهل، حسن الترتيب كثير الفوائد، أو البحر المحيط الثجاج في شرح صحيح الإمام مسلم بن الحجاج للعلامة محمد بن علي آدم الأثيوبي. ط. دار ابن الجوزي.'
+    - option: 3
+      resource: almfhm-lma-ashkl-mn-tlkhys-ktab-mslm
+      role: optional
+      source_text: '١- منهاج المحدثين وسبيل طالبيه المحققين في شرح صحيح أبي الحسين مسلم بن الحجاج القشيري للإمام النووي المشهور بشرح النووي على مسلم ط. دار المنهاج القويم تحقيق الدكتور مازن السرساوي، أو ط. مؤسسة المختار، تحقيق رضوان رضوان المفهم وإذا أراد التوسع فيقرأ إكمال المُعلم شرح مسلم للقاضي عياض، أو لما أُشكل من كتاب تلخيص مسلم لأبي العباس القرطبي، تحقيق وتعليق: محي الدين ديب مستو وآخرين أو فتح المنعم شرح صحيح مسلم للدكتور موسى شاهين، وهو كتاب معاصر سهل، حسن الترتيب كثير الفوائد، أو البحر المحيط الثجاج في شرح صحيح الإمام مسلم بن الحجاج للعلامة محمد بن علي آدم الأثيوبي. ط. دار ابن الجوزي.'
+    - option: 4
+      resource: fth-almnam-shrh-shyh-mslm
+      role: optional
+      source_text: '١- منهاج المحدثين وسبيل طالبيه المحققين في شرح صحيح أبي الحسين مسلم بن الحجاج القشيري للإمام النووي المشهور بشرح النووي على مسلم ط. دار المنهاج القويم تحقيق الدكتور مازن السرساوي، أو ط. مؤسسة المختار، تحقيق رضوان رضوان المفهم وإذا أراد التوسع فيقرأ إكمال المُعلم شرح مسلم للقاضي عياض، أو لما أُشكل من كتاب تلخيص مسلم لأبي العباس القرطبي، تحقيق وتعليق: محي الدين ديب مستو وآخرين أو فتح المنعم شرح صحيح مسلم للدكتور موسى شاهين، وهو كتاب معاصر سهل، حسن الترتيب كثير الفوائد، أو البحر المحيط الثجاج في شرح صحيح الإمام مسلم بن الحجاج للعلامة محمد بن علي آدم الأثيوبي. ط. دار ابن الجوزي.'
+    - option: 5
+      resource: albhr-almhyt-althjaj-fy-shrh-shyh-alimam-mslm-bn
+      role: optional
+      source_text: '١- منهاج المحدثين وسبيل طالبيه المحققين في شرح صحيح أبي الحسين مسلم بن الحجاج القشيري للإمام النووي المشهور بشرح النووي على مسلم ط. دار المنهاج القويم تحقيق الدكتور مازن السرساوي، أو ط. مؤسسة المختار، تحقيق رضوان رضوان المفهم وإذا أراد التوسع فيقرأ إكمال المُعلم شرح مسلم للقاضي عياض، أو لما أُشكل من كتاب تلخيص مسلم لأبي العباس القرطبي، تحقيق وتعليق: محي الدين ديب مستو وآخرين أو فتح المنعم شرح صحيح مسلم للدكتور موسى شاهين، وهو كتاب معاصر سهل، حسن الترتيب كثير الفوائد، أو البحر المحيط الثجاج في شرح صحيح الإمام مسلم بن الحجاج للعلامة محمد بن علي آدم الأثيوبي. ط. دار ابن الجوزي.'
+  - rule: all
+    items:
+    - option: 1
+      resource: fth-albary-shrh-shyh-albkhary
+      role: core
+      source_text: ٢- فتح الباري شرح صحيح البخاري للحافظ ابن حجر، وهذا عمدة الشروح، فيكتفي به، ويمكن أن يتمهد قبله بشرح الخطابي، وهو بالغ الاختصار. وإذا أراد التوسع في شروح الصحيح.. قرأ عمدة القاري للعيني، وهو أحسن ترتيبا من فتح الباري، أو التوضيح لشرح الجامع الصحيح للإمام ابن الملقن ، ط. وزارة الأوقاف القطرية وغير ذلك.
+    - option: 2
+      resource: aalam-alhdyth-shrh-shyh-albkhary
+      role: optional
+    - option: 3
+      resource: amda-alqary-shrh-shyh-albkhary
+      role: optional
+      source_text: ٢- فتح الباري شرح صحيح البخاري للحافظ ابن حجر، وهذا عمدة الشروح، فيكتفي به، ويمكن أن يتمهد قبله بشرح الخطابي، وهو بالغ الاختصار. وإذا أراد التوسع في شروح الصحيح.. قرأ عمدة القاري للعيني، وهو أحسن ترتيبا من فتح الباري، أو التوضيح لشرح الجامع الصحيح للإمام ابن الملقن ، ط. وزارة الأوقاف القطرية وغير ذلك.
+    - option: 4
+      resource: altwdyh-lshrh-aljama-alshyh
+      role: optional
+      source_text: ٢- فتح الباري شرح صحيح البخاري للحافظ ابن حجر، وهذا عمدة الشروح، فيكتفي به، ويمكن أن يتمهد قبله بشرح الخطابي، وهو بالغ الاختصار. وإذا أراد التوسع في شروح الصحيح.. قرأ عمدة القاري للعيني، وهو أحسن ترتيبا من فتح الباري، أو التوضيح لشرح الجامع الصحيح للإمام ابن الملقن ، ط. وزارة الأوقاف القطرية وغير ذلك.
+- number: 4
+  title: المرحلة الرابعة
+  source_page: 540
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: maalm-alsnn
+      role: core
+      source_text: '١- معالم السنن شرح سنن أبي داود للإمام الخطابي، ويكتفي به إذا قرأ شرح الصحيحين أو أحدهما، وحيث أراد التوسع فيقرأ شرح سنن أبي داود لابن رسلان، تحقيق: خالد الرباط وآخرين ط. دار الفلاح، وهو شرح نفيس، أو كتاب عون المعبود شرح سنن أبي داود للعظيم آبادي، أو حاشية ابن القيم على سنن أبي داود، أو شرح العيني، ويمكن الاكتفاء به.'
+    - option: 2
+      resource: shrh-snn-aby-dawd
+      role: optional
+      source_text: '١- معالم السنن شرح سنن أبي داود للإمام الخطابي، ويكتفي به إذا قرأ شرح الصحيحين أو أحدهما، وحيث أراد التوسع فيقرأ شرح سنن أبي داود لابن رسلان، تحقيق: خالد الرباط وآخرين ط. دار الفلاح، وهو شرح نفيس، أو كتاب عون المعبود شرح سنن أبي داود للعظيم آبادي، أو حاشية ابن القيم على سنن أبي داود، أو شرح العيني، ويمكن الاكتفاء به.'
+    - option: 3
+      resource: awn-almabwd-shrh-snn-aby-dawd
+      role: optional
+      source_text: '١- معالم السنن شرح سنن أبي داود للإمام الخطابي، ويكتفي به إذا قرأ شرح الصحيحين أو أحدهما، وحيث أراد التوسع فيقرأ شرح سنن أبي داود لابن رسلان، تحقيق: خالد الرباط وآخرين ط. دار الفلاح، وهو شرح نفيس، أو كتاب عون المعبود شرح سنن أبي داود للعظيم آبادي، أو حاشية ابن القيم على سنن أبي داود، أو شرح العيني، ويمكن الاكتفاء به.'
+    - option: 4
+      resource: hashya-abn-alqym-ala-snn-aby-dawd-thdhyb-alsnn
+      role: optional
+      source_text: '١- معالم السنن شرح سنن أبي داود للإمام الخطابي، ويكتفي به إذا قرأ شرح الصحيحين أو أحدهما، وحيث أراد التوسع فيقرأ شرح سنن أبي داود لابن رسلان، تحقيق: خالد الرباط وآخرين ط. دار الفلاح، وهو شرح نفيس، أو كتاب عون المعبود شرح سنن أبي داود للعظيم آبادي، أو حاشية ابن القيم على سنن أبي داود، أو شرح العيني، ويمكن الاكتفاء به.'
+    - option: 5
+      resource: shrh-snn-aby-dawd-2
+      role: optional
+      source_text: '١- معالم السنن شرح سنن أبي داود للإمام الخطابي، ويكتفي به إذا قرأ شرح الصحيحين أو أحدهما، وحيث أراد التوسع فيقرأ شرح سنن أبي داود لابن رسلان، تحقيق: خالد الرباط وآخرين ط. دار الفلاح، وهو شرح نفيس، أو كتاب عون المعبود شرح سنن أبي داود للعظيم آبادي، أو حاشية ابن القيم على سنن أبي داود، أو شرح العيني، ويمكن الاكتفاء به.'
+  - rule: all
+    items:
+    - option: 1
+      resource: thfa-alahwdhy-bshrh-jama-altrmdhy
+      role: core
+      source_text: '- تحفة الأحوذي بشرح جامع الترمذي للمباركفوري.'
+  - rule: all
+    items:
+    - option: 1
+      resource: hashya-alsywty-ala-snn-alnsayy
+      role: core
+      source_text: ٣- حاشية السيوطي على سنن النسائي، وإذا أراد التوسع فيقرأ شرح سنن النسائي المسمى بذخيرة العقبى في شرح المجتبى للعلامة محمد بن علي آدم الأثيوبي.
+    - option: 2
+      resource: dhkhyra-alaqba-fy-shrh-almjtba
+      role: optional
+      source_text: ٣- حاشية السيوطي على سنن النسائي، وإذا أراد التوسع فيقرأ شرح سنن النسائي المسمى بذخيرة العقبى في شرح المجتبى للعلامة محمد بن علي آدم الأثيوبي.
+  - rule: all
+    items:
+    - option: 1
+      resource: msbah-alzjaja-hashya-alsywty-ala-snn-abn-majh
+      role: core
+    - option: 2
+      resource: msharq-alanwar-alwhaja-wmtala-alasrar-albhaja
+      role: optional
+      source_text: ٤- حاشية السيوطي على سنن ابن ماجه، وإذا أراد التوسع فيقرأ «مشارق الأنوار الوهاجة ومطالع الأسرار البهاجة في شرح سنن الإمام ابن ماجه للعلامة محمد بن علي آدم الأثيوبي. نفيس.
+  - rule: all
+    items:
+    - option: 1
+      resource: altmhyd-lma-fy-almwta-mn-almaany-walasanyd
+      role: core
+      source_text: ه التمهيد لما في الموطأ من المعاني والأسانيد للإمام ابن عبد البر.
+  - rule: all
+    items:
+    - option: 1
+      resource: mrqaa-almfatyh-shrh-mshkaa-almsabyh
+      role: core
+      source_text: ٦- مرقاة المفاتيح شرح مشكاة المصابيح للملا علي القاري، وهو كتاب السنة. وبعد هذا السرد أوصي بشرح الصحيحين، فمن ضبط شرحًا واحدًا لكلّ منهما حاز الخير من طرفيه، وتيسرت له بقية شروح ولعل الله يقيض من يشرح زوائد بقية الكتب التسعة في كتاب واحد؛ ليتيسر الإلمام بمعاني السنة، ونجاة من التكرار الكثير في هذه الشروح، ويمكن أن يُستفاد إحصاء ذلك من مشروع الشيخ صالح الشامي وكذلك الشيخ يحيى اليحيى في جمعهما للزوائد.
+resources:
+- slug: shrh-alarbayn-alnwwya
+  kind: book
+  title: شرح الأربعين النووية
+  author: ابن عثيمين
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/1126442894256309190.pdf
+- slug: fdl-allh-alsmd-fy-twdyh-aladb-almfrd
+  kind: book
+  title: فضل الله الصمد في توضيح الأدب المفرد
+  author: فضل الله الجيلاني
+  rights: unknown
+  status: published
+  link_note: الجزء الأول
+  archive_org_id: AAskZad-1154930
+  links:
+  - url: https://archive.org/download/AAskZad-1154930/Book%20%D9%81%D8%B6%D9%84%20%D8%A7%D9%84%D9%84%D9%87%20%D8%A7%D9%84%D8%B5%D9%85%D8%AF%20%D9%81%D9%8A%20%D8%AA%D9%88%D8%B6%D9%8A%D8%AD%20%D8%A7%D9%84%D8%A3%D8%AF%D8%A8%20%D8%A7%D9%84%D9%85%D9%81%D8%B1%D8%AF%20%D9%84%D8%A3%D8%A8%D9%8A%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A8%D9%86%20%D8%A5%D8%B3%D9%85%D8%A7%D8%B9%D9%8A%D9%84%20%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A%20.%20%D8%A7%D9%84%D8%AC%D8%B2%D8%A1%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%20%5B1154930%5D%20---%20%D9%81%D8%B6%D9%84%20%D8%A7%D9%84%D9%84%D9%87%20%D8%A7%D9%84%D8%AC%D9%8A%D9%84%D8%A7%D9%86%D9%8A%20%28%D9%85%D8%A4%D9%84%D9%81%29.pdf
+- slug: dlyl-alfalhyn-ltrq-ryad-alsalhyn
+  kind: book
+  title: دليل الفالحين لطرق رياض الصالحين
+  author: ابن علان الصديقي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/دليل-الفالحين-لطرق-رياض-الصالحين-4419fa650f89482e977131b473db7080
+- slug: fyd-alqdyr-shrh-aljama-alsghyr
+  kind: book
+  title: فيض القدير شرح الجامع الصغير
+  author: المناوي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/فيض-القدير-شرح-الجامع-الصغير-ط-العلمية-b6fa23be58d54769a99df88cd7f0d5ed
+- slug: altnwyr-shrh-aljama-alsghyr
+  kind: book
+  title: التنوير شرح الجامع الصغير
+  author: الصنعاني
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/التنوير-شرح-الجامع-الصغير-f00b6f72c90c40de8c43a331845cf128
+- slug: shrh-alnwwy-ala-mslm-almnhaj
+  kind: book
+  title: شرح النووي على مسلم (المنهاج)
+  author: النووي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/المنهاج-في-شرح-صحيح-مسلم-بن-الحجاج-صحيح-مسلم-بشرح-النووي-ط-المصرية-القديمة-b7b7a03127aa47649b524930316e1aca
+- slug: ikmal-almalm-bfwayd-mslm
+  kind: book
+  title: إكمال المعلم بفوائد مسلم
+  author: القاضي عياض
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/إكمال-المعلم-بفوائد-مسلم-ت-إسماعيل-d89c245073b8404b91124364ebcf5ebe
+- slug: almfhm-lma-ashkl-mn-tlkhys-ktab-mslm
+  kind: book
+  title: المفهم لما أشكل من تلخيص كتاب مسلم
+  author: أبو العباس القرطبي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/المفهم-لما-أشكل-من-كتاب-تلخيص-مسلم-b77e50cb7f2e49ef959e67210e0bd3da
+- slug: fth-almnam-shrh-shyh-mslm
+  kind: book
+  title: فتح المنعم شرح صحيح مسلم
+  author: موسى شاهين لاشين
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/فتح-المنعم-شرح-صحيح-مسلم-6ca5db62b01d4b72bb31f6f6310858f6
+- slug: albhr-almhyt-althjaj-fy-shrh-shyh-alimam-mslm-bn
+  kind: book
+  title: البحر المحيط الثجاج في شرح صحيح الإمام مسلم بن الحجاج
+  author: محمد بن علي آدم الأثيوبي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/البحر-المحيط-الثجاج-في-شرح-صحيح-الإمام-مسلم-بن-الحجاج-81a88744293e46f791613bc037689e21
+- slug: fth-albary-shrh-shyh-albkhary
+  kind: book
+  title: فتح الباري شرح صحيح البخاري
+  author: ابن حجر العسقلاني
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/فتح-الباري-شرح-صحيح-البخاري-ط-السلفية-ط-1-89cbc6b0946f4b45ae09df464eaef102
+- slug: aalam-alhdyth-shrh-shyh-albkhary
+  kind: book
+  title: أعلام الحديث (شرح صحيح البخاري)
+  author: الخطابي
+  rights: unknown
+  status: published
+  archive_org_id: waq4578
+  links:
+  - url: https://www.archive.org/download/waq4578/4578.pdf
+- slug: amda-alqary-shrh-shyh-albkhary
+  kind: book
+  title: عمدة القاري شرح صحيح البخاري
+  author: بدر الدين العيني
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/عمدة-القاري-شرح-صحيح-البخاري-ط-المنيرية-660fc2ad29b74dc0aa7e553066da4a91
+- slug: altwdyh-lshrh-aljama-alshyh
+  kind: book
+  title: التوضيح لشرح الجامع الصحيح
+  author: ابن الملقن
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/التوضيح-لشرح-الجامع-الصحيح-ط-أوقاف-قطر-839254a943c04ad082a76107410bbed9
+- slug: maalm-alsnn
+  kind: book
+  title: معالم السنن
+  author: الخطابي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/معالم-السنن-ت-الطباخ-1d5c165c017745b2866b072e4896e5bf
+- slug: shrh-snn-aby-dawd
+  kind: book
+  title: شرح سنن أبي داود
+  author: ابن رسلان
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/شرح-سنن-أبي-داود-af141e3362174335b0c4e42720562578
+- slug: awn-almabwd-shrh-snn-aby-dawd
+  kind: book
+  title: عون المعبود شرح سنن أبي داود
+  author: العظيم آبادي
+  rights: unknown
+  status: published
+  archive_org_id: waq84398
+  links:
+  - url: https://www.archive.org/download/waq84398/84398.pdf
+- slug: hashya-abn-alqym-ala-snn-aby-dawd-thdhyb-alsnn
+  kind: book
+  title: حاشية ابن القيم على سنن أبي داود (تهذيب السنن)
+  author: ابن القيم
+  rights: unknown
+  status: published
+  link_note: ضمن «عون المعبود»
+  links:
+  - url: https://waqfeya.net/books/عون-المعبود-على-سنن-أبي-داود-ومعه-شرح-ابن-القيم-dde10b70c8a64bd483ab414fbc90486a
+- slug: shrh-snn-aby-dawd-2
+  kind: book
+  title: شرح سنن أبي داود
+  author: بدر الدين العيني
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/سنن-أبي-داود-بشرح-العيني-f3d653ee3a94414eb770614e91aef3cc
+- slug: thfa-alahwdhy-bshrh-jama-altrmdhy
+  kind: book
+  title: تحفة الأحوذي بشرح جامع الترمذي
+  author: المباركفوري
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/تحفة-الأحوذي-شرح-جامع-الترمذي-57b181ee8dae42db946e4cb6f62eb851
+- slug: hashya-alsywty-ala-snn-alnsayy
+  kind: book
+  title: حاشية السيوطي على سنن النسائي
+  author: السيوطي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/سنن-النسائي-بشرح-السيوطي-وحاشية-السندي-ط-المعرفة-ad072904a09e472bbebf954871dad505
+- slug: dhkhyra-alaqba-fy-shrh-almjtba
+  kind: book
+  title: ذخيرة العقبى في شرح المجتبى
+  author: محمد بن علي آدم الأثيوبي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/شرح-سنن-النسائي-المسمى-ذخيرة-العقبى-في-شرح-المجتبى-1d813ea03d6246278842279f8346fb54
+- slug: msbah-alzjaja-hashya-alsywty-ala-snn-abn-majh
+  kind: book
+  title: مصباح الزجاجة (حاشية السيوطي على سنن ابن ماجه)
+  author: السيوطي
+  rights: unknown
+  status: draft
+  links: []
+- slug: msharq-alanwar-alwhaja-wmtala-alasrar-albhaja
+  kind: book
+  title: مشارق الأنوار الوهاجة ومطالع الأسرار البهاجة
+  author: محمد بن علي آدم الأثيوبي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/مشارق-الأنوار-الوهاجة-ومطالع-الأسرار-الوهاجة-في-شرح-سنن-الإمام-ابن-ماجه-3e83e333e51749b0b4741a5df0968c20
+- slug: altmhyd-lma-fy-almwta-mn-almaany-walasanyd
+  kind: book
+  title: التمهيد لما في الموطأ من المعاني والأسانيد
+  author: ابن عبد البر
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/التمهيد-لما-في-الموطأ-من-المعاني-والأسانيد-ط-الأوقاف-المغربية-0ef0f2442b2e4107b7d7cd29fdb7265f
+- slug: mrqaa-almfatyh-shrh-mshkaa-almsabyh
+  kind: book
+  title: مرقاة المفاتيح شرح مشكاة المصابيح
+  author: الملا علي القاري
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/مرقاة-المفاتيح-شرح-مشكاة-المصابيح-ويليه-الإكمال-في-أسماء-الرجال-ط-العلمية-de9e9f0503ac4f909ca4ff05e3855a21

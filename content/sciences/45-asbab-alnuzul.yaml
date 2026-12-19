@@ -1,0 +1,99 @@
+slug: asbab-alnuzul
+parent: tafsir
+title: أسباب النزول
+sort: 38
+assistant_mode: topic
+source_pages:
+- 518
+- 518
+stages:
+- number: 1
+  title: أسباب النزول
+  source_page: 518
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: asbab-alnzwl
+      role: core
+      source_text: ١- الاستماع لدورة أسباب النزول للشيخ عبد العزيز الطريفي، وتقع في أربع محاضرات، وهي منشورة مفرغة، ولا يستغني عنها طالب علم.
+  - rule: all
+    items:
+    - option: 1
+      resource: asbab-alnzwl-wathrha-fy-byan-alnsws
+      role: core
+      source_text: ٢- أسباب النزول وأثرها في بيان النصوص... دراسة مقارنة بين أصول التفسير وأصول الفقه للدكتور عماد الدين الرشيد، وهذا كتاب نافع مفيد.
+  - rule: all
+    items:
+    - option: 1
+      resource: almhrr-fy-asbab-nzwl-alqran-mn-khlal-alktb-altsa
+      role: core
+      source_text: ٣- المحرر في أسباب النزول من خلال الكتب التسعة» للدكتور خالد المزيني . ط . دار ابن الجوزي، وأصل الكتاب رسالة دكتوراه، ومقدمته نافعة.
+  - rule: all
+    items:
+    - option: 1
+      resource: asbab-nzwl-alqran
+      role: core
+      source_text: ٤- أسباب نزول القرآن للإمام الواحدي رواية الأرغياني، تحقيق الدكتور ماهر ياسين الفحل . ط دار الميمان. ه الصحيح من أسباب النزول للدكتور عصام الحميدان، وهو كتاب قيم نفیس تحرى مؤلفه توثيق الروايات المقبولة. آل نصر،
+    - option: 2
+      resource: alshyh-mn-asbab-alnzwl
+      role: core
+      source_text: ٤- أسباب نزول القرآن للإمام الواحدي رواية الأرغياني، تحقيق الدكتور ماهر ياسين الفحل . ط دار الميمان. ه الصحيح من أسباب النزول للدكتور عصام الحميدان، وهو كتاب قيم نفیس تحرى مؤلفه توثيق الروايات المقبولة. آل نصر،
+  - rule: all
+    items:
+    - option: 1
+      resource: alastyaab-fy-byan-alasbab
+      role: core
+      source_text: ٦- الاستيعاب في بيان الأسباب لسليم الهلالي ومحمد موسى وتميز الكتاب باستيعاب عامة المرويات ما صح منها وما لم يصح، والحكم عليها حديثيًّا، وهو أول موسوعة علمية محققة في أسباب النزول. ط. دار ابن الجوزي. ولا يلزم قراءة كل هذه الكتب، بل ما تيسر منها، وكلما اتسعت انتفعت.
+resources:
+- slug: asbab-alnzwl
+  kind: video_series
+  title: أسباب النزول
+  speaker: عبد العزيز الطريفي
+  rights: embed_only
+  status: published
+  link_note: الدرسان 1 و2 من 4
+  youtube_videos:
+  - 7kQRIqjTe6I
+  - NGzaJI5JsGU
+- slug: asbab-alnzwl-wathrha-fy-byan-alnsws
+  kind: book
+  title: أسباب النزول وأثرها في بيان النصوص
+  author: عماد الدين الرشيد
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-أسباب-النزول-وأثرها-في-بيان-النصوص-دراسة-مقارنة-بين-أصول-التفسير-وأصول-الفقه-pdf
+- slug: almhrr-fy-asbab-nzwl-alqran-mn-khlal-alktb-altsa
+  kind: book
+  title: المحرر في أسباب نزول القرآن من خلال الكتب التسعة
+  author: خالد المزيني
+  rights: unknown
+  status: published
+  archive_org_id: waq70337
+  links:
+  - url: https://www.archive.org/download/waq70337/70337.pdf
+- slug: asbab-nzwl-alqran
+  kind: book
+  title: أسباب نزول القرآن
+  author: الواحدي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/أسباب-نزول-القرآن-الواحدي-ت-صقر-73e922b705d647fe95756d7fa89c4af6
+- slug: alshyh-mn-asbab-alnzwl
+  kind: book
+  title: الصحيح من أسباب النزول
+  author: عصام الحميدان
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-الصحيح-من-أسباب-النزول-pdf
+- slug: alastyaab-fy-byan-alasbab
+  kind: book
+  title: الاستيعاب في بيان الأسباب
+  author: سليم الهلالي ومحمد موسى آل نصر
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/الاستيعاب-في-بيان-الأسباب-7b8128f60c9f4288b5f7fac0fa11bdd1

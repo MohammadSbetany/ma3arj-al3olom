@@ -1,0 +1,127 @@
+slug: irab-alquran
+parent: tafsir
+title: إعراب القرآن الكريم
+sort: 48
+assistant_mode: topic
+source_pages:
+- 534
+- 534
+stages:
+- number: 1
+  title: إعراب القرآن الكريم
+  source_page: 534
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: aljdwl-fy-iarab-alqran-wsrfh-wbyanh
+      role: core
+      source_text: ١-الجدول في إعراب القرآن وصرفه وبيانه لمحمود صافي. - إعراب القرآن الكريم وبيانه لمحيي الدين درويش.
+    - option: 2
+      resource: iarab-alqran-wbyanh
+      role: core
+      source_text: ١-الجدول في إعراب القرآن وصرفه وبيانه لمحمود صافي. - إعراب القرآن الكريم وبيانه لمحيي الدين درويش.
+  - rule: all
+    items:
+    - option: 1
+      resource: iarab-alqran-alkrym
+      role: core
+      source_text: '- إعراب القرآن الكريم لمحمود سليمان ياقوت.'
+  - rule: all
+    items:
+    - option: 1
+      resource: aliarab-almfsl-lktab-allh-almrtl
+      role: core
+      source_text: ٤- الإعراب المفصل لكلام الله المرتل لبهجت عبد الواحد صالح ه التفصيل في إعراب آيات التنزيل لعبد اللطيف الخطيب وسعد مصلوح ورجب العلوش، وهذا الكتاب عظيم النفع.
+    - option: 2
+      resource: altfsyl-fy-iarab-ayat-altnzyl
+      role: core
+      source_text: ٤- الإعراب المفصل لكلام الله المرتل لبهجت عبد الواحد صالح ه التفصيل في إعراب آيات التنزيل لعبد اللطيف الخطيب وسعد مصلوح ورجب العلوش، وهذا الكتاب عظيم النفع.
+- number: 2
+  title: الرد على الشبهات المتعلقة بالقرآن
+  source_page: 534
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: tnzyh-alqran-alkrym-an-daawa-almbtlyn
+      role: core
+      source_text: ١- تنزيه القرآن الكريم عن دعاوى المبطلين للدكتور منقذ السقار.
+  - rule: all
+    items:
+    - option: 1
+      resource: alqran-wnqd-mtaan-alrhban
+      role: core
+      source_text: '- القرآن ونقض مطاعن الرهبان للدكتور صلاح الخالدي.'
+  - rule: all
+    items:
+    - option: 1
+      resource: mwswaa-byan-alislam-alrd-ala-alaftra-at-walshbha
+      role: core
+      source_text: '٣- النظر في المجلدين الأولين من موسوعة بيان الإسلام الرد على الافتراءات والشبهات، والمجلد الأول فيه ذِكْرُ الشبهات التي تولى القرآن الرد عليها، والثاني فيه ذكر الشبهات حول ما تُؤهم من أخطاء لغوية في القرآن الكريم، والموسوعة كاملة تقع في ٢٤ مجلدا، وهي من إعداد نخبة من كبار العلماء. وفي ختام معراج علم التفسير أنبه أنَّ البداية: تكون بقراءة كتاب مختصر في التفسير ، وليكن «المختصر في التفسير»، ويشتغل أثناء ذلك بدراسة طرفٍ من تاريخ علم التفسير والمدخل إلى دراسته. وبعد الانتهاء من المختصر يبدأ الطالب بمعرفة كليات الألفاظ في التفسير، فيقرأ كتاب «فتح المنان في شرح حسن البيان في نظم مشتركات القرآن» للدكتور وليد المنيسي. ثم يدرس غريب القرآن، ثم الوجوه والنظائر ، ثم مقاصد السور، ولا يلزم استيعاب كتب هذه'
+resources:
+- slug: aljdwl-fy-iarab-alqran-wsrfh-wbyanh
+  kind: book
+  title: الجدول في إعراب القرآن وصرفه وبيانه
+  author: محمود صافي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/الجدول-في-إعراب-القرآن-وصرفه-وبيانه-مع-فوائد-نحوية-هامة-96aa188b86d4474085bc90f6a66a81ef
+- slug: iarab-alqran-wbyanh
+  kind: book
+  title: إعراب القرآن وبيانه
+  author: محيي الدين درويش
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/إعراب-القرآن-الكريم-وبيانه-4422de361e53459e98d3b39dc8b40ae0
+- slug: iarab-alqran-alkrym
+  kind: book
+  title: إعراب القرآن الكريم
+  author: محمود سليمان ياقوت
+  rights: unknown
+  status: published
+  archive_org_id: waq110411
+  links:
+  - url: https://www.archive.org/download/waq110411/110411.pdf
+- slug: aliarab-almfsl-lktab-allh-almrtl
+  kind: book
+  title: الإعراب المفصل لكتاب الله المرتل
+  author: بهجت عبد الواحد صالح
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/الإعراب-المفصل-لكتاب-الله-المرتل-27daddc9eac94da0947b06e5b13d07d2
+- slug: altfsyl-fy-iarab-ayat-altnzyl
+  kind: book
+  title: التفصيل في إعراب آيات التنزيل
+  author: عبد اللطيف الخطيب وآخرون
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/85120
+- slug: tnzyh-alqran-alkrym-an-daawa-almbtlyn
+  kind: book
+  title: تنزيه القرآن الكريم عن دعاوى المبطلين
+  author: منقذ السقار
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=5737
+- slug: alqran-wnqd-mtaan-alrhban
+  kind: book
+  title: القرآن ونقض مطاعن الرهبان
+  author: صلاح الخالدي
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/2242187168741986615.pdf
+- slug: mwswaa-byan-alislam-alrd-ala-alaftra-at-walshbha
+  kind: book
+  title: موسوعة بيان الإسلام الرد على الافتراءات والشبهات
+  author: نخبة من كبار العلماء
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/موسوعة-بيان-الإسلام-الرد-على-الإفتراءات-والشبهات-a6e58e5689e94928a5606ecbfc194143

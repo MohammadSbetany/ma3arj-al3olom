@@ -1,0 +1,126 @@
+slug: jadal
+parent: usul-alfiqh
+title: علم الجدل
+sort: 18
+assistant_mode: topic
+source_pages:
+- 478
+- 478
+stages:
+- number: 1
+  title: علم الجدل
+  source_page: 478
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: alm-aljdl-walmnazra
+      role: core
+      source_text: ١ علم الجدل والمناظرة للدكتور سعد الشثري.
+  - rule: all
+    items:
+    - option: 1
+      resource: tarykh-aljdl
+      role: core
+      source_text: '- تاريخ الجدل لمحمد أبو زهرة.'
+  - rule: all
+    items:
+    - option: 1
+      resource: almawna-fy-aljdl
+      role: core
+      source_text: '- المعونة في الجدل للإمام الشيرازي.'
+  - rule: all
+    items:
+    - option: 1
+      resource: almlkhs-fy-aljdl
+      role: core
+      source_text: ٤- الملخص في الجدل للإمام الشيرازي. المنهاج في ترتيب الحجاج لأبي الوليد الباجي.
+    - option: 2
+      resource: almnhaj-fy-trtyb-alhjaj
+      role: core
+      source_text: ٤- الملخص في الجدل للإمام الشيرازي. المنهاج في ترتيب الحجاج لأبي الوليد الباجي.
+  - rule: all
+    items:
+    - option: 1
+      resource: alkafya-fy-aljdl
+      role: core
+      source_text: -٦- الكافية في الجدل للإمام الجويني.
+  - rule: all
+    items:
+    - option: 1
+      resource: alm-aljdhl-fy-alm-aljdl
+      role: core
+      source_text: '- علم الجذل في علم الجدل للإمام نجم الدين الطوفي الحنبلي.'
+  - rule: all
+    items:
+    - option: 1
+      resource: shrh-alfswl-fy-alm-aljdl
+      role: core
+      source_text: '-۸- شرح الفصول في علم الجدل للإمام النسفي الحنفي، تحقيق: شريفة الحوشاني.'
+resources:
+- slug: alm-aljdl-walmnazra
+  kind: book
+  title: علم الجدل والمناظرة
+  author: سعد الشثري
+  rights: unknown
+  status: draft
+  links: []
+- slug: tarykh-aljdl
+  kind: book
+  title: تاريخ الجدل
+  author: محمد أبو زهرة
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-تاريخ-الجدل-pdf
+- slug: almawna-fy-aljdl
+  kind: book
+  title: المعونة في الجدل
+  author: أبو إسحاق الشيرازي
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/2992092874667553945.pdf
+- slug: almlkhs-fy-aljdl
+  kind: book
+  title: الملخص في الجدل
+  author: أبو إسحاق الشيرازي
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/128744
+- slug: almnhaj-fy-trtyb-alhjaj
+  kind: book
+  title: المنهاج في ترتيب الحجاج
+  author: أبو الوليد الباجي
+  rights: unknown
+  status: published
+  archive_org_id: Pdf2384
+  links:
+  - url: https://archive.org/download/Pdf2384/%D9%83%D8%AA%D8%A7%D8%A8%20%20%20pdf%20%20%20%20%20%20%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%202384%20-%20%D8%A7%D9%84%D9%85%D9%86%D9%87%D8%A7%D8%AC%20%D9%81%D9%8A%20%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8%20%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%AC%20%D9%84%D9%84%D8%A8%D8%A7%D8%AC%D9%8A.pdf
+- slug: alkafya-fy-aljdl
+  kind: book
+  title: الكافية في الجدل
+  author: الجويني
+  rights: unknown
+  status: published
+  archive_org_id: Pdf2038
+  links:
+  - url: https://archive.org/download/Pdf2038/%D9%83%D8%AA%D8%A7%D8%A8%20%20%20pdf%20%20%20%20%20%20%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%202038%20-%20%D8%A7%D9%84%D9%83%D8%A7%D9%81%D9%8A%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D8%A5%D9%85%D8%A7%D9%85%20%D8%A7%D9%84%D8%AD%D8%B1%D9%85%D9%8A%D9%86.pdf
+- slug: alm-aljdhl-fy-alm-aljdl
+  kind: book
+  title: علم الجذل في علم الجدل
+  author: نجم الدين الطوفي
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/125933
+- slug: shrh-alfswl-fy-alm-aljdl
+  kind: book
+  title: شرح الفصول في علم الجدل
+  author: النسفي
+  rights: unknown
+  status: published
+  archive_org_id: shfselgdPDF
+  links:
+  - url: https://archive.org/download/shfselgdPDF/shfselgd.pdf

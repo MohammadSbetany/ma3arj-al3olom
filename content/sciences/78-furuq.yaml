@@ -1,0 +1,94 @@
+slug: furuq
+parent: fiqh
+title: الفروق الفقهية
+sort: 69
+assistant_mode: explain_only
+source_pages:
+- 571
+- 571
+stages:
+- number: 1
+  title: الفروق الفقهية
+  source_page: 571
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: alfrwq-alfqhya-walaswlya
+      role: core
+      source_text: ١- الفروق الفقهية والأصولية.. مقوماتها، شروطها، نشأتها، تطورها للدكتور يعقوب الباحسين . ط . مكتبة الرشد وشركة الرياض.
+  - rule: all
+    items:
+    - option: 1
+      resource: almaayaa-fy-alfqh
+      role: core
+      source_text: ٢- المعاياة في الفقه لأبي العباس الجرجاني، وهذا كتاب نفيس، وحقق في رسائل علمية.
+  - rule: all
+    items:
+    - option: 1
+      resource: aljma-walfrq
+      role: core
+      source_text: '- الجمع والفرق للإمام الجويني تحقيق عبد الرحمن المزيني. الاعتناء في الفرق والاستثناء للإمام البكري، وهذا من كتب القواعد والفروق معا.'
+    - option: 2
+      resource: alaatna-fy-alfrq-walastthna
+      role: core
+      source_text: '- الجمع والفرق للإمام الجويني تحقيق عبد الرحمن المزيني. الاعتناء في الفرق والاستثناء للإمام البكري، وهذا من كتب القواعد والفروق معا.'
+  - rule: all
+    items:
+    - option: 1
+      resource: mtala-aldqayq-fy-thryr-aljwama-walfwarq
+      role: core
+      source_text: ه مطالع الدقائق في تحرير الجوامع والفوارق للإمام الإسنوي.
+  - rule: all
+    items:
+    - option: 1
+      resource: alfrwq-anwar-albrwq-fy-anwa-alfrwq
+      role: core
+      source_text: ٦- الفروق «أنوار البروق في أنواء «الفروق للإمام القرافي، وهو مالكي، وهو كتاب نفيس من عيون المؤلفات الفقهية.
+resources:
+- slug: alfrwq-alfqhya-walaswlya
+  kind: book
+  title: الفروق الفقهية والأصولية
+  author: يعقوب الباحسين
+  rights: unknown
+  status: published
+  links:
+  - label: تحميل PDF (مضغوط RAR)
+    url: https://saaid.org/book/downloadurl.php?type=rar&id=8490
+- slug: almaayaa-fy-alfqh
+  kind: book
+  title: المعاياة في الفقه
+  author: أبو العباس الجرجاني
+  madhhab: shafii
+  rights: unknown
+  status: published
+  archive_org_id: '20230811_20230811_2028'
+  links:
+  - url: https://archive.org/details/20230811_20230811_2028
+- slug: aljma-walfrq
+  kind: book
+  title: الجمع والفرق
+  author: أبو محمد الجويني
+  madhhab: shafii
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/الجمع-والفرق-b9ce30ee2d2b4867ab6e4a4eaf708d80
+- slug: mtala-aldqayq-fy-thryr-aljwama-walfwarq
+  kind: book
+  title: مطالع الدقائق في تحرير الجوامع والفوارق
+  author: الإسنوي
+  madhhab: shafii
+  rights: unknown
+  status: published
+  archive_org_id: mohammad_mado10_hotmail_1
+  links:
+  - url: https://archive.org/details/mohammad_mado10_hotmail_1
+- slug: alfrwq-anwar-albrwq-fy-anwa-alfrwq
+  kind: book
+  title: الفروق (أنوار البروق في أنواء الفروق)
+  author: القرافي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/الفروق-المسمى-بأنوار-البروق-في-أنواء-الفروق-وبهامشه-تهذيب-الفروق-والقواعد-السنية-في-الأسرار-الفقهية-ط-الأوقاف-السعودية-50ed6bc68f5a443790651182514bf391

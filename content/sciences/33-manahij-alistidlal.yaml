@@ -1,0 +1,96 @@
+slug: manahij-alistidlal
+parent: aqida
+title: مناهج الاستدلال وتقرير المسائل
+sort: 27
+assistant_mode: topic
+source_pages:
+- 501
+- 501
+stages:
+- number: 1
+  title: مناهج الاستدلال وتقرير المسائل
+  source_page: 501
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: mnhj-altlqy-walastdlal-byn-ahl-alsna-walmbtdaa
+      role: core
+      source_text: ١- منهج التلقي والاستدلال بين أهل السنة والمبتدعة للشيخ أحمد الصويان. م منهج الاستدلال على مسائل الاعتقاد عند أهل السنة والجماعة للشيخ عثمان علي حسن ط. مكتبة الرشد، وهذا كتاب نفيس.
+    - option: 2
+      resource: mnhj-alastdlal-ala-msayl-alaatqad-and-ahl-alsna
+      role: core
+      source_text: ١- منهج التلقي والاستدلال بين أهل السنة والمبتدعة للشيخ أحمد الصويان. م منهج الاستدلال على مسائل الاعتقاد عند أهل السنة والجماعة للشيخ عثمان علي حسن ط. مكتبة الرشد، وهذا كتاب نفيس.
+  - rule: all
+    items:
+    - option: 1
+      resource: aladla-alaqlya-alnqlya-ala-aswl-alaatqad
+      role: core
+      source_text: ٣- الأدلة العقلية النقلية على أصول الاعتقاد للشيخ سعود العريفي. ط. دار عالم الفوائد.
+  - rule: all
+    items:
+    - option: 1
+      resource: mwqf-almtklmyn-mn-alastdlal-bnsws-alktab-walsna
+      role: core
+      source_text: '- موقف المتكلمين من الاستدلال بنصوص الكتاب والسنة.. عرضًا ونقدًا لسليمان الغصن ط. دار العاصمة. وهذا كتاب فذ. ه - موقف السلف والمتكلمين من موافقة العقل للنقل وأثر المنهجين في ذلك للشيخ جابر إدريس أمير . ط . أضواء السلف.'
+    - option: 2
+      resource: mwqf-alslf-walmtklmyn-mn-mwafqa-alaql-llnql
+      role: core
+      source_text: '- موقف المتكلمين من الاستدلال بنصوص الكتاب والسنة.. عرضًا ونقدًا لسليمان الغصن ط. دار العاصمة. وهذا كتاب فذ. ه - موقف السلف والمتكلمين من موافقة العقل للنقل وأثر المنهجين في ذلك للشيخ جابر إدريس أمير . ط . أضواء السلف.'
+  - rule: all
+    items:
+    - option: 1
+      resource: snaaa-altfkyr-alaqdy
+      role: core
+      source_text: '٦- قراءة ما يتعلق بذلك من كتاب «صناعة التفكير العقدي»، والكتاب لمجموعة من الباحثين بتحرير الدكتور سلطان العميري. ط. مركز تكوين. ومن المسائل المهمة للناظر في هذا العلم الدراية الجيدة بنظرية المعرفة، وموضعها علم الفلسفة، وهو العلم الآتي. ثاميًا : الفلسفة قراءة ما تيسر من الكتب الآتية:'
+resources:
+- slug: mnhj-altlqy-walastdlal-byn-ahl-alsna-walmbtdaa
+  kind: book
+  title: منهج التلقي والاستدلال بين أهل السنة والمبتدعة
+  author: أحمد الصويان
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-منهج-التلقي-والاستدلال-بين-أهل-السنة-والمبتدعة-pdf
+- slug: mnhj-alastdlal-ala-msayl-alaatqad-and-ahl-alsna
+  kind: book
+  title: منهج الاستدلال على مسائل الاعتقاد عند أهل السنة والجماعة
+  author: عثمان علي حسن
+  rights: unknown
+  status: published
+  links:
+  - label: تحميل PDF (مضغوط RAR)
+    url: https://saaid.org/book/downloadurl.php?type=rar&id=8909
+- slug: aladla-alaqlya-alnqlya-ala-aswl-alaatqad
+  kind: book
+  title: الأدلة العقلية النقلية على أصول الاعتقاد
+  author: سعود العريفي
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=9605
+- slug: mwqf-almtklmyn-mn-alastdlal-bnsws-alktab-walsna
+  kind: book
+  title: موقف المتكلمين من الاستدلال بنصوص الكتاب والسنة
+  author: سليمان الغصن
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=11089
+- slug: mwqf-alslf-walmtklmyn-mn-mwafqa-alaql-llnql
+  kind: book
+  title: موقف السلف والمتكلمين من موافقة العقل للنقل
+  author: جابر إدريس أمير
+  rights: unknown
+  status: published
+  link_note: بعنوان «منهج السلف والمتكلمين في موافقة العقل للنقل»
+  links:
+  - url: https://www.noor-book.com/كتاب-منهج-السلف-والمتكلمين-في-موافقة-العقل-للنقل-pdf
+- slug: snaaa-altfkyr-alaqdy
+  kind: book
+  title: صناعة التفكير العقدي
+  author: مجموعة من الباحثين (تحرير سلطان العميري)
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-صناعة-التفكير-العقدى-pdf

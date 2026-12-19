@@ -1,0 +1,347 @@
+slug: firaq
+parent: aqida
+title: علم الفرق
+sort: 24
+assistant_mode: topic
+source_pages:
+- 494
+- 496
+stages:
+- number: 1
+  title: المرحلة الأولى
+  source_page: 494
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: mqdmat-fy-alm-mqalat-alfrq
+      role: core
+      source_text: -۱- مقدمات في علم مقالات الفرق للدكتور محمد بن خليفة التميمي، وهو رسالة صغيرة.
+  - rule: all
+    items:
+    - option: 1
+      resource: shrh-hdyth-alaftraq-labn-tymya
+      role: core
+      source_text: ٢- تعليقات الشيخ يوسف الغفيص على شرح حديث الافتراق لابن تيمية، وتقع في تسعة دروس، وهي منشورة مفرغة.
+  - rule: all
+    items:
+    - option: 1
+      resource: drasat-fy-alahwa-walfrq-walbda
+      role: core
+      source_text: ٣- دراسات في الأهواء والفرق والبدع للدكتور ناصر العقل. ط. دار إشبيليا، وهذا كتاب فذ.
+  - rule: all
+    items:
+    - option: 1
+      resource: almwswaa-almysra-fy-aladyan-walmdhahb-walahzab-a
+      role: core
+      source_text: ٤- الموسوعة الميسرة في الأديان والمذاهب والأحزاب المعاصرة، إشراف وتخطيط ومراجعة الدكتور مانع الجهني، نشر الندوة العالمية، وهذا كتاب شامل للفرق والأديان والمذاهب الفكرية المعاصرة، وهو كتاب نافع، ويُقَدِّم تصورًا عاما جيدًا قبل الدخول في التفاصيل والمناقشات، ولمن أراد التوسع يقرأ فرق معاصرة تنتسب إلى الإسلام وبيان موقف الإسلام منها» للدكتور غالب عواجي.
+    - option: 2
+      resource: frq-maasra-tntsb-ila-alislam-wbyan-mwqf-alislam
+      role: optional
+      source_text: ٤- الموسوعة الميسرة في الأديان والمذاهب والأحزاب المعاصرة، إشراف وتخطيط ومراجعة الدكتور مانع الجهني، نشر الندوة العالمية، وهذا كتاب شامل للفرق والأديان والمذاهب الفكرية المعاصرة، وهو كتاب نافع، ويُقَدِّم تصورًا عاما جيدًا قبل الدخول في التفاصيل والمناقشات، ولمن أراد التوسع يقرأ فرق معاصرة تنتسب إلى الإسلام وبيان موقف الإسلام منها» للدكتور غالب عواجي.
+- number: 2
+  title: المرحلة الثانية
+  source_page: 494
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: aswl-wtarykh-alfrq-alislamya
+      role: core
+      source_text: ١- أصول وتاريخ الفرق الإسلامية للشيخ مصطفى بن محمد مصطفى. - الفرق بين الفرق وبيان الفرقة الناجية منهم للإمام عبد القاهر البغدادي، تحقيق محمد عثمان الخشت. ط. مكتبة ابن سينا.
+    - option: 2
+      resource: alfrq-byn-alfrq
+      role: core
+      source_text: ١- أصول وتاريخ الفرق الإسلامية للشيخ مصطفى بن محمد مصطفى. - الفرق بين الفرق وبيان الفرقة الناجية منهم للإمام عبد القاهر البغدادي، تحقيق محمد عثمان الخشت. ط. مكتبة ابن سينا.
+  - rule: all
+    items:
+    - option: 1
+      resource: mqalat-alislamyyn
+      role: core
+      source_text: -٣ مقالات الإسلاميين لأبي الحسن الأشعري، ويمكن أن يتجاوزه إلى
+- number: 3
+  title: المرحلة الثالثة
+  source_page: 495
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: drasa-an-alfrq-fy-tarykh-almslmyn-alkhwarj-walsh
+      role: core
+      source_text: ١- دراسة عن الفرق الدينية في تاريخ المسلمين.. الخوارج والشيعة للدكتور أحمد جلي.
+  - rule: all
+    items:
+    - option: 1
+      resource: alkhwarj-nshathm-frqhm-sfathm
+      role: core
+      source_text: ٢- الخوارج.. نشأتهم ،فرقهم صفاتهم الرد على أبرز عقائدهم للدكتور سليمان الغصن ط. دار كنوز إشبيليا.
+  - rule: all
+    items:
+    - option: 1
+      resource: alkhwarj-awl-alfrq-fy-tarykh-alislam
+      role: core
+      source_text: '- الخوارج.. أول الفرق في تاريخ الإسلام.. مناهجهم وأصولهم وسماتهم قديمًا وحديثًا وموقف السلف منهم للدكتور ناصر العقل. ط. دار إشبيليا. - التشيع .. نشأته ومراحل تكوينه للدكتور أحمد الغامدي. ط. دار ابن رجبـ ٥- الوشيعة في كشف شنائع وكفريات الشيعة لشيخنا الدكتور صالح الرقب.'
+    - option: 2
+      resource: altshya-nshath-wmrahl-tkwynh
+      role: core
+      source_text: '- الخوارج.. أول الفرق في تاريخ الإسلام.. مناهجهم وأصولهم وسماتهم قديمًا وحديثًا وموقف السلف منهم للدكتور ناصر العقل. ط. دار إشبيليا. - التشيع .. نشأته ومراحل تكوينه للدكتور أحمد الغامدي. ط. دار ابن رجبـ ٥- الوشيعة في كشف شنائع وكفريات الشيعة لشيخنا الدكتور صالح الرقب.'
+    - option: 3
+      resource: alwshyaa-fy-kshf-shnaya-wkfryat-alshyaa
+      role: core
+      source_text: '- الخوارج.. أول الفرق في تاريخ الإسلام.. مناهجهم وأصولهم وسماتهم قديمًا وحديثًا وموقف السلف منهم للدكتور ناصر العقل. ط. دار إشبيليا. - التشيع .. نشأته ومراحل تكوينه للدكتور أحمد الغامدي. ط. دار ابن رجبـ ٥- الوشيعة في كشف شنائع وكفريات الشيعة لشيخنا الدكتور صالح الرقب.'
+  - rule: all
+    items:
+    - option: 1
+      resource: mkhtsr-mnhaj-alsna
+      role: core
+      source_text: ٦- مختصر منهاج السنة النبوية لابن تيمية اختصار الشيخ عبد الله الغنيمان. ط. دار أنوار الخبير.
+  - rule: all
+    items:
+    - option: 1
+      resource: zahra-alirja-fy-alfkr-alislamy
+      role: core
+      source_text: ٧- ظاهرة الإرجاء في الفكر الإسلامي للدكتور سفر الحوالي فرج الله عنه. ط. مكتب الطيب. المعتزلة وأصولهم الخمسة وموقف أهل السنة منها للشيخ عواد المعتق . ط . مكتبة الرشد. موقف ابن تيمية من الأشاعرة للدكتور عبد الرحمن المحمود. ط. مكتبة الرشد، أو كتاب عقيدة الأشاعرة.. دراسة نقدية لمنظومة جوهرة التوحيد لحسان الرديعان.
+    - option: 2
+      resource: almatzla-waswlhm-alkhmsa-wmwqf-ahl-alsna-mnha
+      role: core
+      source_text: ٧- ظاهرة الإرجاء في الفكر الإسلامي للدكتور سفر الحوالي فرج الله عنه. ط. مكتب الطيب. المعتزلة وأصولهم الخمسة وموقف أهل السنة منها للشيخ عواد المعتق . ط . مكتبة الرشد. موقف ابن تيمية من الأشاعرة للدكتور عبد الرحمن المحمود. ط. مكتبة الرشد، أو كتاب عقيدة الأشاعرة.. دراسة نقدية لمنظومة جوهرة التوحيد لحسان الرديعان.
+  - rule: choose
+    choose_n: 1
+    items:
+    - option: 1
+      resource: mwqf-abn-tymya-mn-alashaara
+      role: core
+      source_text: ٧- ظاهرة الإرجاء في الفكر الإسلامي للدكتور سفر الحوالي فرج الله عنه. ط. مكتب الطيب. المعتزلة وأصولهم الخمسة وموقف أهل السنة منها للشيخ عواد المعتق . ط . مكتبة الرشد. موقف ابن تيمية من الأشاعرة للدكتور عبد الرحمن المحمود. ط. مكتبة الرشد، أو كتاب عقيدة الأشاعرة.. دراسة نقدية لمنظومة جوهرة التوحيد لحسان الرديعان.
+    - option: 2
+      resource: aqyda-alashaara-drasa-nqdya-lmnzwma-jwhra-altwhy
+      role: core
+      source_text: ٧- ظاهرة الإرجاء في الفكر الإسلامي للدكتور سفر الحوالي فرج الله عنه. ط. مكتب الطيب. المعتزلة وأصولهم الخمسة وموقف أهل السنة منها للشيخ عواد المعتق . ط . مكتبة الرشد. موقف ابن تيمية من الأشاعرة للدكتور عبد الرحمن المحمود. ط. مكتبة الرشد، أو كتاب عقيدة الأشاعرة.. دراسة نقدية لمنظومة جوهرة التوحيد لحسان الرديعان.
+  - rule: all
+    items:
+    - option: 1
+      resource: alfkr-alswfy-fy-dw-alktab-walsna
+      role: core
+      source_text: ١٠- الفكر الصوفي في ضوء الكتاب والسنة للشيخ عبد الرحمن عبد الخالق.
+- number: 4
+  title: المرحلة الرابعة
+  source_page: 496
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: mqala-altshbyh-wmwqf-ahl-alsna-mnha
+      role: core
+      source_text: ١- مقالة التشبيه وموقف أهل السنة منها للدكتور جابر إدريس. ط. أضواء السلف، ويقع في ثلاثة أجزاء.
+  - rule: all
+    items:
+    - option: 1
+      resource: mqala-altfwyd-byn-alslf-walmtklmyn
+      role: core
+      source_text: ٢- مقالة التفويض بين السلف والمتكلمين للدكتور محمد آل خضير.
+  - rule: all
+    items:
+    - option: 1
+      resource: mqala-altatyl-waljad-bn-drhm
+      role: core
+      source_text: ٣- مقالة التعطيل والجعد بن درهم للدكتور محمد بن خليفة التميمي. ط. أضواء السلف. ط. أضواء السلف.
+  - rule: all
+    items:
+    - option: 1
+      resource: mqalat-aljhm-bn-sfwan-wathrha-fy-alfrq-alislamya
+      role: core
+      source_text: ٤- مقالات الجهم بن صفوان وأثرها في الفرق الإسلامية لياسر قاضي.
+resources:
+- slug: mqdmat-fy-alm-mqalat-alfrq
+  kind: book
+  title: مقدمات في علم مقالات الفرق
+  author: محمد بن خليفة التميمي
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/1216138550717440828.pdf
+- slug: shrh-hdyth-alaftraq-labn-tymya
+  kind: video_series
+  title: شرح حديث الافتراق لابن تيمية
+  speaker: يوسف الغفيص
+  rights: embed_only
+  status: published
+  link_note: الدروس 1 و2 و3
+  youtube_videos:
+  - mU72zEkanG8
+  - _VzFtEPS8d8
+  - A7DKIL2dGbA
+- slug: drasat-fy-alahwa-walfrq-walbda
+  kind: book
+  title: دراسات في الأهواء والفرق والبدع
+  author: ناصر العقل
+  rights: unknown
+  status: published
+  links:
+  - label: تحميل PDF (مضغوط RAR)
+    url: https://saaid.org/book/downloadurl.php?type=rar&id=9704
+- slug: almwswaa-almysra-fy-aladyan-walmdhahb-walahzab-a
+  kind: book
+  title: الموسوعة الميسرة في الأديان والمذاهب والأحزاب المعاصرة
+  author: الندوة العالمية للشباب الإسلامي
+  rights: unknown
+  status: published
+  link_note: المتاح ملف واحد من مجلدين
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/1186411983125076540.pdf
+- slug: frq-maasra-tntsb-ila-alislam-wbyan-mwqf-alislam
+  kind: book
+  title: فرق معاصرة تنتسب إلى الإسلام وبيان موقف الإسلام منها
+  author: غالب عواجي
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=2139
+- slug: aswl-wtarykh-alfrq-alislamya
+  kind: book
+  title: أصول وتاريخ الفرق الإسلامية
+  author: مصطفى بن محمد بن مصطفى
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=3579
+- slug: alfrq-byn-alfrq
+  kind: book
+  title: الفرق بين الفرق
+  author: عبد القاهر البغدادي
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/2139210126576568934.pdf
+- slug: mqalat-alislamyyn
+  kind: book
+  title: مقالات الإسلاميين
+  author: أبو الحسن الأشعري
+  rights: unknown
+  status: published
+  archive_org_id: waq16164
+  links:
+  - url: https://www.archive.org/download/waq16164/16164.pdf
+- slug: drasa-an-alfrq-fy-tarykh-almslmyn-alkhwarj-walsh
+  kind: book
+  title: دراسة عن الفرق في تاريخ المسلمين الخوارج والشيعة
+  author: أحمد جلي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/دراسة-عن-الفرق-في-تاريخ-المسلمين-الخوارج-والشيعة-5ff585e8414049a1a79c9e64445fd7ef
+- slug: alkhwarj-nshathm-frqhm-sfathm
+  kind: book
+  title: الخوارج نشأتهم فرقهم صفاتهم
+  author: سليمان الغصن
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/135725
+- slug: alkhwarj-awl-alfrq-fy-tarykh-alislam
+  kind: book
+  title: الخوارج أول الفرق في تاريخ الإسلام
+  author: ناصر العقل
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-الخوارج-أول-الفرق-في-تاريخ-الإسلام-ناصر-عبد-الكريم-العقل-pdf
+- slug: altshya-nshath-wmrahl-tkwynh
+  kind: book
+  title: التشيع نشأته ومراحل تكوينه
+  author: أحمد الغامدي
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=11248
+- slug: alwshyaa-fy-kshf-shnaya-wkfryat-alshyaa
+  kind: book
+  title: الوشيعة في كشف شنائع وكفريات الشيعة
+  author: صالح الرقب
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-الوشيعه-في-كشف-شنائع-وضلالات-الشيعه-صالح-الرقب-pdf
+- slug: mkhtsr-mnhaj-alsna
+  kind: book
+  title: مختصر منهاج السنة
+  author: عبد الله الغنيمان
+  rights: unknown
+  status: published
+  archive_org_id: waq67493
+  links:
+  - url: https://www.archive.org/download/waq67493/67493.pdf
+- slug: zahra-alirja-fy-alfkr-alislamy
+  kind: book
+  title: ظاهرة الإرجاء في الفكر الإسلامي
+  author: سفر الحوالي
+  rights: unknown
+  status: published
+  archive_org_id: zefiFP
+  links:
+  - url: https://archive.org/download/zefiFP/zefi.pdf
+- slug: almatzla-waswlhm-alkhmsa-wmwqf-ahl-alsna-mnha
+  kind: book
+  title: المعتزلة وأصولهم الخمسة وموقف أهل السنة منها
+  author: عواد المعتق
+  rights: unknown
+  status: published
+  links:
+  - label: تحميل PDF (مضغوط RAR)
+    url: https://saaid.org/book/downloadurl.php?type=rar&id=9204
+- slug: mwqf-abn-tymya-mn-alashaara
+  kind: book
+  title: موقف ابن تيمية من الأشاعرة
+  author: عبد الرحمن المحمود
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=2954
+- slug: aqyda-alashaara-drasa-nqdya-lmnzwma-jwhra-altwhy
+  kind: book
+  title: عقيدة الأشاعرة دراسة نقدية لمنظومة جوهرة التوحيد
+  author: حسان الرديعان
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=14235
+- slug: alfkr-alswfy-fy-dw-alktab-walsna
+  kind: book
+  title: الفكر الصوفي في ضوء الكتاب والسنة
+  author: عبد الرحمن عبد الخالق
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/3091129228357392420.pdf
+- slug: mqala-altshbyh-wmwqf-ahl-alsna-mnha
+  kind: book
+  title: مقالة التشبيه وموقف أهل السنة منها
+  author: جابر إدريس أمير
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/مقالة-التشبيه-وموقف-أهل-السنة-منها-9f5416f2da814a1c84d2b8cc93795d2d
+- slug: mqala-altfwyd-byn-alslf-walmtklmyn
+  kind: book
+  title: مقالة التفويض بين السلف والمتكلمين
+  author: محمد آل خضير
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-مقاله-التفويض-بين-السلف-والمتكلمين-pdf
+- slug: mqala-altatyl-waljad-bn-drhm
+  kind: book
+  title: مقالة التعطيل والجعد بن درهم
+  author: محمد بن خليفة التميمي
+  rights: unknown
+  status: published
+  archive_org_id: FP35306
+  links:
+  - url: https://archive.org/download/FP35306/35306.pdf
+- slug: mqalat-aljhm-bn-sfwan-wathrha-fy-alfrq-alislamya
+  kind: book
+  title: مقالات الجهم بن صفوان وأثرها في الفرق الإسلامية
+  author: ياسر قاضي
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-مقالات-الجهم-بن-صفوان-واثرها-في-الفرق-الاسلاميه-pdf

@@ -1,0 +1,161 @@
+slug: ahadith-alahkam
+parent: fiqh
+title: أحاديث الأحكام
+sort: 67
+assistant_mode: explain_only
+source_pages:
+- 569
+- 569
+stages:
+- number: 1
+  title: المرحلة الأولى
+  source_page: 569
+  groups:
+  - rule: choose
+    choose_n: 1
+    items:
+    - option: 1
+      resource: tysyr-alalam-shrh-amda-alahkam
+      role: core
+      source_text: ١- تيسير العلام شرح عمدة الأحكام للشيخ البسام، أو شرح عمدة الأحكام للشيخ عبد الله الفوزان ط. دار ابن الجوزي.
+    - option: 2
+      resource: shrh-amda-alahkam
+      role: core
+      source_text: ١- تيسير العلام شرح عمدة الأحكام للشيخ البسام، أو شرح عمدة الأحكام للشيخ عبد الله الفوزان ط. دار ابن الجوزي.
+  - rule: all
+    items:
+    - option: 1
+      resource: ihkam-alahkam-shrh-amda-alahkam
+      role: core
+      source_text: '- إحكام الأحكام شرح عمدة الأحكام لابن دقيق العيد ط. دار ابن حزم، تحقيق حسن إسبر، وهذا الكتاب نفيس لكن الناظر فيه لا بد أن يتسلح بعلم أصول الفقه ولو بالمرحلة الأولى والثانية منه، ويستمع لشرح الشيخ رشدي القلم عليه في مائتي درس، وحيث استغلق عليه شيء فلينظر حاشية الصنعاني عليه.'
+    - option: 2
+      resource: shrh-ihkam-alahkam
+      role: parallel
+      source_text: '- إحكام الأحكام شرح عمدة الأحكام لابن دقيق العيد ط. دار ابن حزم، تحقيق حسن إسبر، وهذا الكتاب نفيس لكن الناظر فيه لا بد أن يتسلح بعلم أصول الفقه ولو بالمرحلة الأولى والثانية منه، ويستمع لشرح الشيخ رشدي القلم عليه في مائتي درس، وحيث استغلق عليه شيء فلينظر حاشية الصنعاني عليه.'
+    - option: 3
+      resource: alada-hashya-alsnaany-ala-ihkam-alahkam
+      role: optional
+      source_text: '- إحكام الأحكام شرح عمدة الأحكام لابن دقيق العيد ط. دار ابن حزم، تحقيق حسن إسبر، وهذا الكتاب نفيس لكن الناظر فيه لا بد أن يتسلح بعلم أصول الفقه ولو بالمرحلة الأولى والثانية منه، ويستمع لشرح الشيخ رشدي القلم عليه في مائتي درس، وحيث استغلق عليه شيء فلينظر حاشية الصنعاني عليه.'
+  - rule: all
+    items:
+    - option: 1
+      resource: amda-alahkam-mn-klam-khyr-alanam
+      role: memorize
+- number: 2
+  title: المرحلة الثانية
+  source_page: 569
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: mnha-alalam-fy-shrh-blwgh-almram
+      role: core
+      source_text: ١- منحة العلام في شرح بلوغ المرام للشيخ عبد الله الفوزان.
+  - rule: all
+    items:
+    - option: 1
+      resource: sbl-alslam-shrh-blwgh-almram
+      role: core
+      source_text: '- سبل السلام شرح بلوغ المرام للإمام الصنعاني ط. دار ابن الجوزي ولا تكمل الاستفادة منه إلا بإنجاز الفقه المذهبي وقراءة أصول الفقه.'
+  - rule: all
+    items:
+    - option: 1
+      resource: blwgh-almram-mn-adla-alahkam
+      role: memorize
+      source_text: ۳- حفظ بلوغ المرام من أدلة الأحكام للحافظ ابن حجر.
+- number: 3
+  title: المرحلة الثالثة
+  source_page: 569
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: trh-altthryb-fy-shrh-altqryb
+      role: core
+      source_text: '- طرح التثريب في شرح التقريب للحافظ العراقي. ط. دار ابن الجوزي. ٢ نيل الأوطار من أسرار منتقى الأخبار للإمام الشوكاني. ط. دار ابن الجوزي. ويُقرأ بعد ذلك في شروح الكتب الستة وموطأ مالك التي اعتنت بأحاديث الأحكام.'
+    - option: 2
+      resource: nyl-alawtar
+      role: core
+      source_text: '- طرح التثريب في شرح التقريب للحافظ العراقي. ط. دار ابن الجوزي. ٢ نيل الأوطار من أسرار منتقى الأخبار للإمام الشوكاني. ط. دار ابن الجوزي. ويُقرأ بعد ذلك في شروح الكتب الستة وموطأ مالك التي اعتنت بأحاديث الأحكام.'
+resources:
+- slug: tysyr-alalam-shrh-amda-alahkam
+  kind: book
+  title: تيسير العلام شرح عمدة الأحكام
+  author: عبد الله البسام
+  rights: unknown
+  status: published
+  archive_org_id: waq89632
+  links:
+  - url: https://www.archive.org/download/waq89632/89632.pdf
+- slug: shrh-amda-alahkam
+  kind: book
+  title: شرح عمدة الأحكام
+  author: عبد الله الفوزان
+  rights: unknown
+  status: published
+  link_note: بعنوان «مورد الأفهام في شرح عمدة الأحكام»
+  links:
+  - label: ج1
+    url: https://saaid.org/book/downloadurl.php?type=pdf&id=18638
+  - label: ج2
+    url: https://saaid.org/book/downloadurl.php?type=pdf&id=18639
+  - label: ج3
+    url: https://saaid.org/book/downloadurl.php?type=pdf&id=18640
+  - label: ج4
+    url: https://saaid.org/book/downloadurl.php?type=pdf&id=18653
+- slug: ihkam-alahkam-shrh-amda-alahkam
+  kind: book
+  title: إحكام الأحكام شرح عمدة الأحكام
+  author: ابن دقيق العيد
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/إحكام-الأحكام-شرح-عمدة-الأحكام-fd549d8958624e8f851c63507c916ae3
+- slug: shrh-ihkam-alahkam
+  kind: video_series
+  title: شرح إحكام الأحكام
+  speaker: رشدي القلم
+  rights: embed_only
+  status: published
+  youtube_playlist: PLyf8yGnrC2UNB1oTCMjmBdsX_Cu6R5TPi
+- slug: alada-hashya-alsnaany-ala-ihkam-alahkam
+  kind: book
+  title: العدة حاشية الصنعاني على إحكام الأحكام
+  author: الصنعاني
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/العدة-حاشية-الصنعاني-على-إحكام-الأحكام-على-شرح-عمدة-الأحكام-b59c60be1035476ebd3c89922999cf1e
+- slug: mnha-alalam-fy-shrh-blwgh-almram
+  kind: book
+  title: منحة العلام في شرح بلوغ المرام
+  author: عبد الله الفوزان
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/منحة-العلام-في-شرح-بلوغ-المرام-03c5c11d11ff49a1825fedab851427d4
+- slug: sbl-alslam-shrh-blwgh-almram
+  kind: book
+  title: سبل السلام شرح بلوغ المرام
+  author: الصنعاني
+  rights: unknown
+  status: published
+  archive_org_id: WAQ121841
+  links:
+  - url: https://archive.org/download/WAQ121841/121841.pdf
+- slug: trh-altthryb-fy-shrh-altqryb
+  kind: book
+  title: طرح التثريب في شرح التقريب
+  author: العراقي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/طرح-التثريب-في-شرح-التقريب-78e92448fb254e3b8c61bfa7ba436512
+- slug: nyl-alawtar
+  kind: book
+  title: نيل الأوطار
+  author: الشوكاني
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/نيل-الأوطار-من-أسرار-منتقى-الأخبار-ت-حلاق-88e0e0bec1084aeba7408e16d6f6c1a7

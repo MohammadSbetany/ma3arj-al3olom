@@ -1,0 +1,74 @@
+slug: tabaqat-alfuqaha
+parent: fiqh
+title: طبقات الفقهاء
+sort: 75
+assistant_mode: explain_only
+source_pages:
+- 583
+- 583
+stages:
+- number: 1
+  title: طبقات الفقهاء
+  source_page: 583
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: tbqat-alfqha
+      role: core
+      source_text: ١- طبقات الفقهاء للإمام الشيرازي.
+  - rule: all
+    items:
+    - option: 1
+      resource: tbqat-alshafaya
+      role: core
+      source_text: ٢- طبقات الشافعية لابن هداية الله الحسيني.
+  - rule: all
+    items:
+    - option: 1
+      resource: tbqat-alshafaya-2
+      role: core
+      source_text: ٣- طبقات الشافعية لعبد الله الشرقاوي.
+  - rule: all
+    items:
+    - option: 1
+      resource: tbqat-alshafaya-alkbra
+      role: core
+      source_text: ٤- طبقات الشافعية الكبرى لتاج الدين السبكي.
+resources:
+- slug: tbqat-alfqha
+  kind: book
+  title: طبقات الفقهاء
+  author: أبو إسحاق الشيرازي
+  madhhab: shafii
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/100780528122593460.pdf
+- slug: tbqat-alshafaya
+  kind: book
+  title: طبقات الشافعية
+  author: ابن هداية الله الحسيني
+  madhhab: shafii
+  rights: unknown
+  status: draft
+  links: []
+- slug: tbqat-alshafaya-2
+  kind: book
+  title: طبقات الشافعية
+  author: عبد الله الشرقاوي
+  madhhab: shafii
+  rights: unknown
+  status: published
+  archive_org_id: alturki22_gmail_20180706_1956
+  links:
+  - url: https://archive.org/download/alturki22_gmail_20180706_1956/%D8%A7%D9%84%D8%AA%D8%AD%D9%81%D8%A9%20%D8%A7%D9%84%D8%A8%D9%87%D9%8A%D8%A9%20%D9%81%D9%8A%20%D8%B7%D8%A8%D9%82%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B4%D8%A7%D9%81%D8%B9%D9%8A%D8%A9%D8%8C%20%D9%84%D9%84%D8%B4%D8%B1%D9%82%D8%A7%D9%88%D9%8A.pdf
+- slug: tbqat-alshafaya-alkbra
+  kind: book
+  title: طبقات الشافعية الكبرى
+  author: تاج الدين السبكي
+  madhhab: shafii
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/طبقات-الشافعية-الكبرى-f6ee2e411af6499488560bd071079107

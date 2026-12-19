@@ -1,0 +1,447 @@
+slug: maqasid
+parent: usul-alfiqh
+title: مقاصد الشريعة
+sort: 17
+assistant_mode: topic
+source_pages:
+- 476
+- 478
+stages:
+- number: 1
+  title: المرحلة الأولى
+  source_page: 476
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: mdkhl-ila-mqasd-alshryaa
+      role: core
+      source_text: ١- مدخل إلى مقاصد الشريعة للشيخ أحمد الريسوني.
+  - rule: all
+    items:
+    - option: 1
+      resource: almkhtsr-alwjyz-fy-mqasd-altshrya
+      role: core
+      source_text: ٢- المختصر الوجيز إلى مقاصد التشريع للشيخ عوض القرني.
+  - rule: all
+    items:
+    - option: 1
+      resource: mqasd-alshryaa-dlyl-llmbtdyyn
+      role: core
+      source_text: ٣- مقاصد الشريعة.. دليل المبتدئين للدكتور جاسم عودة. علم مقاصد الشريعة للدكتور نور الدين الخادمي
+    - option: 2
+      resource: alm-almqasd-alshraya
+      role: core
+      source_text: ٣- مقاصد الشريعة.. دليل المبتدئين للدكتور جاسم عودة. علم مقاصد الشريعة للدكتور نور الدين الخادمي
+  - rule: all
+    items:
+    - option: 1
+      resource: almhrr-fy-mqasd-alshryaa-alislamya
+      role: core
+      source_text: ه المحرر في مقاصد الشريعة الإسلامية للدكتور نعمان جغيم، صادر عن دار النفائس، ولعله أجود المؤلفات المعاصرة في علم المقاصد، ويمكن تقديمه.
+  - rule: all
+    items:
+    - option: 1
+      resource: alm-mqasd-alshara
+      role: core
+      source_text: '- علم مقاصد الشارع للدكتور عبد العزيز الربيعة.'
+  - rule: all
+    items:
+    - option: 1
+      resource: mqasd-alshryaa-alislamya-walaqtha-baladla-alshra
+      role: core
+      source_text: '- مقاصد الشريعة الإسلامية وعلاقتها بالأدلة الشرعية للدكتور محمد اليوبي.'
+  - rule: all
+    items:
+    - option: 1
+      resource: mqasd-almqasd
+      role: core
+      source_text: '- مقاصد المقاصد للدكتور أحمد الريسوني. أهمية المقاصد في الشريعة الإسلامية وأثرها في فهم النص واستنباط الحكم للدكتور سميح الجندي.'
+    - option: 2
+      resource: ahmya-almqasd-fy-alshryaa-alislamya-wathrha-fy-f
+      role: core
+      source_text: '- مقاصد المقاصد للدكتور أحمد الريسوني. أهمية المقاصد في الشريعة الإسلامية وأثرها في فهم النص واستنباط الحكم للدكتور سميح الجندي.'
+  - rule: all
+    items:
+    - option: 1
+      resource: ishkalya-altwzyf-alhdathy-lnzrya-almqasd
+      role: core
+      source_text: '١٠- الاستماع للمحاضرات الأربع للشيخ عبد العجيري بعنوان: «إشكالية التوظيف الحداثي لنظرية المقاصد».'
+- number: 2
+  title: المرحلة الثانية
+  source_page: 476
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: mqasd-alshryaa-alislamya
+      role: core
+      source_text: ١- مقاصد الشريعة الإسلامية لابن عاشور، تحقيق الدكتور محمد الزحيلي.
+  - rule: all
+    items:
+    - option: 1
+      resource: mqasd-alshryaa-alislamya-wmkarmha
+      role: core
+      source_text: '- مقاصد الشريعة الإسلامية ومكارمها لعلال الفاسي.'
+  - rule: all
+    items:
+    - option: 1
+      resource: nhw-tfayl-mqasd-alshryaa
+      role: core
+      source_text: '- نحو تفعيل مقاصد الشريعة للدكتور جمال عطية.'
+  - rule: all
+    items:
+    - option: 1
+      resource: mqasd-alshryaa-babaad-jdyda
+      role: core
+      source_text: ٤- مقاصد الشريعة بأبعاد جديدة للدكتور عبد المجيد النجار.
+  - rule: all
+    items:
+    - option: 1
+      resource: almqasd-aljzyya
+      role: core
+      source_text: ه - المقاصد الجزئية للدكتور وصفي أبو زيد.
+  - rule: all
+    items:
+    - option: 1
+      resource: tqryb-mqasd-alshryaa
+      role: core
+      source_text: '- الاستماع لبعض المحاضرات في هذا العلم مثل: «تقريب مقاصد الشريعة) للشيخ أحمد الريسوني، وهناك مقال مطول له في ذلك.'
+- number: 3
+  title: المرحلة الثالثة
+  source_page: 477
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: nzrya-almqasd-and-alimam-alshatby
+      role: core
+      source_text: ١- نظرية المقاصد عند الإمام الشاطبي للشيخ أحمد الريسوني. - مقاصد الموافقات التسهيل لكتاب المقاصد من الموافقات للدكتور محمد أحمين، دار المقاصد للطباعة والنشر والتوزيع.
+    - option: 2
+      resource: mqasd-almwafqat-altshyl-lktab-almqasd-mn-almwafq
+      role: core
+      source_text: ١- نظرية المقاصد عند الإمام الشاطبي للشيخ أحمد الريسوني. - مقاصد الموافقات التسهيل لكتاب المقاصد من الموافقات للدكتور محمد أحمين، دار المقاصد للطباعة والنشر والتوزيع.
+  - rule: all
+    items:
+    - option: 1
+      resource: almwafqat
+      role: core
+      source_text: -٣- الموافقات للإمام الشاطبي تحقيق الحسين أيت سعيد، ويحرص على قراءته كاملا، وليس الاقتصار على قسم المقاصد منه؛ لوفرة الملامح المقاصدية في مباحث الكتاب ، ويستعين بكتاب تيسير الموافقات للشاطبي للدكتور نعمان جغيم، فقد فتح مغاليق الكتاب مع محافظته على كلام الإمام الشاطبي، ويقرأ بعده «تهذيب الموافقات للجيزاني.
+    - option: 2
+      resource: tysyr-almwafqat-llshatby
+      role: core
+      source_text: -٣- الموافقات للإمام الشاطبي تحقيق الحسين أيت سعيد، ويحرص على قراءته كاملا، وليس الاقتصار على قسم المقاصد منه؛ لوفرة الملامح المقاصدية في مباحث الكتاب ، ويستعين بكتاب تيسير الموافقات للشاطبي للدكتور نعمان جغيم، فقد فتح مغاليق الكتاب مع محافظته على كلام الإمام الشاطبي، ويقرأ بعده «تهذيب الموافقات للجيزاني.
+    - option: 3
+      resource: thdhyb-almwafqat
+      role: core
+      source_text: -٣- الموافقات للإمام الشاطبي تحقيق الحسين أيت سعيد، ويحرص على قراءته كاملا، وليس الاقتصار على قسم المقاصد منه؛ لوفرة الملامح المقاصدية في مباحث الكتاب ، ويستعين بكتاب تيسير الموافقات للشاطبي للدكتور نعمان جغيم، فقد فتح مغاليق الكتاب مع محافظته على كلام الإمام الشاطبي، ويقرأ بعده «تهذيب الموافقات للجيزاني.
+  - rule: all
+    items:
+    - option: 1
+      resource: mshahd-mn-almqasd
+      role: core
+      source_text: ٤- مشاهد من المقاصد للشيخ عبد الله بن بيه، وهو كتاب نفيس حسن، وله محاضرة حوله منشورة على الشبكة بعنوان علاقة مقاصد الشريعة بأصول الفقه، ويمكن تقديم قراءة الكتاب ثم إعادة قراءته في هذه المرحلة.
+    - option: 2
+      resource: alaqa-mqasd-alshryaa-baswl-alfqh
+      role: core
+      source_text: ٤- مشاهد من المقاصد للشيخ عبد الله بن بيه، وهو كتاب نفيس حسن، وله محاضرة حوله منشورة على الشبكة بعنوان علاقة مقاصد الشريعة بأصول الفقه، ويمكن تقديم قراءة الكتاب ثم إعادة قراءته في هذه المرحلة.
+  - rule: all
+    items:
+    - option: 1
+      resource: qwaad-alahkam-fy-msalh-alanam
+      role: core
+      source_text: ه قواعد الأحكام في مصالح الأنام للإمام العز بن عبد السلام.
+  - rule: all
+    items:
+    - option: 1
+      resource: tkwyn-mlka-almqasd
+      role: core
+      source_text: -٦- تكوين ملكة المقاصد.. دراسة نظرية لتكوين العقل المقاصدي للدكتور يوسف حميتو.
+  - rule: all
+    items:
+    - option: 1
+      resource: ishkalya-altasyl-fy-mqasd-alshryaa
+      role: core
+      source_text: '- إشكالية التأصيل في مقاصد الشريعة للدكتور عراك الشلال. العناية بقواعد المقاصد، ومن الكتب المهمة في ذلك: قواعد المقاصد عند الإمام الشاطبي للدكتور عبد الرحمن الكيلاني وقواعد المقاصد للدكتور أحمد الريسوني، وما ورد في معلمة زايد من ذلك، مما يزيد عن ١٣٠ قاعدة.'
+    - option: 2
+      resource: qwaad-almqasd-and-alimam-alshatby
+      role: core
+      source_text: '- إشكالية التأصيل في مقاصد الشريعة للدكتور عراك الشلال. العناية بقواعد المقاصد، ومن الكتب المهمة في ذلك: قواعد المقاصد عند الإمام الشاطبي للدكتور عبد الرحمن الكيلاني وقواعد المقاصد للدكتور أحمد الريسوني، وما ورد في معلمة زايد من ذلك، مما يزيد عن ١٣٠ قاعدة.'
+    - option: 3
+      resource: qwaad-almqasd
+      role: core
+      source_text: '- إشكالية التأصيل في مقاصد الشريعة للدكتور عراك الشلال. العناية بقواعد المقاصد، ومن الكتب المهمة في ذلك: قواعد المقاصد عند الإمام الشاطبي للدكتور عبد الرحمن الكيلاني وقواعد المقاصد للدكتور أحمد الريسوني، وما ورد في معلمة زايد من ذلك، مما يزيد عن ١٣٠ قاعدة.'
+    - option: 4
+      resource: malma-zayd-llqwaad-alfqhya-walaswlya
+      role: core
+  - rule: all
+    items:
+    - option: 1
+      resource: trq-alkshf-an-mqasd-alshara
+      role: core
+      source_text: ٩- طرق الكشف عن مقاصد الشارع للدكتور نعمان جغيم، صادر عن دار النفائس.
+  - rule: all
+    items:
+    - option: 1
+      resource: dwabt-aatbar-almqasd-fy-mjal-alajthad-wathrha-al
+      role: core
+      source_text: ١٠- ضوابط اعتبار المقاصد في مجال الاجتهاد وأثرها الفقهي لعبد القادر بن حرز الله، صادر عن مكتبة الرشد.
+  - rule: all
+    items:
+    - option: 1
+      resource: alfkr-almqasdy-wttbyqath-fy-alsyasa-alshraya
+      role: core
+      source_text: ١١- بعد القراءة في فقه السياسة الشرعية يقرأ كتاب «الفكر المقاصدي وتطبيقاته في السياسة الشرعية للدكتور عبد الرحمن العضراوي.
+resources:
+- slug: mdkhl-ila-mqasd-alshryaa
+  kind: book
+  title: مدخل إلى مقاصد الشريعة
+  author: أحمد الريسوني
+  rights: unknown
+  status: published
+  links:
+  - label: تحميل PDF (مضغوط RAR)
+    url: https://saaid.org/book/downloadurl.php?type=rar&id=8977
+- slug: almkhtsr-alwjyz-fy-mqasd-altshrya
+  kind: book
+  title: المختصر الوجيز في مقاصد التشريع
+  author: عوض القرني
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=10933
+- slug: mqasd-alshryaa-dlyl-llmbtdyyn
+  kind: book
+  title: مقاصد الشريعة دليل للمبتدئين
+  author: جاسر عودة
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-Maqasid-al-Shariah--A-Beginner’s-Guide-pdf
+- slug: alm-almqasd-alshraya
+  kind: book
+  title: علم المقاصد الشرعية
+  author: نور الدين الخادمي
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/1216427740466047200.pdf
+- slug: almhrr-fy-mqasd-alshryaa-alislamya
+  kind: book
+  title: المحرر في مقاصد الشريعة الإسلامية
+  author: نعمان جغيم
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-المحرر-في-مقاصد-الشريعه-الاسلاميه-pdf
+- slug: alm-mqasd-alshara
+  kind: book
+  title: علم مقاصد الشارع
+  author: عبد العزيز الربيعة
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=16132
+- slug: mqasd-alshryaa-alislamya-walaqtha-baladla-alshra
+  kind: book
+  title: مقاصد الشريعة الإسلامية وعلاقتها بالأدلة الشرعية
+  author: محمد اليوبي
+  rights: unknown
+  status: published
+  archive_org_id: waq35870
+  links:
+  - url: https://www.archive.org/download/waq35870/35870.pdf
+- slug: mqasd-almqasd
+  kind: book
+  title: مقاصد المقاصد
+  author: أحمد الريسوني
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/126681
+- slug: ahmya-almqasd-fy-alshryaa-alislamya-wathrha-fy-f
+  kind: book
+  title: أهمية المقاصد في الشريعة الإسلامية وأثرها في فهم النص
+  author: سميح الجندي
+  rights: unknown
+  status: draft
+  links: []
+- slug: ishkalya-altwzyf-alhdathy-lnzrya-almqasd
+  kind: video_series
+  title: إشكالية التوظيف الحداثي لنظرية المقاصد
+  speaker: عبد الله العجيري
+  rights: embed_only
+  status: published
+  youtube_playlist: PLaV__6wh5cjeX-4JrHhcvOdusA1POKnOG
+- slug: mqasd-alshryaa-alislamya
+  kind: book
+  title: مقاصد الشريعة الإسلامية
+  author: ابن عاشور
+  rights: unknown
+  status: published
+  link_note: نشرة ابن الخوجة؛ نص الكتاب في المجلد الثالث
+  links:
+  - label: ج1
+    url: https://s2.ketabonline.com/uploads/2020/04/2037098172059314724.pdf
+  - label: ج2
+    url: https://s2.ketabonline.com/uploads/2020/04/923628720239603692.pdf
+  - label: ج3
+    url: https://s2.ketabonline.com/uploads/2020/04/3233035242281220772.pdf
+- slug: mqasd-alshryaa-alislamya-wmkarmha
+  kind: book
+  title: مقاصد الشريعة الإسلامية ومكارمها
+  author: علال الفاسي
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-4827-مقاصد-الشريعه-الاسلاميه-ومكارمها-علال-الفاسي-pdf
+- slug: nhw-tfayl-mqasd-alshryaa
+  kind: book
+  title: نحو تفعيل مقاصد الشريعة
+  author: جمال الدين عطية
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/126682
+- slug: mqasd-alshryaa-babaad-jdyda
+  kind: book
+  title: مقاصد الشريعة بأبعاد جديدة
+  author: عبد المجيد النجار
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-مقاصد-الشريعة-بأبعاد-جديدة-pdf
+- slug: almqasd-aljzyya
+  kind: book
+  title: المقاصد الجزئية
+  author: وصفي أبو زيد
+  rights: unknown
+  status: draft
+  links: []
+- slug: tqryb-mqasd-alshryaa
+  kind: video
+  title: تقريب مقاصد الشريعة
+  speaker: أحمد الريسوني
+  rights: embed_only
+  status: published
+  youtube_videos:
+  - 2hFNEtrJjEg
+- slug: nzrya-almqasd-and-alimam-alshatby
+  kind: book
+  title: نظرية المقاصد عند الإمام الشاطبي
+  author: أحمد الريسوني
+  rights: unknown
+  status: published
+  links:
+  - label: تحميل PDF (مضغوط RAR)
+    url: https://saaid.org/book/downloadurl.php?type=rar&id=9307
+- slug: mqasd-almwafqat-altshyl-lktab-almqasd-mn-almwafq
+  kind: book
+  title: 'مقاصد الموافقات: التسهيل لكتاب المقاصد من الموافقات'
+  author: محمد أحمين
+  rights: unknown
+  status: draft
+  links: []
+- slug: tysyr-almwafqat-llshatby
+  kind: book
+  title: تيسير الموافقات للشاطبي
+  author: نعمان جغيم
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-تيسير-الموافقات-للشاطبي-لجغيم-pdf
+- slug: thdhyb-almwafqat
+  kind: book
+  title: تهذيب الموافقات
+  author: الجيزاني
+  rights: unknown
+  status: published
+  archive_org_id: fp115468_202602
+  links:
+  - url: https://archive.org/download/fp115468_202602/115468.pdf
+- slug: mshahd-mn-almqasd
+  kind: book
+  title: مشاهد من المقاصد
+  author: عبد الله بن بيه
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-مشاهد-من-المقاصد-pdf
+- slug: alaqa-mqasd-alshryaa-baswl-alfqh
+  kind: video
+  title: علاقة مقاصد الشريعة بأصول الفقه
+  speaker: عبد الله بن بيه
+  rights: embed_only
+  status: published
+  youtube_videos:
+  - eCK8mcHzeXI
+- slug: qwaad-alahkam-fy-msalh-alanam
+  kind: book
+  title: قواعد الأحكام في مصالح الأنام
+  author: العز بن عبد السلام
+  madhhab: shafii
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/قواعد-الأحكام-في-مصالح-الأنام-ط-الأزهرية-162d2fff491043d7b852b07c61aa830d
+- slug: tkwyn-mlka-almqasd
+  kind: book
+  title: تكوين ملكة المقاصد
+  author: يوسف حميتو
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/126719
+- slug: ishkalya-altasyl-fy-mqasd-alshryaa
+  kind: book
+  title: إشكالية التأصيل في مقاصد الشريعة
+  author: عراك الشلال
+  rights: unknown
+  status: draft
+  links: []
+- slug: qwaad-almqasd-and-alimam-alshatby
+  kind: book
+  title: قواعد المقاصد عند الإمام الشاطبي
+  author: عبد الرحمن الكيلاني
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/126703
+- slug: qwaad-almqasd
+  kind: book
+  title: قواعد المقاصد
+  author: أحمد الريسوني
+  rights: unknown
+  status: draft
+  links: []
+- slug: malma-zayd-llqwaad-alfqhya-walaswlya
+  kind: book
+  title: معلمة زايد للقواعد الفقهية والأصولية
+  author: مجموعة من العلماء
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/معلمة-زايد-للقواعد-الفقهية-والأصولية-10fd121989a748d692cb05e534dfcf94
+- slug: trq-alkshf-an-mqasd-alshara
+  kind: book
+  title: طرق الكشف عن مقاصد الشارع
+  author: نعمان جغيم
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=11376
+- slug: dwabt-aatbar-almqasd-fy-mjal-alajthad-wathrha-al
+  kind: book
+  title: ضوابط اعتبار المقاصد في مجال الاجتهاد وأثرها الفقهي
+  author: عبد القادر بن حرز الله
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=11341
+- slug: alfkr-almqasdy-wttbyqath-fy-alsyasa-alshraya
+  kind: book
+  title: الفكر المقاصدي وتطبيقاته في السياسة الشرعية
+  author: عبد الرحمن العضراوي
+  rights: unknown
+  status: draft
+  links: []

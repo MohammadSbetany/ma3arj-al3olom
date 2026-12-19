@@ -1,0 +1,196 @@
+slug: takhrij
+parent: sunna
+title: التخريج
+sort: 55
+assistant_mode: topic
+source_pages:
+- 546
+- 547
+stages:
+- number: 1
+  title: المرحلة الأولى
+  source_page: 546
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: aswl-altkhryj-wdrasa-alasanyd
+      role: core
+      source_text: ١- أصول التخريج ودراسة الأسانيد للدكتور محمود الطحان.
+  - rule: all
+    items:
+    - option: 1
+      resource: tysyr-alwm-alhdyth-llmbtdyyn-tkhryj-alahadyth
+      role: core
+      source_text: ٢- تيسير تخريج الأحاديث للمبتدئين مع تمرينات عملية تعين الطالب على ممارسة هذا العلم للشيخ عمرو عبد المنعم سليم. ط. دار ابن القيم و دار ابن عفان
+  - rule: all
+    items:
+    - option: 1
+      resource: trq-tkhryj-hdyth-rswl-allh-sla-allh-alyh-wslm
+      role: core
+      source_text: '- طرق تخريج أحاديث رسول الله صلى الله عليه وسلم للدكتور عبد المهدي عبد القادر.'
+  - rule: all
+    items:
+    - option: 1
+      resource: altasyl-laswl-altkhryj-wqwaad-aljrh-waltadyl
+      role: core
+      source_text: ٤- التأصيل لأصول التخريج وقواعد الجرح والتعديل للشيخ بكر أبو زید. ط. دار العاصمة. وبعد قراءة هذه الكتب يكثر النظر في كتاب الطحان، ويكفيه هذا المقدار من الدراسة النظرية في كتب هذا العلم.
+  prerequisites:
+  - stage: mustalah/1
+    kind: recommended
+    note: يذكر المؤلف أن التخريج يُشرع فيه بعد دراسة المصطلح، ولو لم يتمه (ص 547)
+- number: 2
+  title: المرحلة الثانية
+  source_page: 547
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: thfa-alashraf-bmarfa-alatraf
+      role: core
+      source_text: ١- تحفة الأشراف بمعرفة الأطراف للإمام المزي. جامع الأصول في أحاديث الرسول صلى الله عليه وسلم للإمام ابن الأثير.
+    - option: 2
+      resource: jama-alaswl-fy-ahadyth-alrswl
+      role: core
+      source_text: ١- تحفة الأشراف بمعرفة الأطراف للإمام المزي. جامع الأصول في أحاديث الرسول صلى الله عليه وسلم للإمام ابن الأثير.
+  - rule: all
+    items:
+    - option: 1
+      resource: nsb-alraya-lahadyth-alhdaya
+      role: core
+      source_text: -٣- نصب الراية لأحاديث الهداية للإمام الزيلعي
+  - rule: all
+    items:
+    - option: 1
+      resource: albdr-almnyr-fy-tkhryj-ahadyth-alshrh-alkbyr
+      role: core
+      source_text: ٤- البدر المنير في تخريج الأحاديث والآثار الواقعة في الشرح الكبير للإمام ابن الملقن .
+  - rule: all
+    items:
+    - option: 1
+      resource: altlkhys-alhbyr-fy-tkhryj-ahadyth-alrafay-alkbyr
+      role: core
+      source_text: ه - التلخيص الحبير في تخريج أحاديث الرافعي الكبير للحافظ ابن حجر، وهو مختصر للبدر المنير وزيادة عليه أو إثراء له.
+  - rule: all
+    items:
+    - option: 1
+      resource: tnqyh-althqyq-fy-ahadyth-altalyq
+      role: core
+      source_text: '- تنقيح التحقيق في أحاديث التعليق لابن عبد الهادي.'
+  - rule: all
+    items:
+    - option: 1
+      resource: irwa-alghlyl-fy-tkhryj-ahadyth-mnar-alsbyl
+      role: core
+      source_text: '- إرواء الغليل في تخريج أحاديث منار السبيل للشيخ الألباني.'
+  - rule: all
+    items:
+    - option: 1
+      resource: slsla-alahadyth-alshyha
+      role: core
+      source_text: '- السلسلة الصحيحة للشيخ الألباني.'
+  - rule: all
+    items:
+    - option: 1
+      resource: slsla-alahadyth-aldayfa-walmwdwaa
+      role: core
+      source_text: '- السلسلة الضعيفة للشيخ الألباني.'
+resources:
+- slug: aswl-altkhryj-wdrasa-alasanyd
+  kind: book
+  title: أصول التخريج ودراسة الأسانيد
+  author: محمود الطحان
+  rights: unknown
+  status: published
+  archive_org_id: waq0039
+  links:
+  - url: https://www.archive.org/download/waq0039/0039_copy01.pdf
+- slug: tysyr-alwm-alhdyth-llmbtdyyn-tkhryj-alahadyth
+  kind: book
+  title: 'تيسير علوم الحديث للمبتدئين: تخريج الأحاديث'
+  author: عمرو عبد المنعم سليم
+  rights: unknown
+  status: published
+  link_note: بعنوان «تيسير وتخريج الأحاديث للمبتدئين»
+  links:
+  - url: https://www.noor-book.com/كتاب-تيسير-وتخريج-الأحاديث-للمبتدئين-pdf
+- slug: trq-tkhryj-hdyth-rswl-allh-sla-allh-alyh-wslm
+  kind: book
+  title: طرق تخريج حديث رسول الله صلى الله عليه وسلم
+  author: عبد المهدي عبد القادر
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-طرق-تخريج-حديث-رسول-الله-pdf
+- slug: altasyl-laswl-altkhryj-wqwaad-aljrh-waltadyl
+  kind: book
+  title: التأصيل لأصول التخريج وقواعد الجرح والتعديل
+  author: بكر أبو زيد
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/146892
+- slug: thfa-alashraf-bmarfa-alatraf
+  kind: book
+  title: تحفة الأشراف بمعرفة الأطراف
+  author: المزي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/تحفة-الأشراف-بمعرفة-الأطراف-ت-معروف-848fdb4ad3a74d0fa76ff95907efde0a
+- slug: jama-alaswl-fy-ahadyth-alrswl
+  kind: book
+  title: جامع الأصول في أحاديث الرسول
+  author: ابن الأثير
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/جامع-الأصول-في-أحاديث-الرسول--ومعه-تتمة-جامع-الأصول--ت-الأرناؤوط-ط-البيان-fedb99d0250a4f6fa4dcc3fa0e9943fc
+- slug: nsb-alraya-lahadyth-alhdaya
+  kind: book
+  title: نصب الراية لأحاديث الهداية
+  author: الزيلعي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/نصب-الراية-لأحاديث-الهداية-مع-حاشيته-النفيسة-المهمة-بغية-الألمعي-ويليه-منية-الألمعي-ط-الأوقاف-السعودية-9b69ed1402e141ff8a685d2242f6a8cc
+- slug: albdr-almnyr-fy-tkhryj-ahadyth-alshrh-alkbyr
+  kind: book
+  title: البدر المنير في تخريج أحاديث الشرح الكبير
+  author: ابن الملقن
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/البدر-المنير-في-تخريج-أحاديث-الشرح-الكبير-ط-العاصمة-7049ac1d3e894dc6b6e186cde00c7da5
+- slug: altlkhys-alhbyr-fy-tkhryj-ahadyth-alrafay-alkbyr
+  kind: book
+  title: التلخيص الحبير في تخريج أحاديث الرافعي الكبير
+  author: ابن حجر العسقلاني
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/تلخيص-الحبير-ط-قرطبة-2d11cfecfde843e692fe2cd5dbd60656
+- slug: tnqyh-althqyq-fy-ahadyth-altalyq
+  kind: book
+  title: تنقيح التحقيق في أحاديث التعليق
+  author: ابن عبد الهادي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/تنقيح-التحقيق-في-أحاديث-التعليق-ابن-عبد-الهادي-68197d1e7917434e99d84fd8560c00e6
+- slug: irwa-alghlyl-fy-tkhryj-ahadyth-mnar-alsbyl
+  kind: book
+  title: إرواء الغليل في تخريج أحاديث منار السبيل
+  author: الألباني
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/إرواء-الغليل-في-تخرج-أحاديث-منار-السبيل-3545244b658c456babd8041b5862e681
+- slug: slsla-alahadyth-aldayfa-walmwdwaa
+  kind: book
+  title: سلسلة الأحاديث الضعيفة والموضوعة
+  author: الألباني
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/سلسلة-الأحاديث-الضعيفة-والموضوعة-c3a0c6a9fbad4fbdae8eefb24ebc72ab

@@ -1,0 +1,25 @@
+[project]
+name = "pipeline"
+version = "0.1.0"
+description = "Data jobs for Ma3arj Al-3olom: curriculum, YouTube metadata, transcripts, books, search index"
+requires-python = ">=3.12"
+dependencies = ["pyyaml>=6", "psycopg[binary]>=3.2", "httpx>=0.28"]
+
+[project.optional-dependencies]
+books = ["datasets>=3", "pypdfium2>=4"]
+
+[project.scripts]
+pipeline = "pipeline.__main__:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.9"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["pipeline"]
+
+[tool.ruff]
+line-length = 110

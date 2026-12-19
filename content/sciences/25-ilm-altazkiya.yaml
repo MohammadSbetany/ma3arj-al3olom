@@ -1,0 +1,625 @@
+slug: ilm-altazkiya
+parent: tazkiya
+title: تزكية النفس
+sort: 20
+assistant_mode: topic
+source_pages:
+- 480
+- 483
+stages:
+- number: 1
+  title: المرحلة الأولى
+  source_page: 480
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: altryq-ila-alqran
+      role: core
+      source_text: ١- الطريق إلى القرآن للشيخ إبراهيم السكران.
+  - rule: all
+    items:
+    - option: 1
+      resource: fth-alrzaq-bshrh-tayya-aby-ishaq
+      role: core
+      source_text: ٢- فتح الرزاق بشرح تائية أبي إسحاق المعروفة بمنظومة الإلبيري في الآداب، شرح وتعليق الدكتور أمير الشيشي، ويستمع لشرحها الصوتي للشيخ عبد العزيز الطريفي، وكذلك لشرح الشيخ سعيد الكملي، إلا أنه بقي منه قطعة لم يشرحها.
+    - option: 2
+      resource: shrh-tayya-alilbyry
+      role: parallel
+      source_text: ٢- فتح الرزاق بشرح تائية أبي إسحاق المعروفة بمنظومة الإلبيري في الآداب، شرح وتعليق الدكتور أمير الشيشي، ويستمع لشرحها الصوتي للشيخ عبد العزيز الطريفي، وكذلك لشرح الشيخ سعيد الكملي، إلا أنه بقي منه قطعة لم يشرحها.
+    - option: 3
+      resource: shrh-tayya-alilbyry-2
+      role: parallel
+      source_text: ٢- فتح الرزاق بشرح تائية أبي إسحاق المعروفة بمنظومة الإلبيري في الآداب، شرح وتعليق الدكتور أمير الشيشي، ويستمع لشرحها الصوتي للشيخ عبد العزيز الطريفي، وكذلك لشرح الشيخ سعيد الكملي، إلا أنه بقي منه قطعة لم يشرحها.
+  - rule: all
+    items:
+    - option: 1
+      resource: sfqat-rabha
+      role: core
+      source_text: '- صفقات رابحة للشيخ خالد أبو شادي.'
+  - rule: all
+    items:
+    - option: 1
+      resource: rd-ily-rwhy
+      role: core
+      source_text: ٤ رُدَّ إليَّ روحي بأي قلب نلقاه؟ ثم جرعات الدواء للشيخ خالد أبو شادي فرج الله عنه.
+    - option: 2
+      resource: bay-qlb-nlqah
+      role: core
+      source_text: ٤ رُدَّ إليَّ روحي بأي قلب نلقاه؟ ثم جرعات الدواء للشيخ خالد أبو شادي فرج الله عنه.
+    - option: 3
+      resource: jraat-aldwa
+      role: core
+      source_text: ٤ رُدَّ إليَّ روحي بأي قلب نلقاه؟ ثم جرعات الدواء للشيخ خالد أبو شادي فرج الله عنه.
+  - rule: all
+    items:
+    - option: 1
+      resource: althfa-alaraqya-fy-alaamal-alqlbya
+      role: core
+      source_text: ه التحفة العراقية في الأعمال القلبية لشيخ الإسلام ابن تيمية.
+  - rule: all
+    items:
+    - option: 1
+      resource: jmalya-aldyn-maarj-alqlb-ila-hyaa-alrwh
+      role: core
+      source_text: ٦- جمالية الدين، معارج القلب إلى حياة الروح للشيخ فريد الأنصاري. من عاش على شيء مات عليه لمحمد بن محمد الأسطل الرقائق للأستاذ محمد أحمد الراشد.
+    - option: 2
+      resource: mn-aash-ala-shy-mat-alyh
+      role: core
+      source_text: ٦- جمالية الدين، معارج القلب إلى حياة الروح للشيخ فريد الأنصاري. من عاش على شيء مات عليه لمحمد بن محمد الأسطل الرقائق للأستاذ محمد أحمد الراشد.
+    - option: 3
+      resource: alrqayq
+      role: core
+      source_text: ٦- جمالية الدين، معارج القلب إلى حياة الروح للشيخ فريد الأنصاري. من عاش على شيء مات عليه لمحمد بن محمد الأسطل الرقائق للأستاذ محمد أحمد الراشد.
+  - rule: all
+    items:
+    - option: 1
+      resource: alabwdya
+      role: core
+      source_text: ٩- رسالة العبودية لشيخ الإسلام ابن تيمية.
+  - rule: all
+    items:
+    - option: 1
+      resource: rhla-ila-aldar-alakhra
+      role: core
+      source_text: ۱۰- رحلة إلى الدار الآخرة للشيخ محمود المصري.
+  - rule: all
+    items:
+    - option: 1
+      resource: tatyr-alanfas-mn-hdyth-alikhlas
+      role: core
+      source_text: ١١- تعطير الأنفاس في حديث الإخلاص للشيخ سيد عفاني.
+  - rule: all
+    items:
+    - option: 1
+      resource: thsyl-almram-fy-alaj-alshhwat-walnzr-alhram
+      role: core
+      source_text: ١٢- تحصيل المرام في علاج الشهوات والنظر الحرام لمحمد بن محمد الأسطل.
+  - rule: all
+    items:
+    - option: 1
+      resource: alda-waldwa
+      role: core
+      source_text: ١٣- الداء والدواء لابن القيم.
+  - rule: all
+    items:
+    - option: 1
+      resource: alwabl-alsyb
+      role: core
+      source_text: ١٤- الوابل الصيب لابن القيم.
+  - rule: all
+    items:
+    - option: 1
+      resource: mwswaa-asma-allh-alhsna-aljz-alawl
+      role: core
+      source_text: ١٥- الجزء الأول من موسوعة أسماء الله الحسنى وصفاته الفضلى من الكتاب والسنة للشيخ محمد راتب النابلسي، وأصله محاضرات مرئية منشورة عبر الشبكة.
+  - rule: all
+    items:
+    - option: 1
+      resource: drws-altzkya-mwswaa-alnablsy
+      role: core
+      source_text: ١٦- ويستمع أثناء اشتغاله بذلك لبعض المحاضرات والدورات المبثوثة في هذا الجانب مثل دروس الشيخ محمد راتب النابلسي والشيخ محمد بن محمد المختار الشنقيطي والشيخ عبد الرحيم الطحان، والسلسلة الصوتية منازل الإيمان» للشيخ فريد الأنصاري.
+    - option: 2
+      resource: drws-fy-altzkya
+      role: core
+      source_text: ١٦- ويستمع أثناء اشتغاله بذلك لبعض المحاضرات والدورات المبثوثة في هذا الجانب مثل دروس الشيخ محمد راتب النابلسي والشيخ محمد بن محمد المختار الشنقيطي والشيخ عبد الرحيم الطحان، والسلسلة الصوتية منازل الإيمان» للشيخ فريد الأنصاري.
+    - option: 3
+      resource: drws-fy-altzkya-2
+      role: core
+      source_text: ١٦- ويستمع أثناء اشتغاله بذلك لبعض المحاضرات والدورات المبثوثة في هذا الجانب مثل دروس الشيخ محمد راتب النابلسي والشيخ محمد بن محمد المختار الشنقيطي والشيخ عبد الرحيم الطحان، والسلسلة الصوتية منازل الإيمان» للشيخ فريد الأنصاري.
+    - option: 4
+      resource: mnazl-aliyman
+      role: core
+      source_text: ١٦- ويستمع أثناء اشتغاله بذلك لبعض المحاضرات والدورات المبثوثة في هذا الجانب مثل دروس الشيخ محمد راتب النابلسي والشيخ محمد بن محمد المختار الشنقيطي والشيخ عبد الرحيم الطحان، والسلسلة الصوتية منازل الإيمان» للشيخ فريد الأنصاري.
+- number: 2
+  title: المرحلة الثانية
+  source_page: 482
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: mn-ktm-da-h-qtlh
+      role: core
+      source_text: ١- من كتم داءه قتله لأديب الصانع، وهي في أصلها مقالات تم جمعها في كتاب.
+  - rule: all
+    items:
+    - option: 1
+      resource: fdayh-alftn
+      role: core
+      source_text: '- فضائح الفتن لمحمد أحمد الراشد، وهو رسالة صغيرة مركزة.'
+  - rule: all
+    items:
+    - option: 1
+      resource: sraj-alghrba-ila-mnazl-alsada
+      role: core
+      source_text: '- سراج الغرباء إلى منازل السعداء لمحمد بن محمد الأسطل. - الحكم العطائية، وهناك عدة شروح عليها لكن جلَّها لا يخلو من شطحات، فيمكن الاكتفاء بالمتن ويمكن الاستماع لشرحها الصوتي للشيخ محمد سعيد البوطي، وشرحه مطول.'
+    - option: 2
+      resource: alhkm-alatayya
+      role: core
+      source_text: '- سراج الغرباء إلى منازل السعداء لمحمد بن محمد الأسطل. - الحكم العطائية، وهناك عدة شروح عليها لكن جلَّها لا يخلو من شطحات، فيمكن الاكتفاء بالمتن ويمكن الاستماع لشرحها الصوتي للشيخ محمد سعيد البوطي، وشرحه مطول.'
+    - option: 3
+      resource: shrh-alhkm-alatayya
+      role: parallel
+      source_text: '- سراج الغرباء إلى منازل السعداء لمحمد بن محمد الأسطل. - الحكم العطائية، وهناك عدة شروح عليها لكن جلَّها لا يخلو من شطحات، فيمكن الاكتفاء بالمتن ويمكن الاستماع لشرحها الصوتي للشيخ محمد سعيد البوطي، وشرحه مطول.'
+  - rule: all
+    items:
+    - option: 1
+      resource: bdaya-alhdaya
+      role: core
+      source_text: ه بداية الهداية للإمام الغزالي.
+  - rule: all
+    items:
+    - option: 1
+      resource: mnhaj-alaabdyn
+      role: core
+      source_text: ٦- منهاج العابدين للإمام الغزالي ط. دار المنهاج. المستخلص في تزكية الأنفس للشيخ سعيد حوى.
+    - option: 2
+      resource: almstkhls-fy-tzkya-alanfs
+      role: core
+      source_text: ٦- منهاج العابدين للإمام الغزالي ط. دار المنهاج. المستخلص في تزكية الأنفس للشيخ سعيد حوى.
+  - rule: all
+    items:
+    - option: 1
+      resource: alfwayd
+      role: core
+      source_text: '- الفوائد لابن القيم.'
+  - rule: all
+    items:
+    - option: 1
+      resource: thdhyb-mdarj-alsalkyn
+      role: core
+      source_text: ٩- تهذيب مدارج السالكين للشيخ عبد المنعم صالح العزي، ويستمع بالتوازي للشرح الصوتي على المدارج للشيخ محمد سيد حاج، وهو شرح نفيس منشور عبر الشبكة.
+    - option: 2
+      resource: shrh-mdarj-alsalkyn
+      role: parallel
+      source_text: ٩- تهذيب مدارج السالكين للشيخ عبد المنعم صالح العزي، ويستمع بالتوازي للشرح الصوتي على المدارج للشيخ محمد سيد حاج، وهو شرح نفيس منشور عبر الشبكة.
+  - rule: all
+    items:
+    - option: 1
+      resource: mwswaa-asma-allh-alhsna-aljz-althany
+      role: core
+      source_text: ١٠- الجزء الثاني من موسوعة أسماء الله الحسنى وصفاته الفضلى من الكتاب والسنة للشيخ محمد راتب النابلسي.
+- number: 3
+  title: المرحلة الثالثة
+  source_page: 483
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: fy-zlal-alqran-almqdma-walbqra-wywsf-wayat-ahd
+      role: core
+      source_text: ١- قراءة مقدمة تفسير الظلال لسيد قطب، وتفسير سورة البقرة منه، وتفسير سورة يوسف، وتفسير الآيات التي تكلمت عن غزوة أحد في سورة آل عمران، وتبدأ من الآية [١٢١].
+  - rule: all
+    items:
+    - option: 1
+      resource: altdhkra-bahwal-almwta-wamwr-alakhra
+      role: core
+  - rule: all
+    items:
+    - option: 1
+      resource: aamal-alqlwb
+      role: core
+      source_text: ٣- أعمال القلوب للدكتور خالد السبت، وإذا أراد التوسع استَمَعَ لسلسلة أعمال القلوب للدكتور محمد صالح المنجد، وَطَالَعَ كتاب الإكسير، وهو خلاصة أعمال القلوب من مدارج السالكين لابن القيم، من إعداد مجموعة من الباحثين.
+    - option: 2
+      resource: aamal-alqlwb-2
+      role: optional
+      source_text: ٣- أعمال القلوب للدكتور خالد السبت، وإذا أراد التوسع استَمَعَ لسلسلة أعمال القلوب للدكتور محمد صالح المنجد، وَطَالَعَ كتاب الإكسير، وهو خلاصة أعمال القلوب من مدارج السالكين لابن القيم، من إعداد مجموعة من الباحثين.
+    - option: 3
+      resource: aliksyr-khlasa-aamal-alqlwb-mn-mdarj-alsalkyn
+      role: optional
+      source_text: ٣- أعمال القلوب للدكتور خالد السبت، وإذا أراد التوسع استَمَعَ لسلسلة أعمال القلوب للدكتور محمد صالح المنجد، وَطَالَعَ كتاب الإكسير، وهو خلاصة أعمال القلوب من مدارج السالكين لابن القيم، من إعداد مجموعة من الباحثين.
+  - rule: all
+    items:
+    - option: 1
+      resource: mwswaa-asma-allh-alhsna-aljz-an-althalth-walraba
+      role: core
+      source_text: ٤- الجزءان الثالث والرابع من موسوعة أسماء الله الحسنى وصفاته الفضلى من الكتاب والسنة للشيخ محمد راتب النابلسي
+  - rule: all
+    items:
+    - option: 1
+      resource: ayat-allh-fy-alanfs
+      role: core
+      source_text: ه آيات الله في الأنفس للشيخ محمد راتب النابلسي.
+  - rule: all
+    items:
+    - option: 1
+      resource: ayat-allh-fy-alafaq
+      role: core
+      source_text: ٦- آيات الله في الآفاق للشيخ محمد راتب النابلسي.
+  - rule: choose
+    choose_n: 1
+    items:
+    - option: 1
+      resource: ihya-alwm-aldyn
+      role: core
+      source_text: ٧- إحياء علوم الدين للإمام الغزالي .د دار المنهاج، ويمكن الاكتفاء بتهذيب الشيخ صالح الشامي له في مجلدين، وهو من مفاخر المؤلفات الإسلامية في هذا الباب، وقد خلصه الشيخ الشامي من الملاحظات التي تؤخذ عليه. بقيت الإشارة إلى أنَّ علم التزكية كامن في كثير من العلوم؛ كالتفسير والأبواب المعقودة لذلك في متون السنة، وبعض كتب السيرة، فيتتبعه الحريص على ذلك، بالإضافة للدور الفعال لسماع القرآن وطول التهجد به في تطهير النفس وتزكيتها.
+    - option: 2
+      resource: almhdhb-mn-ihya-alwm-aldyn
+      role: core
+      source_text: ٧- إحياء علوم الدين للإمام الغزالي .د دار المنهاج، ويمكن الاكتفاء بتهذيب الشيخ صالح الشامي له في مجلدين، وهو من مفاخر المؤلفات الإسلامية في هذا الباب، وقد خلصه الشيخ الشامي من الملاحظات التي تؤخذ عليه. بقيت الإشارة إلى أنَّ علم التزكية كامن في كثير من العلوم؛ كالتفسير والأبواب المعقودة لذلك في متون السنة، وبعض كتب السيرة، فيتتبعه الحريص على ذلك، بالإضافة للدور الفعال لسماع القرآن وطول التهجد به في تطهير النفس وتزكيتها.
+resources:
+- slug: altryq-ila-alqran
+  kind: book
+  title: الطريق إلى القرآن
+  author: إبراهيم السكران
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=10042
+- slug: fth-alrzaq-bshrh-tayya-aby-ishaq
+  kind: book
+  title: فتح الرزاق بشرح تائية أبي إسحاق
+  author: أمير الشيشي
+  rights: unknown
+  status: draft
+  links: []
+- slug: shrh-tayya-alilbyry
+  kind: video_series
+  title: شرح تائية الإلبيري
+  speaker: عبد العزيز الطريفي
+  rights: embed_only
+  status: published
+  youtube_playlist: PLJjmwaLsZhxKXOl_KzbKyGmbSyo-TKnM-
+- slug: shrh-tayya-alilbyry-2
+  kind: video_series
+  title: شرح تائية الإلبيري
+  speaker: سعيد الكملي
+  rights: embed_only
+  status: published
+  youtube_videos:
+  - r0_GE-cnGi8
+  - UzY6BlafEo0
+  - MHb-ofu7jcY
+- slug: sfqat-rabha
+  kind: book
+  title: صفقات رابحة
+  author: خالد أبو شادي
+  rights: unknown
+  status: published
+  links:
+  - label: تحميل PDF (مضغوط RAR)
+    url: https://saaid.org/book/downloadurl.php?type=rar&id=7870
+- slug: rd-ily-rwhy
+  kind: book
+  title: رد إلي روحي
+  author: خالد أبو شادي
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-رد-إلي-روحي-¦-د-خالد-أبو-شادي-pdf
+- slug: bay-qlb-nlqah
+  kind: book
+  title: بأي قلب نلقاه؟
+  author: خالد أبو شادي
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=10949
+- slug: jraat-aldwa
+  kind: book
+  title: جرعات الدواء
+  author: خالد أبو شادي
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-جرعات-الدواء-خالد-ابو-شادي-pdf
+- slug: althfa-alaraqya-fy-alaamal-alqlbya
+  kind: book
+  title: التحفة العراقية في الأعمال القلبية
+  author: ابن تيمية
+  rights: unknown
+  status: published
+  archive_org_id: waq45952
+  links:
+  - url: https://www.archive.org/download/waq45952/45952.pdf
+- slug: jmalya-aldyn-maarj-alqlb-ila-hyaa-alrwh
+  kind: book
+  title: جمالية الدين معارج القلب إلى حياة الروح
+  author: فريد الأنصاري
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=11229
+- slug: mn-aash-ala-shy-mat-alyh
+  kind: book
+  title: من عاش على شيء مات عليه
+  author: محمد بن محمد الأسطل
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=15895
+- slug: alrqayq
+  kind: book
+  title: الرقائق
+  author: محمد أحمد الراشد
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=13862
+- slug: alabwdya
+  kind: book
+  title: العبودية
+  author: ابن تيمية
+  rights: unknown
+  status: published
+  archive_org_id: waq44531
+  links:
+  - url: https://www.archive.org/download/waq44531/44531.pdf
+- slug: rhla-ila-aldar-alakhra
+  kind: book
+  title: رحلة إلى الدار الآخرة
+  author: محمود المصري
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=11090
+- slug: tatyr-alanfas-mn-hdyth-alikhlas
+  kind: book
+  title: تعطير الأنفاس من حديث الإخلاص
+  author: سيد عفاني
+  rights: unknown
+  status: published
+  archive_org_id: FP63642
+  links:
+  - url: https://archive.org/download/FP63642/63642.pdf
+- slug: thsyl-almram-fy-alaj-alshhwat-walnzr-alhram
+  kind: book
+  title: تحصيل المرام في علاج الشهوات والنظر الحرام
+  author: محمد بن محمد الأسطل
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=16376
+- slug: alda-waldwa
+  kind: book
+  title: الداء والدواء
+  author: ابن القيم
+  rights: unknown
+  status: published
+  archive_org_id: FP30582
+  links:
+  - url: https://archive.org/download/FP30582/30582.pdf
+- slug: alwabl-alsyb
+  kind: book
+  title: الوابل الصيب
+  author: ابن القيم
+  rights: unknown
+  status: published
+  archive_org_id: waq9341
+  links:
+  - url: https://www.archive.org/download/waq9341/9341.pdf
+- slug: mwswaa-asma-allh-alhsna-aljz-alawl
+  kind: book
+  title: موسوعة أسماء الله الحسنى (الجزء الأول)
+  author: محمد راتب النابلسي
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/open.php?book=16365
+- slug: drws-altzkya-mwswaa-alnablsy
+  kind: video_series
+  title: دروس التزكية (موسوعة النابلسي)
+  speaker: محمد راتب النابلسي
+  rights: embed_only
+  status: published
+  youtube_playlist: PLrZGP8WiSiAUxJIYNzJmqy_IDuInri3sJ
+- slug: drws-fy-altzkya
+  kind: video
+  title: دروس في التزكية
+  speaker: محمد بن محمد المختار الشنقيطي
+  rights: embed_only
+  status: published
+  link_note: محاضرة من دروسه
+  youtube_videos:
+  - uaVF5LT4stw
+- slug: drws-fy-altzkya-2
+  kind: video
+  title: دروس في التزكية
+  speaker: عبد الرحيم الطحان
+  rights: embed_only
+  status: published
+  link_note: محاضرة من دروسه
+  youtube_videos:
+  - GHUHorRoAIM
+- slug: mnazl-aliyman
+  kind: video_series
+  title: منازل الإيمان
+  speaker: فريد الأنصاري
+  rights: embed_only
+  status: published
+  youtube_playlist: PLMZbdu7U13_G4fKaKOWbHKgbkcQtntoph
+- slug: mn-ktm-da-h-qtlh
+  kind: book
+  title: من كتم داءه قتله
+  author: أديب الصانع
+  rights: unknown
+  status: draft
+  links: []
+- slug: fdayh-alftn
+  kind: book
+  title: فضائح الفتن
+  author: محمد أحمد الراشد
+  rights: unknown
+  status: draft
+  links: []
+- slug: sraj-alghrba-ila-mnazl-alsada
+  kind: book
+  title: سراج الغرباء إلى منازل السعداء
+  author: محمد بن محمد الأسطل
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=15894
+- slug: alhkm-alatayya
+  kind: book
+  title: الحكم العطائية
+  author: ابن عطاء الله السكندري
+  rights: unknown
+  status: published
+  link_note: مع شرح الشرنوبي
+  archive_org_id: way2llh22_20170904_1507
+  links:
+  - url: https://archive.org/download/way2llh22_20170904_1507/40507.pdf
+- slug: shrh-alhkm-alatayya
+  kind: video_series
+  title: شرح الحكم العطائية
+  speaker: محمد سعيد رمضان البوطي
+  rights: embed_only
+  status: published
+  youtube_playlist: PL01kYZIehH-qEAbKAJ9Lvmqj6HxDzO4ik
+- slug: bdaya-alhdaya
+  kind: book
+  title: بداية الهداية
+  author: الغزالي
+  rights: unknown
+  status: published
+  archive_org_id: bidayat_alhidaya
+  links:
+  - url: https://archive.org/download/bidayat_alhidaya/%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%87%D8%AF%D8%A7%D9%8A%D8%A9.pdf
+- slug: mnhaj-alaabdyn
+  kind: book
+  title: منهاج العابدين
+  author: الغزالي
+  rights: unknown
+  status: published
+  archive_org_id: '20200825_20200825_2336'
+  links:
+  - url: https://archive.org/download/20200825_20200825_2336/%D9%85%D9%86%D9%87%D8%A7%D8%AC%20%D8%A7%D9%84%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86%20%D9%84%D9%84%D8%BA%D8%B2%D8%A7%D9%84%D9%8A%20-%20%D8%B7%20%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D9%85%D9%86%D9%87%D8%A7%D8%AC.pdf
+- slug: almstkhls-fy-tzkya-alanfs
+  kind: book
+  title: المستخلص في تزكية الأنفس
+  author: سعيد حوى
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/177097
+- slug: alfwayd
+  kind: book
+  title: الفوائد
+  author: ابن القيم
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/الفوائد-ت-عيون-d58fb095a3c14e3d82557d3d2c5b7c89
+- slug: thdhyb-mdarj-alsalkyn
+  kind: book
+  title: تهذيب مدارج السالكين
+  author: عبد المنعم صالح العزي
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=11436
+- slug: shrh-mdarj-alsalkyn
+  kind: video_series
+  title: شرح مدارج السالكين
+  speaker: محمد سيد حاج
+  rights: embed_only
+  status: published
+  youtube_playlist: PL2o-K7db4maMWuRSSUDzvVRNRpyx-I8Zm
+- slug: mwswaa-asma-allh-alhsna-aljz-althany
+  kind: book
+  title: موسوعة أسماء الله الحسنى (الجزء الثاني)
+  author: محمد راتب النابلسي
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/open.php?book=16365
+- slug: fy-zlal-alqran-almqdma-walbqra-wywsf-wayat-ahd
+  kind: book
+  title: في ظلال القرآن (المقدمة والبقرة ويوسف وآيات أحد)
+  author: سيد قطب
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-فی-ظلال-القران-سید-قطب-pdf
+- slug: altdhkra-bahwal-almwta-wamwr-alakhra
+  kind: book
+  title: التذكرة بأحوال الموتى وأمور الآخرة
+  author: القرطبي
+  rights: unknown
+  status: published
+  archive_org_id: WAQ63948
+  links:
+  - url: https://archive.org/download/WAQ63948/63948.pdf
+- slug: aamal-alqlwb
+  kind: book
+  title: أعمال القلوب
+  author: خالد السبت
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-اعمال-القلوب-2-1-pdf
+- slug: aamal-alqlwb-2
+  kind: video_series
+  title: أعمال القلوب
+  speaker: محمد صالح المنجد
+  rights: embed_only
+  status: published
+  youtube_playlist: PLWK-UN87Vy37HKennPyIny_mlVTsmOhIV
+- slug: aliksyr-khlasa-aamal-alqlwb-mn-mdarj-alsalkyn
+  kind: book
+  title: الإكسير خلاصة أعمال القلوب من مدارج السالكين
+  author: مجموعة من الباحثين
+  rights: unknown
+  status: draft
+  links: []
+- slug: mwswaa-asma-allh-alhsna-aljz-an-althalth-walraba
+  kind: book
+  title: موسوعة أسماء الله الحسنى (الجزءان الثالث والرابع)
+  author: محمد راتب النابلسي
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/open.php?book=16365
+- slug: ayat-allh-fy-alanfs
+  kind: book
+  title: آيات الله في الأنفس
+  author: محمد راتب النابلسي
+  rights: unknown
+  status: draft
+  links: []
+- slug: ayat-allh-fy-alafaq
+  kind: book
+  title: آيات الله في الآفاق
+  author: محمد راتب النابلسي
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-ايات-الله-في-الافاق-pdf-1613750583
+- slug: ihya-alwm-aldyn
+  kind: book
+  title: إحياء علوم الدين
+  author: الغزالي
+  rights: unknown
+  status: published
+  archive_org_id: WAQ83936
+  links:
+  - url: https://archive.org/download/WAQ83936/83936.pdf
+- slug: almhdhb-mn-ihya-alwm-aldyn
+  kind: book
+  title: المهذب من إحياء علوم الدين
+  author: صالح الشامي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/المهذب-من-إحياء-علوم-الدين-795d10cbfe8c4257a2ca0f0e78379f4c

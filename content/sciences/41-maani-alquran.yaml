@@ -1,0 +1,67 @@
+slug: maani-alquran
+parent: tafsir
+title: معاني القرآن
+sort: 34
+assistant_mode: topic
+source_pages:
+- 514
+- 514
+stages:
+- number: 1
+  title: معاني القرآن
+  source_page: 514
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: maany-alqran
+      role: core
+      source_text: -١- معاني القرآن لأبي جعفر النحاس، تحقيق محمد علي الصابوني.
+  - rule: all
+    items:
+    - option: 1
+      resource: maany-alqran-wiarabh
+      role: core
+      source_text: ٢- معاني القرآن للإمام الزجاج، شرح وتحقيق الدكتور عبد الجليل شلبي. ط. دار عالم الكتب.
+  - rule: all
+    items:
+    - option: 1
+      resource: alqamws-alwjyz-lmaany-klmat-alqran-alkrym
+      role: optional
+      source_text: ٣- ويمكن الاستفادة من «القاموس الوجيز لمعاني كلمات القرآن الكريم لميرزا محسن آل عصفور، وهو قاموس صغير جدا.
+resources:
+- slug: maany-alqran
+  kind: book
+  title: معاني القرآن
+  author: أبو جعفر النحاس
+  rights: unknown
+  status: published
+  links:
+  - label: ج1
+    url: https://s2.ketabonline.com/uploads/2020/04/1873257149052752892.pdf
+  - label: ج2
+    url: https://s2.ketabonline.com/uploads/2020/04/2766144630781044903.pdf
+  - label: ج3
+    url: https://s2.ketabonline.com/uploads/2020/04/2284622173582236618.pdf
+  - label: ج4
+    url: https://s2.ketabonline.com/uploads/2020/04/725824308373937565.pdf
+  - label: ج5
+    url: https://s2.ketabonline.com/uploads/2020/04/1441424968172070180.pdf
+  - label: ج6
+    url: https://s2.ketabonline.com/uploads/2020/04/2480352065055052734.pdf
+- slug: maany-alqran-wiarabh
+  kind: book
+  title: معاني القرآن وإعرابه
+  author: الزجاج
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/معاني-القرآن-وإعرابه-a666876c9f4d4df8bad13a28e2d70fa0
+- slug: alqamws-alwjyz-lmaany-klmat-alqran-alkrym
+  kind: book
+  title: القاموس الوجيز لمعاني كلمات القرآن الكريم
+  author: ميرزا محسن آل عصفور
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/89080

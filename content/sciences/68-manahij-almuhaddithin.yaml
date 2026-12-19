@@ -1,0 +1,98 @@
+slug: manahij-almuhaddithin
+parent: sunna
+title: مناهج المحدثين
+sort: 60
+assistant_mode: topic
+source_pages:
+- 553
+- 554
+stages:
+- number: 1
+  title: المرحلة الأولى
+  source_page: 553
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: tdwyn-alsna-alnbwya-nshath-wttwrh
+      role: core
+      source_text: ١- تدوين السنة النبوية.. نشأته وتطوره من القرن الأول إلى نهاية القرن التاسع للدكتور محمد مطر الزهراني. ط. مكتبة دار المنهاج.
+  - rule: all
+    items:
+    - option: 1
+      resource: mnahj-almhdthyn
+      role: core
+      source_text: ٢- مناهج المحدثين للدكتور سعد آل حميد.
+- number: 2
+  title: المرحلة الثانية
+  source_page: 554
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: mnahj-almhdthyn-2
+      role: core
+      source_text: ١- مناهج المحدثين للدكتور محمد التركي. ط. دار العاصمة.
+  - rule: all
+    items:
+    - option: 1
+      resource: mnahj-almhdthyn-alaama-fy-alrwaya-waltsnyf
+      role: core
+      source_text: ٢- مناهج المحدثين العامة في الرواية والتصنيف للدكتور نور الدين عتر. - مناهج المحدثين العامة والخاصة الصناعية الحديثية للدكتور علي نايف بقاعي. ويكفي هذا القدر من الكتب، ومن أراد التوسع فيقرأ كتاب «مناهج المحدثين عرض مقارن» للشيخ علي خُضير حَجِّي، وليطالع ما شاء من الرسائل العلمية والبحوث المدونة في مناهج أئمة بأعينهم، سواء لعرض منهجهم في كتاب معين أو قضية معينة.
+    - option: 2
+      resource: mnahj-almhdthyn-alaama-walkhasa
+      role: core
+      source_text: ٢- مناهج المحدثين العامة في الرواية والتصنيف للدكتور نور الدين عتر. - مناهج المحدثين العامة والخاصة الصناعية الحديثية للدكتور علي نايف بقاعي. ويكفي هذا القدر من الكتب، ومن أراد التوسع فيقرأ كتاب «مناهج المحدثين عرض مقارن» للشيخ علي خُضير حَجِّي، وليطالع ما شاء من الرسائل العلمية والبحوث المدونة في مناهج أئمة بأعينهم، سواء لعرض منهجهم في كتاب معين أو قضية معينة.
+    - option: 3
+      resource: mnahj-almhdthyn-ard-mqarn
+      role: optional
+      source_text: ٢- مناهج المحدثين العامة في الرواية والتصنيف للدكتور نور الدين عتر. - مناهج المحدثين العامة والخاصة الصناعية الحديثية للدكتور علي نايف بقاعي. ويكفي هذا القدر من الكتب، ومن أراد التوسع فيقرأ كتاب «مناهج المحدثين عرض مقارن» للشيخ علي خُضير حَجِّي، وليطالع ما شاء من الرسائل العلمية والبحوث المدونة في مناهج أئمة بأعينهم، سواء لعرض منهجهم في كتاب معين أو قضية معينة.
+resources:
+- slug: tdwyn-alsna-alnbwya-nshath-wttwrh
+  kind: book
+  title: تدوين السنة النبوية نشأته وتطوره
+  author: محمد مطر الزهراني
+  rights: unknown
+  status: published
+  archive_org_id: fp29157_202604
+  links:
+  - url: https://archive.org/download/fp29157_202604/29157.pdf
+- slug: mnahj-almhdthyn
+  kind: book
+  title: مناهج المحدثين
+  author: سعد آل حميد
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-مناهج-المحدثين-pdf
+- slug: mnahj-almhdthyn-2
+  kind: book
+  title: مناهج المحدثين
+  author: محمد التركي
+  rights: unknown
+  status: published
+  archive_org_id: FP114821
+  links:
+  - url: https://archive.org/download/FP114821/114821.pdf
+- slug: mnahj-almhdthyn-alaama-fy-alrwaya-waltsnyf
+  kind: book
+  title: مناهج المحدثين العامة في الرواية والتصنيف
+  author: نور الدين عتر
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-مناهج-المحدثين-العامه-في-الروايه-والتصنيف-د-نور-الدين-عتر-pdf
+- slug: mnahj-almhdthyn-alaama-walkhasa
+  kind: book
+  title: مناهج المحدثين العامة والخاصة
+  author: علي نايف بقاعي
+  rights: unknown
+  status: draft
+  links: []
+- slug: mnahj-almhdthyn-ard-mqarn
+  kind: book
+  title: مناهج المحدثين عرض مقارن
+  author: علي خضير حجي
+  rights: unknown
+  status: draft
+  links: []

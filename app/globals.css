@@ -1,26 +1,102 @@
 @import "tailwindcss";
+@import "@fontsource/ibm-plex-sans-arabic/arabic-400.css";
+@import "@fontsource/ibm-plex-sans-arabic/arabic-500.css";
+@import "@fontsource/ibm-plex-sans-arabic/arabic-600.css";
+@import "@fontsource/ibm-plex-sans-arabic/arabic-700.css";
+@import "@fontsource/ibm-plex-sans-arabic/latin-400.css";
+@import "@fontsource/ibm-plex-sans-arabic/latin-600.css";
+@import "@fontsource/amiri/arabic-400.css";
+@import "@fontsource/amiri/arabic-700.css";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light;
+  --bg: #f6f8fa;
+  --surface: #ffffff;
+  --sunken: #ebeff3;
+  --ink: #17212e;
+  --soft: #4d5b6b;
+  --line: #d5dce4;
+  --blue: #1d5080;
+  --blue-wash: #e4edf5;
+  --on-blue: #ffffff;
+  --saffron: #b5730f;
+  --saffron-ink: #8a5506;
+  --saffron-wash: #faf0de;
+  --green: #2b7a58;
+  --green-wash: #e2f1ea;
+  --red: #a8322b;
+  --red-wash: #fae9e7;
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0d141d;
+  --surface: #16202c;
+  --sunken: #101923;
+  --ink: #e7ecf2;
+  --soft: #a3b1c0;
+  --line: #2a3848;
+  --blue: #7fb2e0;
+  --blue-wash: #1b2f43;
+  --on-blue: #0d141d;
+  --saffron: #e3a94b;
+  --saffron-ink: #e3a94b;
+  --saffron-wash: #33291a;
+  --green: #6cc39a;
+  --green-wash: #16302a;
+  --red: #f0938c;
+  --red-wash: #3a1f1f;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-*: initial;
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-sunken: var(--sunken);
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-line: var(--line);
+  --color-blue: var(--blue);
+  --color-blue-wash: var(--blue-wash);
+  --color-on-blue: var(--on-blue);
+  --color-saffron: var(--saffron);
+  --color-saffron-ink: var(--saffron-ink);
+  --color-saffron-wash: var(--saffron-wash);
+  --color-green: var(--green);
+  --color-green-wash: var(--green-wash);
+  --color-red: var(--red);
+  --color-red-wash: var(--red-wash);
+  --color-transparent: transparent;
+  --color-black: #000;
+  --font-sans: "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-book: "Amiri", "Traditional Arabic", serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+@layer base {
+  html { scroll-padding-top: 5rem; }
+  body { background: var(--bg); color: var(--ink); font-family: var(--font-sans); line-height: 1.75; letter-spacing: 0; }
+  h1, h2, h3 { line-height: 1.4; text-wrap: balance; font-weight: 600; }
+  a, button, summary, input, select, textarea, [tabindex] { outline-offset: 2px; }
+  :focus-visible { outline: 2px solid var(--blue); border-radius: 4px; }
+  button:not(:disabled), summary { cursor: pointer; }
+  summary { list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  ::selection { background: color-mix(in oklab, var(--saffron) 35%, transparent); }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer components {
+  .btn, .btn-main, .btn-line { @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-md px-4 py-2 text-[0.95rem] font-medium transition-colors disabled:opacity-50; }
+  .btn-main { @apply bg-blue text-on-blue hover:opacity-90; }
+  .btn-line { @apply border border-line bg-surface text-ink hover:border-blue hover:text-blue; }
+  .btn-quiet { @apply inline-flex min-h-11 items-center gap-1.5 rounded-md px-2 text-[0.95rem] text-blue hover:underline; }
+  .icon-btn { @apply inline-flex size-11 shrink-0 items-center justify-center rounded-md text-soft hover:bg-sunken hover:text-ink; }
+  .field { @apply min-h-11 w-full rounded-md border border-line bg-surface px-3 py-2 text-ink placeholder:text-soft focus:border-blue; }
+  .tag { @apply inline-flex items-center rounded px-1.5 text-[0.8rem] leading-6; }
+  .wrap { @apply mx-auto w-full max-w-6xl px-4 sm:px-6; }
+  .book-text { font-family: var(--font-book); line-height: 2; text-align: justify; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
 }

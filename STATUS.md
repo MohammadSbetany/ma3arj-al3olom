@@ -1,0 +1,48 @@
+# Status, 19 December 2026
+
+Version 0.1: built and tested on one computer. **Not ready for the public yet.** The reasons are in the second half.
+
+## Content
+
+| | Count |
+|---|---|
+| Sciences | 75, in 8 fields |
+| Stages and chapters | 195 |
+| Different references | 1,312 |
+| Published | see `pipeline validate` for the table of every science |
+| Draft (no link found, or under review) | 193, not shown; students see how many are missing from a stage |
+| Tagged Shafi'i and hidden | 136 references and 4 whole sciences |
+| Lessons with their real titles and order | 4,565 |
+
+Titles come from the links file made earlier from the book's PDF. Steps and alternatives come from the wording of the Word file. Lesson lists come from YouTube's own player and its oEmbed service.
+
+## The guide's acceptance checks
+
+| Phase | Result |
+|---|---|
+| 0 Foundation | **Passed**, with the built-in database. Migrations also pass over a real Postgres connection. Google and email login need your Supabase project to be tested |
+| 1 Curriculum | **Passed**: counts table, importing twice changes nothing, the hidden school is unreachable by page, search and database, and appears with one switch. Durations are missing until the YouTube key is used |
+| 2 Browse | **Passed** at 360 and 1440 px. Lighthouse (mobile): accessibility 100, performance 95 or more on the pages measured |
+| 3 Video and progress | **Passed** with a simulated player: skipping does not complete a lesson, resume, guest merge, unavailable videos. The real YouTube player was tested separately with the same settings and played |
+| 4 Books | **Reader passed with placeholder text. No book text is loaded.** No book has a documented right to be hosted, so every book opens at its source |
+| 5 Text and search | **Code only.** Import, splitting and word search were tested with placeholder text. Faqieh, embeddings and OCR have not been run |
+| 6 Assistant | **Code only, never run against the real models.** 26 rule tests pass with a stand-in. The evaluation table in 10.9 has not been measured |
+| 7 Admin and launch | Admin pages, reports, correction, budget, account deletion and export are built. Not done: load test, backup restore test |
+
+## Waiting for you
+
+1. `content/REVIEW.md`: 193 references without a link, lesson counts that differ from the book, and 31 places where the author offers alternatives and I grouped them.
+2. `content/madhhab_review.csv`: approve the 136 hidden entries (the uncertain ones are marked).
+3. Permissions (guide, section 15): the book's author or publisher, then Faqieh, then every book you want to host.
+4. A qualified person: approves outside references, and reviews and extends the evaluation questions (30 drafts now; the guide asks for at least 25 per topic, plus 150 special ones).
+5. Accounts and keys: see `SETUP.md`.
+
+## Differences from the guide, and why
+
+- **Runs without accounts.** With no keys, the app uses a small Postgres inside itself, with the same migrations and policies. It is switched off on Vercel.
+- **The server reads Postgres directly** and sets the visitor's role, instead of using the Supabase client for data. The same policies apply, and one code path serves both databases.
+- `0001_init.sql` is exactly the guide's. Additions are in `0002` and `0003`: an `article` kind, several links per book, atomic progress saving, import functions, explicit privileges, and the cost of each answer.
+- `source_text` is closed to the public at column level, because it holds sentences from the source book.
+- The author's introductions (`author_note`, `goal`) are empty: the Word extraction has errors there, and they need checking against the PDF.
+- **Not built:** the الدرر السنية card (needs their key and documentation) and live search in Faqieh (needs a list of approved speakers). Both are listed but off.
+- Components use Radix directly, with our own styles, instead of copying in shadcn/ui.

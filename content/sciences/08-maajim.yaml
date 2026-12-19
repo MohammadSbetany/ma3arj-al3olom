@@ -1,0 +1,208 @@
+slug: maajim
+parent: arabiyya
+title: المعاجم ومتن اللغة
+sort: 6
+assistant_mode: topic
+source_pages:
+- 456
+- 457
+stages:
+- number: 1
+  title: المرحلة الأولى
+  source_page: 456
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: dwra-fqh-allgha
+      role: core
+      note: 8 محاضرات
+      source_text: ١- الاستمتاع لدورة فقه اللغة» للدكتور خالد فهمي، وتقع في ثماني محاضرات، وهي منشورة مرئيا عبر الشبكة، وتحدث فيها باستفاضة عن المعاجم، وهي نفيسة جدًّا.
+  - rule: all
+    items:
+    - option: 1
+      resource: almajm-alarby-nshath-wttwrh
+      role: core
+      source_text: '- المعجم العربي.. نشأته وتطوره للدكتور حسين نصار. شرح نظم مثلث قطرب لعمار بن خميسي. ط. دار ابن حزم.'
+    - option: 2
+      resource: shrh-nzm-mthlth-qtrb
+      role: core
+      source_text: '- المعجم العربي.. نشأته وتطوره للدكتور حسين نصار. شرح نظم مثلث قطرب لعمار بن خميسي. ط. دار ابن حزم.'
+  - rule: choose
+    choose_n: 1
+    items:
+    - option: 1
+      resource: almsbah-almnyr
+      role: core
+      source_text: '٤- المصباح المنير للفيومي، أو مختار الصحاح للرازي، والأول أشهر عند الشافعية وأنفع للفقهاء، والثاني أشهر عند الحنفية وأنفع للغويين، وحيث قرأ المصباح المنير فيقدمه بقراءة مقال: نظرات في اصطلاح المصباح المنير للفيومي» لأبي مالك العوضي والاستماع لمحاضراته «شرح المنتقى من المصباح المنير، ويمكن الاستفادة من معجم المصطلحات الإسلامية في المصباح المنير للدكتور رجب عبد الجواد إبراهيم.'
+    - option: 1
+      resource: nzrat-fy-astlah-almsbah-almnyr-llfywmy
+      role: core
+      source_text: '٤- المصباح المنير للفيومي، أو مختار الصحاح للرازي، والأول أشهر عند الشافعية وأنفع للفقهاء، والثاني أشهر عند الحنفية وأنفع للغويين، وحيث قرأ المصباح المنير فيقدمه بقراءة مقال: نظرات في اصطلاح المصباح المنير للفيومي» لأبي مالك العوضي والاستماع لمحاضراته «شرح المنتقى من المصباح المنير، ويمكن الاستفادة من معجم المصطلحات الإسلامية في المصباح المنير للدكتور رجب عبد الجواد إبراهيم.'
+    - option: 1
+      resource: shrh-almntqa-mn-almsbah-almnyr
+      role: core
+      source_text: '٤- المصباح المنير للفيومي، أو مختار الصحاح للرازي، والأول أشهر عند الشافعية وأنفع للفقهاء، والثاني أشهر عند الحنفية وأنفع للغويين، وحيث قرأ المصباح المنير فيقدمه بقراءة مقال: نظرات في اصطلاح المصباح المنير للفيومي» لأبي مالك العوضي والاستماع لمحاضراته «شرح المنتقى من المصباح المنير، ويمكن الاستفادة من معجم المصطلحات الإسلامية في المصباح المنير للدكتور رجب عبد الجواد إبراهيم.'
+    - option: 2
+      resource: mkhtar-alshah
+      role: core
+      source_text: '٤- المصباح المنير للفيومي، أو مختار الصحاح للرازي، والأول أشهر عند الشافعية وأنفع للفقهاء، والثاني أشهر عند الحنفية وأنفع للغويين، وحيث قرأ المصباح المنير فيقدمه بقراءة مقال: نظرات في اصطلاح المصباح المنير للفيومي» لأبي مالك العوضي والاستماع لمحاضراته «شرح المنتقى من المصباح المنير، ويمكن الاستفادة من معجم المصطلحات الإسلامية في المصباح المنير للدكتور رجب عبد الجواد إبراهيم.'
+  - rule: all
+    items:
+    - option: 1
+      resource: majm-almstlhat-alislamya-fy-almsbah-almnyr
+      role: optional
+      source_text: '٤- المصباح المنير للفيومي، أو مختار الصحاح للرازي، والأول أشهر عند الشافعية وأنفع للفقهاء، والثاني أشهر عند الحنفية وأنفع للغويين، وحيث قرأ المصباح المنير فيقدمه بقراءة مقال: نظرات في اصطلاح المصباح المنير للفيومي» لأبي مالك العوضي والاستماع لمحاضراته «شرح المنتقى من المصباح المنير، ويمكن الاستفادة من معجم المصطلحات الإسلامية في المصباح المنير للدكتور رجب عبد الجواد إبراهيم.'
+  - rule: all
+    items:
+    - option: 1
+      resource: nzm-kfaya-almthfz-wnhaya-almtlfz
+      role: memorize
+      source_text: ه ومن أراد الحفظ فيحفظ نظم كفاية المتحفظ ونهاية المتلفظ لابن الأجدابي لشهاب الدين الخُوَيّي، تحقيق عبد الحميد الدرويش، ط. دار النوادر اللبنانية، ومن لم يرد حفظه فليكثر النظر فيه.
+  prerequisites:
+  - stage: sarf/1
+    kind: required
+    note: يذكر المؤلف أن هذا العلم يتقدمه الصرف، ولو مرحلته الأولى (ص 456)
+- number: 2
+  title: المرحلة الثانية
+  source_page: 457
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: mqayys-allgha
+      role: core
+      source_text: -۱ مقاييس اللغة لابن فارس. معجم ! الأخطاء الشائعة لمحمد العدناني.
+    - option: 2
+      resource: majm-alakhta-alshayaa
+      role: core
+      source_text: -۱ مقاييس اللغة لابن فارس. معجم ! الأخطاء الشائعة لمحمد العدناني.
+- number: 3
+  title: المرحلة الثالثة
+  source_page: 457
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: alqamws-almhyt
+      role: core
+      source_text: ١- القاموس المحيط للفيروز آبادي. ومن أراد التوسع قرأ تهذيب اللغة للأزهري، أو المعجم الموسوعي الذي يناسبه؛ لأنَّ المعاجم متفاوتةٌ في المنهج والمادة التي تقدمها من حيث الفصاحة والترتيب والتأصيل والتفريع والتمييز بين الحقيقة والمجاز وتمييز الضبط والشكل واستيعاب الألفاظ المولدة وغير ذلك (۱).
+    - option: 2
+      resource: thdhyb-allgha
+      role: optional
+      source_text: ١- القاموس المحيط للفيروز آبادي. ومن أراد التوسع قرأ تهذيب اللغة للأزهري، أو المعجم الموسوعي الذي يناسبه؛ لأنَّ المعاجم متفاوتةٌ في المنهج والمادة التي تقدمها من حيث الفصاحة والترتيب والتأصيل والتفريع والتمييز بين الحقيقة والمجاز وتمييز الضبط والشكل واستيعاب الألفاظ المولدة وغير ذلك (۱).
+    - option: 3
+      resource: ma-afdl-almaajm
+      role: optional
+resources:
+- slug: dwra-fqh-allgha
+  kind: video_series
+  title: دورة فقه اللغة
+  speaker: خالد فهمي
+  rights: embed_only
+  status: draft
+  youtube_videos: []
+- slug: almajm-alarby-nshath-wttwrh
+  kind: book
+  title: المعجم العربي نشأته وتطوره
+  author: حسين نصار
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/المعجم-العربي-نشأته-وتطوره-c8c4fc5e38234a49a5edeca84ad18b09
+- slug: shrh-nzm-mthlth-qtrb
+  kind: book
+  title: شرح نظم مثلث قطرب
+  author: عمار بن خميسي
+  rights: unknown
+  status: draft
+  links: []
+- slug: almsbah-almnyr
+  kind: book
+  title: المصباح المنير
+  author: الفيومي
+  rights: unknown
+  status: published
+  archive_org_id: FP17422
+  links:
+  - url: https://archive.org/download/FP17422/17422.pdf
+- slug: nzrat-fy-astlah-almsbah-almnyr-llfywmy
+  kind: article
+  title: نظرات في اصطلاح المصباح المنير للفيومي
+  author: أبو مالك العوضي
+  rights: link_only
+  status: draft
+  links: []
+- slug: shrh-almntqa-mn-almsbah-almnyr
+  kind: video_series
+  title: شرح المنتقى من المصباح المنير
+  speaker: أبو مالك العوضي
+  rights: embed_only
+  status: draft
+  youtube_videos: []
+- slug: mkhtar-alshah
+  kind: book
+  title: مختار الصحاح
+  author: الرازي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/مختار-الصحاح-f92d9676ad5c4c01836b731a31999faf
+- slug: majm-almstlhat-alislamya-fy-almsbah-almnyr
+  kind: book
+  title: معجم المصطلحات الإسلامية في المصباح المنير
+  author: رجب عبد الجواد إبراهيم
+  rights: unknown
+  status: published
+  archive_org_id: FP56695
+  links:
+  - url: https://archive.org/download/FP56695/56695.pdf
+- slug: nzm-kfaya-almthfz-wnhaya-almtlfz
+  kind: book
+  title: نظم كفاية المتحفظ ونهاية المتلفظ
+  author: شهاب الدين الخويي
+  rights: unknown
+  status: published
+  archive_org_id: pegion2015_gmail_201502
+  links:
+  - url: https://archive.org/download/pegion2015_gmail_201502/%D9%86%D8%B8%D9%85%20%D9%83%D9%81%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81%D8%B8%20%D9%88%D9%86%D9%87%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%AA%D9%84%D9%81%D8%B8.pdf
+- slug: mqayys-allgha
+  kind: book
+  title: مقاييس اللغة
+  author: ابن فارس
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/معجم-مقاييس-اللغة-ت-هارون-2bc47f29514d4e979c15384cdba6c828
+- slug: majm-alakhta-alshayaa
+  kind: book
+  title: معجم الأخطاء الشائعة
+  author: محمد العدناني
+  rights: unknown
+  status: draft
+  links: []
+- slug: alqamws-almhyt
+  kind: book
+  title: القاموس المحيط
+  author: الفيروزآبادي
+  rights: unknown
+  status: published
+  archive_org_id: WAQ143740
+  links:
+  - url: https://archive.org/download/WAQ143740/143740.pdf
+- slug: thdhyb-allgha
+  kind: book
+  title: تهذيب اللغة
+  author: الأزهري
+  rights: unknown
+  status: published
+  archive_org_id: TahthibLugha
+  links:
+  - url: https://archive.org/details/TahthibLugha
+- slug: ma-afdl-almaajm
+  kind: article
+  title: ما أفضل المعاجم؟
+  author: أبو مالك العوضي
+  rights: link_only
+  status: draft
+  links: []

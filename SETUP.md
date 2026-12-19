@@ -1,0 +1,86 @@
+# Setup
+
+Each part works without the ones after it. Put keys in `.env.local` (copy `.env.example`). Never commit that file.
+
+## 1. GitHub
+
+```sh
+git remote remove origin 2>/dev/null
+gh auth login
+gh repo create ma3arj-al3olom --private --source . --push
+```
+
+Without the `gh` tool: create an empty **private** repository on github.com, then run the two commands it shows under "push an existing repository". CI starts by itself.
+
+## 2. Supabase (database and login)
+
+1. Create a project at supabase.com, in a region near your students.
+2. From **Project Settings**, copy into `.env.local`: the project URL, the anon (publishable) key, the service role (secret) key, and the connection string in **transaction pooler** mode as `DATABASE_URL`.
+3. Create the tables and load the content:
+   ```sh
+   npx supabase login
+   npx supabase link
+   npx supabase db push
+   cd pipeline && uv sync && uv run pipeline import
+   ```
+   (`uv` comes from https://docs.astral.sh/uv.)
+4. **Authentication > URL Configuration**: set the site URL, and add `https://YOUR-DOMAIN/auth/callback` and `http://localhost:3000/auth/callback` to the redirect URLs.
+5. Google login: **Authentication > Providers > Google**, and follow the link there to create the Google credentials.
+6. Sign in once on the site, then make yourself the admin in the Supabase SQL editor:
+   ```sql
+   update profiles set is_admin = true where user_id = (select id from auth.users where email = 'YOUR-EMAIL');
+   ```
+
+## 3. Vercel (hosting)
+
+Import the GitHub repository at vercel.com, add every variable from `.env.local` under Environment Variables, and deploy. The built-in local database is switched off there, so step 2 comes first.
+
+Answers with outside references can take up to 40 seconds. Check that your Vercel plan allows functions that long (the route asks for 120 seconds).
+
+## 4. Series lengths and missing lessons (YouTube key)
+
+Create a key for **YouTube Data API v3** in Google Cloud, set `YOUTUBE_API_KEY`, then:
+
+```sh
+cd pipeline && uv run pipeline youtube && uv run pipeline import
+```
+
+This adds lesson durations, completes the five series longer than 200 lessons, and marks removed videos. YouTube's policy asks for a refresh at least every 30 days.
+
+## 5. Text for search and the assistant
+
+The assistant can only quote text that is in the database.
+
+| Text | Command | Before you run it |
+|---|---|---|
+| Lesson transcripts from Faqieh | `uv run pipeline faqieh` | Takes hours. It can resume. Ask Faqieh for permission before the public launch |
+| Transcripts you made with `tafrigh` | put the files in `content/source/transcripts/`, then `uv run pipeline asr` | Only for audio you may use |
+| A book | `uv run pipeline books ...` (run it alone to see the options) | Set the book's rights in `/admin/content` first, with the reason |
+| The Quran text used to check quotations | `uv run pipeline quran` | Download it from tanzil.net first. Until then, any answer containing an aya is rejected |
+
+Then build the index. The second command prints the cost and spends nothing until you add `CONFIRM=yes`:
+
+```sh
+uv run pipeline chunk
+CONFIRM=yes uv run pipeline embed      # needs GEMINI_API_KEY
+```
+
+Without `GEMINI_API_KEY` the assistant still works, searching by words only.
+
+## 6. The assistant
+
+1. Set `ANTHROPIC_API_KEY`, `DAILY_QUESTION_LIMIT` and `MONTHLY_AI_BUDGET_USD`. The assistant stops at the monthly budget; the rest of the app keeps working. Also set a spending limit in the Claude Console.
+2. Test that the three kinds of citation work together: `pnpm ai:citations www.alukah.net` (web search must be enabled in the Console).
+3. Outside references stay off until you approve each one, by name and per topic, in `/admin/sources`.
+4. Have a qualified person review and extend `evals/questions.yaml`, then run `pnpm ai:eval`. Open the assistant to the public only when every row passes.
+
+## 7. Optional
+
+- `SENTRY_DSN`: error reports. Questions, cookies and request bodies are never sent.
+- `R2_*`: private storage for PDFs you may host. Upload the file, then set `pdf_path` and `page_count` on the book.
+
+## Everyday work
+
+- **Change a science:** edit its file in `content/sciences/`, then `pnpm seed`. Locally, the change appears at the next start. Online, run `pipeline import`.
+- **Show the Shafi'i content later:** `/admin` > المذاهب > إظهار.
+- **Start the local database from zero:** `pnpm db:reset`.

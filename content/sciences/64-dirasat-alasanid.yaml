@@ -1,0 +1,139 @@
+slug: dirasat-alasanid
+parent: sunna
+title: دراسة الأسانيد
+sort: 56
+assistant_mode: topic
+source_pages:
+- 547
+- 549
+stages:
+- number: 1
+  title: المرحلة الأولى
+  source_page: 547
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: tysyr-drasa-alasanyd-llmbtdyyn
+      role: core
+      source_text: ۱-تيسير دراسة الأسانيد للمبتدئين مع تمريناتٍ عملية تعين الطالب على ممارسة هذا العلم للشيخ عمرو عبد المنعم سليم.
+  - rule: all
+    items:
+    - option: 1
+      resource: alirshadat-fy-tqwya-alahadyth-balshwahd-walmtaba
+      role: core
+      source_text: ٢- الإرشادات في تقوية الأحاديث بالشواهد والمتابعات للشيخ طارق عوض الله.
+  - rule: all
+    items:
+    - option: 1
+      resource: almwazna-byn-almtqdmyn-walmtakhryn-fy-tshyh-alah
+      role: core
+      source_text: ٣- الموازنة بين المتقدمين والمتأخرين في تصحيح الأحاديث وتعليلها للدكتور حمزة المليباري . ط دار ابن حزم.
+- number: 2
+  title: المرحلة الثانية
+  source_page: 548
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: msnd-alimam-ahmd-bthqyq-alarnwwt
+      role: core
+      source_text: ٢- أحكام الشيخ شعيب الأرنؤوط وتعليقاته على مسند الإمام أحمد. ط. مؤسسة الرسالة.
+  - rule: all
+    items:
+    - option: 1
+      resource: jama-altrmdhy-btalyq-ahmd-shakr
+      role: core
+      source_text: ٣- تعليقات العلامة أحمد شاكر على جامع الترمذي وعلى مسند الإمام أحمد.
+    - option: 2
+      resource: msnd-alimam-ahmd-btalyq-ahmd-shakr
+      role: core
+      source_text: ٣- تعليقات العلامة أحمد شاكر على جامع الترمذي وعلى مسند الإمام أحمد.
+  - rule: all
+    items:
+    - option: 1
+      resource: mwqa-hdyth-llhkm-ala-alahadyth
+      role: core
+      source_text: '٤- ويمكن أن يستفيد من البرامج الحاسوبية التي تذكر الحكم على الأحاديث، وكذلك المواقع المبثوثة على الشبكة مثل موقع «حديث»؛ فإنه يذكر الحكم وأهم معلومات التخريج. ه- ويحسن أن يقرأ مناهج بعض الأئمة في ذلك، فيقرأ مثلا: منهج الإمام أحمد في التعليل وأثره في الجرح والتعديل من خلال كتابه العلل ومعرفة الرجال للدكتور أبو بكر بن الطيب كافي، ومنهج الإمام علي بن المديني في إعلال الحديث للدكتور نضال ثلجي. ط. دار المقتبس.'
+    - option: 2
+      resource: mnhj-alimam-ahmd-fy-altalyl-wathrh-fy-aljrh-walt
+      role: core
+      source_text: '٤- ويمكن أن يستفيد من البرامج الحاسوبية التي تذكر الحكم على الأحاديث، وكذلك المواقع المبثوثة على الشبكة مثل موقع «حديث»؛ فإنه يذكر الحكم وأهم معلومات التخريج. ه- ويحسن أن يقرأ مناهج بعض الأئمة في ذلك، فيقرأ مثلا: منهج الإمام أحمد في التعليل وأثره في الجرح والتعديل من خلال كتابه العلل ومعرفة الرجال للدكتور أبو بكر بن الطيب كافي، ومنهج الإمام علي بن المديني في إعلال الحديث للدكتور نضال ثلجي. ط. دار المقتبس.'
+    - option: 3
+      resource: mnhj-alimam-aly-bn-almdyny-fy-ialal-alhdyth
+      role: core
+      source_text: '٤- ويمكن أن يستفيد من البرامج الحاسوبية التي تذكر الحكم على الأحاديث، وكذلك المواقع المبثوثة على الشبكة مثل موقع «حديث»؛ فإنه يذكر الحكم وأهم معلومات التخريج. ه- ويحسن أن يقرأ مناهج بعض الأئمة في ذلك، فيقرأ مثلا: منهج الإمام أحمد في التعليل وأثره في الجرح والتعديل من خلال كتابه العلل ومعرفة الرجال للدكتور أبو بكر بن الطيب كافي، ومنهج الإمام علي بن المديني في إعلال الحديث للدكتور نضال ثلجي. ط. دار المقتبس.'
+resources:
+- slug: tysyr-drasa-alasanyd-llmbtdyyn
+  kind: book
+  title: تيسير دراسة الأسانيد للمبتدئين
+  author: عمرو عبد المنعم سليم
+  rights: unknown
+  status: published
+  archive_org_id: WAQ53812
+  links:
+  - url: https://archive.org/download/WAQ53812/53812.pdf
+- slug: alirshadat-fy-tqwya-alahadyth-balshwahd-walmtaba
+  kind: book
+  title: الإرشادات في تقوية الأحاديث بالشواهد والمتابعات
+  author: طارق عوض الله
+  rights: unknown
+  status: published
+  archive_org_id: waq36336
+  links:
+  - url: https://www.archive.org/download/waq36336/36336.pdf
+- slug: almwazna-byn-almtqdmyn-walmtakhryn-fy-tshyh-alah
+  kind: book
+  title: الموازنة بين المتقدمين والمتأخرين في تصحيح الأحاديث وتعليلها
+  author: حمزة المليباري
+  rights: unknown
+  status: published
+  links:
+  - label: تحميل PDF (مضغوط RAR)
+    url: https://saaid.org/book/downloadurl.php?type=rar&id=8375
+- slug: msnd-alimam-ahmd-bthqyq-alarnwwt
+  kind: book
+  title: مسند الإمام أحمد بتحقيق الأرنؤوط
+  author: شعيب الأرنؤوط
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/مسند-الإمام-أحمد-بن-حنبل-ت-الأرناؤوط-cb3e4ea97f7e4b19ab344fecbcd2bb71
+- slug: jama-altrmdhy-btalyq-ahmd-shakr
+  kind: book
+  title: جامع الترمذي بتعليق أحمد شاكر
+  author: أحمد شاكر
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/سنن-الترمذي--ط-الحلبي--ت-أحمد-شاكر-وعبد-الباقي-وعطوة-069ad112ed4f4b08a9acd75ba1bdcd25
+- slug: msnd-alimam-ahmd-btalyq-ahmd-shakr
+  kind: book
+  title: مسند الإمام أحمد بتعليق أحمد شاكر
+  author: أحمد شاكر
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/المسند-للإمام-أحمد-بن-محمد-بن-حنبل-ت-أحمد-شاكر--ط-المعارف-96f14ea2bc8c48e38315f47694eb568b
+- slug: mwqa-hdyth-llhkm-ala-alahadyth
+  kind: article
+  title: موقع «حديث» للحكم على الأحاديث
+  rights: link_only
+  status: draft
+  links: []
+- slug: mnhj-alimam-ahmd-fy-altalyl-wathrh-fy-aljrh-walt
+  kind: book
+  title: منهج الإمام أحمد في التعليل وأثره في الجرح والتعديل
+  author: أبو بكر بن الطيب كافي
+  rights: unknown
+  status: published
+  archive_org_id: waq67177
+  links:
+  - url: https://www.archive.org/download/waq67177/67177.pdf
+- slug: mnhj-alimam-aly-bn-almdyny-fy-ialal-alhdyth
+  kind: book
+  title: منهج الإمام علي بن المديني في إعلال الحديث
+  author: نضال ثلجي
+  rights: unknown
+  status: draft
+  links: []

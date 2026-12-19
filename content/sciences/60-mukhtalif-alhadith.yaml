@@ -1,0 +1,129 @@
+slug: mukhtalif-alhadith
+parent: sunna
+title: مختلف الحديث ومشكله
+sort: 52
+assistant_mode: topic
+source_pages:
+- 542
+- 543
+stages:
+- number: 1
+  title: المرحلة الأولى
+  source_page: 542
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: mnhj-altwfyq-waltrjyh-byn-mkhtlf-alhdyth
+      role: core
+      source_text: ١ - منهج التوفيق والترجيح بين مختلف الحديث وأثره في الفقه الإسلامي للدكتور عبد المجيد السُّوسوة. ط. دار النفائس.
+  - rule: all
+    items:
+    - option: 1
+      resource: mkhtlf-alhdyth-byn-alfqha-walmhdthyn
+      role: core
+      source_text: ٢- مختلف الحديث بين الفقهاء والمحدثين للدكتور نافذ حماد.
+  - rule: all
+    items:
+    - option: 1
+      resource: drasa-nqdya-fy-alm-mshkl-alhdyth
+      role: core
+      source_text: '- دراسة نقدية في علم مشكل الحديث للأستاذ إبراهيم العسعس.'
+- number: 2
+  title: المرحلة الثانية
+  source_page: 543
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: akhtlaf-alhdyth
+      role: core
+      source_text: ۱- اختلاف الحديث للإمام الشافعي.
+  - rule: all
+    items:
+    - option: 1
+      resource: tawyl-mkhtlf-alhdyth
+      role: core
+      source_text: '- تأويل مختلف الحديث للإمام ابن قتيبة. مشكل الآثار للإمام الطحاوي. مختلف الحديث وأثره في أحكام الحدود والعقوبات للدكتور طارق الطواري.'
+    - option: 2
+      resource: shrh-mshkl-alathar
+      role: core
+      source_text: '- تأويل مختلف الحديث للإمام ابن قتيبة. مشكل الآثار للإمام الطحاوي. مختلف الحديث وأثره في أحكام الحدود والعقوبات للدكتور طارق الطواري.'
+    - option: 3
+      resource: mkhtlf-alhdyth-wathrh-fy-ahkam-alhdwd-walaqwbat
+      role: core
+      source_text: '- تأويل مختلف الحديث للإمام ابن قتيبة. مشكل الآثار للإمام الطحاوي. مختلف الحديث وأثره في أحكام الحدود والعقوبات للدكتور طارق الطواري.'
+  - rule: all
+    items:
+    - option: 1
+      resource: alaatbar-fy-alnaskh-walmnswkh-mn-alathar
+      role: core
+      source_text: ه الاعتبار في الناسخ والمنسوخ من الآثار للإمام الحازمي، ومقدمة هذا الكتاب نفيسة. بقي التنبيه أن النظر في هذا الكتاب الأخير والذي قبله خاصة وكتب علم مختلف الحديث عامة يحتاج إلى ضبط مادة أصول الفقه ولو المرحلة الأولى منه، مع التوسع في بابي الدلالات والتعارض والترجيح ما استطعت
+resources:
+- slug: mnhj-altwfyq-waltrjyh-byn-mkhtlf-alhdyth
+  kind: book
+  title: منهج التوفيق والترجيح بين مختلف الحديث
+  author: عبد المجيد السوسوة
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-منهج-التوفيق-والترجيح-بين-مختلف-الحديث-pdf
+- slug: mkhtlf-alhdyth-byn-alfqha-walmhdthyn
+  kind: book
+  title: مختلف الحديث بين الفقهاء والمحدثين
+  author: نافذ حماد
+  rights: unknown
+  status: published
+  links:
+  - label: تحميل PDF (مضغوط RAR)
+    url: https://saaid.org/book/downloadurl.php?type=rar&id=6051
+- slug: drasa-nqdya-fy-alm-mshkl-alhdyth
+  kind: book
+  title: دراسة نقدية في علم مشكل الحديث
+  author: إبراهيم العسعس
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/145015
+- slug: akhtlaf-alhdyth
+  kind: book
+  title: اختلاف الحديث
+  author: الشافعي
+  rights: unknown
+  status: published
+  archive_org_id: FP16643
+  links:
+  - url: https://archive.org/download/FP16643/16643.pdf
+- slug: tawyl-mkhtlf-alhdyth
+  kind: book
+  title: تأويل مختلف الحديث
+  author: ابن قتيبة
+  rights: unknown
+  status: published
+  archive_org_id: waq110000
+  links:
+  - url: https://www.archive.org/download/waq110000/110000.pdf
+- slug: shrh-mshkl-alathar
+  kind: book
+  title: شرح مشكل الآثار
+  author: الطحاوي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/شرح-مشكل-الآثار-ت-الأرناؤوط-db849d59f5c44886843b4be7000b3ec1
+- slug: mkhtlf-alhdyth-wathrh-fy-ahkam-alhdwd-walaqwbat
+  kind: book
+  title: مختلف الحديث وأثره في أحكام الحدود والعقوبات
+  author: طارق الطواري
+  rights: unknown
+  status: draft
+  links: []
+- slug: alaatbar-fy-alnaskh-walmnswkh-mn-alathar
+  kind: book
+  title: الاعتبار في الناسخ والمنسوخ من الآثار
+  author: الحازمي
+  rights: unknown
+  status: published
+  archive_org_id: etbaar
+  links:
+  - url: https://www.archive.org/download/etbaar/etbaar.pdf

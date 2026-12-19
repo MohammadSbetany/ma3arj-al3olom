@@ -1,0 +1,96 @@
+slug: munasabat
+parent: tafsir
+title: علم المناسبات
+sort: 39
+assistant_mode: topic
+source_pages:
+- 519
+- 519
+stages:
+- number: 1
+  title: علم المناسبات
+  source_page: 519
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: alm-almnasbat-fy-alswr-walayat
+      role: core
+      source_text: -١ علم المناسبات في السور والآيات للدكتور محمد بازمول.
+  - rule: all
+    items:
+    - option: 1
+      resource: alm-almnasbat-wahmyth-fy-tfsyr-alqran-alkrym
+      role: core
+      source_text: ٢- علم المناسبات وأهميته في تفسير القرآن الكريم وكشف إعجازه للدكتور نور الدين عتر.
+  - rule: all
+    items:
+    - option: 1
+      resource: mrasd-almtala-fy-tnasb-almqata-walmtala
+      role: core
+      source_text: -- مراصد المطالع في تناسب المقاطع والمطالع.. بحث في العلاقات بين مطالع سور القرآن وخواتيمها للإمام السيوطي. ط. مكتبة دار المنهاج.
+  - rule: all
+    items:
+    - option: 1
+      resource: tnasq-aldrr-fy-tnasb-alswr
+      role: core
+      source_text: ٤- تناسق الدرر في تناسب السور للسيوطي. ه- البرهان في تناسب سور القرآن للإمام الثقفي، تحقيق سعيد الفلاح. ط. دار ابن الجوزي.
+    - option: 2
+      resource: albrhan-fy-tnasb-swr-alqran
+      role: core
+      source_text: ٤- تناسق الدرر في تناسب السور للسيوطي. ه- البرهان في تناسب سور القرآن للإمام الثقفي، تحقيق سعيد الفلاح. ط. دار ابن الجوزي.
+  - rule: all
+    items:
+    - option: 1
+      resource: aliajaz-albyany-fy-trtyb-ayat-alqran-alkrym-wswr
+      role: core
+      source_text: '٦- الإعجاز البياني في ترتيب سور القرآن لمحمد أحمد القاسم، وهذا كتاب نفيس. وبعد ذلك يعتني بالتفاسير التي اعتنت بعلم المناسبات، وتقدم ذكرها عقب المرحلة الرابعة من معراج كتب التفسير، وهذا العلم يجري مجرى الفتوح من الله تعالى على العبد، وينبغي العناية به أثناء دراسة التفسير الموضوعي. حادي عشر: مقاصد السور والوحدة الموضوعية فيها'
+resources:
+- slug: alm-almnasbat-fy-alswr-walayat
+  kind: book
+  title: علم المناسبات في السور والآيات
+  author: محمد بازمول
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/93224
+- slug: alm-almnasbat-wahmyth-fy-tfsyr-alqran-alkrym
+  kind: book
+  title: علم المناسبات وأهميته في تفسير القرآن الكريم
+  author: نور الدين عتر
+  rights: unknown
+  status: draft
+  links: []
+- slug: mrasd-almtala-fy-tnasb-almqata-walmtala
+  kind: book
+  title: مراصد المطالع في تناسب المقاطع والمطالع
+  author: السيوطي
+  rights: unknown
+  status: published
+  archive_org_id: waq66632
+  links:
+  - url: https://www.archive.org/download/waq66632/66632.pdf
+- slug: tnasq-aldrr-fy-tnasb-alswr
+  kind: book
+  title: تناسق الدرر في تناسب السور
+  author: السيوطي
+  rights: unknown
+  status: published
+  archive_org_id: Tanasuq_Durar
+  links:
+  - url: https://archive.org/download/Tanasuq_Durar/Tanasuq_Durar.pdf
+- slug: albrhan-fy-tnasb-swr-alqran
+  kind: book
+  title: البرهان في تناسب سور القرآن
+  author: ابن الزبير الثقفي
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=15513
+- slug: aliajaz-albyany-fy-trtyb-ayat-alqran-alkrym-wswr
+  kind: book
+  title: الإعجاز البياني في ترتيب آيات القرآن الكريم وسوره
+  author: محمد أحمد القاسم
+  rights: unknown
+  status: draft
+  links: []

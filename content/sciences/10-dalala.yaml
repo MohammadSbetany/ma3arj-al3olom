@@ -1,0 +1,123 @@
+slug: dalala
+parent: arabiyya
+title: الدلالة اللغوية
+sort: 8
+assistant_mode: topic
+source_pages:
+- 457
+- 458
+stages:
+- number: 1
+  title: الدلالة اللغوية
+  source_page: 457
+  groups:
+  - rule: choose
+    choose_n: 1
+    items:
+    - option: 1
+      resource: alm-aldlala-alarby
+      role: core
+      source_text: 'ثامنا : الدلالة اللغوية الدلالة لفايز الداية أو لأحمد مختار عمر أو لفريد حيدر، ويمكن حضور بعض المحاضرات أو الدورات عبر اليوتيوب التي تكلمت عن علم الدلالة.'
+    - option: 2
+      resource: alm-aldlala
+      role: core
+      source_text: 'ثامنا : الدلالة اللغوية الدلالة لفايز الداية أو لأحمد مختار عمر أو لفريد حيدر، ويمكن حضور بعض المحاضرات أو الدورات عبر اليوتيوب التي تكلمت عن علم الدلالة.'
+    - option: 3
+      resource: alm-aldlala-2
+      role: core
+      source_text: 'ثامنا : الدلالة اللغوية الدلالة لفايز الداية أو لأحمد مختار عمر أو لفريد حيدر، ويمكن حضور بعض المحاضرات أو الدورات عبر اليوتيوب التي تكلمت عن علم الدلالة.'
+  - rule: all
+    items:
+    - option: 1
+      resource: mqdma-fy-almy-aldlala-waltkhatb
+      role: core
+      source_text: '٢- مقدمة في علمي الدلالة والتخاطب لمحمد محمد يونس علي. (1) ينظر في ذلك للمقال الذي كتبه أبو مالك العوضي جوابًا عن سؤال : ما أفضل المعاجم؟ وهو منشور على موقع الألوكة.'
+  - rule: all
+    items:
+    - option: 1
+      resource: almana-allghwy
+      role: core
+      source_text: ٣- المعنى اللغوي لمحمد حسن جبل.
+  - rule: all
+    items:
+    - option: 1
+      resource: alttwr-allghwy
+      role: core
+      source_text: ٤- التطور اللغوي لرمضان عبد الوهاب.
+  - rule: all
+    items:
+    - option: 1
+      resource: almajm-alarby-nshath-wttwrh
+      role: core
+      source_text: '- المعجم العربي.. نشأته وتطوره للدكتور حسين نصار.'
+  - rule: all
+    items:
+    - option: 1
+      resource: alzahra-aldlalya
+      role: core
+      source_text: ٦- الظاهرة الدلالية لصلاح الدين زرال.
+  - rule: all
+    items:
+    - option: 1
+      resource: fhm-alfhm
+      role: core
+      source_text: '- فهم الفهم لعادل مصطفى.'
+resources:
+- slug: alm-aldlala-alarby
+  kind: book
+  title: علم الدلالة العربي
+  author: فايز الداية
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-4286-كتاب-علم-الدلاله-العربي-النظريه-والتطبيق-فايز-الدايه-pdf
+- slug: alm-aldlala
+  kind: book
+  title: علم الدلالة
+  author: أحمد مختار عمر
+  rights: unknown
+  status: draft
+  links: []
+- slug: alm-aldlala-2
+  kind: book
+  title: علم الدلالة
+  author: فريد حيدر
+  rights: unknown
+  status: draft
+  links: []
+- slug: mqdma-fy-almy-aldlala-waltkhatb
+  kind: book
+  title: مقدمة في علمي الدلالة والتخاطب
+  author: محمد محمد يونس علي
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-مقدمه-في-علمي-الدلاله-والتخاطب-محمد-محمد-يونس-علي-pdf
+- slug: almana-allghwy
+  kind: book
+  title: المعنى اللغوي
+  author: محمد حسن جبل
+  rights: unknown
+  status: draft
+  links: []
+- slug: alttwr-allghwy
+  kind: book
+  title: التطور اللغوي
+  author: رمضان عبد التواب
+  rights: unknown
+  status: draft
+  links: []
+- slug: alzahra-aldlalya
+  kind: book
+  title: الظاهرة الدلالية
+  author: صلاح الدين زرال
+  rights: unknown
+  status: draft
+  links: []
+- slug: fhm-alfhm
+  kind: book
+  title: فهم الفهم
+  author: عادل مصطفى
+  rights: unknown
+  status: draft
+  links: []

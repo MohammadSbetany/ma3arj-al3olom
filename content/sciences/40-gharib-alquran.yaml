@@ -1,0 +1,141 @@
+slug: gharib-alquran
+parent: tafsir
+title: غريب القرآن
+sort: 33
+assistant_mode: topic
+source_pages:
+- 513
+- 514
+stages:
+- number: 1
+  title: المرحلة الأولى
+  source_page: 513
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: alsraj-fy-byan-ghryb-alqran
+      role: core
+      source_text: ١- السراج في بيان غريب القرآن للدكتور محمد الخضيري فك الله قيده، ط. دار المنهاج أو البيان.
+  - rule: all
+    items:
+    - option: 1
+      resource: tfsyr-almshkl-mn-ghryb-alqran
+      role: core
+      source_text: ٢- تفسير المشكل من غريب القرآن للإمام مكي بن أبي طالب القيسي، تحقيق الدكتور علي البواب.
+  - rule: all
+    items:
+    - option: 1
+      resource: nzha-alqlwb-ghryb-alqran
+      role: core
+      source_text: ٣- نزهة القلوب شرح غريب ألفاظ القرآن الكريم لأبي بكر السجستاني، وهذا كتاب نفيس.
+  - rule: all
+    items:
+    - option: 1
+      resource: wjh-alnhar-alkashf-an-maany-klam-alwahd-alqhar
+      role: core
+      source_text: '- وجه النهار الكاشف عن معاني كلام الواحد القهار للدكتور عبد العزيز الحربي. ط. دار ابن حزم. وكتب الغريب متقاربة في الجملة، ولا يلزم قراءة كل هذه الكتب، بل يكفي واحد أو اثنان، ويعتمد الطالب ما تيسر له، أو ما انتخبه مشايخه.'
+- number: 2
+  title: المرحلة الثانية
+  source_page: 513
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: anaya-alma-altfsyr-bbyan-ghryb-alqran-wmnahjhm-f
+      role: core
+      source_text: ١- عناية علماء التفسير ببيان غريب القرآن ومناهجهم في ذلك لمحمد جبران صالح.
+  - rule: all
+    items:
+    - option: 1
+      resource: mfrdat-alfaz-alqran
+      role: core
+      source_text: '- مفردات ألفاظ القرآن للراغب الأصفهاني، تحقيق صفوان داوودي، ط. دار القلم، وهذا الكتاب نفيس للغاية، ويمكن الاستفادة من كتاب «كلمات القرآن من مقاييس ابن فارس» لعبد الرحمن اليحيا وعبد المحسن فضل إلهي.'
+    - option: 2
+      resource: klmat-alqran-mn-mqayys-abn-fars
+      role: optional
+      source_text: '- مفردات ألفاظ القرآن للراغب الأصفهاني، تحقيق صفوان داوودي، ط. دار القلم، وهذا الكتاب نفيس للغاية، ويمكن الاستفادة من كتاب «كلمات القرآن من مقاييس ابن فارس» لعبد الرحمن اليحيا وعبد المحسن فضل إلهي.'
+- number: 3
+  title: المرحلة الثالثة
+  source_page: 514
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: amda-alhfaz-fy-tfsyr-ashrf-alalfaz
+      role: core
+      source_text: ١- عمدة الحفاظ في تفسير أشرف الألفاظ معجم لغوي لألفاظ القرآن الكريم للسمين الحلبي.
+  - rule: all
+    items:
+    - option: 1
+      resource: almajm-alashtqaqy-almwsl-lalfaz-alqran-alkrym
+      role: core
+      source_text: ٢- المعجم الاشتقاقي المؤصَّل لألفاظ القرآن الكريم.. مؤصل ببيان بین ألفاظ القرآن الكريم بأصواتها وبين معانيها للدكتور محمد حسن العلاقات جبل. ط. مكتبة الآداب.
+resources:
+- slug: alsraj-fy-byan-ghryb-alqran
+  kind: book
+  title: السراج في بيان غريب القرآن
+  author: محمد الخضيري
+  rights: unknown
+  status: published
+  archive_org_id: FP93014
+  links:
+  - url: https://archive.org/download/FP93014/93014.pdf
+- slug: tfsyr-almshkl-mn-ghryb-alqran
+  kind: book
+  title: تفسير المشكل من غريب القرآن
+  author: مكي بن أبي طالب
+  rights: unknown
+  status: published
+  archive_org_id: FP81402
+  links:
+  - url: https://archive.org/download/FP81402/81402.pdf
+- slug: nzha-alqlwb-ghryb-alqran
+  kind: book
+  title: نزهة القلوب (غريب القرآن)
+  author: أبو بكر السجستاني
+  rights: unknown
+  status: published
+  archive_org_id: fp145258_202604
+  links:
+  - url: https://archive.org/download/fp145258_202604/145258.pdf
+- slug: wjh-alnhar-alkashf-an-maany-klam-alwahd-alqhar
+  kind: book
+  title: وجه النهار الكاشف عن معاني كلام الواحد القهار
+  author: عبد العزيز الحربي
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/90212
+- slug: anaya-alma-altfsyr-bbyan-ghryb-alqran-wmnahjhm-f
+  kind: book
+  title: عناية علماء التفسير ببيان غريب القرآن ومناهجهم في ذلك
+  author: محمد جبران صالح
+  rights: unknown
+  status: draft
+  links: []
+- slug: klmat-alqran-mn-mqayys-abn-fars
+  kind: book
+  title: كلمات القرآن من مقاييس ابن فارس
+  author: عبد الرحمن اليحيا وعبد المحسن فضل إلهي
+  rights: unknown
+  status: published
+  link_note: بعنوان «كلمات القرآن لابن فارس»
+  links:
+  - url: https://www.noor-book.com/كتاب-كلمات-القران-لابن-فارس-pdf
+- slug: amda-alhfaz-fy-tfsyr-ashrf-alalfaz
+  kind: book
+  title: عمدة الحفاظ في تفسير أشرف الألفاظ
+  author: السمين الحلبي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/عمدة-الحفاظ-في-تفسير-أشرف-الألفاظ-efbd5caf49d64ccaad31bbe2c3d050f5
+- slug: almajm-alashtqaqy-almwsl-lalfaz-alqran-alkrym
+  kind: book
+  title: المعجم الاشتقاقي المؤصل لألفاظ القرآن الكريم
+  author: محمد حسن جبل
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/2897886916002108888.pdf

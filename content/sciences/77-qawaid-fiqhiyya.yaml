@@ -1,0 +1,176 @@
+slug: qawaid-fiqhiyya
+parent: fiqh
+title: القواعد الفقهية
+sort: 68
+assistant_mode: explain_only
+madhhab: shafii
+source_pages:
+- 570
+- 571
+stages:
+- number: 1
+  title: المرحلة الأولى
+  source_page: 570
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: almqdma-alsnya-fy-alqwaad-alfqhya
+      role: core
+      source_text: -١- المقدمة السنية في القواعد الفقهية لمحمد بن محمد الأسطل، وقد آوت المقدمات النظرية للقواعد والضوابط وشرح القواعد الخمس الكبرى، وهي مأخوذة من رسالتي العلمية بلبنان، وقد صدرت عن رابطة علماء فلسطين، فرع خان يونس.
+  - rule: all
+    items:
+    - option: 1
+      resource: aljwahr-aladnya-shrh-aldra-alqdymya
+      role: core
+      source_text: '- الجواهر العدنية شرح الدرة القديمية لشيخنا د. لبيب نجيب، وهو شرح يسير مختصر لمهمات القواعد.'
+  - rule: all
+    items:
+    - option: 1
+      resource: iydah-alqwaad-alfqhya
+      role: core
+      source_text: ٣- إيضاح القواعد الفقهية للعلامة عبد الله اللحْجي، عناية الدكتور أحمد الحداد، ط. دار الضياء، وهناك أكثر من شرح صوتي عليه على الشبكة.
+    - option: 2
+      resource: shrh-iydah-alqwaad-alfqhya
+      role: optional
+      source_text: ٣- إيضاح القواعد الفقهية للعلامة عبد الله اللحْجي، عناية الدكتور أحمد الحداد، ط. دار الضياء، وهناك أكثر من شرح صوتي عليه على الشبكة.
+  - rule: all
+    items:
+    - option: 1
+      resource: alqwaad-alfqhya-mfhwmha-nshatha-ttwrha
+      role: core
+      source_text: ٤- القواعد الفقهية.. مفهومها ونشأتها وتطورها ودراسة مؤلفاتها، أدلتها، مهمتها، تطبيقاتها للشيخ علي الندوي، ويمكن أن يقدم دراسته عما سبقه.
+- number: 2
+  title: المرحلة الثانية
+  source_page: 570
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: almwahb-alsnya-shrh-alfrayd-albhya
+      role: core
+      source_text: ١ المواهب السنية شرح الفرائد البهية في نظم القواعد الفقهية للأهدل للإمام الجرهزي، ويستعين عليه بحاشية أبي الفيض الفاداني عليه.
+    - option: 2
+      resource: alfwayd-aljnya-hashya-almwahb-alsnya
+      role: core
+      source_text: ١ المواهب السنية شرح الفرائد البهية في نظم القواعد الفقهية للأهدل للإمام الجرهزي، ويستعين عليه بحاشية أبي الفيض الفاداني عليه.
+  - rule: all
+    items:
+    - option: 1
+      resource: qwaad-abn-almlqn-alashbah-walnzayr-fy-qwaad-alfq
+      role: core
+      source_text: ٢- قواعد ابن الملقن ويسمى الأشباه والنظائر في قواعد الفقه، وهو مرتب على الأبواب الفقهية، وعنايته بضوابط الأبواب حسنة.
+  - rule: all
+    items:
+    - option: 1
+      resource: alashbah-walnzayr
+      role: core
+      source_text: ٣- الأشباه والنظائر في قواعد وفروع الشافعية للإمام السيوطي ط. دار السلام تحقيق د. محمد تامر وحافظ حافظ.
+- number: 3
+  title: المرحلة الثالثة
+  source_page: 571
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: alaatna-fy-alfrq-walastthna
+      role: core
+      source_text: ١- الاعتناء في الفرق والاستثناء للإمام البكري بتحقيق عادل عبد الموجود وعلي معوّض، ط. دار الكتب العلمية وهذا كتاب نفيس من مفاخر المؤلفات الفقهية، ولا يغني عنه غيره، وهو مرتب على الأبواب الفقهية، فيمكن دراسته بالتوازي مع كتب الفقه المذهبي، وعدم الاطلاع عليه خسارة فادحة.
+  - rule: all
+    items:
+    - option: 1
+      resource: qwaad-alahkam-fy-msalh-alanam
+      role: core
+      source_text: '- قواعد الأحكام في مصالح الأنام للإمام العز بن عبد السلام. ويمكن الاستفادة لمن أراد التوسع من معلمة زايد للقواعد الفقهية والأصولية، وتقع في واحد وأربعين مجلدا.'
+    - option: 2
+      resource: malma-zayd-llqwaad-alfqhya-walaswlya
+      role: optional
+      source_text: '- قواعد الأحكام في مصالح الأنام للإمام العز بن عبد السلام. ويمكن الاستفادة لمن أراد التوسع من معلمة زايد للقواعد الفقهية والأصولية، وتقع في واحد وأربعين مجلدا.'
+resources:
+- slug: almqdma-alsnya-fy-alqwaad-alfqhya
+  kind: book
+  title: المقدمة السنية في القواعد الفقهية
+  author: محمد بن محمد الأسطل
+  madhhab: shafii
+  rights: unknown
+  status: draft
+  links: []
+- slug: aljwahr-aladnya-shrh-aldra-alqdymya
+  kind: book
+  title: الجواهر العدنية شرح الدرة القديمية
+  author: لبيب نجيب
+  madhhab: shafii
+  rights: unknown
+  status: draft
+  links: []
+- slug: iydah-alqwaad-alfqhya
+  kind: book
+  title: إيضاح القواعد الفقهية
+  author: عبد الله اللحجي
+  madhhab: shafii
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-ايضاح-القواعد-الفقهيه-لطلاب-المدرسه-الصولتيه-pdf
+- slug: shrh-iydah-alqwaad-alfqhya
+  kind: video_series
+  title: شرح إيضاح القواعد الفقهية
+  madhhab: shafii
+  rights: embed_only
+  status: published
+  youtube_playlist: PLNn6fkUV5_Ez_0SKhuy5Rcb-Kt_9Hf9dJ
+- slug: alqwaad-alfqhya-mfhwmha-nshatha-ttwrha
+  kind: book
+  title: القواعد الفقهية مفهومها نشأتها تطورها
+  author: علي الندوي
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-1989-القواعد-الفقهيه-مفهومها-نشاتها-تطورها-دراسه-مؤلفاتها-ادلتها-مهمتها-تطبيقاتها-علي-الندوي-pdf
+- slug: almwahb-alsnya-shrh-alfrayd-albhya
+  kind: book
+  title: المواهب السنية شرح الفرائد البهية
+  author: الجرهزي
+  madhhab: shafii
+  rights: unknown
+  status: published
+  archive_org_id: a2353n
+  links:
+  - url: https://archive.org/download/a2353n/a2353n.pdf
+- slug: alfwayd-aljnya-hashya-almwahb-alsnya
+  kind: book
+  title: الفوائد الجنية حاشية المواهب السنية
+  author: أبو الفيض الفاداني
+  madhhab: shafii
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/127023
+- slug: qwaad-abn-almlqn-alashbah-walnzayr-fy-qwaad-alfq
+  kind: book
+  title: قواعد ابن الملقن (الأشباه والنظائر في قواعد الفقه)
+  author: ابن الملقن
+  madhhab: shafii
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=12415
+- slug: alashbah-walnzayr
+  kind: book
+  title: الأشباه والنظائر
+  author: السيوطي
+  madhhab: shafii
+  rights: unknown
+  status: published
+  archive_org_id: asnzqwfrfeshfp_202507
+  links:
+  - url: https://archive.org/download/asnzqwfrfeshfp_202507/asnzqwfrfesh.pdf
+- slug: alaatna-fy-alfrq-walastthna
+  kind: book
+  title: الاعتناء في الفرق والاستثناء
+  author: البكري
+  madhhab: shafii
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=12193

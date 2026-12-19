@@ -1,0 +1,74 @@
+slug: tabaqat-almufassirin
+parent: tafsir
+title: طبقات المفسرين
+sort: 44
+assistant_mode: topic
+source_pages:
+- 524
+- 524
+stages:
+- number: 1
+  title: طبقات المفسرين
+  source_page: 524
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: tbqat-almfsryn
+      role: core
+      source_text: ١ طبقات المفسرين للإمام السيوطي
+  - rule: all
+    items:
+    - option: 1
+      resource: tbqat-almfsryn-2
+      role: core
+      source_text: ٢- طبقات المفسرين للإمام الداوودي.
+  - rule: all
+    items:
+    - option: 1
+      resource: tbqat-almfsryn-3
+      role: core
+      source_text: '- طبقات المفسرين للإمام الأدنوي.'
+  - rule: all
+    items:
+    - option: 1
+      resource: majm-almfsryn-mn-sdr-alislam-whta-alasr-alhadr
+      role: core
+      source_text: -{ معجم المفسرين من صدر الإسلام وحتى العصر الحاضر لعادل نويهض.
+resources:
+- slug: tbqat-almfsryn
+  kind: book
+  title: طبقات المفسرين
+  author: السيوطي
+  rights: unknown
+  status: published
+  archive_org_id: FP144560
+  links:
+  - url: https://archive.org/download/FP144560/144560.pdf
+- slug: tbqat-almfsryn-2
+  kind: book
+  title: طبقات المفسرين
+  author: الداوودي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/طبقات-المفسرين-24d5a1cab0fb49fa98ea55189e7f5903
+- slug: tbqat-almfsryn-3
+  kind: book
+  title: طبقات المفسرين
+  author: الأدنه وي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/طبقات-المفسرين-35803ba4bca24bb98989979b59c2b65f
+- slug: majm-almfsryn-mn-sdr-alislam-whta-alasr-alhadr
+  kind: book
+  title: معجم المفسرين من صدر الإسلام وحتى العصر الحاضر
+  author: عادل نويهض
+  rights: unknown
+  status: published
+  links:
+  - label: مقدمة
+    url: https://s2.ketabonline.com/uploads/2020/04/3284441992210551375.pdf
+  - label: ج1
+    url: https://s2.ketabonline.com/uploads/2020/04/2138062136173972410.pdf

@@ -1,0 +1,223 @@
+slug: ilal
+parent: sunna
+title: علم العلل
+sort: 59
+assistant_mode: topic
+source_pages:
+- 552
+- 553
+stages:
+- number: 1
+  title: المرحلة الأولى
+  source_page: 552
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: tysyr-alwm-alhdyth-llmbtdyyn-all-alhdyth
+      role: core
+      source_text: ۱- مذكرة علل الحديث من تيسير علوم الحديث للشيخ عمرو عبد المنعم سليم.
+  - rule: all
+    items:
+    - option: 1
+      resource: shrh-all-alhdyth
+      role: core
+      source_text: ٢- شرح علل الحديث للشيخ مصطفى العدوي. الله عباس
+  - rule: all
+    items:
+    - option: 1
+      resource: alm-all-alhdyth-wdwrh-fy-hfz-alsna
+      role: core
+      source_text: '- علم علل الحديث ودوره في حفظ السنة للعلامة وصي جهود المحدثين في بيان علل الأحاديث للدكتور علي الصياح.'
+    - option: 2
+      resource: jhwd-almhdthyn-fy-byan-all-alahadyth
+      role: core
+      source_text: '- علم علل الحديث ودوره في حفظ السنة للعلامة وصي جهود المحدثين في بيان علل الأحاديث للدكتور علي الصياح.'
+- number: 2
+  title: المرحلة الثانية
+  source_page: 552
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: alala-wajnasha-and-almhdthyn
+      role: core
+      source_text: ١- العلة وأجناسها عند المحدثين لأبي سفيان مصطفى باحو. ط. دار الضياء.
+  - rule: all
+    items:
+    - option: 1
+      resource: shrh-all-altrmdhy
+      role: core
+      source_text: '- شرح علل الترمذي للإمام ابن رجب الحنبلي، تحقيق الدكتور نور الدين عتر، ط. مكتبة الرشد، مع المقدمة الحافلة التي جاد بها الدكتور همام سعيد في صدر تحقيقه للكتاب.'
+  - rule: all
+    items:
+    - option: 1
+      resource: aljama-fy-alall-walfwayd
+      role: core
+      source_text: -٣- الجامع في العلل والفوائد للدكتور ماهر ياسين الفحل، وهو كتاب فذ، تعب فيه ،مصنفه، وانتقاه من أكثر من ألف كتاب.
+- number: 3
+  title: المرحلة الثالثة
+  source_page: 553
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: alqrayn-wathrha-fy-altrjyh-and-almhdthyn
+      role: core
+      source_text: 'المرحلة الثالثة هذه المرحلة تُصرف للعناية بالكتب التطبيقية لهذا العلم، فيقصدها عند الحاجة، ويجتهد في تكرار النظر فيها؛ ليتعرف على طريقة الأئمة في تعليل الأحاديث، والقرائن المستعملة في ذلك، ويستعين بكتاب «القرائن وأثرها في الترجيح عند المحدثين للدكتور علي الصياح، ومن أهم الكتب في ذلك: الإلزامات والتتبع للإمام الدراقطني، ويستعين عليه بكتاب الأحاديث المنتقدة على الصحيحين» لأبي سفيان مصطفى باحو.'
+    - option: 2
+      resource: alilzamat-walttba
+      role: core
+      source_text: 'المرحلة الثالثة هذه المرحلة تُصرف للعناية بالكتب التطبيقية لهذا العلم، فيقصدها عند الحاجة، ويجتهد في تكرار النظر فيها؛ ليتعرف على طريقة الأئمة في تعليل الأحاديث، والقرائن المستعملة في ذلك، ويستعين بكتاب «القرائن وأثرها في الترجيح عند المحدثين للدكتور علي الصياح، ومن أهم الكتب في ذلك: الإلزامات والتتبع للإمام الدراقطني، ويستعين عليه بكتاب الأحاديث المنتقدة على الصحيحين» لأبي سفيان مصطفى باحو.'
+    - option: 3
+      resource: alahadyth-almntqda-fy-alshyhyn
+      role: core
+      source_text: 'المرحلة الثالثة هذه المرحلة تُصرف للعناية بالكتب التطبيقية لهذا العلم، فيقصدها عند الحاجة، ويجتهد في تكرار النظر فيها؛ ليتعرف على طريقة الأئمة في تعليل الأحاديث، والقرائن المستعملة في ذلك، ويستعين بكتاب «القرائن وأثرها في الترجيح عند المحدثين للدكتور علي الصياح، ومن أهم الكتب في ذلك: الإلزامات والتتبع للإمام الدراقطني، ويستعين عليه بكتاب الأحاديث المنتقدة على الصحيحين» لأبي سفيان مصطفى باحو.'
+  - rule: all
+    items:
+    - option: 1
+      resource: alall
+      role: core
+      source_text: '- العلل لابن المديني.'
+  - rule: all
+    items:
+    - option: 1
+      resource: alall-labn-aby-hatm
+      role: core
+      source_text: -٣- كتاب العلل لابن أبي حاتم ، تحقيق فريق من الباحثين بإشراف الدكتور سعد الحميد والدكتور خالد الجريسي، مع التركيز على المقدمة العللية الحافلة التي في صدر تحقيق الكتاب.
+  - rule: all
+    items:
+    - option: 1
+      resource: all-aldarqtny
+      role: core
+      source_text: ٤- علل الدارقطني.
+  - rule: all
+    items:
+    - option: 1
+      resource: almsnd-almsnf-almall
+      role: core
+      source_text: ه - المسند المصنف المعلل للدكتور بشار عواد معروف وآخرين. ط. دار الغرب الإسلامي – تونس. بقي التنويه أنَّ هذا العلم لا بد فيه من ثني الركب بين يدي أهل العلم المختصين؛ لدقة مسائله ووعورة مسلكه، ولا يكفي فيه الدراسة بانفكاك عن شيخ خبير به متقن.
+resources:
+- slug: tysyr-alwm-alhdyth-llmbtdyyn-all-alhdyth
+  kind: book
+  title: 'تيسير علوم الحديث للمبتدئين: علل الحديث'
+  author: عمرو عبد المنعم سليم
+  rights: unknown
+  status: draft
+  links: []
+- slug: shrh-all-alhdyth
+  kind: book
+  title: شرح علل الحديث
+  author: مصطفى العدوي
+  rights: unknown
+  status: published
+  archive_org_id: FPsahaamh
+  links:
+  - url: https://archive.org/download/FPsahaamh/sahaamh.pdf
+- slug: alm-all-alhdyth-wdwrh-fy-hfz-alsna
+  kind: book
+  title: علم علل الحديث ودوره في حفظ السنة
+  author: وصي الله عباس
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/2601686426911680432.pdf
+- slug: jhwd-almhdthyn-fy-byan-all-alahadyth
+  kind: book
+  title: جهود المحدثين في بيان علل الأحاديث
+  author: علي الصياح
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/1076097666285807744.pdf
+- slug: alala-wajnasha-and-almhdthyn
+  kind: book
+  title: العلة وأجناسها عند المحدثين
+  author: مصطفى باحو
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/147108
+- slug: shrh-all-altrmdhy
+  kind: book
+  title: شرح علل الترمذي
+  author: ابن رجب الحنبلي
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/شرح-علل-الترمذي-لابن-رجب-7d2b7294ccd94f4eb9b3e49ec17d0480
+- slug: aljama-fy-alall-walfwayd
+  kind: book
+  title: الجامع في العلل والفوائد
+  author: ماهر ياسين الفحل
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=17063
+- slug: alqrayn-wathrha-fy-altrjyh-and-almhdthyn
+  kind: book
+  title: القرائن وأثرها في الترجيح عند المحدثين
+  author: علي الصياح
+  rights: unknown
+  status: draft
+  links: []
+- slug: alilzamat-walttba
+  kind: book
+  title: الإلزامات والتتبع
+  author: الدارقطني
+  rights: unknown
+  status: published
+  links:
+  - url: https://s2.ketabonline.com/uploads/2020/04/3037603862590180786.pdf
+- slug: alahadyth-almntqda-fy-alshyhyn
+  kind: book
+  title: الأحاديث المنتقدة في الصحيحين
+  author: مصطفى باحو
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-الاحاديث-المنتقده-في-الصحيحين-pdf
+- slug: alall
+  kind: book
+  title: العلل
+  author: ابن المديني
+  rights: unknown
+  status: published
+  archive_org_id: fp17203_202605
+  links:
+  - url: https://archive.org/download/fp17203_202605/17203.pdf
+- slug: alall-labn-aby-hatm
+  kind: book
+  title: العلل لابن أبي حاتم
+  author: ابن أبي حاتم
+  rights: unknown
+  status: published
+  links:
+  - label: ج1
+    url: https://s2.ketabonline.com/uploads/2020/04/618787234475838623.pdf
+  - label: ج2
+    url: https://s2.ketabonline.com/uploads/2020/04/718309672834357088.pdf
+  - label: ج3
+    url: https://s2.ketabonline.com/uploads/2020/04/2670268770853298560.pdf
+  - label: ج4
+    url: https://s2.ketabonline.com/uploads/2020/04/430371786277955232.pdf
+  - label: ج5
+    url: https://s2.ketabonline.com/uploads/2020/04/1731610199540041856.pdf
+  - label: ج6
+    url: https://s2.ketabonline.com/uploads/2020/04/686030335396846144.pdf
+- slug: all-aldarqtny
+  kind: book
+  title: علل الدارقطني
+  author: الدارقطني
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/علل-الدارقطني-3f32304bce474556b49bd90d293bd9cd
+- slug: almsnd-almsnf-almall
+  kind: book
+  title: المسند المصنف المعلل
+  author: بشار عواد معروف وآخرون
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/المسند-المصنف-المعلل-dda0050198284a63b41fb3a920e6e107

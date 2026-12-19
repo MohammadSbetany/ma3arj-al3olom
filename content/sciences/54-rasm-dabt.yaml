@@ -1,0 +1,295 @@
+slug: rasm-dabt
+parent: tafsir
+title: الرسم والضبط
+sort: 47
+assistant_mode: topic
+source_pages:
+- 531
+- 533
+stages:
+- number: 1
+  title: المرحلة الأولى
+  source_page: 531
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: almysr-fy-alm-rsm-almshf-wdbth
+      role: core
+      source_text: ١- الميسر في علم رسم المصحف وضبطه للدكتور غانم قدوري الحمد، وللشيخ دورة مرئية في شرح الكتاب في عشرين درسًا، وهي منشورة على الشبكة. وضبط
+    - option: 2
+      resource: shrh-almysr-fy-alm-rsm-almshf-wdbth
+      role: core
+      source_text: ١- الميسر في علم رسم المصحف وضبطه للدكتور غانم قدوري الحمد، وللشيخ دورة مرئية في شرح الكتاب في عشرين درسًا، وهي منشورة على الشبكة. وضبط
+  - rule: all
+    items:
+    - option: 1
+      resource: sfyr-alaalmyn-fy-iydah-wthryr-wthbyr-smyr-altalb
+      role: core
+      source_text: ٢- سفير العالمين في إيضاح وتحرير وتحبير سمير الطالبين في رسم الكتاب المبين للدكتور أشرف محمد فؤاد طلعت.
+- number: 2
+  title: المرحلة الثانية
+  source_page: 531
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: tlkhys-alfwayd-wtqryb-almtbaad-fy-shrh-aqyla-atr
+      role: core
+      source_text: -١- تلخيص الفوائد وتقريب المتباعد في شرح عقيلة أتراب القصائد في علم 6 الرسم القرآني للشاطبي لابن القاصح وللشيخ أيمن سويد شرح صوتي عليه، ويمكن أن يقدم هذا الكتاب إلى المرحلة الأولى. أصول الضبط وكيفيته على جهة الاختصار للإمام أبي داود سليمان بن نجاح، تحقيق أحمد شرشال.
+    - option: 2
+      resource: shrh-aqyla-atrab-alqsayd
+      role: core
+      source_text: -١- تلخيص الفوائد وتقريب المتباعد في شرح عقيلة أتراب القصائد في علم 6 الرسم القرآني للشاطبي لابن القاصح وللشيخ أيمن سويد شرح صوتي عليه، ويمكن أن يقدم هذا الكتاب إلى المرحلة الأولى. أصول الضبط وكيفيته على جهة الاختصار للإمام أبي داود سليمان بن نجاح، تحقيق أحمد شرشال.
+    - option: 3
+      resource: aswl-aldbt-wkyfyth-ala-jha-alakhtsar
+      role: core
+      source_text: -١- تلخيص الفوائد وتقريب المتباعد في شرح عقيلة أتراب القصائد في علم 6 الرسم القرآني للشاطبي لابن القاصح وللشيخ أيمن سويد شرح صوتي عليه، ويمكن أن يقدم هذا الكتاب إلى المرحلة الأولى. أصول الضبط وكيفيته على جهة الاختصار للإمام أبي داود سليمان بن نجاح، تحقيق أحمد شرشال.
+  - rule: all
+    items:
+    - option: 1
+      resource: iajaz-rsm-alqran-wiajaz-altlawa
+      role: core
+      source_text: ٣- إعجاز رسم القرآن وإعجاز التلاوة لمحمد شملول، ط. دار السلام.
+- number: 3
+  title: المرحلة الثالثة
+  source_page: 532
+  groups:
+  - rule: choose
+    choose_n: 1
+    items:
+    - option: 1
+      resource: dlyl-alhyran-ala-mwrd-alzman
+      role: core
+      source_text: ١- دليل الحيران على مورد الظمآن في فني الرسم والضبط للإمام المارغني ويمكن أن يقدم هذا الكتاب إلى المرحلة الثانية، أو لطائف البيان في رسم القرآن شرح مورد الظمآن للشيخ أحمد أبو زيتحار.
+    - option: 2
+      resource: ltayf-albyan-fy-rsm-alqran-shrh-mwrd-alzman
+      role: core
+      source_text: ١- دليل الحيران على مورد الظمآن في فني الرسم والضبط للإمام المارغني ويمكن أن يقدم هذا الكتاب إلى المرحلة الثانية، أو لطائف البيان في رسم القرآن شرح مورد الظمآن للشيخ أحمد أبو زيتحار.
+  - rule: all
+    items:
+    - option: 1
+      resource: mkhtsr-altbyyn-lhja-altnzyl
+      role: core
+      source_text: '٢- مختصر التبيين لهجاء التنزيل للإمام أبي داود سليمان بن نجاح تحقيق أحمد شرشال. น بقي أن يشار إلى أن هناك علمًا يجعله بعض العلماء من متعلقات علم الرسم والضبط، وإن كان الأقرب أنه مستقل في نفسه؛ وهو علم الفواصل القرآنية أو علم عد آيات الكتاب، وهو مفيد في معرفة عدد الآيات والخلاف بين المصاحف فيه وارتباطه بعلم الوقف والابتداء، وضبط هذا يفيد في فهم معاني الآيات، ومن كتبه:'
+- number: 4
+  title: علم الفواصل وعد الآي
+  source_page: 532
+  groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: alnsayj-alhsan-fy-ad-ay-alqran
+      role: core
+      source_text: ١- النسائج الحسان في عد آي القرآن للشيخ محمد أبو الخير.
+  - rule: all
+    items:
+    - option: 1
+      resource: fwasl-alayat-alqranya
+      role: core
+      source_text: '- فواصل الآيات القرآنية للدكتور كمال الدين المرسي.'
+  - rule: all
+    items:
+    - option: 1
+      resource: fwasl-alayat-alqranya-drasa-blaghya-dlalya
+      role: core
+      source_text: ٣- فواصل الآيات القرآنية.. دراسة بلاغية دلالية للدكتور السيد خضر.
+  - rule: all
+    items:
+    - option: 1
+      resource: nazma-alzhr-fy-alm-alfwasl
+      role: core
+      source_text: '- ناظمة الزهر في علم الفواصل للإمام الشاطبي، تحقيق محمد الصادق قمحاوي، وعلى النظم شرح للعلامة المخللاتي اسمه: «القول الوجيز في فواصل الكتاب العزيز على ناظمة الزهر» ، تحقيق عبد الرازق موسى. أما الكتب المتعلقة بمتشابهات القرآن لمن رام حفظه.. فأشهرها: مصحف التبيان في متشابهات القرآن، دار التقوى، والزهراوان في متشابهات القرآن، وهو مطبوع بجانب المصحف، وعلامات.. موسوعة جامعة في ضبط المتشابهات للدكتور سعيد أبو العلا حمزة، وهذا الكتاب نفيس ذو قدر، ودليل الآيات متشابهة الألفاظ للدكتور سراج صالح ملائكة، والضبط بالتقعيد للمتشابه اللفظي في القرآن المجيد للدكتور فواز الحنين. وظاهر أنه لا يلزم كل هذه الكتب، فواحد منها يكفي، وإنما يعتمد الحافظ ما ينتخبه له مشايخه، ولو كنت ناصحًا بواحد .. فليكن بكتاب «علاما'
+    - option: 2
+      resource: alqwl-alwjyz-fy-fwasl-alktab-alazyz
+      role: core
+      source_text: '- ناظمة الزهر في علم الفواصل للإمام الشاطبي، تحقيق محمد الصادق قمحاوي، وعلى النظم شرح للعلامة المخللاتي اسمه: «القول الوجيز في فواصل الكتاب العزيز على ناظمة الزهر» ، تحقيق عبد الرازق موسى. أما الكتب المتعلقة بمتشابهات القرآن لمن رام حفظه.. فأشهرها: مصحف التبيان في متشابهات القرآن، دار التقوى، والزهراوان في متشابهات القرآن، وهو مطبوع بجانب المصحف، وعلامات.. موسوعة جامعة في ضبط المتشابهات للدكتور سعيد أبو العلا حمزة، وهذا الكتاب نفيس ذو قدر، ودليل الآيات متشابهة الألفاظ للدكتور سراج صالح ملائكة، والضبط بالتقعيد للمتشابه اللفظي في القرآن المجيد للدكتور فواز الحنين. وظاهر أنه لا يلزم كل هذه الكتب، فواحد منها يكفي، وإنما يعتمد الحافظ ما ينتخبه له مشايخه، ولو كنت ناصحًا بواحد .. فليكن بكتاب «علاما'
+- number: 5
+  title: متشابهات القرآن لمن رام حفظه
+  source_page: 533
+  groups:
+  - rule: choose
+    choose_n: 1
+    items:
+    - option: 1
+      resource: mshf-altbyan-fy-mtshabhat-alqran
+      role: core
+      source_text: '- ناظمة الزهر في علم الفواصل للإمام الشاطبي، تحقيق محمد الصادق قمحاوي، وعلى النظم شرح للعلامة المخللاتي اسمه: «القول الوجيز في فواصل الكتاب العزيز على ناظمة الزهر» ، تحقيق عبد الرازق موسى. أما الكتب المتعلقة بمتشابهات القرآن لمن رام حفظه.. فأشهرها: مصحف التبيان في متشابهات القرآن، دار التقوى، والزهراوان في متشابهات القرآن، وهو مطبوع بجانب المصحف، وعلامات.. موسوعة جامعة في ضبط المتشابهات للدكتور سعيد أبو العلا حمزة، وهذا الكتاب نفيس ذو قدر، ودليل الآيات متشابهة الألفاظ للدكتور سراج صالح ملائكة، والضبط بالتقعيد للمتشابه اللفظي في القرآن المجيد للدكتور فواز الحنين. وظاهر أنه لا يلزم كل هذه الكتب، فواحد منها يكفي، وإنما يعتمد الحافظ ما ينتخبه له مشايخه، ولو كنت ناصحًا بواحد .. فليكن بكتاب «علاما'
+    - option: 2
+      resource: alzhrawan-fy-mtshabhat-alqran
+      role: core
+      source_text: '- ناظمة الزهر في علم الفواصل للإمام الشاطبي، تحقيق محمد الصادق قمحاوي، وعلى النظم شرح للعلامة المخللاتي اسمه: «القول الوجيز في فواصل الكتاب العزيز على ناظمة الزهر» ، تحقيق عبد الرازق موسى. أما الكتب المتعلقة بمتشابهات القرآن لمن رام حفظه.. فأشهرها: مصحف التبيان في متشابهات القرآن، دار التقوى، والزهراوان في متشابهات القرآن، وهو مطبوع بجانب المصحف، وعلامات.. موسوعة جامعة في ضبط المتشابهات للدكتور سعيد أبو العلا حمزة، وهذا الكتاب نفيس ذو قدر، ودليل الآيات متشابهة الألفاظ للدكتور سراج صالح ملائكة، والضبط بالتقعيد للمتشابه اللفظي في القرآن المجيد للدكتور فواز الحنين. وظاهر أنه لا يلزم كل هذه الكتب، فواحد منها يكفي، وإنما يعتمد الحافظ ما ينتخبه له مشايخه، ولو كنت ناصحًا بواحد .. فليكن بكتاب «علاما'
+    - option: 3
+      resource: alamat-mwswaa-jamaa-fy-dbt-almtshabhat
+      role: core
+      source_text: '- ناظمة الزهر في علم الفواصل للإمام الشاطبي، تحقيق محمد الصادق قمحاوي، وعلى النظم شرح للعلامة المخللاتي اسمه: «القول الوجيز في فواصل الكتاب العزيز على ناظمة الزهر» ، تحقيق عبد الرازق موسى. أما الكتب المتعلقة بمتشابهات القرآن لمن رام حفظه.. فأشهرها: مصحف التبيان في متشابهات القرآن، دار التقوى، والزهراوان في متشابهات القرآن، وهو مطبوع بجانب المصحف، وعلامات.. موسوعة جامعة في ضبط المتشابهات للدكتور سعيد أبو العلا حمزة، وهذا الكتاب نفيس ذو قدر، ودليل الآيات متشابهة الألفاظ للدكتور سراج صالح ملائكة، والضبط بالتقعيد للمتشابه اللفظي في القرآن المجيد للدكتور فواز الحنين. وظاهر أنه لا يلزم كل هذه الكتب، فواحد منها يكفي، وإنما يعتمد الحافظ ما ينتخبه له مشايخه، ولو كنت ناصحًا بواحد .. فليكن بكتاب «علاما'
+    - option: 4
+      resource: dlyl-alayat-mtshabha-alalfaz-fy-ktab-allh-alazyz
+      role: core
+      source_text: '- ناظمة الزهر في علم الفواصل للإمام الشاطبي، تحقيق محمد الصادق قمحاوي، وعلى النظم شرح للعلامة المخللاتي اسمه: «القول الوجيز في فواصل الكتاب العزيز على ناظمة الزهر» ، تحقيق عبد الرازق موسى. أما الكتب المتعلقة بمتشابهات القرآن لمن رام حفظه.. فأشهرها: مصحف التبيان في متشابهات القرآن، دار التقوى، والزهراوان في متشابهات القرآن، وهو مطبوع بجانب المصحف، وعلامات.. موسوعة جامعة في ضبط المتشابهات للدكتور سعيد أبو العلا حمزة، وهذا الكتاب نفيس ذو قدر، ودليل الآيات متشابهة الألفاظ للدكتور سراج صالح ملائكة، والضبط بالتقعيد للمتشابه اللفظي في القرآن المجيد للدكتور فواز الحنين. وظاهر أنه لا يلزم كل هذه الكتب، فواحد منها يكفي، وإنما يعتمد الحافظ ما ينتخبه له مشايخه، ولو كنت ناصحًا بواحد .. فليكن بكتاب «علاما'
+    - option: 5
+      resource: aldbt-baltqayd-llmtshabh-allfzy-fy-alqran-almjyd
+      role: core
+      source_text: '- ناظمة الزهر في علم الفواصل للإمام الشاطبي، تحقيق محمد الصادق قمحاوي، وعلى النظم شرح للعلامة المخللاتي اسمه: «القول الوجيز في فواصل الكتاب العزيز على ناظمة الزهر» ، تحقيق عبد الرازق موسى. أما الكتب المتعلقة بمتشابهات القرآن لمن رام حفظه.. فأشهرها: مصحف التبيان في متشابهات القرآن، دار التقوى، والزهراوان في متشابهات القرآن، وهو مطبوع بجانب المصحف، وعلامات.. موسوعة جامعة في ضبط المتشابهات للدكتور سعيد أبو العلا حمزة، وهذا الكتاب نفيس ذو قدر، ودليل الآيات متشابهة الألفاظ للدكتور سراج صالح ملائكة، والضبط بالتقعيد للمتشابه اللفظي في القرآن المجيد للدكتور فواز الحنين. وظاهر أنه لا يلزم كل هذه الكتب، فواحد منها يكفي، وإنما يعتمد الحافظ ما ينتخبه له مشايخه، ولو كنت ناصحًا بواحد .. فليكن بكتاب «علاما'
+resources:
+- slug: almysr-fy-alm-rsm-almshf-wdbth
+  kind: book
+  title: الميسر في علم رسم المصحف وضبطه
+  author: غانم قدوري الحمد
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=15565
+- slug: shrh-almysr-fy-alm-rsm-almshf-wdbth
+  kind: video_series
+  title: شرح الميسر في علم رسم المصحف وضبطه
+  speaker: غانم قدوري الحمد
+  rights: embed_only
+  status: published
+  youtube_playlist: PLth3pcJDRELzZrDSDpPdBzQSmL7axo2GM
+- slug: sfyr-alaalmyn-fy-iydah-wthryr-wthbyr-smyr-altalb
+  kind: book
+  title: سفير العالمين في إيضاح وتحرير وتحبير سمير الطالبين
+  author: أشرف محمد فؤاد طلعت
+  rights: unknown
+  status: draft
+  links: []
+- slug: tlkhys-alfwayd-wtqryb-almtbaad-fy-shrh-aqyla-atr
+  kind: book
+  title: تلخيص الفوائد وتقريب المتباعد في شرح عقيلة أتراب القصائد
+  author: ابن القاصح
+  rights: unknown
+  status: published
+  archive_org_id: tal5es_fwaed_20191229
+  links:
+  - url: https://archive.org/download/tal5es_fwaed_20191229/tal5es_fwaed.pdf
+- slug: shrh-aqyla-atrab-alqsayd
+  kind: video_series
+  title: شرح عقيلة أتراب القصائد
+  speaker: أيمن سويد
+  rights: embed_only
+  status: draft
+  youtube_videos: []
+- slug: aswl-aldbt-wkyfyth-ala-jha-alakhtsar
+  kind: book
+  title: أصول الضبط وكيفيته على جهة الاختصار
+  author: أبو داود سليمان بن نجاح
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/96257
+- slug: iajaz-rsm-alqran-wiajaz-altlawa
+  kind: book
+  title: إعجاز رسم القرآن وإعجاز التلاوة
+  author: محمد شملول
+  rights: unknown
+  status: published
+  links:
+  - url: https://ebook.univeyes.com/87806
+- slug: dlyl-alhyran-ala-mwrd-alzman
+  kind: book
+  title: دليل الحيران على مورد الظمآن
+  author: المارغني
+  rights: unknown
+  status: published
+  archive_org_id: dalil_al7yran
+  links:
+  - url: https://archive.org/download/dalil_al7yran/dalil_al7yran.pdf
+- slug: ltayf-albyan-fy-rsm-alqran-shrh-mwrd-alzman
+  kind: book
+  title: لطائف البيان في رسم القرآن شرح مورد الظمآن
+  author: أحمد أبو زيتحار
+  rights: unknown
+  status: published
+  archive_org_id: 50z-pdf
+  links:
+  - url: https://archive.org/download/50z-pdf/50z%20pdf%20%D9%83%D8%AA%D8%A7%D8%A8%20%D9%84%D8%B7%D8%A7%D8%A6%D9%81%20%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%20%D9%81%D9%89%20%D8%B1%D8%B3%D9%85%20%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86.pdf
+- slug: mkhtsr-altbyyn-lhja-altnzyl
+  kind: book
+  title: مختصر التبيين لهجاء التنزيل
+  author: أبو داود سليمان بن نجاح
+  rights: unknown
+  status: published
+  links:
+  - url: https://waqfeya.net/books/مختصر-التبيين-لهجاء-التنزيل-ط-الأوقاف-السعودية-47d5c026036a4bb5a6c3335d931ed459
+- slug: alnsayj-alhsan-fy-ad-ay-alqran
+  kind: book
+  title: النسائج الحسان في عد آي القرآن
+  author: محمد أبو الخير
+  rights: unknown
+  status: draft
+  links: []
+- slug: fwasl-alayat-alqranya
+  kind: book
+  title: فواصل الآيات القرآنية
+  author: كمال الدين المرسي
+  rights: unknown
+  status: published
+  archive_org_id: faqfaq
+  links:
+  - url: https://www.archive.org/download/faqfaq/faq.pdf
+- slug: fwasl-alayat-alqranya-drasa-blaghya-dlalya
+  kind: book
+  title: فواصل الآيات القرآنية دراسة بلاغية دلالية
+  author: السيد خضر
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-فواصل-الايات-القرانيه-دراسه-بلاغيه-دلاليه-pdf
+- slug: nazma-alzhr-fy-alm-alfwasl
+  kind: book
+  title: ناظمة الزهر في علم الفواصل
+  author: الشاطبي
+  rights: unknown
+  status: published
+  archive_org_id: zhr_20
+  links:
+  - url: https://archive.org/download/zhr_20/Zhr.pdf
+- slug: alqwl-alwjyz-fy-fwasl-alktab-alazyz
+  kind: book
+  title: القول الوجيز في فواصل الكتاب العزيز
+  author: المخللاتي
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-القول-الوجيز-في-فواصل-الكتاب-العزيز-على-ناظمة-الزهر-للإمام-الشاطبي-شرح-العلامة-المخللاتي-على-ناظمة-الزهر-pdf
+- slug: mshf-altbyan-fy-mtshabhat-alqran
+  kind: book
+  title: مصحف التبيان في متشابهات القرآن
+  author: دار التقوى
+  rights: unknown
+  status: published
+  archive_org_id: fpquran-tebean-motshabihat
+  links:
+  - url: https://archive.org/download/fpquran-tebean-motshabihat/Quran_Tebean-Motshabihat.pdf
+- slug: alzhrawan-fy-mtshabhat-alqran
+  kind: book
+  title: الزهراوان في متشابهات القرآن
+  rights: unknown
+  status: published
+  link_note: مصحف بهامشه المتشابهات
+  links:
+  - url: https://www.noor-book.com/كتاب-مصحف-الزهراوان-في-متشابهات-القرآن-pdf
+- slug: alamat-mwswaa-jamaa-fy-dbt-almtshabhat
+  kind: book
+  title: علامات موسوعة جامعة في ضبط المتشابهات
+  author: سعيد أبو العلا حمزة
+  rights: unknown
+  status: draft
+  links: []
+- slug: dlyl-alayat-mtshabha-alalfaz-fy-ktab-allh-alazyz
+  kind: book
+  title: دليل الآيات متشابهة الألفاظ في كتاب الله العزيز
+  author: سراج صالح ملائكة
+  rights: unknown
+  status: published
+  links:
+  - url: https://www.noor-book.com/كتاب-دليل-الايات-متشابهه-الالفاظ-في-كتاب-الله-العزيز-pdf
+- slug: aldbt-baltqayd-llmtshabh-allfzy-fy-alqran-almjyd
+  kind: book
+  title: الضبط بالتقعيد للمتشابه اللفظي في القرآن المجيد
+  author: فواز الحنين
+  rights: unknown
+  status: published
+  links:
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=6004
