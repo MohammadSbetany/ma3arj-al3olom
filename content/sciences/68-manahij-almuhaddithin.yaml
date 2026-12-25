@@ -64,7 +64,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-مناهج-المحدثين-pdf
+  - url: https://archive.org/download/20200717_20200717_0257/%D9%85%D9%86%D8%A7%D9%87%D8%AC%20%D8%A7%D9%84%D9%85%D8%AD%D8%AF%D8%AB%D9%8A%D9%86%20%D9%84%D9%84%D8%B4%D9%8A%D8%AE%20%D8%B3%D8%B9%D8%AF%20%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF.pdf
 - slug: mnahj-almhdthyn-2
   kind: book
   title: مناهج المحدثين
@@ -81,7 +81,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-مناهج-المحدثين-العامه-في-الروايه-والتصنيف-د-نور-الدين-عتر-pdf
+  - url: https://archive.org/download/a553n/a553n.pdf
 - slug: mnahj-almhdthyn-alaama-walkhasa
   kind: book
   title: مناهج المحدثين العامة والخاصة

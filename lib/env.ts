@@ -8,7 +8,7 @@ export const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL || "";
 export const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || "";
 export const hasSupabase = Boolean(supabaseUrl && supabaseAnonKey);
 export const hasRemoteDb = Boolean(process.env.DATABASE_URL);
-export const onPublicHost = Boolean(process.env.VERCEL);
+const onPublicHost = Boolean(process.env.VERCEL);
 
 export const isLocalMode = !hasSupabase && !hasRemoteDb && !onPublicHost;
 

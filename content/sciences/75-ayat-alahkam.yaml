@@ -36,7 +36,16 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/تيسير-البيان-لأحكام-القرآن-8212f7d049fe483aa17513bc5d2ff5fe
+  - label: 'مقدمة التحقيق'
+    url: https://archive.org/download/fp125027_202502/01_125027p.pdf
+  - label: 'المجلد الأول'
+    url: https://archive.org/download/fp125027_202502/01_125027.pdf
+  - label: 'المجلد الثاني'
+    url: https://archive.org/download/fp125027_202502/02_125028.pdf
+  - label: 'المجلد الثالث'
+    url: https://archive.org/download/fp125027_202502/03_125029.pdf
+  - label: 'المجلد الرابع'
+    url: https://archive.org/download/fp125027_202502/04_125030.pdf
 - slug: altfsyr-walbyan-lahkam-alqran
   kind: book
   title: التفسير والبيان لأحكام القرآن
@@ -52,4 +61,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/روائع-البيان-تفسير-آيات-الأحكام-7163e8e7af95421e8ab3c13557485d81
+  - label: 'مجلد 1'
+    url: https://archive.org/download/WAQrbtaarbtaa/rbtaa1.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/WAQrbtaarbtaa/rbtaa2.pdf

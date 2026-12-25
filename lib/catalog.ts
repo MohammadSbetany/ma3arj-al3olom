@@ -128,7 +128,7 @@ async function lessonsOf(q: Query, ids: number[]): Promise<Map<number, LessonInf
     [k, v.map((l) => ({ id: l.id, durationS: l.duration_s, available: l.available }))]));
 }
 
-export function groupBy<T, K>(xs: T[], key: (x: T) => K): Map<K, T[]> {
+function groupBy<T, K>(xs: T[], key: (x: T) => K): Map<K, T[]> {
   const out = new Map<K, T[]>();
   for (const x of xs) {
     const k = key(x);
@@ -187,7 +187,8 @@ export type BookPage = {
   sections: { id: number; parentId: number | null; title: string; seq: number }[];
 };
 
-export async function getBook(slug: string, user: string | null): Promise<BookPage | null> {
+/** `item` is the place in the roadmap the book was opened from. */
+export async function getBook(slug: string, user: string | null, item: number | null = null): Promise<BookPage | null> {
   return asVisitor(user, async (q) => {
     const [r] = await q<ItemRow & { edition: string | null; publisher: string | null }>(
       `select r.id, r.slug, r.title, r.kind, coalesce(a.name, p.name) person, r.edition, r.publisher, r.link_note, r.page_count, r.rights,
@@ -197,11 +198,14 @@ export async function getBook(slug: string, user: string | null): Promise<BookPa
     const links = await q<LinkInfo>("select label, host, url from resource_links where resource_id = $1 order by sort", [r.id]);
     const sections = await q<BookPage["sections"][number]>(
       `select id, parent_id "parentId", title, seq from book_sections where resource_id = $1 order by sort`, [r.id]);
-    const [it] = await q<{ id: number }>("select id from items where resource_id = $1 order by id limit 1", [r.id]);
+    const [it] = await q<{ id: number; science: number; stage: number }>(
+      `select i.id, t.science_id science, t.number stage from items i join step_groups g on g.id = i.group_id join stages t on t.id = g.stage_id
+       where i.resource_id = $1 order by (i.id = $2::bigint) desc nulls last, i.id limit 1`, [r.id, item]);
     const ctx = await contextsOf(q, r.id);
     return {
       id: r.id, slug: r.slug, title: r.title, person: r.person, kind: r.kind, edition: r.edition, publisher: r.publisher, linkNote: r.link_note,
-      pages: r.page_count, archiveId: r.archive_org_id, access: accessOf(r, false), links, sections, context: ctx[0] ?? null, itemId: it?.id ?? null,
+      pages: r.page_count, archiveId: r.archive_org_id, access: accessOf(r, false), links, sections,
+      context: ctx.find((c) => c.scienceId === it?.science && c.stage === it.stage) ?? ctx[0] ?? null, itemId: it?.id ?? null,
     };
   });
 }

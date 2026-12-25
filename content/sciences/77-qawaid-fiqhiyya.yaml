@@ -111,7 +111,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-ايضاح-القواعد-الفقهيه-لطلاب-المدرسه-الصولتيه-pdf
+  - url: https://archive.org/download/Iydah-algwaid/%D8%A5%D9%8A%D8%B6%D8%A7%D8%AD%20%20%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%B9%D8%AF%20%D8%A7%D9%84%D9%81%D9%82%D9%87%D9%8A%D8%A9.pdf
 - slug: shrh-iydah-alqwaad-alfqhya
   kind: video_series
   title: شرح إيضاح القواعد الفقهية
@@ -126,7 +126,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-1989-القواعد-الفقهيه-مفهومها-نشاتها-تطورها-دراسه-مؤلفاتها-ادلتها-مهمتها-تطبيقاتها-علي-الندوي-pdf
+  - url: https://archive.org/download/Pdf1989/%D9%83%D8%AA%D8%A7%D8%A8%20%20%20pdf%20%20%20%20%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20%201989%20-%20%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%B9%D8%AF%20%D8%A7%D9%84%D9%81%D9%82%D9%87%D9%8A%D8%A9%20%D9%85%D9%81%D9%87%D9%88%D9%85%D9%87%D8%A7%2C%20%D9%86%D8%B4%D8%A3%D8%AA%D9%87%D8%A7%2C%20%D8%AA%D8%B7%D9%88%D8%B1%D9%87%D8%A7%2C%20%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%85%D8%A4%D9%84%D9%81%D8%A7%D8%AA%D9%87%D8%A7%20%D8%A3%D8%AF%D9%84%D8%AA%D9%87%D8%A7%2C%20%D9%85%D9%87%D9%85%D8%AA%D9%87%D8%A7%2C%20%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA%D9%87%D8%A7%20-%20%D8%B9%D9%84%D9%8A%20%D8%A7%D9%84%D9%86%D8%AF%D9%88%D9%8A.pdf
 - slug: almwahb-alsnya-shrh-alfrayd-albhya
   kind: book
   title: المواهب السنية شرح الفرائد البهية
@@ -145,7 +145,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/127023
+  - url: https://practice.univeyes.net/academy/fiqh00000/fiqh05001/fiqh05971.zip
 - slug: qwaad-abn-almlqn-alashbah-walnzayr-fy-qwaad-alfq
   kind: book
   title: قواعد ابن الملقن (الأشباه والنظائر في قواعد الفقه)

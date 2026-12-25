@@ -263,7 +263,26 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-1424-المفصل-في-تاريخ-العرب-قبل-الاسلام-جواد-علي-1321-pdf
+  - label: ج1
+    url: https://archive.org/download/mofassal06/Mofassal01.pdf
+  - label: ج2
+    url: https://archive.org/download/mofassal06/Mofassal02.pdf
+  - label: ج3
+    url: https://archive.org/download/mofassal06/Mofassal03.pdf
+  - label: ج4
+    url: https://archive.org/download/mofassal06/Mofassal04.pdf
+  - label: ج5
+    url: https://archive.org/download/mofassal06/Mofassal05.pdf
+  - label: ج6
+    url: https://archive.org/download/mofassal06/Mofassal06.pdf
+  - label: ج7
+    url: https://archive.org/download/mofassal06/Mofassal07.pdf
+  - label: ج8
+    url: https://archive.org/download/mofassal06/Mofassal08.pdf
+  - label: ج9
+    url: https://archive.org/download/mofassal06/Mofassal09.pdf
+  - label: ج10
+    url: https://archive.org/download/mofassal06/Mofassal10.pdf
 - slug: alsyra-alnbwya-fy-dw-almsadr-alaslya
   kind: book
   title: السيرة النبوية في ضوء المصادر الأصلية
@@ -317,7 +336,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-مصادر-السيرة-النبوية-ومقدمة-في-تدوين-السيرة-pdf
+  - url: https://archive.org/download/20210523_20210523_0747/%D9%85%D8%B5%D8%A7%D8%AF%D8%B1%20%D8%A7%D9%84%D8%B3%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9%20%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%B3%D9%84%D8%A7%D9%85%D8%A9.pdf
 - slug: alrwd-alanf
   kind: book
   title: الروض الأنف
@@ -325,7 +344,16 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/الروض-الأنف-في-تفسير-السيرة-النبوية-لابن-هشام-ومعه-السيرة-النبوية-لابن-هشام-ت-سعد-22257fccde844097bf85f6e1e39ffe17
+  - label: 'مقدمة التحقيق'
+    url: https://archive.org/download/fp9666_202505/01_9666p.pdf
+  - label: 'الجزء الأول: ذكر النسب الذكي - إسلام عامر بن فهيرة'
+    url: https://archive.org/download/fp9666_202505/01_9666.pdf
+  - label: 'الجزء الثاني: مبادأة رسول الله صلى الله عليه وسلم قومه - المرجومة من اليهود'
+    url: https://archive.org/download/fp9666_202505/02_9667.pdf
+  - label: 'الجزء الثالث: ذكر نصارى نجران - غزوة بني لحيان'
+    url: https://archive.org/download/fp9666_202505/03_9668.pdf
+  - label: 'الجزء الرابع: غزوة ذي قرد - وفاة رسول الله صلى الله عليه وسلم'
+    url: https://archive.org/download/fp9666_202505/04_9669.pdf
 - slug: zad-almaad-fy-hdy-khyr-alabad
   kind: book
   title: زاد المعاد في هدي خير العباد
@@ -342,7 +370,14 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/السيرة-النبوية-كما-جاءت-في-الأحاديث-الصحيحة-قراءة-جديدة-5642f93bb2294d939be05562d520d128
+  - label: 'مجلد 1'
+    url: https://archive.org/download/FP64210/01_64210.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/FP64210/02_64211.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/FP64210/03_64212.pdf
+  - label: 'مجلد 4'
+    url: https://archive.org/download/FP64210/04_64213.pdf
 - slug: allwlw-almknwn-fy-syra-alnby-almamwn
   kind: book
   title: اللؤلؤ المكنون في سيرة النبي المأمون
@@ -350,7 +385,14 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/اللؤلؤ-المكنون-في-سيرة-النبي-المأمون-صلى-الله-عليه-وسلم-7ad0d1833eb84db9a04690cb48cc660f
+  - label: 'الجزء الأول: من قبل مولده - بيعة العقبة الثانية'
+    url: https://archive.org/download/FP146058/01_146058.pdf
+  - label: 'الجزء الثاني: الهجرة - غزوة حمراء الأسد'
+    url: https://archive.org/download/FP146058/02_146059.pdf
+  - label: 'الجزء الثالث: ما قبل غزوة الخندق - ذات السلاسل'
+    url: https://archive.org/download/FP146058/03_146060.pdf
+  - label: 'الجزء الرابع: فتح مكة - الوفاة'
+    url: https://archive.org/download/FP146058/04_146061.pdf
 - slug: sbl-alhda-walrshad-fy-syra-khyr-alabad
   kind: book
   title: سبل الهدى والرشاد في سيرة خير العباد
@@ -358,7 +400,32 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/سبل-الهدى-والرشاد-في-سيرة-خير-العباد-صلى-الله-عليه-وسلم-ط-المجلس-الأعلى-5530d042c18946679a6a9e3cb66fef6a
+  - label: 'المقدمة'
+    url: https://archive.org/download/FP39848/01_39849P.pdf
+  - label: 'الجزء الأول: بعض الفضائل والآيات الواقعة قبل مولده - أسمائه وكناه'
+    url: https://archive.org/download/FP39848/01_39849.pdf
+  - label: 'الجزء الثاني: صفة جسده الشريف - بعض الأمور الكائنة بعد بعثته صلى الله عليه وسلم'
+    url: https://archive.org/download/FP39848/02_39850.pdf
+  - label: 'الجزء الثالث: معراجه - بعض أمور دارت بين رسول الله وبين اليهود والمنافقين ونزول صدر من سورة البقرة وغيره من القرآن في ذلك'
+    url: https://archive.org/download/FP39848/03_39851.pdf
+  - label: 'الجزء الرابع: جماع أبواب المغازى التى غزا فيها رسول الله صلى الله عليه وسلم بنفسه الكريمة'
+    url: https://archive.org/download/FP39848/04_39852.pdf
+  - label: 'الجزء الخامس: تابع جماع أبواب المغازى التى غزا فيها رسول الله صلى الله عليه وسلم بنفسه الكريمة'
+    url: https://archive.org/download/FP39848/05_1941.pdf
+  - label: 'الجزء السادس: سراياه وبعوثه - بعض الوفود إليه'
+    url: https://archive.org/download/FP39848/06_39852.pdf
+  - label: 'الجزء السابع: صفاته المعنوية - سيرته في السفر والرجوع منه'
+    url: https://archive.org/download/FP39848/07_39853.pdf
+  - label: 'الجزء الثامن: في الطهارة للصلاة - أذكاره ودعواته'
+    url: https://archive.org/download/FP39848/08_39854.pdf
+  - label: 'الجزء التاسع: في المعاملات وما يلحق بها - معجزاته السماوية'
+    url: https://archive.org/download/FP39848/09_39855.pdf
+  - label: 'الجزء العاشر: في المياه وعذوبة ما كان منها مالحا - موازاة الأنبياء في فضائلهم بفضائل نبينا صلى الله عليه وسلم'
+    url: https://archive.org/download/FP39848/10_39856.pdf
+  - label: 'الجزء الحادي عشر: خصائصه - أعمامه وعماته وأولادهم وأخواله'
+    url: https://archive.org/download/FP39848/11_39857.pdf
+  - label: 'الجزء الثاني عشر: ذكر أزواجه - ما يخصه من الأمور الدنيوية وما يطرأ عليه من العوارض البشرية وكذا سائر الأنبياء'
+    url: https://archive.org/download/FP39848/12_39858.pdf
 - slug: albdaya-walnhaya-alsyra-alnbwya
   kind: book
   title: البداية والنهاية (السيرة النبوية)
@@ -366,7 +433,54 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/البداية-والنهاية-ت-التركي-6e3d24f1f63a4057ad76457c02a3eab5
+  - label: 'الجزء الأول : بدء الخلق - قصة ذي الكفل'
+    url: https://archive.org/download/fp41905_202501/bn01.pdf
+  - label: 'مقدمة التحقيق'
+    url: https://archive.org/download/fp41905_202501/bn01p.pdf
+  - label: 'الجزء الثاني : ذكر أمم - أصحاب الأيلة'
+    url: https://archive.org/download/fp41905_202501/bn02.pdf
+  - label: 'الجزء الثالث : لقمان - بدء السيرة البنوية'
+    url: https://archive.org/download/fp41905_202501/bn03.pdf
+  - label: 'الجزء الرابع : بدء الوحي - 1 هـ'
+    url: https://archive.org/download/fp41905_202501/bn04.pdf
+  - label: 'الجزء الخامس : 2 هـ - 4 هـ'
+    url: https://archive.org/download/fp41905_202501/bn05.pdf
+  - label: 'الجزء السادس : 5 هـ - 8 هـ'
+    url: https://archive.org/download/fp41905_202501/bn06.pdf
+  - label: 'الجزء السابع : 8 هـ - 10 هـ'
+    url: https://archive.org/download/fp41905_202501/bn07.pdf
+  - label: 'الجزء الثامن : 11 هـ - الشمائل ودلائل النبوة'
+    url: https://archive.org/download/fp41905_202501/bn08.pdf
+  - label: 'الجزء التاسع : 11 - 15 هـ'
+    url: https://archive.org/download/fp41905_202501/bn09.pdf
+  - label: 'الجزء العاشر : 16 - 40 هـ'
+    url: https://archive.org/download/fp41905_202501/bn10.pdf
+  - label: 'الجزء الحادي عشر : 40 - 65 هـ'
+    url: https://archive.org/download/fp41905_202501/bn11.pdf
+  - label: 'الجزء الثاني عشر : 66 - 102 هـ'
+    url: https://archive.org/download/fp41905_202501/bn12.pdf
+  - label: 'الجزء الثالث عشر : 103 - 191 هـ'
+    url: https://archive.org/download/fp41905_202501/bn13.pdf
+  - label: 'الجزء الرابع عشر : 191 - 310 هـ'
+    url: https://archive.org/download/fp41905_202501/bn14.pdf
+  - label: 'الجزء الخامس عشر : 311 - 456 هـ'
+    url: https://archive.org/download/fp41905_202501/bn15.pdf
+  - label: 'الجزء السادس عشر : 457 - 605 هـ'
+    url: https://archive.org/download/fp41905_202501/bn16.pdf
+  - label: 'الجزء السابع عشر : 606 - 700 هـ'
+    url: https://archive.org/download/fp41905_202501/bn17.pdf
+  - label: 'الجزء الثامن عشر : 701 - 768 هـ'
+    url: https://archive.org/download/fp41905_202501/bn18.pdf
+  - label: 'النهاية في الفتن والملاحم: الجزء التاسع عشر : خبر أبلة - الميزان'
+    url: https://archive.org/download/fp41905_202501/bn19.pdf
+  - label: 'مقدمة مجلد 19'
+    url: https://archive.org/download/fp41905_202501/bn19p.pdf
+  - label: 'مجلد 20الجزء العشرون : العرض - آخر الكتاب'
+    url: https://archive.org/download/fp41905_202501/bn20.pdf
+  - label: 'الجزء الحادي والعشرون: الفهارس'
+    url: https://archive.org/download/fp41905_202501/bn21.pdf
+  - label: 'مقدمة مجلد 21'
+    url: https://archive.org/download/fp41905_202501/bn21p.pdf
 - slug: fqh-alsyra
   kind: book
   title: فقه السيرة
@@ -383,7 +497,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-فقه-السيره-النبويه-محمد-سعيد-رمضان-البوطي-pdf
+  - url: https://archive.org/download/qaisalkanas_gmail_20160310/%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%B3%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9%20-%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%B3%D8%B9%D9%8A%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%20%D8%A7%D9%84%D8%A8%D9%88%D8%B7%D9%8A.pdf
 - slug: fqh-alsyra-2
   kind: book
   title: فقه السيرة
@@ -400,7 +514,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/المنهج-الحركي-للسيرة-النبوية-de7e51e397b14970a73d86ce8fd5f938
+  - label: 'المجلدان 1-2'
+    url: https://archive.org/download/FPMahrsenb/01-02_mahrsenb.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/FPMahrsenb/03_mahrsenb.pdf
 - slug: qra-alabsar-fy-syra-almshfa-almkhtar
   kind: book
   title: قرة الأبصار في سيرة المشفع المختار
@@ -452,7 +569,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-الوفود-في-العهد-المكي-واثرها-الاعلامي-pdf
+  - url: https://archive.org/download/211Pdf157/211%D9%83%D8%AA%D8%A7%D8%A8%20%20pdf%20%20%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20157%20-%20%D8%A7%D9%84%D9%88%D9%81%D9%88%D8%AF%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B9%D9%87%D8%AF%20%D8%A7%D9%84%D9%85%D9%83%D9%8A%20%D9%88%D8%A3%D8%AB%D8%B1%D9%87%D8%A7%20%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A.pdf
 - slug: almnhj-altrbwy-llsyra-alnbwya-altrbya-aljhadya-w
   kind: book
   title: المنهج التربوي للسيرة النبوية (التربية الجهادية والقيادية والجماعية والسياسية)
@@ -460,7 +577,28 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/181293
+  - label: ج1
+    url: https://archive.org/download/ManhajSira/MNHJ01.pdf
+  - label: ج2
+    url: https://archive.org/download/ManhajSira/MNHJ02.pdf
+  - label: ج3
+    url: https://archive.org/download/ManhajSira/MNHJ03.pdf
+  - label: ج4
+    url: https://archive.org/download/ManhajSira/MNHJ04.pdf
+  - label: ج5
+    url: https://archive.org/download/ManhajSira/MNHJ05.pdf
+  - label: ج6
+    url: https://archive.org/download/ManhajSira/MNHJ06.pdf
+  - label: ج7
+    url: https://archive.org/download/ManhajSira/MNHJ07.pdf
+  - label: ج8
+    url: https://archive.org/download/ManhajSira/MNHJ08.pdf
+  - label: ج9
+    url: https://archive.org/download/ManhajSira/MNHJ09.pdf
+  - label: ج10
+    url: https://archive.org/download/ManhajSira/MNHJ10.pdf
+  - label: ج11
+    url: https://archive.org/download/ManhajSira/MNHJ11.pdf
 - slug: mhadrat-fy-alsyra-alnbwya
   kind: video_series
   title: محاضرات في السيرة النبوية

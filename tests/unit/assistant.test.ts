@@ -128,6 +128,12 @@ describe("nothing untraceable is shown", () => {
     expect(r.blocks[0].text).toBe(m.replies.noSource);
     expect(s.brain.answer).not.toHaveBeenCalled();
   });
+  it("can cite the page that is open now", async () => {
+    const r = await setup({ open: [P(1)], found: [P(1)] }).run();
+    expect(r).toMatchObject({ outcome: "answered", chunkIds: [1] });
+    // in fiqh it is sent once, not twice
+    expect((await setup({ open: [P(1)], found: [P(1), P(2)], input: fiqh }).run()).chunkIds).toEqual([1, 2]);
+  });
   it("uses the app's own sources first", async () => {
     const hosts = (s: ReturnType<typeof setup>) => (s.brain.answer.mock.calls as unknown as [{ webHosts: string[] }][])[0][0].webHosts;
     const enough = setup();

@@ -1,13 +1,13 @@
 "use client";
 import Link from "next/link";
-import { Check, Copy, Globe, Send, ThumbsDown, ThumbsUp } from "lucide-react";
+import { Check, Copy, Globe, Send } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import type { Block, Nearby } from "@/lib/ai/types";
 import { fmt, m } from "@/lib/i18n";
 import { Answer } from "./answer";
 
 type Place = { kind: "lesson" | "book" | "science"; id: number; title: string };
-type Turn = { q: string; a?: { id: number | null; outcome: string; blocks: Block[]; nearby: Nearby[]; science: { slug: string; title: string } | null; generated: boolean }; error?: string };
+type Turn = { q: string; a?: { outcome: string; blocks: Block[]; nearby: Nearby[]; science: { slug: string; title: string } | null; generated: boolean }; error?: string };
 
 const ERRORS: Record<string, string> = { not_ready: m.assistant.notReady, budget: m.assistant.budget, invalid: m.assistant.tooLong };
 
@@ -52,7 +52,7 @@ export function AssistantPanel({ signedIn, ready, mode, topic, place, position }
           if (o.stage) setStage(o.stage);
           if (o.done) {
             conv.current = o.conversationId;
-            finish(o.outcome === "error" ? { error: m.assistant.error } : { a: { id: o.messageId, outcome: o.outcome, blocks: o.blocks, nearby: o.nearby, science: o.science, generated: o.generated } });
+            finish(o.outcome === "error" ? { error: m.assistant.error } : { a: { outcome: o.outcome, blocks: o.blocks, nearby: o.nearby, science: o.science, generated: o.generated } });
           }
         }
         if (done) break;
@@ -103,15 +103,8 @@ export function AssistantPanel({ signedIn, ready, mode, topic, place, position }
 }
 
 function Tools({ a, onWider }: { a: NonNullable<Turn["a"]>; onWider: (() => void) | null }) {
-  const [sent, setSent] = useState(false);
   const [copied, setCopied] = useState(false);
   if (!a.generated && !onWider) return null;
-  const rate = async (value: 1 | -1) => {
-    const note = value === -1 ? prompt(m.assistant.why) : undefined;
-    if (value === -1 && note === null) return;
-    await fetch("/api/feedback", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ messageId: a.id, value, note: note || undefined }) }).catch(() => {});
-    setSent(true);
-  };
   const copy = async () => {
     const src = [...new Map(a.blocks.flatMap((b) => b.citations).map((c) => [c.n, c])).values()];
     await navigator.clipboard.writeText(`${a.blocks.map((b) => b.text + b.citations.map((c) => ` [${c.n}]`).join("")).join("\n\n")}\n\n${src.map((c) => `[${c.n}] ${c.title}${c.place ? `، ${c.place}` : ""}${c.url ? ` ${c.url}` : ""}`).join("\n")}\n\n${m.assistant.generated}`);
@@ -119,12 +112,6 @@ function Tools({ a, onWider }: { a: NonNullable<Turn["a"]>; onWider: (() => void
   };
   return (
     <div className="mt-1 flex flex-wrap items-center">
-      {a.generated && a.id && (sent ? <p className="px-2 text-sm text-soft">{m.assistant.thanks}</p> : (
-        <>
-          <button type="button" className="icon-btn" title={m.assistant.helpful} aria-label={m.assistant.helpful} onClick={() => rate(1)}><ThumbsUp className="size-4" /></button>
-          <button type="button" className="icon-btn" title={m.assistant.wrong} aria-label={m.assistant.wrong} onClick={() => rate(-1)}><ThumbsDown className="size-4" /></button>
-        </>
-      ))}
       {a.generated && <button type="button" className="icon-btn" title={m.assistant.copy} aria-label={copied ? m.assistant.copied : m.assistant.copy} onClick={copy}>{copied ? <Check className="size-4" /> : <Copy className="size-4" />}</button>}
       {onWider && <button type="button" className="btn-quiet" onClick={onWider}><Globe className="size-4" />{m.assistant.wider}</button>}
     </div>

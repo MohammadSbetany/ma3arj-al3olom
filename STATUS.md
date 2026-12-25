@@ -27,7 +27,7 @@ Titles come from the links file made earlier from the book's PDF. Steps and alte
 | 4 Books | **Reader passed with placeholder text. No book text is loaded.** No book has a documented right to be hosted, so every book opens at its source |
 | 5 Text and search | **Code only.** Import, splitting and word search were tested with placeholder text. Faqieh, embeddings and OCR have not been run |
 | 6 Assistant | **Code only, never run against the real models.** 26 rule tests pass with a stand-in. The evaluation table in 10.9 has not been measured |
-| 7 Admin and launch | Admin pages, reports, correction, budget, account deletion and export are built. Not done: load test, backup restore test |
+| 7 Admin and launch | Reports, budget, account deletion and export are built. The admin, dashboard, notes and past-conversations pages were removed at the owner's request; owner tasks are SQL in `SETUP.md`. Not done: load test, backup restore test |
 
 ## Waiting for you
 

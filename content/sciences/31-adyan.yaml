@@ -107,7 +107,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-مقارنات-الديانات-الديانات-القديمة-pdf
+  - url: https://archive.org/download/AAlexandrina-032203/032203_%D8%A7%D9%84%D8%AF%D9%8A%D8%A7%D9%86%D8%A7%D8%AA_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9_%D9%85%D9%82%D8%A7%D8%B1%D9%86%D8%A7%D8%AA_%D8%A7%D9%84%D8%A7%D8%AF%D9%8A%D8%A7%D9%86.pdf
 - slug: almll-walnhl
   kind: book
   title: الملل والنحل
@@ -115,7 +115,12 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/الملل-والنحل-ت-كيلاني-d0275f9111854e0b98e9be1fa584777c
+  - label: 'مجلد 1'
+    url: https://archive.org/download/WAQ114027/01_114027.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/WAQ114027/02_147118.pdf
+  - label: 'ذيل الملل والنحل'
+    url: https://archive.org/download/WAQ114027/03_147118.pdf
 - slug: alfsl-fy-almll-walahwa-walnhl
   kind: book
   title: الفصل في الملل والأهواء والنحل
@@ -123,7 +128,16 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/الفصل-في-الملل-والأهواء-والنحل-وبهامشه-الملل-والنحل-ملون-b57c2b92ff804f9f904e576c4af45e88
+  - label: 'مجلد 1'
+    url: https://archive.org/download/WAQ48621/48321-1.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/WAQ48621/48621-2.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/WAQ48621/48621-3.pdf
+  - label: 'مجلد 4'
+    url: https://archive.org/download/WAQ48621/48621-4.pdf
+  - label: 'مجلد 5'
+    url: https://archive.org/download/WAQ48621/48621-5.pdf
 - slug: izhar-alhq
   kind: book
   title: إظهار الحق
@@ -131,7 +145,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/إظهار-الحق--ت-ملكاوي-9b184f813f5d4669a975858f522e053a
+  - label: 'الكتاب'
+    url: https://archive.org/download/WAQ32899WAQ/32899.pdf
+  - label: 'مقدمة'
+    url: https://archive.org/download/WAQ32899WAQ/32899p.pdf
 - slug: alyhwdya-walyhwd
   kind: book
   title: اليهودية واليهود
@@ -139,7 +156,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-اليهودية-واليهود-بحث-فى-ديانة-اليهود-وتاريخهم-ونظامهم-الإجتماعى-والإقتصادى-pdf
+  - url: https://archive.org/download/hamlaenglish_gmail_20180327_2202/%D8%A7%D9%84%D9%8A%D9%87%D9%88%D8%AF%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D9%8A%D9%87%D9%88%D8%AF%20%28%D8%A8%D8%AD%D8%AB%20%D9%81%D9%8A%20%D8%AF%D9%8A%D8%A7%D9%86%D8%A9%20%D8%A7%D9%84%D9%8A%D9%87%D9%88%D8%AF%20%D9%88%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%87%D9%85%20%D9%88%D9%86%D8%B8%D8%A7%D9%85%D9%87%D9%85%20%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%20%D9%88%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%29.pdf
 - slug: tathr-alyhwdya-baladyan-alwthnya
   kind: book
   title: تأثر اليهودية بالأديان الوثنية
@@ -147,7 +164,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-تأثر-اليهودية-بالأديان-الوثنية-pdf
+  - url: https://archive.org/download/JudaismWasInfluencedByPaganReligions/Judaism%20was%20influenced%20by%20pagan%20religions%20_%20%D8%AA%D8%A3%D8%AB%D8%B1%20%D8%A7%D9%84%D9%8A%D9%87%D9%88%D8%AF%D9%8A%D8%A9%20%D8%A8%D8%A7%D9%84%D8%A3%D8%AF%D9%8A%D8%A7%D9%86%20%D8%A7%D9%84%D9%88%D8%AB%D9%86%D9%8A%D8%A9.pdf
 - slug: dawa-altqryb-byn-aladyan
   kind: book
   title: دعوة التقريب بين الأديان

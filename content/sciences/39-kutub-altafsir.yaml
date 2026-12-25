@@ -477,7 +477,12 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-صفوه-التفاسير-pdf
+  - label: ج1
+    url: https://archive.org/download/sfwattfsr/sftfs1.pdf
+  - label: ج2
+    url: https://archive.org/download/sfwattfsr/sftfs2.pdf
+  - label: ج3
+    url: https://archive.org/download/sfwattfsr/sftfs3.pdf
 - slug: amda-altfsyr-akhtsar-tfsyr-abn-kthyr
   kind: book
   title: عمدة التفسير اختصار تفسير ابن كثير
@@ -485,7 +490,12 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/عمدة-التفسير-عن-الحافظ-ابن-كثير-النسخة-الكاملة-51021820fc304f099f56cf446e71c0f3
+  - label: 'مجلد 1'
+    url: https://archive.org/download/othikkFP/othikk1.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/othikkFP/othikk2.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/othikkFP/othikk3.pdf
 - slug: altfsyr-alwsyt-llqran-alkrym
   kind: book
   title: التفسير الوسيط للقرآن الكريم
@@ -493,7 +503,36 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-000078-التفسير-الوسيط-للقران-الكريم-طنطاوي-ط-المعارف-1-15-كتاب-بي-دي-اف-pdf
+  - label: ج1
+    url: https://archive.org/download/quran-tafsir-wasit-tantawi-pdf/tafsir-wasit-tantawi-01.pdf
+  - label: ج2
+    url: https://archive.org/download/quran-tafsir-wasit-tantawi-pdf/tafsir-wasit-tantawi-02.pdf
+  - label: ج3
+    url: https://archive.org/download/quran-tafsir-wasit-tantawi-pdf/tafsir-wasit-tantawi-03.pdf
+  - label: ج4
+    url: https://archive.org/download/quran-tafsir-wasit-tantawi-pdf/tafsir-wasit-tantawi-04.pdf
+  - label: ج5
+    url: https://archive.org/download/quran-tafsir-wasit-tantawi-pdf/tafsir-wasit-tantawi-05.pdf
+  - label: ج6
+    url: https://archive.org/download/quran-tafsir-wasit-tantawi-pdf/tafsir-wasit-tantawi-06.pdf
+  - label: ج7
+    url: https://archive.org/download/quran-tafsir-wasit-tantawi-pdf/tafsir-wasit-tantawi-07.pdf
+  - label: ج8
+    url: https://archive.org/download/quran-tafsir-wasit-tantawi-pdf/tafsir-wasit-tantawi-08.pdf
+  - label: ج9
+    url: https://archive.org/download/quran-tafsir-wasit-tantawi-pdf/tafsir-wasit-tantawi-09.pdf
+  - label: ج10
+    url: https://archive.org/download/quran-tafsir-wasit-tantawi-pdf/tafsir-wasit-tantawi-10.pdf
+  - label: ج11
+    url: https://archive.org/download/quran-tafsir-wasit-tantawi-pdf/tafsir-wasit-tantawi-11.pdf
+  - label: ج12
+    url: https://archive.org/download/quran-tafsir-wasit-tantawi-pdf/tafsir-wasit-tantawi-12.pdf
+  - label: ج13
+    url: https://archive.org/download/quran-tafsir-wasit-tantawi-pdf/tafsir-wasit-tantawi-13.pdf
+  - label: ج14
+    url: https://archive.org/download/quran-tafsir-wasit-tantawi-pdf/tafsir-wasit-tantawi-14.pdf
+  - label: ج15
+    url: https://archive.org/download/quran-tafsir-wasit-tantawi-pdf/tafsir-wasit-tantawi-15.pdf
 - slug: shrh-tfsyr-albydawy
   kind: video_series
   title: شرح تفسير البيضاوي
@@ -508,7 +547,40 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/جامع-البيان-عن-تأويل-آي-القرآن-تفسير-الطبري-ت-شاكر-f04ed48e2f7b4cd0985934282f85a18f
+  - label: 'مقدمة'
+    url: https://archive.org/download/FP110922/taftab01p.pdf
+  - label: 'المجلد الأول : الفاتحة - 42 البقرة'
+    url: https://archive.org/download/FP110922/taftab01.pdf
+  - label: 'المجلد الثاني : البقرة 43 - 123'
+    url: https://archive.org/download/FP110922/taftab02.pdf
+  - label: 'المجلد الثالث : البقرة 124 - 195'
+    url: https://archive.org/download/FP110922/taftab03.pdf
+  - label: 'المجلد الرابع : البقرة 196 - 230'
+    url: https://archive.org/download/FP110922/taftab04.pdf
+  - label: 'المجلد الخامس : البقرة 231 - 274'
+    url: https://archive.org/download/FP110922/taftab05.pdf
+  - label: 'المجلد السادس : 275 البقرة - 92 آل عمرآن'
+    url: https://archive.org/download/FP110922/taftab06.pdf
+  - label: 'المجلد السابع : 93 آل عمران - 7 النسآء'
+    url: https://archive.org/download/FP110922/taftab07.pdf
+  - label: 'المجلد الثامن : النسآء 8 - 87'
+    url: https://archive.org/download/FP110922/taftab08.pdf
+  - label: 'المجلد التاسع : 88 النسآء - 5 المائدة'
+    url: https://archive.org/download/FP110922/taftab09.pdf
+  - label: 'المجلد العاشر : المائدة 6 - 94'
+    url: https://archive.org/download/FP110922/taftab10.pdf
+  - label: 'المجلد الحادي عشر : 95 المائدة - 99 الأنعام'
+    url: https://archive.org/download/FP110922/taftab11.pdf
+  - label: 'المجلد الثاني عشر : 100 الأنعام - 100 الأعراف'
+    url: https://archive.org/download/FP110922/taftab12.pdf
+  - label: 'المجلد الثالث عشر : 101 الأعراف - 47 الأنفال'
+    url: https://archive.org/download/FP110922/taftab13.pdf
+  - label: 'المجلد الرابع عشر : 48 الأنفال - التوبة'
+    url: https://archive.org/download/FP110922/taftab14.pdf
+  - label: 'المجلد الخامس عشر : يونس - 18 يوسف'
+    url: https://archive.org/download/FP110922/taftab15.pdf
+  - label: 'المجلد السادس عشر : 19 يوسف - 27 إبراهيم'
+    url: https://archive.org/download/FP110922/taftab16.pdf
 - slug: thdhyb-tfsyr-altbry
   kind: book
   title: تهذيب تفسير الطبري
@@ -548,7 +620,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-أسباب-الخطأ-في-التفسير-pdf
+  - url: https://archive.org/download/asbab_al-khataa_tfseer_pdfbook_ara/ahkataat.pdf
 - slug: tswybat-fy-fhm-bad-alayat
   kind: book
   title: تصويبات في فهم بعض الآيات
@@ -565,7 +637,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-000128-بدع-التفاسير-عبد-الله-الغماري-كتاب-بي-دي-اف-pdf
+  - url: https://archive.org/download/000128_201807/000128%20%20%20%D8%A8%D8%AF%D8%B9%20%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B3%D9%8A%D8%B1%20%20-%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%84%D9%87%20%D8%A7%D9%84%D8%BA%D9%85%D8%A7%D8%B1%D9%8A%20%20%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A8%D9%8A%20%D8%AF%D9%8A%20%D8%A7%D9%81%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20%20.pdf
 - slug: tkwyn-mlka-altfsyr
   kind: book
   title: تكوين ملكة التفسير
@@ -573,7 +645,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-000236-تكوين-ملكه-التفسير-خطوات-عمليه-لتكوين-ذهنيه-المفسر-الشريف-حاتم-العوني-كتاب-بي-دي-اف-pdf
+  - url: https://archive.org/download/1244Pdf_201807/1244%D9%83%D8%AA%D8%A7%D8%A8%20%20pdf%20%20%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20%D8%AA%D9%83%D9%88%D9%8A%D9%86%20%D9%85%D9%84%D9%83%D8%A9%20%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1%20-%20%D8%AE%D8%B7%D9%88%D8%A7%D8%AA%20%D8%B9%D9%85%D9%84%D9%8A%D8%A9%20%D9%84%D8%AA%D9%83%D9%88%D9%8A%D9%86%20%D8%B0%D9%87%D9%86%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D9%81%D8%B3%D8%B1%20-%20%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D9%81%20%D8%AD%D8%A7%D8%AA%D9%85%20%D8%A7%D9%84%D8%B9%D9%88%D9%86%D9%8A.pdf
 - slug: zad-almsyr-fy-alm-altfsyr
   kind: book
   title: زاد المسير في علم التفسير
@@ -581,7 +653,26 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/زاد-المسير-في-علم-التفسير-ت-الأرناؤوط-8ed6cbeb5e3d4f1d8b6fe8b3f5b4b8ca
+  - label: 'مقدمة التحقيق'
+    url: https://archive.org/download/FPzmser/zmser1p.pdf
+  - label: 'الجزء الأول: الفاتحة - آل عمران'
+    url: https://archive.org/download/FPzmser/zmser1.pdf
+  - label: 'الجزء الثاني: النسآء - المائدة'
+    url: https://archive.org/download/FPzmser/zmser2.pdf
+  - label: 'الجزء الثالث: الأنعام - التوبة'
+    url: https://archive.org/download/FPzmser/zmser3.pdf
+  - label: 'الجزء الرابع: يونس - النحل'
+    url: https://archive.org/download/FPzmser/zmser4.pdf
+  - label: 'الجزء الخامس: الإسراء - المؤمنون'
+    url: https://archive.org/download/FPzmser/zmser5.pdf
+  - label: 'الجزء السادس: النور - فاطر'
+    url: https://archive.org/download/FPzmser/zmser6.pdf
+  - label: 'الجزء السابع: يس - الحجرات'
+    url: https://archive.org/download/FPzmser/zmser7.pdf
+  - label: 'الجزء الثامن: ق - المرسلات'
+    url: https://archive.org/download/FPzmser/zmser8.pdf
+  - label: 'الجزء التاسع: النبأ - الناس'
+    url: https://archive.org/download/FPzmser/zmser9.pdf
 - slug: almhrr-alwjyz-fy-tfsyr-alktab-alazyz
   kind: book
   title: المحرر الوجيز في تفسير الكتاب العزيز
@@ -589,7 +680,18 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/المحرر-الوجيز-في-تفسير-الكتاب-العزيز-تفسير-ابن-عطية-ط-العلمية-afc329eed98643c5a327a50a4eb79eeb
+  - label: 'الجزء الأول: الفاتحة - آل عمران'
+    url: https://archive.org/download/fp72241_202504/01_72241.pdf
+  - label: 'الجزء الثاني: النساء - الأنفال'
+    url: https://archive.org/download/fp72241_202504/02_72242.pdf
+  - label: 'الجزء الثالث: التوبة - الكهف'
+    url: https://archive.org/download/fp72241_202504/03_72243.pdf
+  - label: 'الجزء الرابع: التوبة - الكهف'
+    url: https://archive.org/download/fp72241_202504/04_72244.pdf
+  - label: 'الجزء الخامس: فصلت - الناس'
+    url: https://archive.org/download/fp72241_202504/05_72245.pdf
+  - label: 'الفهارس'
+    url: https://archive.org/download/fp72241_202504/06_72246.pdf
 - slug: fy-zlal-alqran
   kind: book
   title: في ظلال القرآن
@@ -604,7 +706,24 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/تفسير-القرآن-العظيم-تفسير-ابن-كثير-ط-طيبة-a9419796dbfe447c8d790445a209bbe3
+  - label: 'المقدمة'
+    url: https://archive.org/download/FP43005/tqa1p.pdf
+  - label: 'المجلد الأول: 1الفاتحة - 2البقرة'
+    url: https://archive.org/download/FP43005/tqa1.pdf
+  - label: 'المجلد الثاني: 3آل عمران - 4النسآء'
+    url: https://archive.org/download/FP43005/tqa2.pdf
+  - label: 'المجلد الثالث: 5المائدة - 7الأعراف'
+    url: https://archive.org/download/FP43005/tqa3.pdf
+  - label: 'المجلد الرابع: 8الأنفال - 16النحل'
+    url: https://archive.org/download/FP43005/tqa4.pdf
+  - label: 'المجلد الخامس: 17الإسراء - 23 المؤمنون'
+    url: https://archive.org/download/FP43005/tqa5.pdf
+  - label: 'المجلد السادس: 24النور - 36يس'
+    url: https://archive.org/download/FP43005/tqa6.pdf
+  - label: 'المجلد السابع: 37الصافات - 56الواقعة'
+    url: https://archive.org/download/FP43005/tqa7.pdf
+  - label: 'المجلد الثامن: 57الحديد - 114الناس'
+    url: https://archive.org/download/FP43005/tqa8.pdf
 - slug: rwh-almaany
   kind: book
   title: روح المعاني
@@ -612,7 +731,66 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/روح-المعاني-في-تفسير-القرآن-الكريم-والسبع-المثاني-ط-المنيرية-b15f48fb183345f9afa72ec09578700c
+  - label: 'مجلد 1'
+    url: https://archive.org/download/fp22_20250411/rohmaani01.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/fp22_20250411/rohmaani02.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/fp22_20250411/rohmaani03.pdf
+  - label: 'مجلد 4'
+    url: https://archive.org/download/fp22_20250411/rohmaani04.pdf
+  - label: 'مجلد 5'
+    url: https://archive.org/download/fp22_20250411/rohmaani05.pdf
+  - label: 'مجلد 6'
+    url: https://archive.org/download/fp22_20250411/rohmaani06.pdf
+  - label: 'مجلد 7'
+    url: https://archive.org/download/fp22_20250411/rohmaani07.pdf
+  - label: 'مجلد 8'
+    url: https://archive.org/download/fp22_20250411/rohmaani08.pdf
+  - label: 'مجلد 9'
+    url: https://archive.org/download/fp22_20250411/rohmaani09.pdf
+  - label: 'مجلد 10'
+    url: https://archive.org/download/fp22_20250411/rohmaani10.pdf
+  - label: 'مجلد 11'
+    url: https://archive.org/download/fp22_20250411/rohmaani11.pdf
+  - label: 'مجلد 12'
+    url: https://archive.org/download/fp22_20250411/rohmaani12.pdf
+  - label: 'مجلد 13'
+    url: https://archive.org/download/fp22_20250411/rohmaani13.pdf
+  - label: 'مجلد 14'
+    url: https://archive.org/download/fp22_20250411/rohmaani14.pdf
+  - label: 'مجلد 15'
+    url: https://archive.org/download/fp22_20250411/rohmaani15.pdf
+  - label: 'مجلد 16'
+    url: https://archive.org/download/fp22_20250411/rohmaani16.pdf
+  - label: 'مجلد 17'
+    url: https://archive.org/download/fp22_20250411/rohmaani17.pdf
+  - label: 'مجلد 18'
+    url: https://archive.org/download/fp22_20250411/rohmaani18.pdf
+  - label: 'مجلد 19'
+    url: https://archive.org/download/fp22_20250411/rohmaani19.pdf
+  - label: 'مجلد 20'
+    url: https://archive.org/download/fp22_20250411/rohmaani20.pdf
+  - label: 'مجلد 21'
+    url: https://archive.org/download/fp22_20250411/rohmaani21.pdf
+  - label: 'مجلد 22'
+    url: https://archive.org/download/fp22_20250411/rohmaani22.pdf
+  - label: 'مجلد 23'
+    url: https://archive.org/download/fp22_20250411/rohmaani23.pdf
+  - label: 'مجلد 24'
+    url: https://archive.org/download/fp22_20250411/rohmaani24.pdf
+  - label: 'مجلد 25'
+    url: https://archive.org/download/fp22_20250411/rohmaani25.pdf
+  - label: 'مجلد 26'
+    url: https://archive.org/download/fp22_20250411/rohmaani26.pdf
+  - label: 'مجلد 27'
+    url: https://archive.org/download/fp22_20250411/rohmaani27.pdf
+  - label: 'مجلد 28'
+    url: https://archive.org/download/fp22_20250411/rohmaani28.pdf
+  - label: 'مجلد 29'
+    url: https://archive.org/download/fp22_20250411/rohmaani29.pdf
+  - label: 'مجلد 30'
+    url: https://archive.org/download/fp22_20250411/rohmaani30.pdf
 - slug: altfsyr-albsyt
   kind: book
   title: التفسير البسيط
@@ -675,7 +853,22 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/التفسير-المأمون-على-منهج-التنزيل-والصحيح-المسنون-5de79e473d74422f87ebc8eef598cddf
+  - label: 'الجزء الأول: الفاتحة - البقرة'
+    url: https://archive.org/download/fp150270_202503/01_150270.pdf
+  - label: 'الجزء الثاني: آل عمران - الأنعام92'
+    url: https://archive.org/download/fp150270_202503/02_150271.pdf
+  - label: 'الجزء الثالث: الأنعام93 - يونس'
+    url: https://archive.org/download/fp150270_202503/03_150272.pdf
+  - label: 'الجزء الرابع: هود - مريم'
+    url: https://archive.org/download/fp150270_202503/04_150273.pdf
+  - label: 'الجزء الخامس: طه - العنكبوت45'
+    url: https://archive.org/download/fp150270_202503/05_150274.pdf
+  - label: 'الجزء السادس: العنكبوت46 - الزمر59'
+    url: https://archive.org/download/fp150270_202503/06_150275.pdf
+  - label: 'الجزء السابع: الزمر60 - الحشر'
+    url: https://archive.org/download/fp150270_202503/07_150276.pdf
+  - label: 'الجزء الثامن: الممتحنة - الناس'
+    url: https://archive.org/download/fp150270_202503/08_150277.pdf
 - slug: hdayq-alrwh-walryhan-fy-rwaby-alwm-alqran
   kind: book
   title: حدائق الروح والريحان في روابي علوم القرآن
@@ -683,7 +876,72 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/تفسير-حدائق-الروح-والريحان-في-روابي-علوم-القرآن-48907173ee9742c28881707f730a0b66
+  - label: المقدمة
+    url: https://archive.org/download/WAQ57625/hrr01p.pdf
+  - label: ج1
+    url: https://archive.org/download/WAQ57625/hrr01.pdf
+  - label: ج2
+    url: https://archive.org/download/WAQ57625/hrr02.pdf
+  - label: ج3
+    url: https://archive.org/download/WAQ57625/hrr03.pdf
+  - label: ج4
+    url: https://archive.org/download/WAQ57625/hrr04.pdf
+  - label: ج5
+    url: https://archive.org/download/WAQ57625/hrr05.pdf
+  - label: ج6
+    url: https://archive.org/download/WAQ57625/hrr06.pdf
+  - label: ج7
+    url: https://archive.org/download/WAQ57625/hrr07.pdf
+  - label: ج8
+    url: https://archive.org/download/WAQ57625/hrr08.pdf
+  - label: ج9
+    url: https://archive.org/download/WAQ57625/hrr09.pdf
+  - label: ج10
+    url: https://archive.org/download/WAQ57625/hrr10.pdf
+  - label: ج11
+    url: https://archive.org/download/WAQ57625/hrr11.pdf
+  - label: ج12
+    url: https://archive.org/download/WAQ57625/hrr12.pdf
+  - label: ج13
+    url: https://archive.org/download/WAQ57625/hrr13.pdf
+  - label: ج14
+    url: https://archive.org/download/WAQ57625/hrr14.pdf
+  - label: ج15
+    url: https://archive.org/download/WAQ57625/hrr15.pdf
+  - label: ج16
+    url: https://archive.org/download/WAQ57625/hrr16.pdf
+  - label: ج17
+    url: https://archive.org/download/WAQ57625/hrr17.pdf
+  - label: ج18
+    url: https://archive.org/download/WAQ57625/hrr18.pdf
+  - label: ج19
+    url: https://archive.org/download/WAQ57625/hrr19.pdf
+  - label: ج20
+    url: https://archive.org/download/WAQ57625/hrr20.pdf
+  - label: ج21
+    url: https://archive.org/download/WAQ57625/hrr21.pdf
+  - label: ج22
+    url: https://archive.org/download/WAQ57625/hrr22.pdf
+  - label: ج23
+    url: https://archive.org/download/WAQ57625/hrr23.pdf
+  - label: ج24
+    url: https://archive.org/download/WAQ57625/hrr24.pdf
+  - label: ج25
+    url: https://archive.org/download/WAQ57625/hrr25.pdf
+  - label: ج26
+    url: https://archive.org/download/WAQ57625/hrr26.pdf
+  - label: ج27
+    url: https://archive.org/download/WAQ57625/hrr27.pdf
+  - label: ج28
+    url: https://archive.org/download/WAQ57625/hrr28.pdf
+  - label: ج29
+    url: https://archive.org/download/WAQ57625/hrr29.pdf
+  - label: ج30
+    url: https://archive.org/download/WAQ57625/hrr30.pdf
+  - label: ج31
+    url: https://archive.org/download/WAQ57625/hrr31.pdf
+  - label: ج32
+    url: https://archive.org/download/WAQ57625/hrr32.pdf
 - slug: aljama-lahkam-alqran-tfsyr-alqrtby
   kind: book
   title: الجامع لأحكام القرآن (تفسير القرطبي)
@@ -691,7 +949,54 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/الجامع-لأحكام-القرآن-تفسير-القرطبي-ت-التركي-f6a37993f47645c6905704cafd15a7e7
+  - label: 'مقدمة التحقيق'
+    url: https://archive.org/download/FP73651/01_73651p.pdf
+  - label: 'الجزء الأول: الفاتحة - 39البقرة'
+    url: https://archive.org/download/FP73651/01_73651.pdf
+  - label: 'الجزء الثاني: البقرة 40 - 164'
+    url: https://archive.org/download/FP73651/02_73652.pdf
+  - label: 'الجزء الثالث: البقرة 165 - 222'
+    url: https://archive.org/download/FP73651/03_73653.pdf
+  - label: 'الجزء الرابع: البقرة 223 - آخرها'
+    url: https://archive.org/download/FP73651/04_73654.pdf
+  - label: 'الجزء الخامس: آل عمران'
+    url: https://archive.org/download/FP73651/05_73655.pdf
+  - label: 'الجزء السابع: 92 النسآء - 44المائدة'
+    url: https://archive.org/download/FP73651/06_73656.pdf
+  - label: 'الجزء الثامن: 45المائدة - 113الأنعام'
+    url: https://archive.org/download/FP73651/08_73658.pdf
+  - label: 'الجزء التاسع: 114الأنعام - 40الأنفال'
+    url: https://archive.org/download/FP73651/09_73659.pdf
+  - label: 'الجزء العاشر: 41الأنفال - 46يونس'
+    url: https://archive.org/download/FP73651/10_73660.pdf
+  - label: 'الجزء الحادي عشر: 47 يونس - يوسف'
+    url: https://archive.org/download/FP73651/11_73661.pdf
+  - label: 'الجزء الثاني عشر: الرعد - النحل'
+    url: https://archive.org/download/FP73651/12_73662.pdf
+  - label: 'الجزء الثالث عشر: الإسراء - مريم'
+    url: https://archive.org/download/FP73651/13_73663.pdf
+  - label: 'الجزء الرابع عشر: طه - الحج'
+    url: https://archive.org/download/FP73651/14_73664.pdf
+  - label: 'الجزء الخامس عشر: المؤمنون - الفرقان'
+    url: https://archive.org/download/FP73651/15_73665.pdf
+  - label: 'الجزء السادس عشر: الشعرآء - لقمان'
+    url: https://archive.org/download/FP73651/16_73666.pdf
+  - label: 'الجزء السابع عشر: السجدة - يس~'
+    url: https://archive.org/download/FP73651/17_73667.pdf
+  - label: 'الجزء الثامن عشر: الصافات - الشورى'
+    url: https://archive.org/download/FP73651/18_73668.pdf
+  - label: 'الجزء التاسع عشر: الزخرف - الطور'
+    url: https://archive.org/download/FP73651/19_73669.pdf
+  - label: 'الجزء العشرون: النجم - المنافقون'
+    url: https://archive.org/download/FP73651/20_73670.pdf
+  - label: 'الجزء الحادي والعشرون: التغابن - المرسلات'
+    url: https://archive.org/download/FP73651/21_73671.pdf
+  - label: 'الجزء الثاني والعشرون: النبأ - الناس'
+    url: https://archive.org/download/FP73651/22_73672.pdf
+  - label: 'الجزء الثالث والعشرون: الفهارس: الأحاديث والأثار-الأشعار'
+    url: https://archive.org/download/FP73651/23_73673.pdf
+  - label: 'الجزء الرابع والعشرون: الفهارس العامة: الأعلام-الموضوعات-اللغة'
+    url: https://archive.org/download/FP73651/24_73674.pdf
 - slug: ahkam-alqran
   kind: book
   title: أحكام القرآن
@@ -711,7 +1016,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/أحكام-القرآن-الكريم-d54ecc184ab744c3ba2a55389e68fbab
+  - label: 'المجلد الأول من الجزء الأول'
+    url: https://archive.org/download/fp45899_202503/01_45899.pdf
+  - label: 'المجلد الثاني من الجزء الأول'
+    url: https://archive.org/download/fp45899_202503/02_45900.pdf
 - slug: ahkam-alqran-3
   kind: book
   title: أحكام القرآن
@@ -719,7 +1027,16 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/أحكام-القرآن-ابن-العربي-e6bc8e28d5944d11adb02b61d74762d7
+  - label: 'القسم الأول: الفاتحة - النسآء'
+    url: https://archive.org/download/FPakquiaakquia/akquia1.pdf
+  - label: 'مقدمة التحقيق'
+    url: https://archive.org/download/FPakquiaakquia/akquia1p.pdf
+  - label: 'القسم الثاني: المائدة - التوبة'
+    url: https://archive.org/download/FPakquiaakquia/akquia2.pdf
+  - label: 'القسم الثالث: يونس - الأحزاب'
+    url: https://archive.org/download/FPakquiaakquia/akquia3.pdf
+  - label: 'القسم الرابع: سبأ - الناس'
+    url: https://archive.org/download/FPakquiaakquia/akquia4.pdf
 - slug: ahkam-alqran-4
   kind: book
   title: أحكام القرآن
@@ -727,7 +1044,16 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/أحكام-القرآن-3cb53aba36c74d5ea2b6d131d8eea53c
+  - label: 'مجلد 1'
+    url: https://archive.org/download/WAQAhqrgsAhqrgs/01_ahqrgs.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/WAQAhqrgsAhqrgs/02_ahqrgs.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/WAQAhqrgsAhqrgs/03_ahqrgs.pdf
+  - label: 'مجلد 4'
+    url: https://archive.org/download/WAQAhqrgsAhqrgs/04_ahqrgs.pdf
+  - label: 'مجلد 5'
+    url: https://archive.org/download/WAQAhqrgsAhqrgs/05_ahqrgs.pdf
 - slug: albhr-almhyt-fy-altfsyr
   kind: book
   title: البحر المحيط في التفسير
@@ -735,7 +1061,28 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/البحر-المحيط-في-التفسير-ت-جميل-4947ceabdeb04fd194562cf543370f49
+  - label: 'الجزء الأول: الفاتحة - البقرة 141'
+    url: https://archive.org/download/FP71581/01_171581.pdf
+  - label: 'الجزء الثاني: البقرة 142 - آخرها'
+    url: https://archive.org/download/FP71581/02_171582.pdf
+  - label: 'الجزء الثالث: آل عمران - النساء 86'
+    url: https://archive.org/download/FP71581/03_171583.pdf
+  - label: 'الجزء الرابع: النساء 87 - الأنعام'
+    url: https://archive.org/download/FP71581/04_171584.pdf
+  - label: 'الجزء الخامس: الأعراف - التوبة'
+    url: https://archive.org/download/FP71581/05_171585.pdf
+  - label: 'الجزء السادس: يونس - النحل'
+    url: https://archive.org/download/FP71581/06_171586.pdf
+  - label: 'الجزء السابع: الإسراء - المؤمنون'
+    url: https://archive.org/download/FP71581/07_171587.pdf
+  - label: 'الجزء الثامن: النور - سبأ'
+    url: https://archive.org/download/FP71581/08_171588.pdf
+  - label: 'الجزء التاسع: فاطر - الطور'
+    url: https://archive.org/download/FP71581/09_171589.pdf
+  - label: 'الجزء العاشر: النجم - الناس'
+    url: https://archive.org/download/FP71581/10_171590.pdf
+  - label: 'الجزء الحادي عشر: الفهارس'
+    url: https://archive.org/download/FP71581/11_171591.pdf
 - slug: aldr-almswn-fy-alwm-alktab-almknwn
   kind: book
   title: الدر المصون في علوم الكتاب المكنون
@@ -743,7 +1090,30 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/الدر-المصون-في-علوم-الكتاب-المكنون-2573f10b04a74ccc886f4a92f6af5104
+  - label: 'مقدمة'
+    url: https://archive.org/download/fp5635_202503/dmokm01p.pdf
+  - label: 'الجزء الأول : الفاتحة - البقرة 91'
+    url: https://archive.org/download/fp5635_202503/dmokm01.pdf
+  - label: 'الجزء الثاني : البقرة 92 - 286'
+    url: https://archive.org/download/fp5635_202503/dmokm02.pdf
+  - label: 'الجزء الثالث : آل عمران - النساء 49'
+    url: https://archive.org/download/fp5635_202503/dmokm03.pdf
+  - label: 'الجزء الرابع : النساء 50 - الأنعام 74'
+    url: https://archive.org/download/fp5635_202503/dmokm04.pdf
+  - label: 'الجزء الخامس : الأنعام 75 - الأنفال'
+    url: https://archive.org/download/fp5635_202503/dmokm05.pdf
+  - label: 'الجزء السادس : التوبة - يوسف'
+    url: https://archive.org/download/fp5635_202503/dmokm06.pdf
+  - label: 'الجزء السابع : الرعد - مريم'
+    url: https://archive.org/download/fp5635_202503/dmokm07.pdf
+  - label: 'الجزء الثامن : طه - القصص'
+    url: https://archive.org/download/fp5635_202503/dmokm08.pdf
+  - label: 'الجزء التاسع : العنكبوت - الفتح'
+    url: https://archive.org/download/fp5635_202503/dmokm09.pdf
+  - label: 'الجزء العاشر : الحجرات - الفجر'
+    url: https://archive.org/download/fp5635_202503/dmokm10.pdf
+  - label: 'الجزء الحادي عشر : البلد - الناس'
+    url: https://archive.org/download/fp5635_202503/dmokm11.pdf
 - slug: drasat-laslwb-alqran-alkrym
   kind: book
   title: دراسات لأسلوب القرآن الكريم
@@ -751,7 +1121,30 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/دراسات-لأسلوب-القرآن-الكريم-fd0db7d13d97410bb158d7d37ee836f5
+  - label: '1القسم الأول: الجزء الأول'
+    url: https://archive.org/download/fp10450_202503/01_10450.pdf
+  - label: 'مقدمة'
+    url: https://archive.org/download/fp10450_202503/01_10450p.pdf
+  - label: '2القسم الأول: الجزء الثاني'
+    url: https://archive.org/download/fp10450_202503/02_10451.pdf
+  - label: '3القسم الأول: الجزء الثالث'
+    url: https://archive.org/download/fp10450_202503/03_10452.pdf
+  - label: '4القسم الثاني: الجزء الأول'
+    url: https://archive.org/download/fp10450_202503/04_10453.pdf
+  - label: '5القسم الثاني: الجزء الثاني'
+    url: https://archive.org/download/fp10450_202503/05_10454.pdf
+  - label: '6القسم الثاني: الجزء الثالث'
+    url: https://archive.org/download/fp10450_202503/06_10455.pdf
+  - label: '7القسم الثاني: الجزء الرابع'
+    url: https://archive.org/download/fp10450_202503/07_10456.pdf
+  - label: '8القسم الثالث: الجزء الأول'
+    url: https://archive.org/download/fp10450_202503/08_10457.pdf
+  - label: '9القسم الثالث: الجزء الثاني'
+    url: https://archive.org/download/fp10450_202503/09_10458.pdf
+  - label: '10القسم الثالث: الجزء الثالث'
+    url: https://archive.org/download/fp10450_202503/10_10459.pdf
+  - label: '11القسم الثالث: الجزء الرابع'
+    url: https://archive.org/download/fp10450_202503/11_10460.pdf
 - slug: irshad-alaql-alslym-tfsyr-aby-alsawd
   kind: book
   title: إرشاد العقل السليم (تفسير أبي السعود)
@@ -759,7 +1152,24 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/إرشاد-العقل-السليم-إلى-مزايا-الكتاب-الكريمتفسير-أبي-السعود-47714abf89874ee99691774e74c22ba5
+  - label: 'الجزء الأول: الفاتحة - البقرة'
+    url: https://archive.org/download/fp293_202503/01_293-1.pdf
+  - label: 'الجزء الثاني: آل عمران - النسآء'
+    url: https://archive.org/download/fp293_202503/02_293-2.pdf
+  - label: 'الجزء الثالث: المائدة - الأعراف'
+    url: https://archive.org/download/fp293_202503/03_294-1.pdf
+  - label: 'الجزء الرابع: الأنفال - يوسف'
+    url: https://archive.org/download/fp293_202503/04_294-2.pdf
+  - label: 'الجزء الخامس: الرعد - مريم'
+    url: https://archive.org/download/fp293_202503/05_295-1.pdf
+  - label: 'الجزء السادس: طه - النمل'
+    url: https://archive.org/download/fp293_202503/06_295-2.pdf
+  - label: 'الجزء السابع: القصص - غافر'
+    url: https://archive.org/download/fp293_202503/07_296-1.pdf
+  - label: 'الجزء الثامن: فصلت - التحريم'
+    url: https://archive.org/download/fp293_202503/08_296-2.pdf
+  - label: 'الجزء التاسع: الملك - الناس'
+    url: https://archive.org/download/fp293_202503/09_297.pdf
 - slug: tfsyr-alsharawy
   kind: book
   title: تفسير الشعراوي
@@ -815,7 +1225,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/إعجاز-القرآن-ت-صقر-dc4f2a9d21b0409eb3f180960a911191
+  - label: 'الكتاب'
+    url: https://archive.org/download/waq5549/5549.pdf
+  - label: 'مقدمة'
+    url: https://archive.org/download/waq5549/5549p.pdf
 - slug: mn-blagha-alqran
   kind: book
   title: من بلاغة القرآن
@@ -840,7 +1253,22 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/الدر-المنثور-في-التفسير-المأثور-410bcef0a1fe48ac9ddd0eec1a532bdf
+  - label: 'المجلد الأول: الفاتحة - البقرة 252'
+    url: https://archive.org/download/fp171593_202503/01_171593.pdf
+  - label: 'المجلد الثاني: البقرة 253 - النساء'
+    url: https://archive.org/download/fp171593_202503/02_171594.pdf
+  - label: 'المجلد الثالث: المائدة - الأعراف'
+    url: https://archive.org/download/fp171593_202503/03_171595.pdf
+  - label: 'المجلد الرابع: الأنفال - الرعد'
+    url: https://archive.org/download/fp171593_202503/04_171596.pdf
+  - label: 'المجلد الخامس: إبراهيم - الأنبياء'
+    url: https://archive.org/download/fp171593_202503/05_171597.pdf
+  - label: 'المجلد السادس: الحج - سبأ'
+    url: https://archive.org/download/fp171593_202503/06_171598.pdf
+  - label: 'المجلد السابع: فاطر - الرحمن'
+    url: https://archive.org/download/fp171593_202503/07_171599.pdf
+  - label: 'المجلد الثامن: الواقعة - الناس'
+    url: https://archive.org/download/fp171593_202503/08_171600.pdf
 - slug: alshyh-almsbwr-mn-altfsyr-balmathwr
   kind: book
   title: الصحيح المسبور من التفسير بالمأثور
@@ -848,33 +1276,69 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/التفسير-الصحيح-موسوعة-الصحيح-المسبور-من-التفسير-بالمأثور-6949d9f3c3e24a15b7acaa1120e699e9
+  - label: 'المجلد الأول: الفاتحة - آل عمران'
+    url: https://archive.org/download/fp48858_202503/01_48858.pdf
+  - label: 'المجلد الثاني: النساء - التوبة'
+    url: https://archive.org/download/fp48858_202503/02_48859.pdf
+  - label: 'المجلد الثالث: يونس - الفرقان'
+    url: https://archive.org/download/fp48858_202503/03_48860.pdf
+  - label: 'المجلد الرابع: الشعراء - الناس'
+    url: https://archive.org/download/fp48858_202503/04_48861.pdf
 - slug: mwswaa-altfsyr-almathwr
   kind: book
   title: موسوعة التفسير المأثور
   author: دار ابن حزم
   rights: unknown
   status: published
-  link_note: المجلدات المتاحة فقط
   links:
   - label: ج1
-    url: https://www.noor-book.com/كتاب-موسوعه-التفسير-الماثور-الجزء-الاول-pdf
+    url: https://archive.org/download/rain_bow2020_yahoo_5/1.pdf
   - label: ج2
-    url: https://www.noor-book.com/كتاب-موسوعه-التفسير-الماثور-الجزء-الثاني-pdf
+    url: https://archive.org/download/rain_bow2020_yahoo_5/2.pdf
   - label: ج3
-    url: https://www.noor-book.com/كتاب-موسوعه-التفسير-الماثور-الجزء-الثالث-pdf
+    url: https://archive.org/download/rain_bow2020_yahoo_5/3.pdf
   - label: ج4
-    url: https://www.noor-book.com/كتاب-موسوعه-التفسير-الماثور-04-سوره-البقره-219-286-pdf
+    url: https://archive.org/download/rain_bow2020_yahoo_5/4.pdf
   - label: ج5
-    url: https://www.noor-book.com/كتاب-موسوعه-التفسير-الماثور-05-سوره-ال-عمران-pdf
+    url: https://archive.org/download/rain_bow2020_yahoo_5/5.pdf
+  - label: ج6
+    url: https://archive.org/download/rain_bow2020_yahoo_5/6.pdf
   - label: ج7
-    url: https://www.noor-book.com/كتاب-موسوعه-التفسير-الماثور-07-سوره-النساء-100-المائده-81-pdf
+    url: https://archive.org/download/rain_bow2020_yahoo_5/7.pdf
   - label: ج8
-    url: https://www.noor-book.com/كتاب-موسوعه-التفسير-الماثور-08-المائده-82-الانعام-pdf
+    url: https://archive.org/download/rain_bow2020_yahoo_5/8.pdf
+  - label: ج9
+    url: https://archive.org/download/rain_bow2020_yahoo_5/9.pdf
+  - label: ج10
+    url: https://archive.org/download/rain_bow2020_yahoo_5/10.pdf
+  - label: ج11
+    url: https://archive.org/download/rain_bow2020_yahoo_5/11.pdf
+  - label: ج12
+    url: https://archive.org/download/rain_bow2020_yahoo_5/12.pdf
   - label: ج13
-    url: https://www.noor-book.com/كتاب-موسوعه-التفسير-الماثور-13-الاسراء-الكهف-pdf
+    url: https://archive.org/download/rain_bow2020_yahoo_5/13.pdf
   - label: ج14
-    url: https://www.noor-book.com/كتاب-موسوعه-التفسير-الماثور-14-مريم-الي-الانبياء-pdf
+    url: https://archive.org/download/rain_bow2020_yahoo_5/14.pdf
+  - label: ج15
+    url: https://archive.org/download/rain_bow2020_yahoo_5/15.pdf
+  - label: ج16
+    url: https://archive.org/download/rain_bow2020_yahoo_5/16.pdf
+  - label: ج17
+    url: https://archive.org/download/rain_bow2020_yahoo_5/17.pdf
+  - label: ج18
+    url: https://archive.org/download/rain_bow2020_yahoo_5/18.pdf
+  - label: ج19
+    url: https://archive.org/download/rain_bow2020_yahoo_5/19.pdf
+  - label: ج20
+    url: https://archive.org/download/rain_bow2020_yahoo_5/20.pdf
+  - label: ج21
+    url: https://archive.org/download/rain_bow2020_yahoo_5/21.pdf
+  - label: ج22
+    url: https://archive.org/download/rain_bow2020_yahoo_5/22.pdf
+  - label: ج23
+    url: https://archive.org/download/rain_bow2020_yahoo_5/23.pdf
+  - label: ج24
+    url: https://archive.org/download/rain_bow2020_yahoo_5/24.pdf
 - slug: asanyd-altfsyr
   kind: book
   title: أسانيد التفسير
@@ -883,7 +1347,7 @@ resources:
   status: published
   link_note: بعنوان «التقرير في أسانيد التفسير»
   links:
-  - url: https://www.noor-book.com/كتاب-أسانيد-التفسير-pdf
+  - url: https://archive.org/download/Al_Taqrir/%D8%A7%D9%84%D8%AA%D9%82%D8%B1%D9%8A%D8%B1%20%D9%81%D9%8A%20%D8%A3%D8%B3%D8%A7%D9%86%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1.pdf
 - slug: altfsyr-alnbwy
   kind: book
   title: التفسير النبوي
@@ -918,7 +1382,22 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/أضواء-البيان-في-إيضاح-القرآن-بالقرآن-ط-مجمع-الفقه-ff2087e54da94ee885ac48a5f46ae4d0
+  - label: 'مقدمة المجلد الأول'
+    url: https://archive.org/download/WAQ69939/01_69939sp.pdf
+  - label: 'المجلد الأول: الفاتحة - النساء'
+    url: https://archive.org/download/WAQ69939/01_69939s.pdf
+  - label: 'المجلد الثاني: المائدة - يونس'
+    url: https://archive.org/download/WAQ69939/02_69940s.pdf
+  - label: 'المجلد الثالث: هود - الإسراء'
+    url: https://archive.org/download/WAQ69939/03_69941s.pdf
+  - label: 'المجلد الرابع: الكهف - الأنبياء'
+    url: https://archive.org/download/WAQ69939/04_69942s.pdf
+  - label: 'المجلد الخامس: الحج - المؤمنون'
+    url: https://archive.org/download/WAQ69939/05_69943s.pdf
+  - label: 'المجلد السادس: النور - الصافات'
+    url: https://archive.org/download/WAQ69939/06_69944s.pdf
+  - label: 'المجلد السابع: ص - المجادلة'
+    url: https://archive.org/download/WAQ69939/07_69945s.pdf
 - slug: tfsyr-alqran-balqran-mn-adwa-albyan
   kind: book
   title: تفسير القرآن بالقرآن من أضواء البيان
@@ -935,7 +1414,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-تفسير-القران-بالقران-تاصيل-وتقويم-pdf
+  - url: https://archive.org/download/a959n/a959n.pdf
 - slug: altfsyr-almwdway-lswr-alqran-alkrym
   kind: book
   title: التفسير الموضوعي لسور القرآن الكريم
@@ -966,7 +1445,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/89893
+  - url: https://belief.univeyes.net/academy/quraan00000/quran1006001/quran06779.zip
 - slug: nhw-tfsyr-mwdway-lswr-alqran-alkrym
   kind: book
   title: نحو تفسير موضوعي لسور القرآن الكريم
@@ -990,7 +1469,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-التفسير-الموضوعي-بين-النظريه-والتطبيق-pdf
+  - url: https://archive.org/download/20240915_20240915_0851/%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1%20%D8%A7%D9%84%D9%85%D9%88%D8%B6%D9%88%D8%B9%D9%8A%20%D8%A8%D9%8A%D9%86%20%D8%A7%D9%84%D9%86%D8%B8%D8%B1%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82.pdf
 - slug: mnhj-altfsyr-almwdway-llqran-alkrym
   kind: book
   title: منهج التفسير الموضوعي للقرآن الكريم
@@ -998,7 +1477,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-منهج-التفسير-الموضوعي-للقران-الكريم-دراسه-نقديه-pdf
+  - url: https://archive.org/download/1403Pdf/1403%20%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20%20%20pdf%20%20%D9%85%D9%86%D9%87%D8%AC%20%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1%20%D8%A7%D9%84%D9%85%D9%88%D8%B6%D9%88%D8%B9%D9%8A%20%D9%84%D9%84%D9%82%D8%B1%D8%A2%D9%86%20%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85%20%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%86%D9%82%D8%AF%D9%8A%D8%A9%20-%20%D8%B3%D8%A7%D9%85%D8%B1%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20%D8%B1%D8%B4%D9%88%D8%A7%D9%86%D9%8A.pdf
 - slug: altfsyr-almwdway-altasyl-waltmthyl
   kind: book
   title: التفسير الموضوعي التأصيل والتمثيل
@@ -1014,7 +1493,18 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/النكت-والعيون-تفسير-الماوردي-5b866174a00c4b639a8a3924e9a63d8d
+  - label: 'مجلد 1'
+    url: https://archive.org/download/waq60479/01_60479.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/waq60479/02_60480.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/waq60479/03_60481.pdf
+  - label: 'مجلد 4'
+    url: https://archive.org/download/waq60479/04_60482.pdf
+  - label: 'مجلد 5'
+    url: https://archive.org/download/waq60479/05_60483.pdf
+  - label: 'مجلد 6'
+    url: https://archive.org/download/waq60479/06_60484.pdf
 - slug: nzm-aldrr-fy-tnasb-alayat-walswr
   kind: book
   title: نظم الدرر في تناسب الآيات والسور
@@ -1022,7 +1512,50 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/نظم-الدرر-في-تناسب-الآيات-والسور-af9eff85020246e0ac6b3c77efa0ab7d
+  - label: 'الجزء الأول : الفاتحة - البقرة 82'
+    url: https://archive.org/download/FP3994/ndrr01.pdf
+  - label: 'الجزء الثاني : البقرة 83 - 176'
+    url: https://archive.org/download/FP3994/ndrr02.pdf
+  - label: 'الجزء الثالث : البقرة 177 - 252'
+    url: https://archive.org/download/FP3994/ndrr03.pdf
+  - label: 'الجزء الرابع : البقرة 253 - آل عمران 91'
+    url: https://archive.org/download/FP3994/ndrr04.pdf
+  - label: 'الجزء الخامس : آل عمران 92 - النساء'
+    url: https://archive.org/download/FP3994/ndrr05.pdf
+  - label: 'الجزء السادس : المائدة'
+    url: https://archive.org/download/FP3994/ndrr06.pdf
+  - label: 'الجزء السابع : الأنعام - الأعراف 87'
+    url: https://archive.org/download/FP3994/ndrr07.pdf
+  - label: 'الجزء الثامن : الأعراف 88 - التوبة 93'
+    url: https://archive.org/download/FP3994/ndrr08.pdf
+  - label: 'الجزء التاسع : التوبة 94 - هود'
+    url: https://archive.org/download/FP3994/ndrr09.pdf
+  - label: 'الجزء العاشر : يوسف - إبراهيم'
+    url: https://archive.org/download/FP3994/ndrr10.pdf
+  - label: 'الجزء الحادي عشر : الحجر - الإسراء'
+    url: https://archive.org/download/FP3994/ndrr11.pdf
+  - label: 'الجزء الثاني عشر : الكهف - الأنبياء'
+    url: https://archive.org/download/FP3994/ndrr12.pdf
+  - label: 'الجزء الثالث عشر : الحج - الفرقان'
+    url: https://archive.org/download/FP3994/ndrr13.pdf
+  - label: 'الجزء الرابع عشر : الشعراء - العنكبوت'
+    url: https://archive.org/download/FP3994/ndrr14.pdf
+  - label: 'الجزء الخامس عشر : الروم - سبأ'
+    url: https://archive.org/download/FP3994/ndrr15.pdf
+  - label: 'الجزء السادس عشر : فاطر - الزمر'
+    url: https://archive.org/download/FP3994/ndrr16.pdf
+  - label: 'الجزء السابع عشر : غافر - الزخرف'
+    url: https://archive.org/download/FP3994/ndrr17.pdf
+  - label: 'الجزء الثامن عشر : الدخان - الذاريات'
+    url: https://archive.org/download/FP3994/ndrr18.pdf
+  - label: 'الجزء التاسع عشر : الطور - الممتحنة'
+    url: https://archive.org/download/FP3994/ndrr19.pdf
+  - label: 'الجزء العشرون : الصف - الجن'
+    url: https://archive.org/download/FP3994/ndrr20.pdf
+  - label: 'الجزء الواحد والعشرون : المزمل - الأعلى'
+    url: https://archive.org/download/FP3994/ndrr21.pdf
+  - label: 'الجزء الثاني والعشرون : الغاشية - الناس'
+    url: https://archive.org/download/FP3994/ndrr22.pdf
 - slug: mfatyh-alghyb-altfsyr-alkbyr
   kind: book
   title: مفاتيح الغيب (التفسير الكبير)
@@ -1030,7 +1563,70 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/مفاتيح-الغيبالتفسير-الكبيرتفسير-الرازي-9a4a7ada409a431aaa3386a921d35f05
+  - label: 'الجزء الأول: الفاتحة'
+    url: https://archive.org/download/FPtrazi/trazi01.pdf
+  - label: 'الجزء الثاني: البقرة 1 - 34'
+    url: https://archive.org/download/FPtrazi/trazi02.pdf
+  - label: 'الجزء الثالث: البقرة 35 - 109'
+    url: https://archive.org/download/FPtrazi/trazi03.pdf
+  - label: 'الجزء الرابع: البقرة 110 - 167'
+    url: https://archive.org/download/FPtrazi/trazi04.pdf
+  - label: 'الجزء الخامس: البقرة 168 - 210'
+    url: https://archive.org/download/FPtrazi/trazi05.pdf
+  - label: 'الجزء السادس: البقرة 211 - 254'
+    url: https://archive.org/download/FPtrazi/trazi06.pdf
+  - label: 'الجزء السابع: البقرة 255 - آل عمران 25'
+    url: https://archive.org/download/FPtrazi/trazi07.pdf
+  - label: 'الجزء الثامن: آل عمران 26 - 129'
+    url: https://archive.org/download/FPtrazi/trazi08.pdf
+  - label: 'الجزء التاسع: آل عمران 130 - النساء 16'
+    url: https://archive.org/download/FPtrazi/trazi09.pdf
+  - label: 'الجزء العاشر: النساء 17 - 93'
+    url: https://archive.org/download/FPtrazi/trazi10.pdf
+  - label: 'الجزء الحادي عشر: النساء 94 - المائدة 43'
+    url: https://archive.org/download/FPtrazi/trazi11.pdf
+  - label: 'الجزء الثاني عشر: المائدة 44 - الأنعام 53'
+    url: https://archive.org/download/FPtrazi/trazi12.pdf
+  - label: 'الجزء الثالث عشر: الأنعام 54 - 152'
+    url: https://archive.org/download/FPtrazi/trazi13.pdf
+  - label: 'الجزء الرابع عشر: الأنعام 153 - الأعراف 145'
+    url: https://archive.org/download/FPtrazi/trazi14.pdf
+  - label: 'الجزء الخامس عشر: الأعراف 146 - التوبة 13'
+    url: https://archive.org/download/FPtrazi/trazi15.pdf
+  - label: 'الجزء السادس عشر: التوبة 14 - آخرها'
+    url: https://archive.org/download/FPtrazi/trazi16.pdf
+  - label: 'الجزء السابع عشر: يونس - هود 44'
+    url: https://archive.org/download/FPtrazi/trazi17.pdf
+  - label: 'الجزء الثامن عشر: هود 45 - الرعد 2'
+    url: https://archive.org/download/FPtrazi/trazi18.pdf
+  - label: 'الجزء التاسع عشر: الرعد 3 - النحل 11'
+    url: https://archive.org/download/FPtrazi/trazi19.pdf
+  - label: 'الجزء العشرون: النحل 12 - الإسراء 60'
+    url: https://archive.org/download/FPtrazi/trazi20.pdf
+  - label: 'الجزء الحادي والعشرون: الإسراء 61 - مريم'
+    url: https://archive.org/download/FPtrazi/trazi21.pdf
+  - label: 'الجزء الثاني والعشرون: طه - الأنبياء'
+    url: https://archive.org/download/FPtrazi/trazi22.pdf
+  - label: 'الجزء الثالث والعشرون: الحج - النور 35'
+    url: https://archive.org/download/FPtrazi/trazi23.pdf
+  - label: 'الجزء الرابع والعشرون: النور 36 - القصص 55'
+    url: https://archive.org/download/FPtrazi/trazi24.pdf
+  - label: 'الجزء الخامس والعشرون: القصص 56 - سبأ'
+    url: https://archive.org/download/FPtrazi/trazi25.pdf
+  - label: 'الجزء السادس والعشرون: فاطر - الزمر 52'
+    url: https://archive.org/download/FPtrazi/trazi26.pdf
+  - label: 'الجزء السابع والعشرون: الزمر 53 - الجاثية'
+    url: https://archive.org/download/FPtrazi/trazi27.pdf
+  - label: 'الجزء الثامن والعشرون: الأحقاف - النجم 29'
+    url: https://archive.org/download/FPtrazi/trazi28.pdf
+  - label: 'الجزء التاسع والعشرون: النجم 30 - الصف'
+    url: https://archive.org/download/FPtrazi/trazi29.pdf
+  - label: 'الجزء الثلاثون: الجمعة - المرسلات'
+    url: https://archive.org/download/FPtrazi/trazi30.pdf
+  - label: 'الجزء الحادي والثلاثون: النبأ - الضحى'
+    url: https://archive.org/download/FPtrazi/trazi31.pdf
+  - label: 'الجزء الثاني والثلاثون: الشرح - الناس'
+    url: https://archive.org/download/FPtrazi/trazi32.pdf
 - slug: alsraj-almnyr
   kind: book
   title: السراج المنير
@@ -1038,7 +1634,14 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/السراج-المنير-في-الإعانة-على-معرفة-بعض-معاني-كلام-ربنا-الحكيم-الخبير-c3fba3eead904c11b2cd3177daa3c4a5
+  - label: 'مجلد 1'
+    url: https://archive.org/download/tfsrmntfsrmn/01_tfsrmn.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/tfsrmntfsrmn/02_tfsrmn.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/tfsrmntfsrmn/03_tfsrmn.pdf
+  - label: 'مجلد 4'
+    url: https://archive.org/download/tfsrmntfsrmn/04_tfsrmn.pdf
 - slug: altfsyr-almnyr
   kind: book
   title: التفسير المنير
@@ -1046,7 +1649,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-التفسير-المنير-في-العقيده-والشريعه-والمنهج-pdf
+  - url: https://archive.org/download/20250625_20250625_1155/%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D8%B1%20%D8%AF%20%D9%88%D9%87%D8%A8%D8%A9%20%D8%A7%D9%84%D8%B2%D8%AD%D9%8A%D9%84%D9%8A%20%D9%85%D9%81%D9%87%D8%B1%D8%B3.pdf
 - slug: tfsyr-almnar
   kind: book
   title: تفسير المنار
@@ -1054,7 +1657,30 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/تفسير-المنار-cec86bab5a914dc395969dd77faef84a
+  - label: 'مجلد 1'
+    url: https://archive.org/download/tfseer_manar/tmnar01.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/tfseer_manar/tmnar02.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/tfseer_manar/tmnar03.pdf
+  - label: 'مجلد 4'
+    url: https://archive.org/download/tfseer_manar/tmnar04.pdf
+  - label: 'مجلد 5'
+    url: https://archive.org/download/tfseer_manar/tmnar05.pdf
+  - label: 'مجلد 6'
+    url: https://archive.org/download/tfseer_manar/tmnar06.pdf
+  - label: 'مجلد 7'
+    url: https://archive.org/download/tfseer_manar/tmnar07.pdf
+  - label: 'مجلد 8'
+    url: https://archive.org/download/tfseer_manar/tmnar08.pdf
+  - label: 'مجلد 9'
+    url: https://archive.org/download/tfseer_manar/tmnar09.pdf
+  - label: 'مجلد 10'
+    url: https://archive.org/download/tfseer_manar/tmnar10.pdf
+  - label: 'مجلد 11'
+    url: https://archive.org/download/tfseer_manar/tmnar11.pdf
+  - label: 'مجلد 12'
+    url: https://archive.org/download/tfseer_manar/tmnar12.pdf
 - slug: alqran-tdbr-waml
   kind: book
   title: القرآن تدبر وعمل
@@ -1079,7 +1705,32 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/تفسير-القرآن-بالقراءات-القرآنية-العشر-96a02e4365cd4a3693e3708b0e40cb01
+  - label: 'الجزء الأول: الفاتحة - آل عمران'
+    url: https://archive.org/download/fp137831_202504/01_137831.pdf
+  - label: 'الجزء الثاني: النساء - المائدة'
+    url: https://archive.org/download/fp137831_202504/02_137832.pdf
+  - label: 'الجزء الثالث: الأنعام - الأعراف'
+    url: https://archive.org/download/fp137831_202504/03_137833.pdf
+  - label: 'الجزء الرابع: الأنفال - يونس'
+    url: https://archive.org/download/fp137831_202504/04_137834.pdf
+  - label: 'الجزء الخامس: هود - النحل'
+    url: https://archive.org/download/fp137831_202504/05_137835.pdf
+  - label: 'الجزء السادس: الإسراء - مريم'
+    url: https://archive.org/download/fp137831_202504/06_137836.pdf
+  - label: 'الجزء السابع: طه -المؤمنون'
+    url: https://archive.org/download/fp137831_202504/07_137837.pdf
+  - label: 'الجزء الثامن: النور - النمل'
+    url: https://archive.org/download/fp137831_202504/08_137838.pdf
+  - label: 'الجزء التاسع: القصص - الأحزاب'
+    url: https://archive.org/download/fp137831_202504/09_137839.pdf
+  - label: 'الجزء العاشر: سبأ - ص'
+    url: https://archive.org/download/fp137831_202504/10_137839.pdf
+  - label: 'الجزء الحادي عشر: الزمر - محمد'
+    url: https://archive.org/download/fp137831_202504/11_137840.pdf
+  - label: 'الجزء الثاني عشر: الفتح - المنافقون'
+    url: https://archive.org/download/fp137831_202504/12_137841.pdf
+  - label: 'الجزء الثالث عشر: التغابن - الناس'
+    url: https://archive.org/download/fp137831_202504/13_137842.pdf
 - slug: akhtlaf-alqra-at-wathrh-fy-altfsyr-wastnbat-alah
   kind: book
   title: اختلاف القراءات وأثره في التفسير واستنباط الأحكام

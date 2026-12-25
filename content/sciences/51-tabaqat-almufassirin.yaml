@@ -52,7 +52,12 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/طبقات-المفسرين-24d5a1cab0fb49fa98ea55189e7f5903
+  - label: 'مقدمة'
+    url: https://archive.org/download/waq4131waq/01_4131p.pdf
+  - label: 'مجلد 1'
+    url: https://archive.org/download/waq4131waq/01_4131.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/waq4131waq/02_4132.pdf
 - slug: tbqat-almfsryn-3
   kind: book
   title: طبقات المفسرين
@@ -60,7 +65,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/طبقات-المفسرين-35803ba4bca24bb98989979b59c2b65f
+  - label: 'الكتاب'
+    url: https://archive.org/download/2508290734FP/tamf.pdf
+  - label: 'المقدمة'
+    url: https://archive.org/download/2508290734FP/tamfp.pdf
 - slug: majm-almfsryn-mn-sdr-alislam-whta-alasr-alhadr
   kind: book
   title: معجم المفسرين من صدر الإسلام وحتى العصر الحاضر

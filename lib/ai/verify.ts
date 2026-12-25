@@ -24,7 +24,7 @@ const key = (c: Citation) => `${c.kind}|${c.chunkId ?? c.url}|${c.quote.slice(0,
 const dedupe = (cs: Citation[]) => [...new Map(cs.map((c) => [key(c), c])).values()];
 
 /** Short lead-ins and headings need no source. Anything that says something does. */
-export const substantive = (t: string) => t.replace(/[#*\s]/g, "").length > 40 && !/[:：]$/.test(t.trim()) && !saysNotFound(t);
+const substantive = (t: string) => t.replace(/[#*\s]/g, "").length > 40 && !/[:：]$/.test(t.trim()) && !saysNotFound(t);
 
 export const ayat = (t: string) => [...t.matchAll(/﴿([^﴾]+)﴾/g)].map((x) => x[1].trim());
 
@@ -54,7 +54,7 @@ export function ruleProblems(p: Para, s: Sent): string[] {
 }
 
 /** What the reviewer sees: the whole passage or opened page, or only the short quotation when the page was not opened. */
-export function sourcesOf(p: Para, s: Sent): string[] {
+function sourcesOf(p: Para, s: Sent): string[] {
   return [...new Set(p.citations.map((c) => {
     if (c.kind === "app") {
       const x = s.passages.find((y) => y.id === c.chunkId);

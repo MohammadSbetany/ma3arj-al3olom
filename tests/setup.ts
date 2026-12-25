@@ -1,0 +1,40 @@
+import { vi } from "vitest";
+
+// Next.js supplies these only inside a running server or page
+vi.mock("next/headers", async () => {
+  const { request } = await import("./request");
+  return {
+    headers: async () => request.headers,
+    cookies: async () => ({
+      get: (name: string) => (request.cookies.has(name) ? { name, value: request.cookies.get(name)! } : undefined),
+      getAll: () => [...request.cookies].map(([name, value]) => ({ name, value })),
+      set: (name: string, value: string) => void request.cookies.set(name, value),
+      delete: (name: string) => void request.cookies.delete(name),
+    }),
+  };
+});
+vi.mock("next/cache", () => ({ revalidatePath: () => {} }));
+vi.mock("next/navigation", async () => {
+  const { router } = await import("./request");
+  const stop = (digest: string) => {
+    throw new Error(digest);
+  };
+  return {
+    redirect: (to: string) => stop(`REDIRECT ${to}`),
+    notFound: () => stop("NOT_FOUND"),
+    useRouter: () => router,
+    usePathname: () => router.pathname,
+  };
+});
+
+if (typeof window !== "undefined") {
+  // jsdom has no layout, so it leaves these out
+  Element.prototype.scrollIntoView = () => {};
+  Element.prototype.scrollTo = () => {};
+  Element.prototype.hasPointerCapture = () => false;
+  globalThis.ResizeObserver = class {
+    observe() {}
+    unobserve() {}
+    disconnect() {}
+  };
+}

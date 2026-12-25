@@ -175,7 +175,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/الإقناع-في-مسائل-الإجماع-ط-الفاروق-81eda33507734e67bda7d9d9ad581ead
+  - label: 'مجلد 1'
+    url: https://archive.org/download/WAQ64050/01_64050.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/WAQ64050/02_64051.pdf
 - slug: mwswaa-msayl-aljmhwr-fy-alfqh-alislamy
   kind: book
   title: موسوعة مسائل الجمهور في الفقه الإسلامي
@@ -201,7 +204,14 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/الاصطلام-في-الخلاف-بين-الإمامين-الشافعي-وأبي-حنيفة-efb40c41c9374cafaf088cbe33613ae1
+  - label: 'الجزء الأول: الطهارة - الصلاة'
+    url: https://archive.org/download/fp130577_20250520/01_130577.pdf
+  - label: 'الجزء الثاني: الزكاة - الصوم - الحج'
+    url: https://archive.org/download/fp130577_20250520/02_130578.pdf
+  - label: 'الجزء الثالث: البيوع - الضمان'
+    url: https://archive.org/download/fp130577_20250520/03_159413.pdf
+  - label: 'الجزء الرابع: الوكالة - مسائل من قسمة الغنائم والصدقات'
+    url: https://archive.org/download/fp130577_20250520/04_159414.pdf
 - slug: alnkt-fy-almsayl-almkhtlf-fyha-byn-alshafay-waby
   kind: book
   title: النكت في المسائل المختلف فيها بين الشافعي وأبي حنيفة
@@ -211,7 +221,10 @@ resources:
   status: published
   archive_org_id: '20220411_20220411_2124'
   links:
-  - url: https://archive.org/details/20220411_20220411_2124
+  - label: ج1
+    url: https://archive.org/download/20220411_20220411_2124/%D8%A7%D9%84%D9%86%D9%83%D8%AA%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AE%D9%84%D8%A7%D9%81%20%D9%84%D8%A3%D8%A8%D9%8A%20%D8%A5%D8%B3%D8%AD%D8%A7%D9%82%20%D8%A7%D9%84%D8%B4%D9%8A%D8%B1%D8%A7%D8%B2%D9%8A%20%D9%A1.pdf
+  - label: ج2
+    url: https://archive.org/download/20220411_20220411_2124/%D8%A7%D9%84%D9%86%D9%83%D8%AA%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AE%D9%84%D8%A7%D9%81%20%D9%84%D8%A3%D8%A8%D9%8A%20%D8%A5%D8%B3%D8%AD%D8%A7%D9%82%20%D8%A7%D9%84%D8%B4%D9%8A%D8%B1%D8%A7%D8%B2%D9%8A%20%D9%A2.pdf
 - slug: alkhlafyat-byn-alimamyn-alshafay-waby-hnyfa-wash
   kind: book
   title: الخلافيات بين الإمامين الشافعي وأبي حنيفة وأصحابه
@@ -220,7 +233,22 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/الخلافيات-بين-الإمامين-الشافعي-وأبي-حنيفة-وأصحابه-ت-النحال-40b662fae6c64ad4909085b228239217
+  - label: 'المجلد الأول: الطهارة * المسألة (1-50) * 1-1039'
+    url: https://archive.org/download/fp159794_202503/01_159794.pdf
+  - label: 'المجلد الثاني: الصلاة * المسألة (51-85) * 1040-1987'
+    url: https://archive.org/download/fp159794_202503/02_159795.pdf
+  - label: 'المجلد الثالث: تابع الصلاة * المسألة (86-157) * 1988-2734'
+    url: https://archive.org/download/fp159794_202503/03_159796.pdf
+  - label: 'المجلد الرابع: الجمعة-الزكاة * مسألة (158-235) * 2735-3462'
+    url: https://archive.org/download/fp159794_202503/04_159797.pdf
+  - label: 'المجلد الخامس: الصوم-قسم الصدقات * المسألة (236-425) * 3463-3953'
+    url: https://archive.org/download/fp159794_202503/05_159798.pdf
+  - label: 'المجلد السادس: النكاح-الجراح * المسألة (426 -508) * 3954-4853'
+    url: https://archive.org/download/fp159794_202503/06_159799.pdf
+  - label: 'المجلد السابع: الديات-العتق والولاء والمدبر والكتابة * المسألة (509-615) * 4854-5695'
+    url: https://archive.org/download/fp159794_202503/07_159800.pdf
+  - label: 'المجلد الثامن: الفهارس العلمية'
+    url: https://archive.org/download/fp159794_202503/08_159801.pdf
 - slug: thsyn-almakhdh
   kind: book
   title: تحصين المآخذ
@@ -230,7 +258,14 @@ resources:
   status: published
   archive_org_id: thsinm
   links:
-  - url: https://archive.org/details/thsinm
+  - label: ج1
+    url: https://archive.org/download/thsinm/tmfsh1.pdf
+  - label: ج2
+    url: https://archive.org/download/thsinm/tmfsh2.pdf
+  - label: ج3
+    url: https://archive.org/download/thsinm/tmfsh3.pdf
+  - label: ج4
+    url: https://archive.org/download/thsinm/tmfsh4.pdf
 - slug: alifsah-akhtlaf-alayma-alalma
   kind: book
   title: الإفصاح (اختلاف الأئمة العلماء)
@@ -239,7 +274,10 @@ resources:
   status: published
   link_note: مطبوع بعنوان «اختلاف الأئمة العلماء»
   links:
-  - url: https://waqfeya.net/books/اختلاف-الأئمة-العلماء-69470c62eab24bae8cacaebac828ea81
+  - label: 'مجلد 1'
+    url: https://archive.org/download/FP75358/01_75358.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/FP75358/02_75359.pdf
 - slug: rhma-alama-fy-akhtlaf-alayma
   kind: book
   title: رحمة الأمة في اختلاف الأئمة
@@ -247,7 +285,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/رحمة-الأمة-في-اختلاف-الأئمة-d3b0706a89314439a8b560d8a6ece3a2
+  - label: 'المجلد الأول'
+    url: https://archive.org/download/FPraumekam/raumekam_01.pdf
+  - label: 'المجلد الثاني'
+    url: https://archive.org/download/FPraumekam/raumekam_02.pdf
 - slug: alfqh-almysr
   kind: book
   title: الفقه الميسر
@@ -255,7 +296,14 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-الفقه-الميسر-pdf
+  - label: ج1
+    url: https://archive.org/download/way2sona_20170201_1528/01_143321.pdf
+  - label: ج2
+    url: https://archive.org/download/way2sona_20170201_1528/02_143322.pdf
+  - label: ج3
+    url: https://archive.org/download/way2sona_20170201_1528/03_143323.pdf
+  - label: ج4
+    url: https://archive.org/download/way2sona_20170201_1528/04_143324.pdf
 - slug: bdaya-almjthd-wnhaya-almqtsd
   kind: book
   title: بداية المجتهد ونهاية المقتصد
@@ -306,7 +354,18 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/الأوسط-في-السنن-والإجماع-والاختلاف-ط-طيبة-4210773eed8d486995c7ffe2c140125d
+  - label: 'مجلد 1'
+    url: https://archive.org/download/fp3648_202504/awsat01.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/fp3648_202504/awsat02.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/fp3648_202504/awsat03.pdf
+  - label: 'مجلد 4'
+    url: https://archive.org/download/fp3648_202504/awsat04.pdf
+  - label: 'مجلد 5'
+    url: https://archive.org/download/fp3648_202504/awsat05.pdf
+  - label: 'مجلد 11'
+    url: https://archive.org/download/fp3648_202504/awsat11.pdf
 - slug: bdaya-alsnaya-fy-trtyb-alshraya
   kind: book
   title: بدائع الصنائع في ترتيب الشرائع
@@ -314,7 +373,26 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/بدائع-الصنائع-في-ترتيب-الشرائع-3eb4313d457e494aac202d54d907fa34
+  - label: 'الجزء الأول: الطهارة - الصلاة'
+    url: https://archive.org/download/waq75041/01_75041.pdf
+  - label: 'الجزء الثاني: تابع الصلاة - الصوم'
+    url: https://archive.org/download/waq75041/02_75042.pdf
+  - label: 'الجزء الثالث: الاعتكاف - النكاح'
+    url: https://archive.org/download/waq75041/03_75043.pdf
+  - label: 'الجزء الرابع: الأيمان - الطلاق'
+    url: https://archive.org/download/waq75041/04_75044.pdf
+  - label: 'الجزء الخامس: الظهار - الإجارة'
+    url: https://archive.org/download/waq75041/05_75045.pdf
+  - label: 'الجزء السادس: تابع الإجارة - البيوع'
+    url: https://archive.org/download/waq75041/06_75046.pdf
+  - label: 'الجزء السابع: تابع البيوع - الشركة'
+    url: https://archive.org/download/waq75041/07_75047.pdf
+  - label: 'الجزء الثامن: المضاربة - الدعوى'
+    url: https://archive.org/download/waq75041/08_75048.pdf
+  - label: 'الجزء التاسع: الشهادة - السير'
+    url: https://archive.org/download/waq75041/09_75049.pdf
+  - label: 'الجزء العاشر: الغصب - القرض'
+    url: https://archive.org/download/waq75041/10_75050.pdf
 - slug: almjmwa-shrh-almhdhb
   kind: book
   title: المجموع شرح المهذب
@@ -323,7 +401,52 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/المجموع-شرح-المهذب-ط-الإرشاد-664939b4e15a420bb81af97604e8ca71
+  - label: 'الجزء الأول: المقدمة - الطهارة'
+    url: https://archive.org/download/fp3865_202503/magm01.pdf
+  - label: 'الجزء الثاني: الطهارة 2 - الحيض'
+    url: https://archive.org/download/fp3865_202503/magm02.pdf
+  - label: 'الجزء الثالث: الصلاة 1'
+    url: https://archive.org/download/fp3865_202503/magm03.pdf
+  - label: 'الجزء الرابع: الصلاة 2'
+    url: https://archive.org/download/fp3865_202503/magm04.pdf
+  - label: 'الجزء الخامس: الصلاة 3 - الزكاة 1'
+    url: https://archive.org/download/fp3865_202503/magm05.pdf
+  - label: 'الجزء السادس: الزكاة 2 - الإعتكاف'
+    url: https://archive.org/download/fp3865_202503/magm06.pdf
+  - label: 'الجزء السابع: الحج 1'
+    url: https://archive.org/download/fp3865_202503/magm07.pdf
+  - label: 'الجزء الثامن: الحج 2'
+    url: https://archive.org/download/fp3865_202503/magm08.pdf
+  - label: 'الجزء التاسع: الأطعمة - البيوع 1'
+    url: https://archive.org/download/fp3865_202503/magm09.pdf
+  - label: 'تكملة تقي الدين السبكي: الجزء العاشر: البيوع 2'
+    url: https://archive.org/download/fp3865_202503/magm10.pdf
+  - label: 'الجزء الحادي عشر: البيوع 3'
+    url: https://archive.org/download/fp3865_202503/magm11.pdf
+  - label: 'تكملة المطيعي: الجزء الثاني عشر: البيوع 3 - الرهن 1'
+    url: https://archive.org/download/fp3865_202503/magm12.pdf
+  - label: 'الجزء الثالث عشر: الرهن 2 - الضمان'
+    url: https://archive.org/download/fp3865_202503/magm13.pdf
+  - label: 'الجزء الرابع عشر: الشركة - الغصب'
+    url: https://archive.org/download/fp3865_202503/magm14.pdf
+  - label: 'الجزء الخامس عشر: الوديعة - الإجارة'
+    url: https://archive.org/download/fp3865_202503/magm15.pdf
+  - label: 'الجزء السادس عشر: الجعالة - العتق'
+    url: https://archive.org/download/fp3865_202503/magm16.pdf
+  - label: 'الجزء السابع عشر: المكاتب - النكاح'
+    url: https://archive.org/download/fp3865_202503/magm17.pdf
+  - label: 'الجزء الثامن عشر: الصداق - الطلاق'
+    url: https://archive.org/download/fp3865_202503/magm18.pdf
+  - label: 'الجزء التاسع عشر: الإيلاء - العدد 1'
+    url: https://archive.org/download/fp3865_202503/magm19.pdf
+  - label: 'الجزء العشرون: العدد 2 - الديات 1'
+    url: https://archive.org/download/fp3865_202503/magm20.pdf
+  - label: 'الجزء الحادي والعشرون: الديات 2 - الجهاد والسير'
+    url: https://archive.org/download/fp3865_202503/magm21.pdf
+  - label: 'الجزء الثاني والعشرون: الحدود - الأقضية'
+    url: https://archive.org/download/fp3865_202503/magm22.pdf
+  - label: 'الجزء الثالث والعشرون: الشهادات - الإقرار'
+    url: https://archive.org/download/fp3865_202503/magm23.pdf
 - slug: almghny
   kind: book
   title: المغني
@@ -331,7 +454,38 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/المغني-ت-التركي-dd971f31938f403598e07b26ee2670f9
+  - label: 'مقدمة التحقيق'
+    url: https://archive.org/download/WAQmogni/mogni01p.pdf
+  - label: 'الجزء الأول: المقدمة - الحيض'
+    url: https://archive.org/download/WAQmogni/mogni01.pdf
+  - label: 'الجزء الثاني: المواقيت - الساعات التي نهى عن الصلاة فيها'
+    url: https://archive.org/download/WAQmogni/mogni02.pdf
+  - label: 'الجزء الثالث: الإمامة - الجنائز'
+    url: https://archive.org/download/WAQmogni/mogni03.pdf
+  - label: 'الجزء الرابع: الزكاة - الاعتكاف'
+    url: https://archive.org/download/WAQmogni/mogni04.pdf
+  - label: 'الجزء الخامس: الحج'
+    url: https://archive.org/download/WAQmogni/mogni05.pdf
+  - label: 'الجزء السادس: البيوع - الحج'
+    url: https://archive.org/download/WAQmogni/mogni06.pdf
+  - label: 'الجزء السابع: الصلح - المساقاة'
+    url: https://archive.org/download/WAQmogni/mogni07.pdf
+  - label: 'الجزء الثامن: الإجارات - الوصايا'
+    url: https://archive.org/download/WAQmogni/mogni08.pdf
+  - label: 'الجزء التاسع: الفرائض - النكاح'
+    url: https://archive.org/download/WAQmogni/mogni09.pdf
+  - label: 'الجزء العاشر: تابع النكاح - الرجعة'
+    url: https://archive.org/download/WAQmogni/mogni10.pdf
+  - label: 'الجزء الحادي عشر: الإيلاء - الجراح'
+    url: https://archive.org/download/WAQmogni/mogni11.pdf
+  - label: 'الجزء الثاني عشر: الديات - الأشربة'
+    url: https://archive.org/download/WAQmogni/mogni12.pdf
+  - label: 'الجزء الثالث عشر: الجهاد - النذور'
+    url: https://archive.org/download/WAQmogni/mogni13.pdf
+  - label: 'الجزء الرابع عشر: القضاء - عتق أمهات الأولاد'
+    url: https://archive.org/download/WAQmogni/mogni14.pdf
+  - label: 'الجزء الخامس عشر: الفهارس'
+    url: https://archive.org/download/WAQmogni/mogni15.pdf
 - slug: almhla-balathar
   kind: book
   title: المحلى بالآثار
@@ -339,7 +493,30 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/المحلى-بالآثار-ط-العلمية-6fa6dae259234f07a1f1a0c9808adfe3
+  - label: 'الجزء الأول: التوحيد - الطهارة * 1 - 274'
+    url: https://archive.org/download/FP74771/01_74771.pdf
+  - label: 'الجزء الثاني: الصلاة * 275 - 441'
+    url: https://archive.org/download/FP74771/02_74772.pdf
+  - label: 'الجزء الثالث: تابع الصلاة - الاعتكاف * 442 - 636'
+    url: https://archive.org/download/FP74771/03_74773.pdf
+  - label: 'الجزء الرابع: الزكاة - الصيام * 637 - 810'
+    url: https://archive.org/download/FP74771/04_74774.pdf
+  - label: 'الجزء الخامس: الحج - الجهاد * 811 - 972'
+    url: https://archive.org/download/FP74771/05_74775.pdf
+  - label: 'الجزء السادس: الأضاحي - المداينات والتفليس * 973 - 1284'
+    url: https://archive.org/download/FP74771/06_74776.pdf
+  - label: 'الجزء السابع: الإجارات والأجراء - البيوع * 1285 - 1594'
+    url: https://archive.org/download/FP74771/07_74777.pdf
+  - label: 'الجزء الثامن: الشفعة - الشهادات * 1595 - 1818'
+    url: https://archive.org/download/FP74771/08_74778.pdf
+  - label: 'الجزء التاسع: النكاح - الخلع * 1819 - 1979'
+    url: https://archive.org/download/FP74771/09_74779.pdf
+  - label: 'الجزء العاشر: المتعة - الدماء والقصاص والديات * 1980 - 2028'
+    url: https://archive.org/download/FP74771/10_74780.pdf
+  - label: 'الإيصال في المحلى بالآثار: الجزء الحادي عشر: تابع الدماء والقصاص والديات - العواقل والقسامة وقتل أهل البغي * 2143 - 2166'
+    url: https://archive.org/download/FP74771/11_74781.pdf
+  - label: 'الجزء الثاني عشر: الحدود - مسائل التعزير وما لا حد فيه * 2167 - 2312'
+    url: https://archive.org/download/FP74771/12_74782.pdf
 - slug: alhawy-alkbyr
   kind: book
   title: الحاوي الكبير
@@ -348,7 +525,44 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/الحاوي-الكبير-في-فقه-مذهب-الإمام-الشافعي-وهو-شرح-مختصر-المزني-2c9306bf95aa40409adcf84ea2c50f57
+  - label: 'الجزء الأول: الطهارة'
+    url: https://archive.org/download/fp56035_202503/hakb01.pdf
+  - label: 'مجلد المقدمة'
+    url: https://archive.org/download/fp56035_202503/hakb01p.pdf
+  - label: 'الجزء الثاني: الصلاة - الجمعة'
+    url: https://archive.org/download/fp56035_202503/hakb02.pdf
+  - label: 'الجزء الثالث: الجنائز - الاعتكاف'
+    url: https://archive.org/download/fp56035_202503/hakb03.pdf
+  - label: 'الجزء الرابع: الحج'
+    url: https://archive.org/download/fp56035_202503/hakb04.pdf
+  - label: 'الجزء الخامس: البيوع'
+    url: https://archive.org/download/fp56035_202503/hakb05.pdf
+  - label: 'الجزء السادس: الرهن - الوكالة'
+    url: https://archive.org/download/fp56035_202503/hakb06.pdf
+  - label: 'الجزء السابع: الإقرار - العطايا والحبس'
+    url: https://archive.org/download/fp56035_202503/hakb07.pdf
+  - label: 'الجزء الثامن: اللقطة - مختصر الصدقات'
+    url: https://archive.org/download/fp56035_202503/hakb08.pdf
+  - label: 'الجزء التاسع: مختصر في النكاح - مختصر في القسم والنشوز'
+    url: https://archive.org/download/fp56035_202503/hakb09.pdf
+  - label: 'الجزء العاشر: الخلع - الظهار'
+    url: https://archive.org/download/fp56035_202503/hakb10.pdf
+  - label: 'الجزء الحادي عشر: اللعان - النفقات'
+    url: https://archive.org/download/fp56035_202503/hakb11.pdf
+  - label: 'الجزء الثاني عشر: القتل - الديات'
+    url: https://archive.org/download/fp56035_202503/hakb12.pdf
+  - label: 'الجزء الثالث عشر: القسامة - صول الفحل'
+    url: https://archive.org/download/fp56035_202503/hakb13.pdf
+  - label: 'الجزء الرابع عشر: السير - الجزية'
+    url: https://archive.org/download/fp56035_202503/hakb14.pdf
+  - label: 'الجزء الخامس عشر: الصيد والذبائح - النذور'
+    url: https://archive.org/download/fp56035_202503/hakb15.pdf
+  - label: 'الجزء السادس عشر: أدب القاضي'
+    url: https://archive.org/download/fp56035_202503/hakb16.pdf
+  - label: 'الجزء السابع عشر: الشهادات في البيوع - مختصر من جامع الدعوى والبينات'
+    url: https://archive.org/download/fp56035_202503/hakb17.pdf
+  - label: 'الجزء الثامن عشر: العتق - عتق أمهات الأولاد'
+    url: https://archive.org/download/fp56035_202503/hakb18.pdf
 - slug: altjryd
   kind: book
   title: التجريد
@@ -365,7 +579,94 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/الموسوعة-الفقهية-ط-أوقاف-الكويت-ac7d763b7c9f4f0585c5b47994efa836
+  - label: 'الجزء الأول : أئمة - إجزاء'
+    url: https://archive.org/download/FP1864/mfk01.pdf
+  - label: 'الجزء الثاني : أجل - إذن'
+    url: https://archive.org/download/FP1864/mfk02.pdf
+  - label: 'الجزء الثالث : إرادة - استظهار'
+    url: https://archive.org/download/FP1864/mfk03.pdf
+  - label: 'الجزء الرابع : استعاذة - اشتهاء'
+    url: https://archive.org/download/FP1864/mfk04.pdf
+  - label: 'الجزء الخامس : إشراف - إقالة'
+    url: https://archive.org/download/FP1864/mfk05.pdf
+  - label: 'الجزء السادس : إقامة - إنسحاب'
+    url: https://archive.org/download/FP1864/mfk06.pdf
+  - label: 'الجزء السابع : إنشاء - أيم'
+    url: https://archive.org/download/FP1864/mfk07.pdf
+  - label: 'الجزء الثامن : بئر - بيطرة'
+    url: https://archive.org/download/FP1864/mfk08.pdf
+  - label: 'الجزء التاسع : بيع - بينة'
+    url: https://archive.org/download/FP1864/mfk09.pdf
+  - label: 'الجزء العاشر : تأبد - تحيات'
+    url: https://archive.org/download/FP1864/mfk10.pdf
+  - label: 'الجزء الحادي عشر : تخارج - تسوية'
+    url: https://archive.org/download/FP1864/mfk11.pdf
+  - label: 'الجزء الثاني عشر : تشبه - تعليل'
+    url: https://archive.org/download/FP1864/mfk12.pdf
+  - label: 'الجزء الثالث عشر : تعلم وتعليم - تلوم'
+    url: https://archive.org/download/FP1864/mfk13.pdf
+  - label: 'الجزء الرابع عشر : تماثل - تيمن'
+    url: https://archive.org/download/FP1864/mfk14.pdf
+  - label: 'الجزء السادس عشر : جنائز - حتم'
+    url: https://archive.org/download/FP1864/mfk16.pdf
+  - label: 'الجزء السابع عشر : حجاب - حفيد'
+    url: https://archive.org/download/FP1864/mfk17.pdf
+  - label: 'الجزء الثامن عشر : حقد - حيوان'
+    url: https://archive.org/download/FP1864/mfk18.pdf
+  - label: 'الجزء التاسع عشر : خاتم - خليطان'
+    url: https://archive.org/download/FP1864/mfk19.pdf
+  - label: 'الجزء العشرون : خمار - دعوة'
+    url: https://archive.org/download/FP1864/mfk20.pdf
+  - label: 'الجزء الحادي والعشرون : دفع - ذيل'
+    url: https://archive.org/download/FP1864/mfk21.pdf
+  - label: 'الجزء الثاني والعشرون : رأس - رفقة'
+    url: https://archive.org/download/FP1864/mfk22.pdf
+  - label: 'الجزء الثالث والعشرون : رقى - زكاة الفطر'
+    url: https://archive.org/download/FP1864/mfk23.pdf
+  - label: 'الجزء الرابع والعشرون : زلزلة - سرية'
+    url: https://archive.org/download/FP1864/mfk24.pdf
+  - label: 'الجزء الخامس والعشرون : سعاية - شرب'
+    url: https://archive.org/download/FP1864/mfk25.pdf
+  - label: 'الجزء السادس والعشرون : شرط - صرف'
+    url: https://archive.org/download/FP1864/mfk26.pdf
+  - label: 'الجزء السابع والعشرون : صرورة - صناعة'
+    url: https://archive.org/download/FP1864/mfk27.pdf
+  - label: 'الجزء الثامن والعشرون : صنجة - طلاء'
+    url: https://archive.org/download/FP1864/mfk28.pdf
+  - label: 'الجزء التاسع والعشرون : طلاق - عدديات'
+    url: https://archive.org/download/FP1864/mfk29.pdf
+  - label: 'الجزء الثلاثون : عدل - عمة'
+    url: https://archive.org/download/FP1864/mfk30.pdf
+  - label: 'الجزء الحادي والثلاثون : عموم - غيلة'
+    url: https://archive.org/download/FP1864/mfk31.pdf
+  - label: 'الجزء الثاني والثلاثون : فأر - قدوة'
+    url: https://archive.org/download/FP1864/mfk32.pdf
+  - label: 'الجزء الثالث والثلاثون : قذف - قضاء'
+    url: https://archive.org/download/FP1864/mfk33.pdf
+  - label: 'الجزء الرابع والثلاثون : قضاء الحاجة - كفالة'
+    url: https://archive.org/download/FP1864/mfk34.pdf
+  - label: 'الجزء الخامس والثلاثون : كفاية - ليلة القدر'
+    url: https://archive.org/download/FP1864/mfk35.pdf
+  - label: 'الجزء السادس والثلاثون : مأتم - مرض'
+    url: https://archive.org/download/FP1864/mfk36.pdf
+  - label: 'الجزء السابع والثلاثون : مرض الموت - مصاهرة'
+    url: https://archive.org/download/FP1864/mfk37.pdf
+  - label: 'الجزء الثامن والثلاثون : مصحف - مكوس'
+    url: https://archive.org/download/FP1864/mfk38.pdf
+  - label: 'الجزء التاسع والثلاثون : ملائكة - ميت'
+    url: https://archive.org/download/FP1864/mfk39.pdf
+  - label: 'الجزء الأربعون : نائحة - نفاذ'
+    url: https://archive.org/download/FP1864/mfk40.pdf
+  - label: 'الجزء الحادي والأربعون : نفاس - نهي عن منكر'
+    url: https://archive.org/download/FP1864/mfk41.pdf
+  - label: 'الجزء الثاني والأربعون : نوائب - ودي'
+    url: https://archive.org/download/FP1864/mfk42.pdf
+  - label: 'الجزء الثالث والأربعون : وديعة - وضوء'
+    url: https://archive.org/download/FP1864/mfk43.pdf
+  - label: 'الجزء الرابع والأربعون : وضيعة - وقف'
+    url: https://archive.org/download/FP1864/mfk44.pdf
+  - label: 'الجزء الخامس والأربعون : وكالة - يوم النحر'
+    url: https://archive.org/download/FP1864/mfk45.pdf
 - slug: alfqh-alislamy-wadlth
   kind: book
   title: الفقه الإسلامي وأدلته

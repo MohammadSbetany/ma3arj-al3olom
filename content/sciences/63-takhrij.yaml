@@ -121,7 +121,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-طرق-تخريج-حديث-رسول-الله-pdf
+  - url: https://archive.org/download/AAskZad-1158869/Book%20%D8%B7%D8%B1%D9%82%20%D8%AA%D8%AE%D8%B1%D9%8A%D8%AC%20%D8%AD%D8%AF%D9%8A%D8%AB%20%D8%B1%D8%B3%D9%88%D9%84%20%D8%A7%D9%84%D9%84%D9%87%20%D8%B5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%87%20%D8%B9%D9%84%D9%8A%D9%87%20%D9%88%D8%B3%D9%84%D9%85%20%5B1158869%5D%20---%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%85%D9%87%D8%AF%D9%8A%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B1%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%87%D8%A7%D8%AF%D9%8A%20%28%D9%85%D8%A4%D9%84%D9%81%29.pdf
 - slug: altasyl-laswl-altkhryj-wqwaad-aljrh-waltadyl
   kind: book
   title: التأصيل لأصول التخريج وقواعد الجرح والتعديل
@@ -129,7 +129,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/146892
+  - url: https://records.univeyes.net/academy/hadeeth0000/hadeeth04001/hadeeth4403.pdf
 - slug: thfa-alashraf-bmarfa-alatraf
   kind: book
   title: تحفة الأشراف بمعرفة الأطراف
@@ -137,7 +137,32 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/تحفة-الأشراف-بمعرفة-الأطراف-ت-معروف-848fdb4ad3a74d0fa76ff95907efde0a
+  - label: 'المجلد الأول: أبيض - أيمن * 1 - 1749'
+    url: https://archive.org/download/waq80861/01_80861.pdf
+  - label: 'المجلد الثاني: حنظلة * 1750 - 3449'
+    url: https://archive.org/download/waq80861/02_80862.pdf
+  - label: 'المجلد الثالث: خارجة - شيبة * 3450 - 4849'
+    url: https://archive.org/download/waq80861/03_80863.pdf
+  - label: 'المجلد الرابع: صخر - ابن عباس * 4850 - 6576'
+    url: https://archive.org/download/waq80861/04_80864.pdf
+  - label: 'المجلد الخامس: عبد الله بن عبد الأسد - ابن عمر * 6577 - 8602'
+    url: https://archive.org/download/waq80861/05_80865.pdf
+  - label: 'المجلد السادس: عبد الله بن عمرو - علي بن شيبان * 8603 - 10020'
+    url: https://archive.org/download/waq80861/06_80866.pdf
+  - label: 'المجلد السابع: علي - لقيط * 10021 - 11180'
+    url: https://archive.org/download/waq80861/07_80867.pdf
+  - label: 'المجلد الثامن: مالك - أبو هاشم * 11181 - 12178'
+    url: https://archive.org/download/waq80861/08_80868.pdf
+  - label: 'المجلد التاسع: أبو هريرة * 12179 - 13973'
+    url: https://archive.org/download/waq80861/09_80869.pdf
+  - label: 'المجلد العاشر: تابع أبو هريرة - آخر الكني * 13974 - 15712'
+    url: https://archive.org/download/waq80861/10_80870.pdf
+  - label: 'المجلد الحادي عشر: أسماء - عائشة * 15713 - 17996'
+    url: https://archive.org/download/waq80861/11_80871.pdf
+  - label: 'المجلد الثاني عشر: فاختة - المراسيل * 17997 - 19626'
+    url: https://archive.org/download/waq80861/12_80872.pdf
+  - label: 'المجلد الثالث عشر: الفهارس'
+    url: https://archive.org/download/waq80861/13_80873.pdf
 - slug: jama-alaswl-fy-ahadyth-alrswl
   kind: book
   title: جامع الأصول في أحاديث الرسول
@@ -145,7 +170,32 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/جامع-الأصول-في-أحاديث-الرسول--ومعه-تتمة-جامع-الأصول--ت-الأرناؤوط-ط-البيان-fedb99d0250a4f6fa4dcc3fa0e9943fc
+  - label: 'مقدمة التتمة'
+    url: https://archive.org/download/FP3129/gamios12p.pdf
+  - label: 'الجزء الأول: أ - ب * 1 - 468'
+    url: https://archive.org/download/FP3129/gamios01.pdf
+  - label: 'الجزء الثاني: ت - ج * 469 - 1264'
+    url: https://archive.org/download/FP3129/gamios02.pdf
+  - label: 'الجزء الثالث: ح * 1265 - 1971'
+    url: https://archive.org/download/FP3129/gamios03.pdf
+  - label: 'الجزء الرابع: خ - ز * 1972 - 2978'
+    url: https://archive.org/download/FP3129/gamios04.pdf
+  - label: 'الجزء الخامس: س - ص 1 * 2979 - 4063'
+    url: https://archive.org/download/FP3129/gamios05.pdf
+  - label: 'الجزء السادس: ص 2 * 4064 - 4976'
+    url: https://archive.org/download/FP3129/gamios06.pdf
+  - label: 'الجزء السابع: ص 3 - ظ * 4977 - 5822'
+    url: https://archive.org/download/FP3129/gamios07.pdf
+  - label: 'الجزء الثامن: ع - ف 1 * 5823 - 6515'
+    url: https://archive.org/download/FP3129/gamios08.pdf
+  - label: 'الجزء التاسع: ف 2 * 6516 - 7452'
+    url: https://archive.org/download/FP3129/gamios09.pdf
+  - label: 'الجزء العاشر: ف 3 - ل * 7453 - 8465'
+    url: https://archive.org/download/FP3129/gamios10.pdf
+  - label: 'الجزء الحادي عشر: م - اللواحق * 8466 - 9523'
+    url: https://archive.org/download/FP3129/gamios11.pdf
+  - label: 'المجلد الثاني عشر : تتمة جامع الأصول'
+    url: https://archive.org/download/FP3129/gamios12.pdf
 - slug: nsb-alraya-lahadyth-alhdaya
   kind: book
   title: نصب الراية لأحاديث الهداية
@@ -153,7 +203,18 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/نصب-الراية-لأحاديث-الهداية-مع-حاشيته-النفيسة-المهمة-بغية-الألمعي-ويليه-منية-الألمعي-ط-الأوقاف-السعودية-9b69ed1402e141ff8a685d2242f6a8cc
+  - label: 'المجلد الأول: الطهارات - الصلاة'
+    url: https://archive.org/download/FP15929/01_15929.pdf
+  - label: 'مقدمة التحقيق'
+    url: https://archive.org/download/FP15929/01_15929p.pdf
+  - label: 'المجلد الثاني: تابع الصلاة - الصوم'
+    url: https://archive.org/download/FP15929/02_15930.pdf
+  - label: 'المجلد الثالث: الحج - الوقف'
+    url: https://archive.org/download/FP15929/03_15931.pdf
+  - label: 'المجلد الرابع: البيوع - مسائل شتى'
+    url: https://archive.org/download/FP15929/04_15932-1.pdf
+  - label: 'منية الألمعي'
+    url: https://archive.org/download/FP15929/04_15932-2.pdf
 - slug: albdr-almnyr-fy-tkhryj-ahadyth-alshrh-alkbyr
   kind: book
   title: البدر المنير في تخريج أحاديث الشرح الكبير
@@ -161,7 +222,64 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/البدر-المنير-في-تخريج-أحاديث-الشرح-الكبير-ط-العاصمة-7049ac1d3e894dc6b6e186cde00c7da5
+  - label: 'مقدمة مجلد 3'
+    url: https://archive.org/download/FP98621/03_98623p.pdf
+  - label: 'الجزء الأول: الدراسة والتحقيق'
+    url: https://archive.org/download/FP98621/01_98621.pdf
+  - label: 'الجزء الثاني: الطهارة * 1 - 44'
+    url: https://archive.org/download/FP98621/02_98622.pdf
+  - label: 'الجزء الثالث: تابع الطهارة * 45 - 89'
+    url: https://archive.org/download/FP98621/03_98623.pdf
+  - label: 'الجزء الرابع: تابع الطهارة 90 - 158'
+    url: https://archive.org/download/FP98621/04_98624.pdf
+  - label: 'الجزء الخامس: تابع الطهارة - الحيض * 159 - 235'
+    url: https://archive.org/download/FP98621/05_98625.pdf
+  - label: 'الجزء السادس: الصلاة * 236 - 326'
+    url: https://archive.org/download/FP98621/06_98626.pdf
+  - label: 'الجزء السابع: تابع الصلاة * 327 - 354'
+    url: https://archive.org/download/FP98621/07_98627.pdf
+  - label: 'الجزء الثامن: تابع الصلاة * 355 - 426'
+    url: https://archive.org/download/FP98621/08_98628.pdf
+  - label: 'الجزء التاسع: تابع الصلاة * 427 - 500'
+    url: https://archive.org/download/FP98621/09_98629.pdf
+  - label: 'الجزء العاشر: تابع الصلاة * 501 - 576'
+    url: https://archive.org/download/FP98621/10_98630.pdf
+  - label: 'الجزء الحادي عشر: الجماعة - الجمعة * 577 - 708'
+    url: https://archive.org/download/FP98621/11_98631.pdf
+  - label: 'الجزء الثاني عشر: صلاة الخوف - الجنائز * 709 - 810'
+    url: https://archive.org/download/FP98621/12_98632.pdf
+  - label: 'الجزء الثالث عشر: الجنائز - الزكاة * 811 - 903'
+    url: https://archive.org/download/FP98621/13_98633.pdf
+  - label: 'الجزء الرابع عشر: تابع الزكاة - الصيام * 904 - 1047'
+    url: https://archive.org/download/FP98621/14_98634.pdf
+  - label: 'الجزء الخامس عشر: الإعتكاف - الحج * 1048 - 1226'
+    url: https://archive.org/download/FP98621/15_98635.pdf
+  - label: 'الجزء السادس عشر: تابع الحج - السلم * 1227 - 1383'
+    url: https://archive.org/download/FP98621/16_98636.pdf
+  - label: 'الجزء السابع عشر: تابع السلم - اللقيط * 1384 - 1536'
+    url: https://archive.org/download/FP98621/17_98637.pdf
+  - label: 'الجزء الثامن عشر: الفرائض - النكاح * 1537 - 1707'
+    url: https://archive.org/download/FP98621/18_98638.pdf
+  - label: 'الجزء التاسع عشر: تابع النكاح - الكفارات * 1708 - 1862'
+    url: https://archive.org/download/FP98621/19_98639.pdf
+  - label: 'الجزء العشرون: اللعان - حد الزنا * 1863 - 2075'
+    url: https://archive.org/download/FP98621/20_98640.pdf
+  - label: 'الجزء الحادي والعشرون: القذف - السير * 2076 - 2152'
+    url: https://archive.org/download/FP98621/21_98641.pdf
+  - label: 'الجزء الثاني والعشرون: السير - المهادنة * 2153 - 2276'
+    url: https://archive.org/download/FP98621/22_98642.pdf
+  - label: 'الجزء الثالث والعشرون: الصيد والذبائح - الأطعمة * 2277 - 2355'
+    url: https://archive.org/download/FP98621/23_98643.pdf
+  - label: 'الجزء الرابع والعشرون: الأطعمة - القضاء * 2356 - 2465'
+    url: https://archive.org/download/FP98621/24_98644.pdf
+  - label: 'الجزء الخامس والعشرون: القضاء - الشهادات * 2466 - 2531'
+    url: https://archive.org/download/FP98621/25_98645.pdf
+  - label: 'الجزء السادس والعشرون: الشهادات - أمهات الأولاد * 2532 - 2574'
+    url: https://archive.org/download/FP98621/26_98646.pdf
+  - label: 'الجزء السابع والعشرون: الفهارس 1'
+    url: https://archive.org/download/FP98621/27_98647.pdf
+  - label: 'الجزء الثامن والعشرون: الفهارس 2'
+    url: https://archive.org/download/FP98621/28_98648.pdf
 - slug: altlkhys-alhbyr-fy-tkhryj-ahadyth-alrafay-alkbyr
   kind: book
   title: التلخيص الحبير في تخريج أحاديث الرافعي الكبير
@@ -169,7 +287,14 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/تلخيص-الحبير-ط-قرطبة-2d11cfecfde843e692fe2cd5dbd60656
+  - label: 'الجزء الأول: الطهارة - الصلاة * 1 - 469'
+    url: https://archive.org/download/fp23101_202505/thtark1.pdf
+  - label: 'الجزء الثاني: تابع الصلاة - الحج * 470 - 1122'
+    url: https://archive.org/download/fp23101_202505/thtark2.pdf
+  - label: 'الجزء الثالث: البيوع - العدد * 1123 - 1829'
+    url: https://archive.org/download/fp23101_202505/thtark3.pdf
+  - label: 'الجزء الرابع: تابع العدد - أمهات الأولاد * 1830 - 2743'
+    url: https://archive.org/download/fp23101_202505/thtark4.pdf
 - slug: tnqyh-althqyq-fy-ahadyth-altalyq
   kind: book
   title: تنقيح التحقيق في أحاديث التعليق
@@ -177,7 +302,18 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/تنقيح-التحقيق-في-أحاديث-التعليق-ابن-عبد-الهادي-68197d1e7917434e99d84fd8560c00e6
+  - label: 'الجزء الأول: الطهارة'
+    url: https://archive.org/download/fp77126_202601/ttat1.pdf
+  - label: 'التقديم والمقدمة'
+    url: https://archive.org/download/fp77126_202601/ttat1p.pdf
+  - label: 'الجزء الثاني: الصلاة'
+    url: https://archive.org/download/fp77126_202601/ttat2.pdf
+  - label: 'الجزء الثالث: الزكاة - الصيام - الحج'
+    url: https://archive.org/download/fp77126_202601/ttat3.pdf
+  - label: 'الجزء الرابع: البيوع - النكاح - الجنايات'
+    url: https://archive.org/download/fp77126_202601/ttat4.pdf
+  - label: 'الجزء الخامس: الأشربة - السبق'
+    url: https://archive.org/download/fp77126_202601/ttat5.pdf
 - slug: irwa-alghlyl-fy-tkhryj-ahadyth-mnar-alsbyl
   kind: book
   title: إرواء الغليل في تخريج أحاديث منار السبيل
@@ -185,7 +321,24 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/إرواء-الغليل-في-تخرج-أحاديث-منار-السبيل-3545244b658c456babd8041b5862e681
+  - label: 'الجزء الأول: الطهارة * 1 - 295'
+    url: https://archive.org/download/FP25781/erwaa1.pdf
+  - label: 'الجزء الثاني: الصلاة * 296 - 562'
+    url: https://archive.org/download/FP25781/erwaa2.pdf
+  - label: 'الجزء الثالث: تابع الصلاة - الزكاة * 563 - 900'
+    url: https://archive.org/download/FP25781/erwaa3.pdf
+  - label: 'الجزء الرابع: الصيام - الحج * 901 - 11811'
+    url: https://archive.org/download/FP25781/erwaa4.pdf
+  - label: 'الجزء الخامس: الجهاد - الغصب * 1182 - 1548'
+    url: https://archive.org/download/FP25781/erwaa5.pdf
+  - label: 'الجزء السادس: تابع الغصب - النكاح * 1549 - 1942'
+    url: https://archive.org/download/FP25781/erwaa6.pdf
+  - label: 'الجزء السابع: تابع النكاح - الحدود * 1945 - 2336'
+    url: https://archive.org/download/FP25781/erwaa7.pdf
+  - label: 'الجزء الثامن: تابع الحدود * 2337 - 2707'
+    url: https://archive.org/download/FP25781/erwaa8.pdf
+  - label: 'الجزء التاسع: الفهارس'
+    url: https://archive.org/download/FP25781/erwaa9.pdf
 - slug: slsla-alahadyth-aldayfa-walmwdwaa
   kind: book
   title: سلسلة الأحاديث الضعيفة والموضوعة
@@ -193,4 +346,33 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/سلسلة-الأحاديث-الضعيفة-والموضوعة-c3a0c6a9fbad4fbdae8eefb24ebc72ab
+  - label: 'المجلد الأول: 1 - 500'
+    url: https://archive.org/download/WAQdaifaa/daifaa01.pdf
+  - label: 'المجلد الثاني: 501 - 1000'
+    url: https://archive.org/download/WAQdaifaa/daifaa02.pdf
+  - label: 'المجلد الثالث: 1001 - 1500'
+    url: https://archive.org/download/WAQdaifaa/daifaa03.pdf
+  - label: 'المجلد الرابع: 1501 - 2000'
+    url: https://archive.org/download/WAQdaifaa/daifaa04.pdf
+  - label: 'المجلد الخامس: 2001 - 2500'
+    url: https://archive.org/download/WAQdaifaa/daifaa05.pdf
+  - label: 'المجلد السادس: 2501 - 3000'
+    url: https://archive.org/download/WAQdaifaa/daifaa06.pdf
+  - label: 'المجلد السابع: 3001 - 3500'
+    url: https://archive.org/download/WAQdaifaa/daifaa07.pdf
+  - label: 'المجلد الثامن: 3501 - 4000'
+    url: https://archive.org/download/WAQdaifaa/daifaa08.pdf
+  - label: 'المجلد التاسع: 4001 - 4500'
+    url: https://archive.org/download/WAQdaifaa/daifaa09.pdf
+  - label: 'المجلد العاشر: 4501 - 5000'
+    url: https://archive.org/download/WAQdaifaa/daifaa10.pdf
+  - label: 'المجلد الحادي عشر: 5001 - 5500'
+    url: https://archive.org/download/WAQdaifaa/daifaa11.pdf
+  - label: 'المجلد الثاني عشر: 5501 - 6000'
+    url: https://archive.org/download/WAQdaifaa/daifaa12.pdf
+  - label: 'المجلد الثالث عشر: 6001 - 6500'
+    url: https://archive.org/download/WAQdaifaa/daifaa13.pdf
+  - label: 'المجلد الرابع عشر: 6501 - 7162'
+    url: https://archive.org/download/WAQdaifaa/daifaa14.pdf
+  - label: 'مجلد 15'
+    url: https://archive.org/download/WAQdaifaa/daifaa14-2a.pdf

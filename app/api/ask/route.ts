@@ -76,9 +76,9 @@ export async function POST(req: Request) {
         console.error("ask failed:", e instanceof Error ? e.name : "unknown", e instanceof Error ? e.message.slice(0, 200) : "");
         result = { outcome: "error", blocks: [], nearby: [], generated: false, chunkIds: [] };
       }
-      const id = await save(user.id, conv, body.question, result, brain.usage(), Date.now() - began).catch(() => null);
+      await save(user.id, conv, body.question, result, brain.usage(), Date.now() - began).catch(() => {});
       if (result.outcome === "error") await asService((q) => q("select return_question($1)", [user.id])).catch(() => {});
-      send({ done: true, conversationId: conv, messageId: id, outcome: result.outcome, blocks: result.blocks, nearby: result.nearby, science: result.science ?? null, generated: result.generated });
+      send({ done: true, conversationId: conv, outcome: result.outcome, blocks: result.blocks, nearby: result.nearby, science: result.science ?? null, generated: result.generated });
       try {
         ctl.close();
       } catch {
@@ -89,14 +89,13 @@ export async function POST(req: Request) {
   return new Response(stream, { headers: { "content-type": "application/x-ndjson; charset=utf-8", "cache-control": "no-store" } });
 }
 
-function save(user: string, conv: string, question: string, r: Result, us: Usage[], ms: number): Promise<number> {
+function save(user: string, conv: string, question: string, r: Result, us: Usage[], ms: number): Promise<void> {
   const sum = (k: "input" | "output") => us.reduce((s, u) => s + u[k], 0);
   return asService(async (q) => {
     await q("insert into messages (conversation_id, user_id, role, blocks) values ($1,$2,'user',$3::jsonb)", [conv, user, JSON.stringify([{ text: question, citations: [] }])]);
-    const [row] = await q<{ id: number }>(
+    await q(
       `insert into messages (conversation_id, user_id, role, blocks, outcome, model, input_tokens, output_tokens, latency_ms, retrieved_chunk_ids, cost_usd)
-       values ($1,$2,'assistant',$3::jsonb,$4,$5,$6,$7,$8,$9::bigint[],$10) returning id`,
+       values ($1,$2,'assistant',$3::jsonb,$4,$5,$6,$7,$8,$9::bigint[],$10)`,
       [conv, user, JSON.stringify(r.blocks), r.outcome, r.generated ? ai.answerModel : ai.smallModel, sum("input"), sum("output"), ms, r.chunkIds, costUsd(us).toFixed(6)]);
-    return row.id;
   });
 }

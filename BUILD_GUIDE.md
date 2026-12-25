@@ -120,8 +120,7 @@ Accounts and keys (`.env.local`, never committed): Supabase, Anthropic API, Goog
   (public)/             home, sciences, science page, about, sources & rights
   (learn)/learn/lesson/[id]   video + transcript
   (learn)/learn/book/[slug]   reader
-  (learn)/dashboard, notes, search, assistant
-  admin/                content review, reports, unanswered questions
+  (learn)/account, learn (lesson, book, series)
   api/ask, api/progress, api/lessons/[id]/transcript, api/books/[slug]/pages
 /components  /lib        ui, db, ai, youtube, progress
 /messages/ar.json
@@ -749,6 +748,8 @@ Size estimate: about 2,000 lecture hours plus 150 books is roughly 60 million to
 
 ## 8. Screens
 
+> The dashboard, notes, past-conversations and admin pages were removed at the owner's request in December 2026. Mentions of them elsewhere in this guide are history. Owner tasks are done with the SQL in SETUP.md.
+
 ### 8.1 Design
 
 Calm, readable, scholarly, and original. The idea is in the name: المعارج are ascents, so the roadmap climbs.
@@ -766,13 +767,12 @@ Calm, readable, scholarly, and original. The idea is in the name: المعارج
 | **الرئيسية** | For a returning student, «تابع من حيث توقفت» first. Then sciences by group: title, stages count, total hours, progress. One sentence explaining the app |
 | **صفحة العلم** | Summary, author's note, prerequisites with links, then the stage path |
 | **Stage path** | On desktop, stages rise step by step from bottom-right to top-left; on mobile, a vertical list. Stage 1 always comes first in the HTML. Each stage opens to its groups. Choice groups say «اختر ١ من ٣» and let the student pick. Optional and reference items are folded under «للتوسع» |
-| **الدرس** | Player; transcript beside it on desktop and below on mobile; tabs: التفريغ، الملاحظات، دروس السلسلة، اسأل المعلّم. The current transcript line is highlighted. Pressing a line seeks the video. Auto-scroll stops when the student scrolls and returns with «عُد إلى الموضع الحالي» |
-| **الكتاب** | Page text with printed page number and volume, contents drawer, search in the book, font size, notes on selected text. Previous/next plus «اذهب إلى صفحة». If we only have a permitted PDF, use PDF.js in the same frame |
-| **المعلّم المساعد** | Side panel in a lesson or book, and a tab on a science page. Shows «تسأل الآن في: …». Button «ابحث في مراجع أوسع», never shown in الفقه. In الفقه the title is «مساعد فهم الكتاب» or «مساعد فهم الدرس», and it appears only inside a book or lesson. Past conversations are grouped by topic |
-| **لوحتي** | Enrolled sciences, next step for each, weekly minutes against the student's own goal, notes |
+| **الدرس** | Player; transcript beside it on desktop and below on mobile; tabs: التفريغ، دروس السلسلة، اسأل المعلّم. The current transcript line is highlighted. Pressing a line seeks the video. Auto-scroll stops when the student scrolls and returns with «عُد إلى الموضع الحالي» |
+| **الكتاب** | Page text with printed page number and volume, contents drawer, search in the book, font size. Previous/next plus «اذهب إلى صفحة». If we only have a permitted PDF, use PDF.js in the same frame |
+| **المعلّم المساعد** | Side panel in a lesson or book, and a tab on a science page. Shows «تسأل الآن في: …». Button «ابحث في مراجع أوسع», never shown in الفقه. In الفقه the title is «مساعد فهم الكتاب» or «مساعد فهم الدرس», and it appears only inside a book or lesson. |
 | **البحث** | Results grouped: علوم، كتب، دروس، داخل النصوص. Text hits open at the exact place |
 
-Browsing works without an account. Saving notes and using the assistant need one. A guest's progress is kept in the browser and merged on sign-up: union of ranges, latest position wins.
+Browsing works without an account. Using the assistant needs one. A guest's progress is kept in the browser and merged on sign-up: union of ranges, latest position wins.
 
 Design every state: loading, empty, error, offline, topic coming soon, video removed, no transcript, book not available in the app.
 
@@ -795,7 +795,7 @@ The video plays in our page, but YouTube's logo and its link stay visible. That 
 
 Put all of this in pure functions in `lib/progress`, with unit tests.
 
-- **Lesson.** While playing, record the time every 5 seconds. Merge into `watched` ranges, counting only continuous play, so skipping ahead doesn't count. Complete when 90% has been watched, or when the student presses «أنهيت الدرس». Save every 15 seconds, on pause, and on leaving the page (`sendBeacon`).
+- **Lesson.** While playing, record the time every 5 seconds. Merge into `watched` ranges, counting only continuous play, so skipping ahead doesn't count. Complete when 90% has been watched, or when the student presses «أنهيت الدرس». The student can take the mark back; a lesson already watched to the end then starts over. Save every 15 seconds, on pause, and on leaving the page (`sendBeacon`).
 - **Book.** A page counts as read after 10 seconds in view. The item is complete when 95% of its range is read, or marked by hand.
 - **Memorise items** and `link_only` items are completed by hand.
 - **Item progress** is 0 to 1. A series item is watched seconds divided by total seconds of available lessons in range. Unavailable videos leave the calculation.

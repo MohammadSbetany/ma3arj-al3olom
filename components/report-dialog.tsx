@@ -4,9 +4,9 @@ import { Flag, X } from "lucide-react";
 import { useState } from "react";
 import { m } from "@/lib/i18n";
 
-type Kind = "broken_video" | "text_error" | "wrong_answer" | "rights" | "other";
+type Kind = "broken_video" | "text_error" | "rights" | "other";
 
-export function ReportDialog({ target, kinds, className = "" }: { target: { lessonId?: number; resourceId?: number; messageId?: number }; kinds: Kind[]; className?: string }) {
+export function ReportDialog({ target, kinds, className = "" }: { target: { lessonId?: number; resourceId?: number }; kinds: Kind[]; className?: string }) {
   const [state, setState] = useState<"idle" | "busy" | "sent" | "failed">("idle");
   async function send(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();

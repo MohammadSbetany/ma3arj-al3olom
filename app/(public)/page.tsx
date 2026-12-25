@@ -3,7 +3,7 @@ import { ContinueCard } from "@/components/continue-card";
 import { Stairs } from "@/components/stairs";
 import { getUser } from "@/lib/auth";
 import { getHome, type HomeScience } from "@/lib/catalog";
-import { enrolledProgress } from "@/lib/dashboard";
+import { enrolledProgress, type ScienceProgress } from "@/lib/enrolled";
 import { count, fmt, m } from "@/lib/i18n";
 import { lastPlace } from "@/lib/last";
 
@@ -12,7 +12,7 @@ export default async function Home() {
   const [roots, last, mine] = await Promise.all([
     getHome(user?.id ?? null),
     user ? lastPlace(user.id) : null,
-    user ? enrolledProgress(user.id) : new Map<number, { steps: (number | null)[]; total: number | null }>(),
+    user ? enrolledProgress(user.id) : new Map<number, ScienceProgress>(),
   ]);
   if (!roots.length) return <p className="wrap py-16">{m.home.empty}</p>;
   return (
@@ -44,7 +44,7 @@ export default async function Home() {
   );
 }
 
-function Science({ s, mine }: { s: HomeScience; mine?: { steps: (number | null)[]; total: number | null } }) {
+function Science({ s, mine }: { s: HomeScience; mine?: ScienceProgress }) {
   const steps = mine?.steps ?? Array<number | null>(Math.min(s.stages, 8)).fill(0);
   const body = (
     <>

@@ -3,13 +3,13 @@ import { cookies, headers } from "next/headers";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { getUser, LOCAL_COOKIE, localSignIn } from "@/lib/auth";
-import { asService, asVisitor } from "@/lib/db";
+import { asService } from "@/lib/db";
 import { hasSupabase, isLocalMode } from "@/lib/env";
 import { m } from "@/lib/i18n";
 import { supabaseAdmin, supabaseServer } from "@/lib/supabase";
 
 const str = (f: FormData, k: string) => String(f.get(k) ?? "").trim();
-const safeNext = (s: string) => (s.startsWith("/") && !s.startsWith("//") && !s.startsWith("/\\") ? s : "/dashboard");
+const safeNext = (s: string) => (s.startsWith("/") && !s.startsWith("//") && !s.startsWith("/\\") ? s : "/");
 
 async function origin() {
   const h = await headers();
@@ -51,14 +51,6 @@ export async function saveName(f: FormData) {
   if (!user) return;
   await asService((q) => q("update profiles set display_name = $2 where user_id = $1", [user.id, str(f, "name").slice(0, 60) || null]));
   revalidatePath("/", "layout");
-}
-
-export async function setGoal(f: FormData) {
-  const user = await getUser();
-  const n = Math.floor(Number(f.get("minutes")));
-  if (!user || !Number.isFinite(n) || n < 0 || n > 5000) return;
-  await asVisitor(user.id, (q) => q("update enrollments set weekly_minutes = $2 where science_id = $1", [Number(f.get("science")), n || null]));
-  revalidatePath("/dashboard");
 }
 
 /** Removes the account; every learner row goes with it through the database's cascades. */

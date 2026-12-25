@@ -5,7 +5,7 @@ import { asService, asVisitor } from "./db";
 import { hasSupabase, isLocalMode } from "./env";
 import { supabaseServer } from "./supabase";
 
-export type User = { id: string; name: string | null; isAdmin: boolean };
+export type User = { id: string; name: string | null };
 export const LOCAL_COOKIE = "maarij_local_user";
 
 async function userId(): Promise<string | null> {
@@ -22,27 +22,21 @@ export const getUser = cache(async (): Promise<User | null> => {
   const id = await userId();
   if (!id) return null;
   const [p] = await asVisitor(id, (q) =>
-    q<{ display_name: string | null; is_admin: boolean }>("select display_name, is_admin from profiles where user_id = $1", [id]),
+    q<{ display_name: string | null }>("select display_name from profiles where user_id = $1", [id]),
   );
-  return p ? { id, name: p.display_name, isAdmin: p.is_admin } : null;
+  return p ? { id, name: p.display_name } : null;
 });
-
-export async function requireAdmin(): Promise<User> {
-  const u = await getUser();
-  if (!u?.isAdmin) throw new Error("forbidden");
-  return u;
-}
 
 /** Local mode only: a named user without a password, on the owner's own computer. */
 export async function localSignIn(name: string): Promise<string> {
   if (!isLocalMode) throw new Error("local sign-in is disabled");
   return asService(async (q) => {
-    const email = `${name.trim().toLowerCase().replace(/[@\s]+/g, "-").slice(0, 60)}@local`;
-    const [{ n }] = await q<{ n: number }>("select count(*)::int n from auth.users");
+    const key = name.trim().toLowerCase().replace(/[@\s]+/g, "-").slice(0, 60);
+    const email = `${key}@local`;
     const [u] = await q<{ id: string }>(
       "insert into auth.users (email) values ($1) on conflict (email) do update set email = excluded.email returning id", [email]);
-    await q("update profiles set display_name = coalesce(nullif(display_name,''), $2), is_admin = is_admin or $3 where user_id = $1",
-      [u.id, name.trim().slice(0, 60), n === 0]);
+    // a new profile is named after the email; keep a name the learner chose later
+    await q("update profiles set display_name = $2 where user_id = $1 and coalesce(display_name, '') in ('', $3)", [u.id, name.trim().slice(0, 60), key]);
     return u.id;
   });
 }

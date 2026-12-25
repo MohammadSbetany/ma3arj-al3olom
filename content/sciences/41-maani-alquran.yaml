@@ -56,7 +56,18 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/معاني-القرآن-وإعرابه-a666876c9f4d4df8bad13a28e2d70fa0
+  - label: 'المقدمة'
+    url: https://archive.org/download/fp8383_202503/01_8383p.pdf
+  - label: 'الجزء الأول: الفاتحة - آل عمران'
+    url: https://archive.org/download/fp8383_202503/01_8383.pdf
+  - label: 'الجزء الثاني: النساء - التوبة'
+    url: https://archive.org/download/fp8383_202503/02_8384.pdf
+  - label: 'الجزء الثالث: يونس - الحج'
+    url: https://archive.org/download/fp8383_202503/03_8385.pdf
+  - label: 'الجزء الرابع: المؤمنون - الأحقاف'
+    url: https://archive.org/download/fp8383_202503/04_8386.pdf
+  - label: 'الجزء الخامس: محمد - الناس'
+    url: https://archive.org/download/fp8383_202503/005_8387.pdf
 - slug: alqamws-alwjyz-lmaany-klmat-alqran-alkrym
   kind: book
   title: القاموس الوجيز لمعاني كلمات القرآن الكريم
@@ -64,4 +75,4 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/89080
+  - url: https://belief.univeyes.net/academy/quraan00000/quran007001/quran07592.doc

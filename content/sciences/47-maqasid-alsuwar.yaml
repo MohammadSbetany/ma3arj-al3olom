@@ -71,7 +71,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-اهداف-كل-سوره-ومقاصدها-pdf
+  - url: https://archive.org/download/20260831_20260831_1524/%D8%A3%D9%87%D8%AF%D8%A7%D9%81%20%D9%83%D9%84%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%88%D9%85%D9%82%D8%A7%D8%B5%D8%AF%D9%87%D8%A7%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%20%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87%20%D8%B4%D8%AD%D8%A7%D8%AA%D9%87%20%D9%85%D9%81%D9%87%D8%B1%D8%B3.pdf
 - slug: msaad-alnzr-llishraf-ala-mqasd-alswr
   kind: book
   title: مصاعد النظر للإشراف على مقاصد السور
@@ -79,7 +79,12 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/مصاعد-النظر-للإشراف-على-مقاصد-السور-07850674ca2640028568b573dea1e7c2
+  - label: 'مجلد 1'
+    url: https://archive.org/download/01-81578_202505/01_81578.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/01-81578_202505/02_81579.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/01-81578_202505/03_81580.pdf
 - slug: mqasd-alqran-alkrym-wmhtwyath-wkhsays-swrh-wfway
   kind: book
   title: مقاصد القرآن الكريم ومحتوياته وخصائص سوره وفوائدها
@@ -94,7 +99,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/93052
+  - url: https://belief.univeyes.net/academy/quraan00000/quran03002/quran03619.zip
 - slug: awl-mra-atdbr-alqran
   kind: book
   title: أول مرة أتدبر القرآن
@@ -110,7 +115,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-المحاور-الخمسة-للقرآن-الكريم-لمحمد-الغزالي-pdf
+  - url: https://archive.org/download/1115-pdf_202105/1115%20%D9%83%D8%AA%D8%A7%D8%A8%20%20%20%20pdf%20%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%88%D8%B1%20%D8%A7%D9%84%D8%AE%D9%85%D8%B3%D8%A9%20%D9%84%D9%84%D9%82%D8%B1%D8%A2%D9%86%20%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85%20-%20%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D8%BA%D8%B2%D8%A7%D9%84%D9%8A.pdf
 - slug: mqasd-alqran-alkrym
   kind: book
   title: مقاصد القرآن الكريم

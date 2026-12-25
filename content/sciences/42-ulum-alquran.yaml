@@ -147,7 +147,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-علوم-القران-تاريخه-وتصنيف-انواعه-pdf
+  - url: https://archive.org/download/044-pdf-pdf-../044%20%20%20%20pdf%20%20%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%AF%20%20_%20%20-%20%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%20%D8%A7%D9%84%D8%B7%D9%8A%D8%A7%D8%B1%20%20%20%20%20%20pdf%20%20%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%AF%20%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%20%D8%A7%D9%84%D8%B7%D9%8A%D8%A7%D8%B1%20%20%D8%B9%D9%84%D9%88%D9%85%20%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%20%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%87%20..%20%D9%88%D8%AA%D8%B5%D9%86%D9%8A%D9%81%20%D8%A3%D9%86%D9%88%D8%A7%D8%B9%D9%87.pdf
 - slug: mbahth-fy-alwm-alqran
   kind: book
   title: مباحث في علوم القرآن
@@ -203,7 +203,7 @@ resources:
   status: published
   link_note: بعنوان «شرح منظومة التفسير للزمزمي»
   links:
-  - url: https://www.noor-book.com/كتاب-000282-شرح-منظومه-التفسير-للزمزمي-كتاب-بي-دي-اف-pdf
+  - url: https://archive.org/download/rain_bow2020_yahoo_20181224/%D8%B1%D8%BA%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AA%D9%8A%D8%B3%D9%8A%D8%B1%20%D9%81%D9%8A%20%D8%B4%D8%B1%D8%AD%20%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9%20%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1%20%D9%84%D9%84%D8%B2%D9%85%D8%B2%D9%85%D9%8A.pdf
 - slug: shrh-mnzwma-alzmzmy
   kind: video_series
   title: شرح منظومة الزمزمي
@@ -218,7 +218,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-الايات-المنسوخه-في-القران-الكريم-pdf
+  - url: https://archive.org/download/talib-al-ilm-569f53e1-676a-4a31-a82f-629a5e1c6f76/talib-al-ilm-569f53e1-676a-4a31-a82f-629a5e1c6f76.pdf
 - slug: alitqan-fy-alwm-alqran
   kind: book
   title: الإتقان في علوم القرآن
@@ -267,7 +267,16 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/البرهان-في-علوم-القرآن-ط-التراث-06e08628e96041bbba310910b5a4580d
+  - label: 'مقدمة مجلد 1'
+    url: https://archive.org/download/fp3565_202503/01_3565p.pdf
+  - label: 'مجلد 1'
+    url: https://archive.org/download/fp3565_202503/01_356.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/fp3565_202503/02_3566.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/fp3565_202503/03_3567.pdf
+  - label: 'مجلد 4'
+    url: https://archive.org/download/fp3565_202503/04_3568.pdf
 - slug: itqan-albrhan-fy-alwm-alqran
   kind: book
   title: إتقان البرهان في علوم القرآن
@@ -275,7 +284,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-إتقان-البرهان-في-علوم-القرآن-pdf
+  - url: https://archive.org/download/alfirdwsiy2018_gmail_442_201809/%D8%A5%D8%AA%D9%82%D8%A7%D9%86%20%D8%A7%D9%84%D8%A8%D8%B1%D9%87%D8%A7%D9%86%20%D9%81%D9%8A%20%D8%B9%D9%84%D9%88%D9%85%20%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%20%D8%8C%20%D8%A3.%D8%AF.%20%D9%81%D8%B6%D9%84%20%D8%AD%D8%B3%D9%86%20%D8%B9%D8%A8%D8%A7%D8%B3%20%20%D9%83%D8%AA%D8%A7%D8%A8%20%20%20%D8%A7%D9%82%D8%B1%D8%A7%20%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20442.pdf
 - slug: alwm-alqran-byn-albrhan-walitqan
   kind: book
   title: علوم القرآن بين البرهان والإتقان
@@ -292,7 +301,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/مناهل-العرفان-في-علوم-القرآن-dff3573a595f4c4995d8c00b2079f320
+  - label: 'المجلد الأول'
+    url: https://archive.org/download/FP60066/01_60066.pdf
+  - label: 'المجلد الثاني'
+    url: https://archive.org/download/FP60066/02_60067.pdf
 - slug: alamthal-fy-alqran
   kind: book
   title: الأمثال في القرآن
@@ -309,7 +321,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-الامثال-في-القران-الكريم-pdf
+  - url: https://archive.org/download/hekma_boook_aol_20170531_0456/%D8%A7%D9%84%D8%A3%D9%85%D8%AB%D8%A7%D9%84%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%20%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AC%D8%A7%D8%A8%D8%B1%20%D8%A7%D9%84%D9%81%D9%8A%D8%A7%D8%B6%20%D8%A7%D9%84%D9%85%D8%B9%D9%87%D8%AF%20%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%81%D9%83%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A.pdf
 - slug: qss-alqran-alkrym
   kind: book
   title: قصص القرآن الكريم
@@ -324,7 +336,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/87219
+  - url: https://belief.univeyes.net/academy/quraan00000/quran009001/quran09453.zip
 - slug: mnahj-albhth-waltalyf-fy-alqss-alqrany
   kind: book
   title: مناهج البحث والتأليف في القصص القرآني

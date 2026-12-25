@@ -27,8 +27,6 @@ const FORMS = {
   stage: { one: "مرحلة واحدة", two: "مرحلتان", few: "مراحل", many: "مرحلة" },
   ref: { one: "مرجع واحد", two: "مرجعان", few: "مراجع", many: "مرجعًا" },
   lesson: { one: "درس واحد", two: "درسان", few: "دروس", many: "درسًا" },
-  volume: { one: "مجلد واحد", two: "مجلدان", few: "مجلدات", many: "مجلدًا" },
-  hour: { one: "ساعة واحدة", two: "ساعتان", few: "ساعات", many: "ساعة" },
 } satisfies Record<string, Forms>;
 
 /** Arabic counting: 1, 2, 3-10, 11 and above. */

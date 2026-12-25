@@ -103,7 +103,7 @@ resources:
   status: published
   link_note: مطبوع بعنوان «فصول في فقه العربية»
   links:
-  - url: https://www.noor-book.com/كتاب-4394-كتاب-فصول-في-فقه-العربيه-رمضان-عبد-التواب-منسق-pdf
+  - url: https://archive.org/download/4394pdf-/4394%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20%20%20pdf%20%20%20%D9%81%D8%B5%D9%88%D9%84%20%D9%81%D9%8A%20%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%E2%80%93%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%A8%20-%20%D9%85%D9%86%D8%B3%D9%82.pdf
 - slug: fqh-allgha
   kind: book
   title: فقه اللغة
@@ -111,7 +111,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-فقه-اللغه-وافي-pdf
+  - url: https://archive.org/download/ar113lang107/%D8%B9%D9%84%D9%8A%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%88%D8%A7%D8%AD%D8%AF%20%D9%88%D8%A7%D9%81%D9%8A-%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D9%84%D8%BA%D8%A9.pdf
 - slug: alsahby-fy-fqh-allgha
   kind: book
   title: الصاحبي في فقه اللغة
@@ -150,7 +150,12 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/المزهر-في-علوم-اللغة-وأنواعها-b45fdfb0503d4ed991cdc5f3ee914a35
+  - label: 'مقدمة'
+    url: https://archive.org/download/fp78578_202507/01_78578p.pdf
+  - label: 'مجلد 1'
+    url: https://archive.org/download/fp78578_202507/01_78578.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/fp78578_202507/02_78579.pdf
 - slug: alkhsays
   kind: book
   title: الخصائص
@@ -159,4 +164,11 @@ resources:
   status: published
   archive_org_id: '2_20260211_20260211_2130'
   links:
-  - url: https://archive.org/details/2_20260211_20260211_2130
+  - label: ج1
+    url: https://archive.org/download/2_20260211_20260211_2130/%D8%A7%D9%84%D8%AE%D8%B5%D8%A7%D8%A6%D8%B5%20%D9%84%D8%A7%D8%A8%D9%86%20%D8%AC%D9%86%D9%8A%201.pdf
+  - label: ج2
+    url: https://archive.org/download/2_20260211_20260211_2130/%D8%A7%D9%84%D8%AE%D8%B5%D8%A7%D8%A6%D8%B5%20%D8%AC2.pdf
+  - label: ج3
+    url: https://archive.org/download/2_20260211_20260211_2130/%D8%A7%D9%84%D8%AE%D8%B5%D8%A7%D8%A6%D8%B5%20%D8%AC3.pdf
+  - label: ج4
+    url: https://archive.org/download/2_20260211_20260211_2130/%D8%A7%D9%84%D8%AE%D8%B5%D8%A7%D8%A6%D8%B5%20%D8%AC4.pdf

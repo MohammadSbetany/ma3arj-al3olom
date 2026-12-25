@@ -9,7 +9,6 @@ import { clock, fmt, m, num } from "@/lib/i18n";
 import { union } from "@/lib/progress/ranges";
 import { lessonDone, type Progress } from "@/lib/progress/rules";
 import { AssistantPanel } from "./assistant-panel";
-import { NotesPanel } from "./notes-panel";
 import { Player, type PlayerHandle, type Sample } from "./player";
 import { ReportDialog } from "./report-dialog";
 import { Transcript } from "./transcript";
@@ -49,7 +48,13 @@ export function LessonView({ data, signedIn, initial, startAt, aiReady }: { data
   }, [lesson.id]);
 
   const toggleDone = () => {
-    if (!saved?.done) record({ type: "lesson", id: lesson.id, position: Math.floor(player.current?.time() ?? 0), watched: saved?.watched ?? [], done: true, at: Date.now() });
+    if (saved?.done) {
+      // a lesson watched to its end would finish itself again at the next save, so it starts over
+      const length = lesson.durationS || player.current?.duration();
+      const over = !length || lessonDone(saved.watched, length);
+      if (over) player.current?.restart();
+      record({ type: "undo", id: lesson.id, position: over ? 0 : Math.floor(player.current?.time() ?? 0), watched: over ? [] : saved.watched, at: Date.now() });
+    } else record({ type: "lesson", id: lesson.id, position: Math.floor(player.current?.time() ?? 0), watched: saved?.watched ?? [], done: true, at: Date.now() });
   };
 
   // a guest's place lives in the browser, so wait for it before choosing where the video starts
@@ -83,8 +88,9 @@ export function LessonView({ data, signedIn, initial, startAt, aiReady }: { data
           <p className="text-soft">{resource.title}{resource.person && `، ${resource.person}`}{lessons.length > 1 && `، ${fmt(m.lesson.lessonOf, { n: at + 1, m: lessons.length })}`}</p>
           {resource.linkNote && <p className="text-sm text-soft">{resource.linkNote}</p>}
           <div className="mt-3 flex flex-wrap items-center gap-2">
-            {saved?.done ? <p className="flex min-h-11 items-center gap-2 px-1 font-medium text-green"><CircleCheck className="size-5" />{m.lesson.finished}</p>
-              : <button type="button" onClick={toggleDone} className="btn-line"><Check className="size-5" />{m.lesson.finish}</button>}
+            <button type="button" aria-pressed={Boolean(saved?.done)} onClick={toggleDone} title={saved?.done ? m.item.unmark : undefined} className={`btn-line ${saved?.done ? "border-green text-green" : ""}`}>
+              {saved?.done ? <CircleCheck className="size-5" /> : <Check className="size-5" />}{saved?.done ? m.lesson.finished : m.lesson.finish}
+            </button>
             {prev && <Link href={`/learn/lesson/${prev.id}`} className="btn-quiet"><ArrowRight className="size-4" />{m.lesson.prev}</Link>}
             {next && <Link href={`/learn/lesson/${next.id}`} className="btn-quiet">{m.lesson.next}<ArrowLeft className="size-4" /></Link>}
             <ReportDialog target={{ lessonId: lesson.id }} kinds={["broken_video", "text_error", "rights", "other"]} className="ms-auto" />
@@ -94,12 +100,11 @@ export function LessonView({ data, signedIn, initial, startAt, aiReady }: { data
 
       <Tabs.Root defaultValue={lessons.length > 1 ? "lessons" : "transcript"} className="flex min-w-0 flex-col px-4 sm:px-0 lg:sticky lg:top-20 lg:h-[calc(100dvh-6rem)]">
         <Tabs.List aria-label={lesson.title} className="flex gap-1 overflow-x-auto border-b border-line">
-          {(["transcript", "notes", "lessons", "ask"] as const).filter((t) => t !== "lessons" || lessons.length > 1).map((t) => (
+          {(["transcript", "lessons", "ask"] as const).filter((t) => t !== "lessons" || lessons.length > 1).map((t) => (
             <Tabs.Trigger key={t} value={t} className="min-h-12 shrink-0 border-b-2 border-transparent px-3 text-[0.95rem] text-soft hover:text-ink data-[state=active]:border-blue data-[state=active]:font-medium data-[state=active]:text-ink">{m.lesson[t]}</Tabs.Trigger>
           ))}
         </Tabs.List>
         <Tabs.Content value="transcript" className="min-h-0 flex-1"><Transcript lessonId={lesson.id} time={time} onSeek={seek} /></Tabs.Content>
-        <Tabs.Content value="notes" className="min-h-0 flex-1 overflow-y-auto"><NotesPanel signedIn={signedIn} lessonId={lesson.id} position={() => Math.floor(player.current?.time() ?? 0)} onSeek={seek} now={time} /></Tabs.Content>
         <Tabs.Content value="lessons" className="min-h-0 flex-1 overflow-y-auto"><LessonList lessons={lessons} current={lesson.id} progress={progress} /></Tabs.Content>
         <Tabs.Content value="ask" forceMount className="min-h-0 flex-1 data-[state=inactive]:hidden">
           {context ? <AssistantPanel signedIn={signedIn} ready={aiReady} mode={context.mode} topic={context.topicTitle} place={{ kind: "lesson", id: lesson.id, title: lesson.title }} position={() => Math.floor(player.current?.time() ?? 0)} /> : null}

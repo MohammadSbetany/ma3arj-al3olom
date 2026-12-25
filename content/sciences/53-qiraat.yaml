@@ -324,7 +324,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/94851
+  - url: https://belief.univeyes.net/academy/quraan00000/quran01003/quran01820.pdf
 - slug: almdkhl-ila-altaryf-balmshf-alshryf
   kind: book
   title: المدخل إلى التعريف بالمصحف الشريف
@@ -332,7 +332,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/مدخل-إلى-التعريف-بالمصحف-الشريف-88d09a989fbd4d3ca94f6aa597995ec7
+  - url: https://archive.org/download/FP153614/153614.pdf
 - slug: alwafy-fy-shrh-alshatbya
   kind: book
   title: الوافي في شرح الشاطبية
@@ -348,7 +348,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/فتح-الوصيد-في-شرح-القصيد-b2956c1f6ec9430c91be7aadff4c8808
+  - label: 'المجلد الأول'
+    url: https://archive.org/download/2504131201FP/01_fawashqa.pdf
+  - label: 'المجلد الثاني'
+    url: https://archive.org/download/2504131201FP/02_fawashqa.pdf
 - slug: aldra-alfryda-fy-shrh-alqsyda
   kind: book
   title: الدرة الفريدة في شرح القصيدة
@@ -363,7 +366,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/94653
+  - url: https://belief.univeyes.net/academy/quraan00000/quran002001/quran02018.zip
 - slug: ghyth-alnfa-fy-alqra-at-alsba
   kind: book
   title: غيث النفع في القراءات السبع
@@ -395,7 +398,26 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/المنح-الإلهية-في-جمع-القراءات-السبع-من-طريق-الشاطبية-25be5e2b8e1a4f6880f89507285a9b18
+  - label: 'المجلدان الأول والثاني: الفاتحة - الأنعام'
+    url: https://archive.org/download/fp38375_202503/01-02_38375.pdf
+  - label: 'المجلد الثالث: الأعراف - التوبة'
+    url: https://archive.org/download/fp38375_202503/03_142941.pdf
+  - label: 'المجلد الرابع: يونس - يوسف'
+    url: https://archive.org/download/fp38375_202503/04_142942.pdf
+  - label: 'المجلد الخامس: الرعد - الإسراء'
+    url: https://archive.org/download/fp38375_202503/05_142943.pdf
+  - label: 'المجلد السادس: الكهف - الأنبياء'
+    url: https://archive.org/download/fp38375_202503/06_142944.pdf
+  - label: 'المجلد السابع: الحج - الشعراء'
+    url: https://archive.org/download/fp38375_202503/07_142945.pdf
+  - label: 'المجلد الثامن: النمل - الأحزاب'
+    url: https://archive.org/download/fp38375_202503/08_142946.pdf
+  - label: 'المجلد التاسع: سبأ - فصلت'
+    url: https://archive.org/download/fp38375_202503/09_142947.pdf
+  - label: 'المجلد العاشر: الشورى - الحديد'
+    url: https://archive.org/download/fp38375_202503/10_142948.pdf
+  - label: 'المجلد الحادي عشر: المجادلة - الناس'
+    url: https://archive.org/download/fp38375_202503/11_142949.pdf
 - slug: althfa-almrdya-mn-tryq-alshatbya
   kind: book
   title: التحفة المرضية من طريق الشاطبية
@@ -441,7 +463,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-عبير-من-التحبير-في-القراءات-الثلاث-المتممه-للقراءات-العشر-ابو-جعفر-ويعقوب-وخلف-العاشر-pdf
+  - url: https://archive.org/download/Zakaria_20170831_1452/%D8%B9%D8%A8%D9%8A%D8%B1%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AA%D8%AD%D8%A8%D9%8A%D8%B1%20-%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%82%D8%B1%D8%A7%20%D8%A1%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%20%D8%A7%D9%84%D9%85%D8%AA%D9%85%D9%85%D8%A9%20%D9%84%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B9%D8%B4%D8%B1.pdf
 - slug: hlya-alsfra-albrra-fyma-zadth-altyba-ala-alshatb
   kind: book
   title: حلية السفرة البررة فيما زادته الطيبة على الشاطبية والدرة
@@ -465,7 +487,12 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/النشر-في-القراءات-العشر-34bf7b29b70541bab438687f8efbf181
+  - label: 'المقدمة'
+    url: https://archive.org/download/35149waq/35149p.pdf
+  - label: 'الجزء الأول'
+    url: https://archive.org/download/35149waq/35149.pdf
+  - label: 'الجزء الثاني'
+    url: https://archive.org/download/35149waq/35099.pdf
 - slug: albshra-fy-tysyr-alqra-at-alashr-alkbra
   kind: book
   title: البشرى في تيسير القراءات العشر الكبرى
@@ -473,7 +500,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-البشرى-في-تيسير-القراءات-العشر-الكبرى-pdf
+  - url: https://archive.org/download/00463-pdf-14/00463%20%D9%83%D8%AA%D8%A7%D8%A8%20%20%20%20%20pdf%20%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%20%D9%85%D8%AD%D9%85%D8%AF%20%20%D9%86%D8%A8%D9%87%D8%A7%D9%86%20%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%20%20%20%20%20%2014-%20%D8%A7%D9%84%D8%A8%D8%B4%D8%B1%D9%89%20%D9%81%D9%8A%20%D8%AA%D9%8A%D8%B3%D9%8A%D8%B1%20%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%20%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89%20%D9%84%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D9%86%D8%A8%D9%87%D8%A7%D9%86%20%D9%85%D8%B5%D8%B1%D9%8A%20%D8%B1%D8%AD%D9%85%D9%87%20%D8%A7%D9%84%D9%84%D9%87.pdf
 - slug: fryda-aldhr-fy-tasyl-wjma-alqra-at-alashr
   kind: book
   title: فريدة الدهر في تأصيل وجمع القراءات العشر
@@ -481,7 +508,14 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/فريدة-الدهر-في-تأصيل-وجمع-القراءات-العشر-f1936564c15c446db27e7480015d929b
+  - label: 'مجلد 1'
+    url: https://archive.org/download/FP66545/fridad1.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/FP66545/fridad2.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/FP66545/fridad3.pdf
+  - label: 'مجلد 4'
+    url: https://archive.org/download/FP66545/fridad4.pdf
 - slug: alqra-at-alshadha-wtwjyhha-mn-lgha-alarb
   kind: book
   title: القراءات الشاذة وتوجيهها من لغة العرب
@@ -507,7 +541,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/92033
+  - url: https://belief.univeyes.net/academy/quraan00000/quran104001/quran04638.pdf
 - slug: jama-asanyd-abn-aljzry
   kind: book
   title: جامع أسانيد ابن الجزري
@@ -533,7 +567,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/غاية-النهاية-في-طبقات-القرآء--ط-العلمية-a9d07e0404634574ac477cd689567103
+  - label: 'الجزء الأول: أ - ع'
+    url: https://archive.org/download/waq88395/01_88395.pdf
+  - label: 'الجزء الثاني: غ - ي'
+    url: https://archive.org/download/waq88395/02_88396.pdf
 - slug: alwqf-walabtda-wslthma-balmana-fy-alqran-alkrym
   kind: book
   title: الوقف والابتداء وصلتهما بالمعنى في القرآن الكريم
@@ -548,7 +585,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/87865
+  - url: https://belief.univeyes.net/academy/quraan00000/quran08002/quran08807.pdf
 - slug: mnar-alhda-fy-byan-alwqf-walabtda
   kind: book
   title: منار الهدى في بيان الوقف والابتداء
@@ -564,7 +601,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/86063
+  - url: https://belief.univeyes.net/academy/quraan00000/quran010001/quran10609.pdf
 - slug: tamlat-hwl-thryrat-alalma-llqra-at-almtwatra
   kind: book
   title: تأملات حول تحريرات العلماء للقراءات المتواترة
@@ -597,7 +634,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/85198
+  - url: https://belief.univeyes.net/academy/quraan00000/quran011001/quran11474.pdf
 - slug: shrh-tnqyh-fth-alkrym-fy-thryr-awjh-alqran-alazy
   kind: book
   title: شرح تنقيح فتح الكريم في تحرير أوجه القرآن العظيم
@@ -605,7 +642,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-شرح-تنقيح-فتح-الكريم-في-تحرير-اوجه-القران-العظيم-للزيات-pdf
+  - url: https://archive.org/download/0719Pdf/0719%20%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%D9%83%D8%AA%D8%A7%D8%A8%20%20%20%20pdf%20%20%20%D8%B4%D8%B1%D8%AD%20%D8%AA%D9%86%D9%82%D9%8A%D8%AD%20%D9%81%D8%AA%D8%AD%20%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85%20%D9%81%D9%8A%20%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1%20%D8%A3%D9%88%D8%AC%D9%87%20%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%20%D8%A7%D9%84%D8%B9%D8%B8%D9%8A%D9%85%20%D9%84%D9%84%D8%B2%D9%8A%D8%A7%D8%AA.pdf
 - slug: alrwd-alndyr-fy-thryr-awjh-alktab-almnyr
   kind: book
   title: الروض النضير في تحرير أوجه الكتاب المنير
@@ -637,7 +674,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/183292
+  - url: https://belief.univeyes.net/academy/quraan00000/quran012002/Quraan12893.zip
 - slug: almghny-fy-twjyh-alqra-at-alashr-almtwatra
   kind: book
   title: المغني في توجيه القراءات العشر المتواترة
@@ -645,7 +682,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-المغني-في-توجيه-القراءات-العشر-المُتواترة-pdf
+  - url: https://archive.org/download/alfirdwsiy2018_gmail_1452_201809/%D8%A7%D9%84%D9%85%D8%BA%D9%86%D9%8A%20%D9%81%D9%8A%20%D8%AA%D9%88%D8%AC%D9%8A%D9%87%20%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%20%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%A7%D8%AA%D8%B1%D9%87%20%20%D9%83%D8%AA%D8%A7%D8%A8%20%20%20%D8%A7%D9%82%D8%B1%D8%A7%20%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%201452.pdf
 - slug: alkshf-an-wjwh-alqra-at-alsba-wallha
   kind: book
   title: الكشف عن وجوه القراءات السبع وعللها
@@ -662,7 +699,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/91001
+  - url: https://belief.univeyes.net/academy/quraan00000/quran2005001/quran05670.pdf
 - slug: altwjyh-alblaghy-llqra-at-alqranya
   kind: book
   title: التوجيه البلاغي للقراءات القرآنية
@@ -670,7 +707,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-التوجيه-البلاغي-للقراءات-القرانيه-pdf
+  - url: https://archive.org/download/3-142-252_20261119/%D8%A7%D9%84%D8%AA%D9%88%D8%AC%D9%8A%D9%87%20%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%BA%D9%8A%20%D9%84%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA%20%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%D9%8A%D8%A9.pdf
 - slug: alaswl-alnhwya-walsrfya-fy-alhja-laby-aly-alfars
   kind: book
   title: الأصول النحوية والصرفية في الحجة لأبي علي الفارسي
@@ -693,7 +730,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/المحتسب-في-تبيين-وجوه-شواذ-القراءات-والإيضاح-عنها-49987d74f671409ab88a567ad61861b8
+  - label: 'مجلد 1'
+    url: https://archive.org/download/fp4699_202507/01_4699.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/fp4699_202507/02_4700.pdf
 - slug: almwdh-fy-wjwh-alqra-at-wallha
   kind: book
   title: الموضح في وجوه القراءات وعللها

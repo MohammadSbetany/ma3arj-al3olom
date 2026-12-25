@@ -37,6 +37,14 @@ export async function saveLesson(user: string, id: number, s: { position: number
   return true;
 }
 
+/** Takes back "finished". What stays watched can only shrink here; saving a lesson can only add to it. */
+export async function undoLesson(user: string, id: number, s: { position: number; watched: [number, number][] }) {
+  const rows = await asService((q) => q(
+    `update lesson_progress set completed_at = null, watched = watched * $3::int4multirange, position_s = $4, updated_at = now()
+     where user_id = $1 and lesson_id = $2 returning lesson_id`, [user, id, format(s.watched), Math.floor(s.position)]));
+  return rows.length > 0;
+}
+
 export async function saveBook(user: string, id: number, s: { last: number; read: [number, number][]; at: number }) {
   const [ok] = await asVisitor(user, (q) => q("select 1 from resources where id = $1", [id]));
   if (!ok) return false;

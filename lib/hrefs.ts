@@ -1,4 +1,4 @@
-import type { ItemView } from "./catalog";
+import type { ItemView, LinkInfo } from "./catalog";
 import { nextLesson, type Progress } from "./progress/rules";
 
 /** Where pressing an item goes: the next unfinished lesson, or the book page. */
@@ -7,6 +7,25 @@ export function itemHref(i: ItemView, p: Progress): string {
     const l = nextLesson(i, p);
     if (l) return `/learn/lesson/${l.id}`;
   }
-  return `/learn/book/${i.slug}`;
+  // a book may sit in several sciences: the page marks the place it was opened from
+  return `/learn/book/${i.slug}?item=${i.id}`;
 }
 export const hostName = (h: string) => h.replace(/^www\.|^s\d\.|^ebook\./, "");
+
+const SAAID = /^https?:\/\/(?:www\.)?saaid\.org\/book\/(?:open\.php\?|downloadurl\.php\?type=(\w+)&).*\b(?:id|book)=(\d+)/;
+/** Whether an address gives the book itself: a file the browser opens, or downloads when it cannot. */
+export const isFile = (url: string) => SAAID.test(url) || /\.(pdf|rar|zip|docx?)$/i.test(new URL(url).pathname);
+/**
+ * The addresses to open in a new tab, each book once; a label is kept only when it names a part of the book.
+ * saaid.org has no page to read a book on, so its file is downloaded directly, as PDF when it offers both forms.
+ */
+export function openLinks(links: LinkInfo[]): { url: string; part: string | null }[] {
+  const out = new Map<string, { url: string; part: string | null }>();
+  for (const l of links) {
+    const [, type = "pdf", id] = SAAID.exec(l.url) ?? [];
+    const key = id ? `saaid:${id}` : l.url;
+    const url = id ? `https://saaid.org/book/downloadurl.php?type=${type}&id=${id}` : l.url;
+    if (!out.has(key) || (id && type === "pdf")) out.set(key, { url, part: l.label && !l.label.startsWith("تحميل") ? l.label : null });
+  }
+  return [...out.values()];
+}

@@ -217,7 +217,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-Maqasid-al-Shariah--A-Beginner’s-Guide-pdf
+  - url: https://archive.org/download/20201016_20201016_0443/%D9%85%D9%82%D8%A7%D8%B5%D8%AF%20%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D8%B9%D8%A9-%20%D8%AF%D9%84%D9%8A%D9%84%20%D9%84%D9%84%D9%85%D8%A8%D8%AA%D8%AF%D8%A6.pdf
 - slug: alm-almqasd-alshraya
   kind: book
   title: علم المقاصد الشرعية
@@ -233,7 +233,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-المحرر-في-مقاصد-الشريعه-الاسلاميه-pdf
+  - url: https://archive.org/download/a1671n/a1671n.pdf
 - slug: alm-mqasd-alshara
   kind: book
   title: علم مقاصد الشارع
@@ -258,7 +258,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/126681
+  - url: https://practice.univeyes.net/academy/fiqh00000/fiqh06001/fiqh06313.pdf
 - slug: ahmya-almqasd-fy-alshryaa-alislamya-wathrha-fy-f
   kind: book
   title: أهمية المقاصد في الشريعة الإسلامية وأثرها في فهم النص
@@ -294,7 +294,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-4827-مقاصد-الشريعه-الاسلاميه-ومكارمها-علال-الفاسي-pdf
+  - url: https://archive.org/download/Pdf4827/%D9%83%D8%AA%D8%A7%D8%A8%20%20%20pdf%20%20%20%20%20%20%20%D8%A7%D9%82%D8%B1%D8%A7%20%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%204827%20-%20%D9%85%D9%82%D8%A7%D8%B5%D8%AF%20%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9%20%D9%88%D9%85%D9%83%D8%A7%D8%B1%D9%85%D9%87%D8%A7%20-%20%D8%B9%D9%84%D8%A7%D9%84%20%D8%A7%D9%84%D9%81%D8%A7%D8%B3%D9%8A.pdf
 - slug: nhw-tfayl-mqasd-alshryaa
   kind: book
   title: نحو تفعيل مقاصد الشريعة
@@ -302,7 +302,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/126682
+  - url: https://practice.univeyes.net/academy/fiqh00000/fiqh06001/fiqh06312.pdf
 - slug: mqasd-alshryaa-babaad-jdyda
   kind: book
   title: مقاصد الشريعة بأبعاد جديدة
@@ -310,7 +310,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-مقاصد-الشريعة-بأبعاد-جديدة-pdf
+  - url: https://archive.org/download/mqasid_jadidah/%D9%85%D9%82%D8%A7%D8%B5%D8%AF%20%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D8%B9%D8%A9%20%D8%A8%D8%A3%D8%A8%D8%B9%D8%A7%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20-%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%85%D8%AC%D9%8A%D8%AF%20%D8%A7%D9%84%D9%86%D8%AC%D8%A7%D8%B1.pdf
 - slug: almqasd-aljzyya
   kind: book
   title: المقاصد الجزئية
@@ -349,7 +349,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-تيسير-الموافقات-للشاطبي-لجغيم-pdf
+  - url: https://archive.org/download/rain_bow2020_yahoo_20181031_1636/%D8%AA%D9%8A%D8%B3%D9%8A%D8%B1%20%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%81%D9%82%D8%A7%D8%AA%20%D9%84%D9%84%D8%B4%D8%A7%D8%B7%D8%A8%D9%8A%20-%20%D9%84%D8%AC%D8%BA%D9%8A%D9%85.pdf
 - slug: thdhyb-almwafqat
   kind: book
   title: تهذيب الموافقات
@@ -366,7 +366,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-مشاهد-من-المقاصد-pdf
+  - url: https://archive.org/download/youhmito_gmail_20190407_2147/%D9%85%D8%B4%D8%A7%D9%87%D8%AF%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B5%D8%AF.pdf
 - slug: alaqa-mqasd-alshryaa-baswl-alfqh
   kind: video
   title: علاقة مقاصد الشريعة بأصول الفقه
@@ -383,7 +383,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/قواعد-الأحكام-في-مصالح-الأنام-ط-الأزهرية-162d2fff491043d7b852b07c61aa830d
+  - label: 'مجلد 1'
+    url: https://archive.org/download/fp30006_202605/01_30006.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/fp30006_202605/02_30007.pdf
 - slug: tkwyn-mlka-almqasd
   kind: book
   title: تكوين ملكة المقاصد
@@ -391,7 +394,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/126719
+  - url: https://practice.univeyes.net/academy/fiqh00000/fiqh06001/fiqh06275.pdf
 - slug: ishkalya-altasyl-fy-mqasd-alshryaa
   kind: book
   title: إشكالية التأصيل في مقاصد الشريعة
@@ -406,7 +409,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/126703
+  - url: https://practice.univeyes.net/academy/fiqh00000/fiqh06001/fiqh06291.pdf
 - slug: qwaad-almqasd
   kind: book
   title: قواعد المقاصد
@@ -421,7 +424,86 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/معلمة-زايد-للقواعد-الفقهية-والأصولية-10fd121989a748d692cb05e534dfcf94
+  - label: 'المجلد الأول: التقديم والمقدمات'
+    url: https://archive.org/download/fp171661_202503/01_171661.pdf
+  - label: '=المجلد الثاني: تابع التقديم والمقدمات'
+    url: https://archive.org/download/fp171661_202503/02_171662.pdf
+  - label: 'المجلد الثالث: قسم المبادئ العامة والقواعد المقاصدية'
+    url: https://archive.org/download/fp171661_202503/03_171663.pdf
+  - label: 'المجلد الرابع: تابع قسم المبادئ العامة والقواعد المقاصدية'
+    url: https://archive.org/download/fp171661_202503/04_171664.pdf
+  - label: 'المجلد الخامس: تابع قسم المبادئ العامة والقواعد المقاصدية'
+    url: https://archive.org/download/fp171661_202503/05_171665.pdf
+  - label: 'المجلد السادس: المجموعة الأولى: القواعد الفقهية الكبرى'
+    url: https://archive.org/download/fp171661_202503/06_171666.pdf
+  - label: 'المجلد السابع: تابع المجموعة الأولى: القواعد الفقهية الكبرى'
+    url: https://archive.org/download/fp171661_202503/07_171667.pdf
+  - label: 'المجلد الثامن: تابع المجموعة الأولى: القواعد الفقهية الكبرى، المجموعة الثانية: القواعد الفقهية الكبيرة'
+    url: https://archive.org/download/fp171661_202503/08_171668.pdf
+  - label: 'المجلد التاسع: تابع المجموعة الثانية: القواعد الفقهية الكبيرة'
+    url: https://archive.org/download/fp171661_202503/09_171669.pdf
+  - label: 'المجلد العاشر: تابع المجموعة الثانية: القواعد الفقهية الكبيرة'
+    url: https://archive.org/download/fp171661_202503/10_171670.pdf
+  - label: 'المجلد الحادي عشر: قسم القواعد الفقهية: تابع المجموعة الثانية: القواعد الفقهية الكبيرة'
+    url: https://archive.org/download/fp171661_202503/11_171671.pdf
+  - label: 'المجلد الثاني عشر: تابع المجموعة الثانية: القواعد الفقهية الكبيرة'
+    url: https://archive.org/download/fp171661_202503/12_171672.pdf
+  - label: 'المجلد الثالث عشر: المجموعة الثالثة: القواعد الفقهية الوسطى'
+    url: https://archive.org/download/fp171661_202503/13_171673.pdf
+  - label: 'المجلد الرابع عشر: تابع المجموعة الثالثة: القواعد الفقهية الوسطى'
+    url: https://archive.org/download/fp171661_202503/14_171674.pdf
+  - label: 'المجلد الخامس عشر: تابع المجموعة الثالثة: القواعد الفقهية الوسطى'
+    url: https://archive.org/download/fp171661_202503/15_171675.pdf
+  - label: 'المجلد السادس عشر: تابع المجموعة الثالثة: القواعد الفقهية الوسطى'
+    url: https://archive.org/download/fp171661_202503/16_171676.pdf
+  - label: 'المجلد السابع عشر: المجموعة الرابعة: القواعد الفقهية الصغرى'
+    url: https://archive.org/download/fp171661_202503/17_171677.pdf
+  - label: 'المجلد الثامن عشر: تابع المجموعة الرابعة: القواعد الفقهية الصغرى'
+    url: https://archive.org/download/fp171661_202503/18_171678.pdf
+  - label: 'المجلد التاسع عشر: قسم الضوابط الفقهية'
+    url: https://archive.org/download/fp171661_202503/19_171679.pdf
+  - label: 'المجلد العشرون: تابع قسم الضوابط الفقهية'
+    url: https://archive.org/download/fp171661_202503/20_171680.pdf
+  - label: 'المجلد الحادي والعشرون: تابع قسم الضوابط الفقهية'
+    url: https://archive.org/download/fp171661_202503/21_171681.pdf
+  - label: 'المجلد الثاني والعشرون: تابع قسم الضوابط الفقهية'
+    url: https://archive.org/download/fp171661_202503/22_171682.pdf
+  - label: 'المجلد الثالث والعشرون: تابع قسم الضوابط الفقهية'
+    url: https://archive.org/download/fp171661_202503/23_171683.pdf
+  - label: 'المجلد الرابع والعشرون: تابع قسم الضوابط الفقهية'
+    url: https://archive.org/download/fp171661_202503/24_171684.pdf
+  - label: 'المجلد الخامس والعشرون: تابع قسم الضوابط الفقهية'
+    url: https://archive.org/download/fp171661_202503/25_171685.pdf
+  - label: 'المجلد السادس والعشرون: تابع قسم الضوابط الفقهية'
+    url: https://archive.org/download/fp171661_202503/26_171686.pdf
+  - label: 'المجلد السابع والعشرون: قسم القواعد الأصولية'
+    url: https://archive.org/download/fp171661_202503/27_171687.pdf
+  - label: 'المجلد الثامن والعشرون: تابع قسم القواعد الأصولية'
+    url: https://archive.org/download/fp171661_202503/28_171688.pdf
+  - label: 'المجلد الثلاثون: تابع قسم القواعد الأصولية'
+    url: https://archive.org/download/fp171661_202503/29_171689.pdf
+  - label: 'المجلد الحادي والثلاثون: تابع قسم القواعد الأصولية'
+    url: https://archive.org/download/fp171661_202503/31_171691.pdf
+  - label: 'المجلد الثاني والثلاثون: تابع قسم القواعد الأصولية'
+    url: https://archive.org/download/fp171661_202503/32_171692.pdf
+  - label: 'المجلد الثالث والثلاثون: تابع قسم القواعد الأصولية'
+    url: https://archive.org/download/fp171661_202503/33_171693.pdf
+  - label: 'المجلد الرابع والثلاثون: الآيات والأخبار والأعلام'
+    url: https://archive.org/download/fp171661_202503/34_171694.pdf
+  - label: 'المجلد الخامس والثلاثون: فهرس القواعد الألفبائي'
+    url: https://archive.org/download/fp171661_202503/35_171695.pdf
+  - label: 'المجلد السادس والثلاثون: فهرس القواعد على جذور الكلمات أ-ج'
+    url: https://archive.org/download/fp171661_202503/36_171696.pdf
+  - label: 'المجلد السابع والثلاثون: فهرس القواعد على جذور الكلمات ح-ز'
+    url: https://archive.org/download/fp171661_202503/37_171697.pdf
+  - label: 'المجلد الثامن والثلاثون: فهرس القواعد على جذور الكلمات س-ع'
+    url: https://archive.org/download/fp171661_202503/38_171698.pdf
+  - label: 'المجلد التاسع والثلاثون: فهرس القواعد على جذور الكلمات تابع ع-ق'
+    url: https://archive.org/download/fp171661_202503/39_171699.pdf
+  - label: 'المجلد الأربعون: فهرس القواعد على جذور الكلمات ك-ي'
+    url: https://archive.org/download/fp171661_202503/40_171700.pdf
+  - label: 'المجلد الحادي والأربعون: القواعد بحسب أسماء مؤلفيها وتراجم الأعلام والمصادر والمراجع والموضوعات'
+    url: https://archive.org/download/fp171661_202503/41_171701.pdf
 - slug: trq-alkshf-an-mqasd-alshara
   kind: book
   title: طرق الكشف عن مقاصد الشارع

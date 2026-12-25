@@ -349,7 +349,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/115573
+  - url: https://practice.univeyes.net/academy/fiqh00000/fiqh17001/fiqh17421.pdf
 - slug: shrh-alwrqat
   kind: book
   title: شرح الورقات
@@ -358,7 +358,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-3694-شرح-الورقات-في-اصول-الفقه-عبد-الله-بن-صالح-الفوزان-pdf
+  - url: https://archive.org/download/20200803_20200803/%D8%B4%D8%B1%D8%AD%20%D8%A7%D9%84%D9%88%D8%B1%D9%82%D8%A7%D8%AA%20%D9%81%D9%8A%20%D8%A3%D8%B5%D9%88%D9%84%20%D8%A7%D9%84%D9%81%D9%82%D9%87.pdf
 - slug: shrh-alwrqat-2
   kind: video_series
   title: شرح الورقات
@@ -382,7 +382,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/131222
+  - url: https://practice.univeyes.net/academy/fiqh00000/fiqh01001/fiqh01772.pdf
 - slug: shrh-alwrqat-3
   kind: video_series
   title: شرح الورقات
@@ -450,7 +450,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-وهبه-الزحيلي-اصول-الفقه-الاسلامي-pdf
+  - url: https://archive.org/download/20200303_20200303_1928/%D8%A3%D8%B5%D9%88%D9%84%20%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%B2%D8%AD%D9%8A%D9%84%D9%89.pdf
 - slug: alasas-fy-aswl-alfqh
   kind: book
   title: الأساس في أصول الفقه
@@ -467,7 +467,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/115285
+  - url: https://practice.univeyes.net/academy/fiqh00000/fiqh17001/fiqh17709.zip
 - slug: trq-aktsab-almlka-fy-aswl-alfqh
   kind: video
   title: طرق اكتساب الملكة في أصول الفقه
@@ -571,7 +571,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/حاشية-العطار-على-جمع-الجوامع-وبهامشه-تقرير-الشربيني-وتقريرات-المالكي-1965b599c49e43d39740fe4ca9ed0b6d
+  - label: 'مجلد 1'
+    url: https://archive.org/download/waq53912/01_53912.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/waq53912/02_53913.pdf
 - slug: hashya-albnany-ala-shrh-almhly
   kind: book
   title: حاشية البناني على شرح المحلي
@@ -582,7 +585,10 @@ resources:
   link_note: وبهامشها تقريرات الشربيني
   archive_org_id: '2_20240114_20240114_0924'
   links:
-  - url: https://archive.org/details/2_20240114_20240114_0924
+  - label: ج1
+    url: https://archive.org/download/2_20240114_20240114_0924/%D8%AD%D8%A7%D8%B4%D9%8A%D8%A9_%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A_%D8%B9%D9%84%D9%89_%D8%A7%D9%84%D8%A8%D8%AF%D8%B1_%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%B9_%D9%88%D9%85%D8%B9%D9%87%D8%A7_%D8%AA%D9%82%D8%B1%D9%8A%D8%B1_%D8%A7%D9%84%D8%B4%D8%B1%D8%A8%D9%8A%D9%86%D9%8A_1.pdf
+  - label: ج2
+    url: https://archive.org/download/2_20240114_20240114_0924/%D8%AD%D8%A7%D8%B4%D9%8A%D8%A9_%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A_%D8%B9%D9%84%D9%89_%D8%A7%D9%84%D8%A8%D8%AF%D8%B1_%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%B9_%D9%88%D9%85%D8%B9%D9%87%D8%A7_%D8%AA%D9%82%D8%B1%D9%8A%D8%B1_%D8%A7%D9%84%D8%B4%D8%B1%D8%A8%D9%8A%D9%86%D9%8A_2.pdf
 - slug: tqryrat-alshrbyny-ala-jma-aljwama
   kind: book
   title: تقريرات الشربيني على جمع الجوامع
@@ -592,7 +598,10 @@ resources:
   status: published
   link_note: بهامش حاشية العطار
   links:
-  - url: https://waqfeya.net/books/حاشية-العطار-على-جمع-الجوامع-وبهامشه-تقرير-الشربيني-وتقريرات-المالكي-1965b599c49e43d39740fe4ca9ed0b6d
+  - label: 'مجلد 1'
+    url: https://archive.org/download/waq53912/01_53912.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/waq53912/02_53913.pdf
 - slug: shrh-jma-aljwama
   kind: video_series
   title: شرح جمع الجوامع
@@ -609,7 +618,16 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/نهاية-السول-في-شرح-منهاج-الأصول-ومعه-سلم-الوصول-شرح-نهاية-السول-0f16eaa9549849d99e72223fd0f94698
+  - label: 'مقدمة التحقيق'
+    url: https://archive.org/download/FPnssmo/nssmo1p.pdf
+  - label: 'مجلد 1'
+    url: https://archive.org/download/FPnssmo/nssmo1.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/FPnssmo/nssmo2.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/FPnssmo/nssmo3.pdf
+  - label: 'مجلد 4'
+    url: https://archive.org/download/FPnssmo/nssmo4.pdf
 - slug: shrh-nhaya-alswl
   kind: video_series
   title: شرح نهاية السول
@@ -660,7 +678,14 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/أصول-الفقه-زهير-b2bc9b65876e4ae4973506013edf3580
+  - label: ج1
+    url: https://archive.org/download/waq60818/01_60818.pdf
+  - label: ج2
+    url: https://archive.org/download/waq60818/02_60818.pdf
+  - label: ج3
+    url: https://archive.org/download/waq60818/03_60819.pdf
+  - label: ج4
+    url: https://archive.org/download/waq60818/04_60819.pdf
 - slug: jma-aljwama
   kind: book
   title: جمع الجوامع
@@ -690,7 +715,10 @@ resources:
   status: published
   link_note: النظم مع شرح السيوطي عليه
   links:
-  - url: https://waqfeya.net/books/شرح-الكوكب-الساطع-نظم-جمع-الجوامع-ت-الحفناوي-0fd1ad8fe9884ec19e0caa89324ac533
+  - label: 'مجلد 1'
+    url: https://archive.org/download/KawkabFP/01_kawkab.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/KawkabFP/02_kawkab.pdf
 - slug: aljlys-alsalh-alnafa-btwdyh-maany-alkwkb-alsata
   kind: book
   title: الجليس الصالح النافع بتوضيح معاني الكوكب الساطع
@@ -716,7 +744,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/122895
+  - url: https://practice.univeyes.net/academy/fiqh00000/fiqh10001/fiqh10099.zip
 - slug: mqasd-aswl-alfqh-wmbanyh
   kind: book
   title: مقاصد أصول الفقه ومبانيه
@@ -724,7 +752,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-مقاصد-اصول-الفقه-ومبانيه-pdf
+  - url: https://archive.org/download/20200521_20200521_0252/%D9%85%D9%82%D8%A7%D8%B5%D8%AF%20%D8%A3%D8%B5%D9%88%D9%84%20%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D9%88%D9%85%D8%A8%D8%A7%D9%86%D9%8A%D9%87.pdf
 - slug: allbab-fy-aswl-alfqh
   kind: book
   title: اللباب في أصول الفقه
@@ -732,7 +760,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-اللباب-في-اصول-الفقه-صفوان-داوودي-pdf
+  - url: https://archive.org/download/a1009n/a1009n.pdf
 - slug: maalm-aswl-alfqh-and-ahl-alsna-waljmaaa
   kind: book
   title: معالم أصول الفقه عند أهل السنة والجماعة
@@ -757,7 +785,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/47483
+  - url: https://thought.univeyes.net/academy/ausol0000/ausol003003/ausol3958--.pdf
 - slug: mdrsa-almtklmyn-fy-aswl-alfqh
   kind: book
   title: مدرسة المتكلمين في أصول الفقه
@@ -766,7 +794,7 @@ resources:
   status: published
   link_note: بعنوان «مدرسة المتكلمين ومنهجها في دراسة أصول الفقه»
   links:
-  - url: https://www.noor-book.com/كتاب-مدرسة-المتكلمين-ومنهجها-في-دراسة-أصول-الفقه-pdf
+  - url: https://archive.org/download/20231231_20231231_2117/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9%20%D8%A7%D9%84%D9%85%D8%AA%D9%83%D9%84%D9%85%D9%8A%D9%86%20%D9%88%D9%85%D9%86%D9%87%D8%AC%D9%87%D8%A7%20%D9%81%D9%8A%20%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D8%A3%D8%B5%D9%88%D9%84%20%D8%A7%D9%84%D9%81%D9%82%D9%87.pdf
 - slug: almnahj-alaswlya-fy-alajthad-balray-fy-altshrya
   kind: book
   title: المناهج الأصولية في الاجتهاد بالرأي في التشريع الإسلامي
@@ -800,7 +828,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/الفقيه-والمتفقه-0e4213c751734471ad7c290e75db8786
+  - label: 'الجزء الأول'
+    url: https://archive.org/download/fp28914_202506/famu1.pdf
+  - label: 'الجزء الثاني'
+    url: https://archive.org/download/fp28914_202506/famu2.pdf
 - slug: albhr-almhyt-fy-aswl-alfqh
   kind: book
   title: البحر المحيط في أصول الفقه
@@ -809,7 +840,20 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/البحر-المحيط-في-أصول-الفقه-9a8bc95724d84293bd854f2f8594bdc2
+  - label: 'مقدمة التحقيق'
+    url: https://archive.org/download/fp2504_202504/bmoheet1p.pdf
+  - label: 'مجلد 1'
+    url: https://archive.org/download/fp2504_202504/bmoheet1.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/fp2504_202504/bmoheet2.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/fp2504_202504/bmoheet3.pdf
+  - label: 'مجلد 4'
+    url: https://archive.org/download/fp2504_202504/bmoheet4.pdf
+  - label: 'مجلد 5'
+    url: https://archive.org/download/fp2504_202504/bmoheet5.pdf
+  - label: 'مجلد 6'
+    url: https://archive.org/download/fp2504_202504/bmoheet6.pdf
 - slug: almwafqat
   kind: book
   title: الموافقات
@@ -817,7 +861,20 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/الموافقات-ت-مشهور-10b63e2a68d74db5b36d5dd9983d04c3
+  - label: 'المقدمة'
+    url: https://archive.org/download/muafkatFP/muafkat1p.pdf
+  - label: 'المجلد الأول : المقدمات - الأحكام'
+    url: https://archive.org/download/muafkatFP/muafkat1.pdf
+  - label: 'المجلد الثاني : المقاصد'
+    url: https://archive.org/download/muafkatFP/muafkat2.pdf
+  - label: 'المجلد الثالث : تابع المقاصد - الأدلة الشرعية'
+    url: https://archive.org/download/muafkatFP/muafkat3.pdf
+  - label: 'المجلد الرابع : تابع الأدلة الشرعية'
+    url: https://archive.org/download/muafkatFP/muafkat4.pdf
+  - label: 'المجلد الخامس : أحكام الاجتهاد والتقليد'
+    url: https://archive.org/download/muafkatFP/muafkat5.pdf
+  - label: 'المجلد السادس: التراجم والفهارس'
+    url: https://archive.org/download/muafkatFP/muafkat6.pdf
 - slug: ialam-almwqayn-an-rb-alaalmyn
   kind: book
   title: إعلام الموقعين عن رب العالمين
@@ -825,7 +882,20 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/إعلام-الموقعين-عن-رب-العالمين-ت-مشهور-cb0519e6648b44ff9c9ace9c1eaf4cfe
+  - label: 'مجلد 1'
+    url: https://archive.org/download/fp57544_202504/1-57544.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/fp57544_202504/2-57545.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/fp57544_202504/3-57546.pdf
+  - label: 'مجلد 4'
+    url: https://archive.org/download/fp57544_202504/4-57547.pdf
+  - label: 'مجلد 5'
+    url: https://archive.org/download/fp57544_202504/5-57548.pdf
+  - label: 'مجلد 6'
+    url: https://archive.org/download/fp57544_202504/6-57549.pdf
+  - label: 'مجلد 7: الفهارس'
+    url: https://archive.org/download/fp57544_202504/7-57550.pdf
 - slug: shrh-altlwyh-ala-altwdyh
   kind: book
   title: شرح التلويح على التوضيح
@@ -887,7 +957,16 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/المستصفى-من-علم-الأصول-ت-حافظ-e1fd3e8ad67b469abe9fb22724b472f9
+  - label: 'مقدمة التحقيق'
+    url: https://archive.org/download/fpmustasfa_202505/mustasfa1p.pdf
+  - label: 'مجلد 1'
+    url: https://archive.org/download/fpmustasfa_202505/mustasfa1.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/fpmustasfa_202505/mustasfa2.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/fpmustasfa_202505/mustasfa3.pdf
+  - label: 'مجلد 4'
+    url: https://archive.org/download/fpmustasfa_202505/mustasfa4.pdf
 - slug: qwata-aladla-fy-alaswl
   kind: book
   title: قواطع الأدلة في الأصول

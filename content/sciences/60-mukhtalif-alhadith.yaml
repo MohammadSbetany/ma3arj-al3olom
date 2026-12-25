@@ -67,7 +67,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-منهج-التوفيق-والترجيح-بين-مختلف-الحديث-pdf
+  - url: https://archive.org/download/alfirdwsiy2018_gmail_3967/3967%20-%20%D9%85%D9%86%D9%87%D8%AC%20%D8%A7%D9%84%D8%AA%D9%88%D9%81%D9%8A%D9%82%20%D9%88%D8%A7%D9%84%D8%AA%D8%B1%D8%AC%D9%8A%D8%AD%20%D8%A8%D9%8A%D9%86%20%D9%85%D8%AE%D8%AA%D9%84%D9%81%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%20%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20.pdf
 - slug: mkhtlf-alhdyth-byn-alfqha-walmhdthyn
   kind: book
   title: مختلف الحديث بين الفقهاء والمحدثين
@@ -84,7 +84,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/145015
+  - url: https://records.univeyes.net/academy/hadeeth0000/hadeeth06002/hadeeth6280.pdf
 - slug: akhtlaf-alhdyth
   kind: book
   title: اختلاف الحديث
@@ -110,7 +110,40 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/شرح-مشكل-الآثار-ت-الأرناؤوط-db849d59f5c44886843b4be7000b3ec1
+  - label: 'مقدمة الجزء الأول'
+    url: https://archive.org/download/WAQ1027/sma01p.pdf
+  - label: 'مجلد 1'
+    url: https://archive.org/download/WAQ1027/sma01.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/WAQ1027/sma02.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/WAQ1027/sma03.pdf
+  - label: 'مجلد 4'
+    url: https://archive.org/download/WAQ1027/sma04.pdf
+  - label: 'مجلد 5'
+    url: https://archive.org/download/WAQ1027/sma05.pdf
+  - label: 'مجلد 6'
+    url: https://archive.org/download/WAQ1027/sma06.pdf
+  - label: 'مجلد 7'
+    url: https://archive.org/download/WAQ1027/sma07.pdf
+  - label: 'مجلد 8'
+    url: https://archive.org/download/WAQ1027/sma08.pdf
+  - label: 'مجلد 9'
+    url: https://archive.org/download/WAQ1027/sma09.pdf
+  - label: 'مجلد 10'
+    url: https://archive.org/download/WAQ1027/sma10.pdf
+  - label: 'مجلد 11'
+    url: https://archive.org/download/WAQ1027/sma11.pdf
+  - label: 'مجلد 12'
+    url: https://archive.org/download/WAQ1027/sma12.pdf
+  - label: 'مجلد 13'
+    url: https://archive.org/download/WAQ1027/sma13.pdf
+  - label: 'مجلد 14'
+    url: https://archive.org/download/WAQ1027/sma14.pdf
+  - label: 'مجلد 15'
+    url: https://archive.org/download/WAQ1027/sma15.pdf
+  - label: 'مجلد 16'
+    url: https://archive.org/download/WAQ1027/sma16.pdf
 - slug: mkhtlf-alhdyth-wathrh-fy-ahkam-alhdwd-walaqwbat
   kind: book
   title: مختلف الحديث وأثره في أحكام الحدود والعقوبات

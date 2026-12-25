@@ -12,7 +12,11 @@ books = ["datasets>=3", "pypdfium2>=4"]
 pipeline = "pipeline.__main__:main"
 
 [dependency-groups]
-dev = ["pytest>=8", "ruff>=0.9"]
+dev = [
+    "pytest>=8",
+    "pytest-cov>=7.1.0",
+    "ruff>=0.9",
+]
 
 [build-system]
 requires = ["hatchling"]

@@ -98,7 +98,104 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/مسند-الإمام-أحمد-بن-حنبل-ت-الأرناؤوط-cb3e4ea97f7e4b19ab344fecbcd2bb71
+  - label: 'الجزء الأول : أبو بكر - عثمان * 1 - 561'
+    url: https://archive.org/download/FP47507/msnda01.pdf
+  - label: 'الجزء الثاني : علي بن أبي طالب * 562 - 1380'
+    url: https://archive.org/download/FP47507/msnda02.pdf
+  - label: 'الجزء الثالث : طلحة بن عبيد الله - عبد الله بن عباس * 1381 - 2089'
+    url: https://archive.org/download/FP47507/msnda03.pdf
+  - label: 'الجزء الرابع : تتمة عبد الله بن عباس * 2090 - 2782'
+    url: https://archive.org/download/FP47507/msnda04.pdf
+  - label: 'الجزء الخامس : تتمة عبد الله بن عباس * 2783 - 3547'
+    url: https://archive.org/download/FP47507/msnda05.pdf
+  - label: 'الجزء السادس : ابن مسعود * 3548 -3889'
+    url: https://archive.org/download/FP47507/msnda06.pdf
+  - label: 'الجزء السابع : تتمة عبد الله بن مسعود * 3890 - 4447'
+    url: https://archive.org/download/FP47507/msnda07.pdf
+  - label: 'الجزء الثامن : عبد الله بن عمر * 4448 - 4934'
+    url: https://archive.org/download/FP47507/msnda08.pdf
+  - label: 'الجزء التاسع : تتمة عبد الله بن عمر * 4935 - 5713'
+    url: https://archive.org/download/FP47507/msnda09.pdf
+  - label: 'الجزء العاشر : تتمة عبد الله بن عمر * 5714 - 6476'
+    url: https://archive.org/download/FP47507/msnda10.pdf
+  - label: 'الجزء الثاني عشر : أبو هريرة * 7119 - 7561'
+    url: https://archive.org/download/FP47507/msnda12.pdf
+  - label: 'الجزء الثالث عشر : تتمة أبي هريرة * 7562 - 8252'
+    url: https://archive.org/download/FP47507/msnda13.pdf
+  - label: 'الجزء الرابع عشر : تتمة أبي هريرة * 8253 - 9018'
+    url: https://archive.org/download/FP47507/msnda14.pdf
+  - label: 'الجزء الخامس عشر : تتمة أبي هريرة * 9019 - 9897'
+    url: https://archive.org/download/FP47507/msnda15.pdf
+  - label: 'الجزء السادس عشر : تتمة أبي هريرة * 9898 - 10984'
+    url: https://archive.org/download/FP47507/msnda16.pdf
+  - label: 'الجزء السابع عشر : أبو سعيد الخدري * 10985 - 11404'
+    url: https://archive.org/download/FP47507/msnda17.pdf
+  - label: 'الجزء الثامن عشر : تتمة أبي سعيد الخدري * 11405 : 11939'
+    url: https://archive.org/download/FP47507/msnda18.pdf
+  - label: 'الجزء التاسع عشر : أنس بن مالك * 11941 - 12524'
+    url: https://archive.org/download/FP47507/msnda19.pdf
+  - label: 'الجزء العشرون : تتمة مسند أنس بن مالك * 12525 - 13271'
+    url: https://archive.org/download/FP47507/msnda20.pdf
+  - label: 'الجزء الواحد والعشرون : تتمة مسند أنس بن مالك * 13272 - 14111'
+    url: https://archive.org/download/FP47507/msnda21.pdf
+  - label: 'الجزء الثاني والعشرون : مسند جابر بن عبد الله * 14112 - 14634'
+    url: https://archive.org/download/FP47507/msnda22.pdf
+  - label: 'الجزء الثالث والعشرون : تتمة مسند جابر بن عبد الله * 14653 - 15299'
+    url: https://archive.org/download/FP47507/msnda23.pdf
+  - label: 'الجزء الرابع والعشرون : صفوان بن أمية - أبو سعيد الزرقي * 15300 - 15732'
+    url: https://archive.org/download/FP47507/msnda24.pdf
+  - label: 'الجزء الخامس والعشرون : حجاج الأسلمي - جارية بن قدامة * 15733 - 16089'
+    url: https://archive.org/download/FP47507/msnda25.pdf
+  - label: 'الجزء السادس والعشرون : بقية حديث سهل بن أبي حثمة - عبد الله بن زيد 16090 - 16478'
+    url: https://archive.org/download/FP47507/msnda26.pdf
+  - label: 'الجزء السابع والعشرون : عتبان بن مالك - عبد الرحمن بن الأزهر * 16479 - 16811'
+    url: https://archive.org/download/FP47507/msnda27.pdf
+  - label: 'الجزء الثامن والعشرون : خالد بن الوليد - عقبة بن عامر * 16812 - 17461'
+    url: https://archive.org/download/FP47507/msnda28.pdf
+  - label: 'الجزء التاسع والعشرون : حبيب بن مسلمة الفهري - تمام حديث عمرو بن خارجة * 17462 - 18088'
+    url: https://archive.org/download/FP47507/msnda29.pdf
+  - label: 'الجزء الثلاثون : صفوان بن عسال المرادي - البراء بن عازب * 18089 - 18712'
+    url: https://archive.org/download/FP47507/msnda30.pdf
+  - label: 'الجزء الواحد والثلاثون : أبو السنابل بن بعبكك - جرير بن عبد الله * 18713 - 19262'
+    url: https://archive.org/download/FP47507/msnda31.pdf
+  - label: 'الجزء الثاني والثلاثون : زيد بن أرقم - أبو موسى الأشعري * 19263 - 19762'
+    url: https://archive.org/download/FP47507/msnda32.pdf
+  - label: 'الجزء الثالث والثلاثون : أبو برزة الأسلمي - مرة البهزي * 19763 - 20327'
+    url: https://archive.org/download/FP47507/msnda33.pdf
+  - label: 'الجزء الرابع والثلاثون : أبو بكرة نفيع بن الحارث - عمرو بن يثربي * 20373 - 21083'
+    url: https://archive.org/download/FP47507/msnda34.pdf
+  - label: 'الجزء الخامس والثلاثون : أبو المنذر أبي بن كعب - زيد بن ثابت * 21084 - 21672'
+    url: https://archive.org/download/FP47507/msnda35.pdf
+  - label: 'الجزء السادس والثلاثون : زيد بن خالد الجهني - أبو أمامة الباهلي * 21673 - 22321'
+    url: https://archive.org/download/FP47507/msnda36.pdf
+  - label: 'الجزء السابع والثلاثون : أبو هند الداري - أبو مالك الأشعري * 22322 - 23918'
+    url: https://archive.org/download/FP47507/msnda37.pdf
+  - label: 'الجزء الثامن والثلاثون : عبد الله بن مالك بن بجينة - أبو أيوب الأنصاري * 22919 - 23597'
+    url: https://archive.org/download/FP47507/msnda38.pdf
+  - label: 'الجزء التاسع والثلاثون : أبو حميد الساعدي - عوف بن مالك * 23598 - 24009'
+    url: https://archive.org/download/FP47507/msnda39.pdf
+  - label: 'الجزء الأربعون : عائشة * 40010 - 24458'
+    url: https://archive.org/download/FP47507/msnda40.pdf
+  - label: 'الجزء الواحد والأربعون : تتمة عائشة * 24459 - 25081'
+    url: https://archive.org/download/FP47507/msnda41.pdf
+  - label: 'الجزء الثاني والأربعون : تتمة عائشة * 25082 - 25797'
+    url: https://archive.org/download/FP47507/msnda42.pdf
+  - label: 'الجزء الثالث والأربعون : تتمة عائشة * 25798 - 26412'
+    url: https://archive.org/download/FP47507/msnda43.pdf
+  - label: 'الجزء الرابع والأربعون : مسند فاطمة بنت رسول الله صلى الله عليه وسلم - حديث امرأة * 26413 - 27074'
+    url: https://archive.org/download/FP47507/msnda44.pdf
+  - label: 'الجزء الخامس والأربعون : الصماء بنت بسر - شداد بن الهاد * 27045 - 27647'
+    url: https://archive.org/download/FP47507/msnda45.pdf
+  - label: 'الجزء السادس والأربعون : فهرس الآيات - فهرس الأطراف (أ - إن)'
+    url: https://archive.org/download/FP47507/msnda46.pdf
+  - label: 'الجزء السابع والأربعون : تابع فهرس الأطراف (أنا - س)'
+    url: https://archive.org/download/FP47507/msnda47.pdf
+  - label: 'الجزء الثامن والأربعون : تابع فهرس الأطراف (ش - ل)'
+    url: https://archive.org/download/FP47507/msnda48.pdf
+  - label: 'الجزء التاسع والأربعون : تابع فهرس الأطراف (م - ي) - الأشعار'
+    url: https://archive.org/download/FP47507/msnda49.pdf
+  - label: 'الجزء الخمسون : الصحابة-شيوخ أحمد-شيوخ عبد الله-الرواة -الأعلام-الأماكن والبلدان-القبائل والجماعات-الغزوات والأيام'
+    url: https://archive.org/download/FP47507/msnda50.pdf
 - slug: jama-altrmdhy-btalyq-ahmd-shakr
   kind: book
   title: جامع الترمذي بتعليق أحمد شاكر
@@ -106,7 +203,18 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/سنن-الترمذي--ط-الحلبي--ت-أحمد-شاكر-وعبد-الباقي-وعطوة-069ad112ed4f4b08a9acd75ba1bdcd25
+  - label: 'مقدمة التحقيق'
+    url: https://archive.org/download/waq4822/suntrmsh1p.pdf
+  - label: 'الجزء الأول: 1الطهارة - 2الصلاة * 1 - 237'
+    url: https://archive.org/download/waq4822/suntrmsh1.pdf
+  - label: 'الجزء الثاني: تابع 2الصلاة - 4العيدين * 238 - 616'
+    url: https://archive.org/download/waq4822/suntrmsh2.pdf
+  - label: 'الجزء الثالث: 5الزكاة - 13الأحكام * 617 - 1385'
+    url: https://archive.org/download/waq4822/suntrmsh3.pdf
+  - label: 'الجزء الرابع: 14الديات - 40صفة جهنم * 1386 - 2605'
+    url: https://archive.org/download/waq4822/suntrmsh4.pdf
+  - label: 'الجزء الخامس: 41الإيمان - 51العلل * 2606 - 3956'
+    url: https://archive.org/download/waq4822/suntrmsh5.pdf
 - slug: msnd-alimam-ahmd-btalyq-ahmd-shakr
   kind: book
   title: مسند الإمام أحمد بتعليق أحمد شاكر
@@ -114,7 +222,38 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/المسند-للإمام-أحمد-بن-محمد-بن-حنبل-ت-أحمد-شاكر--ط-المعارف-96f14ea2bc8c48e38315f47694eb568b
+  - label: 'الجزء الأول: أبو بكر الصديق - عثمان بن عفان * 1 - 527'
+    url: https://archive.org/download/FP15603/01_15603.pdf
+  - label: 'الجزء الثاني: بقية عثمان بن عفان - طلحة بن عبيد الله * 528 - 1404'
+    url: https://archive.org/download/FP15603/02_15603.pdf
+  - label: 'الجزء الثالث: الزبير بن العوام - عبد الله بن العباس * 1405 - 2124'
+    url: https://archive.org/download/FP15603/03_15604.pdf
+  - label: 'الجزء الرابع: تابع عبد الله بن العباس * 2125 - 2295'
+    url: https://archive.org/download/FP15603/04_15604.pdf
+  - label: 'الجزء الخامس: بقية عبد الله بن العباس - عبد الله بن مسعود * 2996 - 3900'
+    url: https://archive.org/download/FP15603/05_15605.pdf
+  - label: 'الجزء السادس: بقية عبد الله بن مسعود - عبد الله بن عمر بن الخطاب * 3901 - 4765'
+    url: https://archive.org/download/FP15603/06_15605.pdf
+  - label: 'الجزء السابع: تابع عبد الله بن عمر بن الخطاب * 4766 - 5580'
+    url: https://archive.org/download/FP15603/07_15606.pdf
+  - label: 'الجزء الثامن: تابع عبد الله بن عمر بن الخطاب * 5581 - 6125'
+    url: https://archive.org/download/FP15603/08_15606.pdf
+  - label: 'الجزء التاسع: بقية عبد الله بن عمر بن الخطاب - عبد الله بن عمرو بن العاص * 6126 - 6500'
+    url: https://archive.org/download/FP15603/09_15607.pdf
+  - label: 'الجزء العاشر: تابع عبد الله بن عمرو بن العاص * 6501 - 6710'
+    url: https://archive.org/download/FP15603/10_15607.pdf
+  - label: 'الجزء الحادي عشر: تابع عبد الله بن عمرو بن العاص * 6711 - 7037'
+    url: https://archive.org/download/FP15603/11_15608.pdf
+  - label: 'الجزء الثاني عشر: بقية عبد الله بن عمرو بن العاص - مسند أبي هريرة * 7038 - 7276'
+    url: https://archive.org/download/FP15603/12_15608.pdf
+  - label: 'الجزء الثالث عشر: تابع أبي هريرة * 7277 - 7555'
+    url: https://archive.org/download/FP15603/13_15609.pdf
+  - label: 'الجزء الرابع عشر: تابع أبي هريرة * 7556 - 7870'
+    url: https://archive.org/download/FP15603/14_15609.pdf
+  - label: 'الجزء الخامس عشر: تابع أبي هريرة * 7871 - 8099'
+    url: https://archive.org/download/FP15603/15_15610.pdf
+  - label: 'الجزء السادس عشر: صحيفة همام بن منبه عن أبي هريرة - تابع مسند أبي هريرة * 8100 - 8720'
+    url: https://archive.org/download/FP15603/16_15610.pdf
 - slug: mwqa-hdyth-llhkm-ala-alahadyth
   kind: article
   title: موقع «حديث» للحكم على الأحاديث

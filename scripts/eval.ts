@@ -30,8 +30,8 @@ async function main() {
   const drafts = process.argv.includes("--drafts");
   const all = (parse(readFileSync("evals/questions.yaml", "utf8")).questions as Q[]).filter((q) => drafts || q.status === "approved");
   if (!all.length) return console.log("No approved questions yet. In evals/questions.yaml, set status: approved on those a qualified person has reviewed.");
-  const user = await asService(async (q) => (await q<{ id: string }>("select user_id id from profiles where is_admin limit 1"))[0]?.id);
-  if (!user) throw new Error("sign in once as the admin first");
+  const user = await asService(async (q) => (await q<{ id: string }>("select user_id id from profiles limit 1"))[0]?.id);
+  if (!user) throw new Error("sign in once first");
   const rows: { id: string; kind: string; ok: boolean; outcome: string; ms: number; usd: number; text: string; sources: string }[] = [];
   for (const q of all) {
     const id = await asService(async (db) => (await db<{ id: number }>(

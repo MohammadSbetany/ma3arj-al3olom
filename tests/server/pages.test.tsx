@@ -1,0 +1,194 @@
+import { renderToStaticMarkup } from "react-dom/server";
+import { beforeAll, describe, expect, it } from "vitest";
+import About from "@/app/(public)/about/page";
+import Login from "@/app/(public)/login/page";
+import Home from "@/app/(public)/page";
+import Privacy from "@/app/(public)/privacy/page";
+import Science, { generateMetadata as scienceMeta } from "@/app/(public)/science/[slug]/page";
+import Search from "@/app/(public)/search/page";
+import Sources from "@/app/(public)/sources/page";
+import Terms from "@/app/(public)/terms/page";
+import Account from "@/app/(learn)/account/page";
+import Book, { generateMetadata as bookMeta } from "@/app/(learn)/learn/book/[slug]/page";
+import Lesson, { generateMetadata as lessonMeta } from "@/app/(learn)/learn/lesson/[id]/page";
+import Series from "@/app/(learn)/learn/series/[slug]/page";
+import Layout from "@/app/layout";
+import NotFound from "@/app/not-found";
+import { asService } from "@/lib/db";
+import { m } from "@/lib/i18n";
+import { saveLesson } from "@/lib/user-progress";
+import { BOOK, FIQH, hostBook, LINKED, one, params, signIn, transcribedLesson, withDatabase } from "./helpers";
+
+withDatabase();
+let lesson: { id: number; resource_id: number };
+beforeAll(async () => {
+  await hostBook(BOOK, "الزعفران");
+  lesson = await transcribedLesson();
+});
+const html = async (page: Promise<React.ReactNode> | React.ReactNode) => renderToStaticMarkup(<>{await page}</>);
+const query = <T extends object>(q: T = {} as T) => ({ searchParams: Promise.resolve(q) });
+const book = (slug: string, q = {}) => html(Book({ ...params({ slug }), ...query(q) }));
+const science = (slug: string, q = {}) => html(Science({ ...params({ slug }), ...query(q) }));
+
+describe("frame of every page", () => {
+  it("has no removed links, for a guest or a learner", async () => {
+    const guest = await html(Layout({ children: "محتوى" }));
+    expect(guest).toContain('dir="rtl"');
+    expect(guest).toContain(m.nav.login);
+    await signIn("متعلم");
+    const learner = await html(Layout({ children: "محتوى" }));
+    expect(learner).toContain("متعلم");
+    for (const page of [guest, learner]) for (const gone of ["/dashboard", "/notes", "/assistant", "/admin", "لوحتي", "ملاحظاتي", "محادثاتي", "الإدارة"]) expect(page).not.toContain(gone);
+  });
+});
+
+describe("home", () => {
+  it("lists the sciences, and marks what is coming soon", async () => {
+    const h = await html(Home());
+    expect(h).toContain('href="/science/nahw"');
+    expect(h).toContain(m.home.soon);
+    expect(h).not.toContain(m.home.continue);
+  });
+  it("shows a learner where they stopped and how far they are", async () => {
+    const user = await signIn("عائد");
+    const { id } = await one<{ id: number }>("select s.science_id id from items i join step_groups g on g.id = i.group_id join stages s on s.id = g.stage_id where i.resource_id = $1 limit 1", [lesson.resource_id]);
+    await asService((q) => q("insert into enrollments (user_id, science_id) values ($1, $2)", [user, id]));
+    await saveLesson(user, lesson.id, { position: 300, watched: [[0, 300]], done: true, at: Date.now() });
+    const h = await html(Home());
+    expect(h).toContain(m.home.continue);
+    expect(h).toContain(`/learn/lesson/${lesson.id}`);
+    expect(h).toMatch(/أُنجز [٠-٩]+٪/);
+  });
+});
+
+describe("a science", () => {
+  it("opens the asked stage, and the first one otherwise", async () => {
+    expect(await science("nahw", { stage: "2" })).toMatch(/<h2[^>]*>المرحلة الثانية/);
+    expect(await science("nahw", { stage: "99" })).toMatch(/<h2[^>]*>المرحلة الأولى/);
+    expect(await scienceMeta({ ...params({ slug: "nahw" }), ...query() })).toEqual({ title: "النحو" });
+  });
+  it("is not found when unknown or hidden, and a field goes back home", async () => {
+    for (const slug of ["none", "fiqh-madhhabi", "masail-alusul"]) await expect(science(slug)).rejects.toThrow("NOT_FOUND");
+    expect(await scienceMeta({ ...params({ slug: "none" }), ...query() })).toEqual({});
+    await expect(science("fiqh")).rejects.toThrow("REDIRECT /#fiqh");
+  });
+  it("offers the assistant everywhere except الفقه", async () => {
+    expect(await science("nahw")).toContain(m.science.ask);
+    expect(await science("ayat-alahkam")).not.toContain(m.science.ask);
+  });
+  it("lists books without a mark or an outside link", async () => {
+    const h = await science("nahw", { stage: "1" });
+    expect(h).toContain(`/learn/book/${LINKED}?item=`);
+    expect(h).not.toContain('target="_blank"');
+    expect(h).not.toContain(m.item.markRead);
+  });
+});
+
+describe("a book", () => {
+  it("offers one button that opens it in a new tab", async () => {
+    const h = await book(LINKED);
+    expect(h).toMatch(/<a href="https:[^"]+" target="_blank"[^>]*>.*?فتح الكتب/);
+    expect(h).toContain(m.item.markRead);
+    expect(await bookMeta({ ...params({ slug: LINKED }), ...query() })).toEqual({ title: "شرح الآجرومية" });
+  });
+  it("lists its volumes", async () => {
+    const h = await book("shrh-mshkl-alathar");
+    expect((h.match(/target="_blank"/g) ?? []).length).toBeGreaterThan(5);
+    expect(h).toContain("مجلد 1");
+  });
+  it("marks the place it was opened from", async () => {
+    const twice = await one<{ slug: string; items: number[] }>(
+      "select r.slug, array_agg(i.id order by i.id)::int[] items from resources r join items i on i.resource_id = r.id where r.kind = 'book' and r.status = 'published' and r.madhhab is null group by r.id having count(*) > 1 limit 1");
+    const page = async (item?: string) => (await Book({ ...params({ slug: twice.slug }), ...query({ item }) })).props.book.itemId;
+    expect(await page()).toBe(twice.items[0]);
+    expect(await page(String(twice.items[1]))).toBe(twice.items[1]);
+    expect(await page("99999999")).toBe(twice.items[0]);
+  });
+  it("opens hosted text at a page, and is not found when hidden", async () => {
+    expect((await Book({ ...params({ slug: BOOK }), ...query({ p: "3" }) })).props).toMatchObject({ openAt: 3, book: { access: "text", pages: 12 } });
+    expect((await Book({ ...params({ slug: BOOK }), ...query({ p: "-1" }) })).props.openAt).toBeNull();
+    await expect(book("mnhaj-altalbyn")).rejects.toThrow("NOT_FOUND");
+    expect(await bookMeta({ ...params({ slug: "none" }), ...query() })).toEqual({});
+  });
+  it("in الفقه opens the strict helper", async () => {
+    await hostBook(FIQH, "القرنفل");
+    expect(await book(FIQH)).toContain(m.assistant.nameBook);
+  });
+});
+
+describe("a lesson and its series", () => {
+  const page = (id: string, q = {}) => Lesson({ ...params({ id }), ...query(q) });
+  it("shows the player's page and starts at the asked second", async () => {
+    expect(await html(page(String(lesson.id)))).toContain(m.lesson.finish);
+    expect((await page(String(lesson.id), { t: "42.9" })).props.startAt).toBe(42);
+    expect((await page(String(lesson.id), { t: "x" })).props.startAt).toBeNull();
+    expect((await lessonMeta({ ...params({ id: String(lesson.id) }), ...query() })).title).toBeTruthy();
+  });
+  it("is not found for a bad or unknown number", async () => {
+    for (const id of ["abc", "99999999"]) {
+      await expect(page(id)).rejects.toThrow("NOT_FOUND");
+      expect(await lessonMeta({ ...params({ id }), ...query() })).toEqual({});
+    }
+  });
+  it("a series opens its first unfinished lesson", async () => {
+    const { slug } = await one<{ slug: string }>("select slug from resources where id = $1", [lesson.resource_id]);
+    await expect(Series(params({ slug }))).rejects.toThrow(`REDIRECT /learn/lesson/${lesson.id}`);
+    const user = await signIn("متابع");
+    await saveLesson(user, lesson.id, { position: 1, watched: [], done: true, at: Date.now() });
+    await expect(Series(params({ slug }))).rejects.toThrow(/REDIRECT \/learn\/lesson\/(?!undefined)/);
+    await expect(Series(params({ slug: "none" }))).rejects.toThrow("NOT_FOUND");
+  });
+});
+
+describe("search", () => {
+  const search = (q?: string | string[]) => html(Search(query({ q })));
+  it("groups sciences, books, lessons and text", async () => {
+    const h = await search("النحو");
+    for (const t of [m.search.sciences, m.search.lessons]) expect(h).toContain(t);
+    expect(await search(["الآجرومية", "x"])).toContain(m.search.books);
+    const text = await search("الزعفران");
+    expect(text).toContain(m.search.texts);
+    expect(text).toContain(`/learn/book/${BOOK}?p=`);
+    expect(await search("الياقوت")).toContain(`/learn/lesson/${lesson.id}?t=0`);
+  });
+  it("says when nothing is found, and waits for two letters", async () => {
+    expect(await search("قققق")).toContain("لا نتائج");
+    expect(await search("ا")).not.toContain("لا نتائج");
+    expect(await search()).toContain('role="search"');
+    expect(await search("منهاج الطالبين")).not.toContain("mnhaj-altalbyn");
+  });
+});
+
+describe("login and account", () => {
+  it("shows the local form, its failure, and sends a signed-in learner home", async () => {
+    const h = await html(Login(query({ failed: "1", next: "/account" })));
+    expect(h).toContain(m.login.localTitle);
+    expect(h).toContain(m.login.failed);
+    expect(h).toContain('value="/account"');
+    expect(await html(Login(query({ sent: "1" })))).toContain(m.login.sent);
+    await signIn("داخل");
+    await expect(html(Login(query()))).rejects.toThrow("REDIRECT /");
+  });
+  it("the account page needs an account", async () => {
+    await expect(html(Account())).rejects.toThrow("REDIRECT /login?next=/account");
+    await signIn("صاحب حساب");
+    expect(await html(Account())).toContain('value="صاحب حساب"');
+  });
+});
+
+it("the information pages show all their text", async () => {
+  const pages = { about: About(), privacy: Privacy(), terms: Terms(), sources: Sources() };
+  for (const [k, p] of Object.entries(pages)) {
+    const h = await html(p);
+    for (const line of m.pages[k as keyof typeof pages].body) expect(h).toContain(line);
+  }
+  expect(await html(Sources())).toContain("archive.org");
+  expect(await html(<NotFound />)).toContain(m.common.notFound);
+});
+it("an empty database says so", async () => {
+  await asService(async (q) => {
+    await q("update sciences set status = 'draft'");
+  });
+  expect(await html(Home())).toContain(m.home.empty);
+  await asService((q) => q("update sciences set status = 'published'"));
+});

@@ -126,7 +126,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/132536
+  - url: https://practice.univeyes.net/academy/fiqh00000/fiqh00001/fiqh00458.pdf
 - slug: alsyasa-alshraya-fy-dw-nsws-alshryaa-wmqasdha
   kind: book
   title: السياسة الشرعية في ضوء نصوص الشريعة ومقاصدها
@@ -134,7 +134,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-السياسه-الشرعيه-في-ضوء-نصوص-الشريعه-ومقاصدها-pdf
+  - url: https://archive.org/download/AAlexandrina-089174/089174_%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9_%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9_%D9%81%D9%89_%D8%B6%D9%88%D8%A1_%D9%86%D8%B5%D9%88%D8%B5_%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D8%B9%D8%A9_%D9%88%D9%85%D9%82%D8%A7%D8%B5%D8%AF%D9%87%D8%A7.pdf
 - slug: alsyasa-alshraya
   kind: book
   title: السياسة الشرعية
@@ -142,7 +142,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-السياسه-الشرعيه-او-نظام-الدوله-الاسلاميه-في-الشؤون-الدستوريه-والخارجيه-والماليه-pdf
+  - url: https://archive.org/download/IslamicLegalPolicy/%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9.pdf
 - slug: alsyasa-alshraya-mdkhl-ila-tjdyd-alkhtab-alislam
   kind: book
   title: السياسة الشرعية مدخل إلى تجديد الخطاب الإسلامي
@@ -157,7 +157,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/السياسة-الشرعية-في-إصلاح-الراعي-والرعية-ط-مجمع-الفقه-0bacae1789ff414cb0d5242bc7cc52c7
+  - label: 'الكتاب'
+    url: https://archive.org/download/waq33262waq/33262.pdf
+  - label: 'مقدمة التحقيق'
+    url: https://archive.org/download/waq33262waq/33262p.pdf
 - slug: altalyq-ala-alsyasa-alshraya-labn-tymya
   kind: video_series
   title: التعليق على السياسة الشرعية لابن تيمية
@@ -187,7 +190,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/فقه-المتغيرات-في-علائق-الدولة-الإسلامية-بغير-المسلمين-دراسة-تأصيلية-تطبيقية-مع-موازنة-بقواعد-القانون-الدولي-4e9fc6b5269e4fc2954b39bf876fc107
+  - label: 'الكتاب'
+    url: https://archive.org/download/waq97060/97060.pdf
+  - label: 'المقدمة'
+    url: https://archive.org/download/waq97060/97060p.pdf
 - slug: alahkam-alsltanya
   kind: book
   title: الأحكام السلطانية
@@ -195,7 +201,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/الأحكام-السلطانية-6cb0346edc7d4ffa8db1d201439893da
+  - label: 'الكتاب'
+    url: https://archive.org/download/WAQ8580/8580.pdf
+  - label: 'مقدمة'
+    url: https://archive.org/download/WAQ8580/8580p.pdf
 - slug: ghyath-alamm-fy-altyath-alzlm
   kind: book
   title: غياث الأمم في التياث الظلم
@@ -211,7 +220,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-الازمه-الدستوريه-في-الحضاره-الاسلاميه-من-الفتنه-الكبري-الي-الربيع-العربي-pdf
+  - url: https://archive.org/download/m_889/%D8%A7%D9%84%D8%A3%D8%B2%D9%85%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D9%8A%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9%20-%20%D8%A8%D8%AA%D8%B5%D9%88%D9%8A%D8%B1%20%D8%AC%D9%8A%D8%AF.pdf
 - slug: alsyasa-walhkm-alnzm-alsltanya-byn-alaswl-wsnn-a
   kind: book
   title: السياسة والحكم النظم السلطانية بين الأصول وسنن الواقع

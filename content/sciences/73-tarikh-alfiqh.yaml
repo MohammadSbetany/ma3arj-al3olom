@@ -143,7 +143,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-المذاهب-الفقهية-الأربعة--أئمتها-أطوارها-أصولها-آثارها-pdf
+  - url: https://archive.org/download/noor-book.com-2_20210211/Noor-Book.com%20%20%D8%A7%D9%84%D9%85%D8%B0%D8%A7%D9%87%D8%A8%20%D8%A7%D9%84%D9%81%D9%82%D9%87%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A9%20%D8%A3%D8%A6%D9%85%D8%AA%D9%87%D8%A7%20%D8%A3%D8%B7%D9%88%D8%A7%D8%B1%D9%87%D8%A7%20%D8%A3%D8%B5%D9%88%D9%84%D9%87%D8%A7%20%D8%A2%D8%AB%D8%A7%D8%B1%D9%87%D8%A7%202%20.pdf
 - slug: mdkhl-ila-alm-alfqh
   kind: video_series
   title: مدخل إلى علم الفقه
@@ -179,8 +179,10 @@ resources:
   author: شعبان إسماعيل
   rights: unknown
   status: published
+  link_note: الجزء الأول فقط
   links:
-  - url: https://www.noor-book.com/كتاب-المدخل-لدراسه-القران-و-السنه-و-العلوم-الاسلاميه-pdf
+  - label: ج1
+    url: https://archive.org/download/mobarakibi_gmail/%D8%A7%D9%84%D9%85%D8%AF%D8%AE%D9%84%20%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%20%D9%88%20%D8%A7%D9%84%D8%B3%D9%86%D8%A9%20%D9%88%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9.pdf
 - slug: alfkr-alsamy-fy-tarykh-alfqh-alislamy
   kind: book
   title: الفكر السامي في تاريخ الفقه الإسلامي
@@ -188,7 +190,14 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/الفكر-السامي-في-تاريخ-الفقه-الإسلامي--طبعة-نادرة-جدا-3688ca32203f4b65a551d8f98faea789
+  - label: 'مجلد 1'
+    url: https://archive.org/download/fpfikrsam_202503/fikrsam01.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/fpfikrsam_202503/fikrsam03.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/fpfikrsam_202503/fikrsam02.pdf
+  - label: 'مجلد 4'
+    url: https://archive.org/download/fpfikrsam_202503/fikrsam04.pdf
 - slug: tarykh-altshrya-alislamy
   kind: book
   title: تاريخ التشريع الإسلامي
@@ -206,7 +215,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-الشافعي-حياته-وعصره-اراؤه-وفقهه-محمد-ابو-زهره-pdf
+  - url: https://archive.org/download/menhagmuslim-book-15431-0e852aad05eb/vol-0001-id-28066-bd2df69d5d9ebb4fa005.pdf
 - slug: tarykh-almdhahb-alislamya
   kind: book
   title: تاريخ المذاهب الإسلامية
@@ -214,7 +223,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/133909
+  - url: https://ideology.univeyes.net/academy/doctrine00000/doctrine08001/doctrine08283.pdf
 - slug: almdhhb-and-alshafaya
   kind: book
   title: المذهب عند الشافعية
@@ -224,7 +233,10 @@ resources:
   status: published
   link_note: ضمن «المذهب عند الحنفية والمالكية والشافعية والحنابلة»
   links:
-  - url: https://waqfeya.net/books/المذهب-عند-الحنفية-والمالكية-والشافعية-والحنابلة-2a079a38141a4d46830501b5acd1ce55
+  - label: 'الكتاب'
+    url: https://archive.org/download/FP138955/138955.pdf
+  - label: 'التصدير'
+    url: https://archive.org/download/FP138955/138955p.pdf
 - slug: almdhhb-alshafay-drasa-an-ahm-mstlhath-washhr-ms
   kind: book
   title: المذهب الشافعي دراسة عن أهم مصطلحاته وأشهر مصنفاته
@@ -233,7 +245,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-المذهب-الشافعي-دراسه-عن-اهم-مصطلحاته-واشهر-مصنفاته-ومراتب-الترجيح-فيه-pdf
+  - url: https://archive.org/download/20200419_20200419_0142/%D8%A7%D9%84%D9%85%D8%B0%D9%87%D8%A8%20%D8%A7%D9%84%D8%B4%D8%A7%D9%81%D8%B9%D9%8A%D8%A9%20%D9%88%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D8%B9%D9%86%20%D8%A3%D9%87%D9%85%20%D9%85%D8%B5%D8%B7%D9%84%D8%AD%D8%A7%D8%AA%D9%87.pdf
 - slug: almdkhl-ila-mdhhb-alimam-alshafay
   kind: book
   title: المدخل إلى مذهب الإمام الشافعي
@@ -276,7 +288,50 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/نهاية-المطلب-في-دراية-المذهب-a54d69e02df74eefa8974890eff53854
+  - label: 'المقدمات'
+    url: https://archive.org/download/fp84842_202503/nmdm00m.pdf
+  - label: 'المجلد الأول: الطهارة'
+    url: https://archive.org/download/fp84842_202503/nmdm01.pdf
+  - label: 'يين يدي الكتاب'
+    url: https://archive.org/download/fp84842_202503/nmdm01p.pdf
+  - label: 'المجلد الثاني: الصلاة - الجمعة - صلاة العيدين - صلاة الخسوف'
+    url: https://archive.org/download/fp84842_202503/nmdm02.pdf
+  - label: 'المجلد الثالث: الجنائز - الزكاة'
+    url: https://archive.org/download/fp84842_202503/nmdm03.pdf
+  - label: 'المجلد الرابع: الصيام - الإعتكاف - ليلة القدر - الحج'
+    url: https://archive.org/download/fp84842_202503/nmdm04.pdf
+  - label: 'المجلد الخامس: البيع'
+    url: https://archive.org/download/fp84842_202503/nmdm05.pdf
+  - label: 'المجلد السادس: السلم - الرهن - التفليس - الحجر - الصلح - الحوالة'
+    url: https://archive.org/download/fp84842_202503/nmdm06.pdf
+  - label: 'المجلد السابع: الضمان - الشركة - الوكالة - الإقرار - العارية - الغضب - الشفعة - القراض'
+    url: https://archive.org/download/fp84842_202503/nmdm07.pdf
+  - label: 'المجلد الثامن: المساقاة - الإجارة - المزارعة - إحياء الموات - الهبات - العطايا والحبس والصدقات - اللقطة'
+    url: https://archive.org/download/fp84842_202503/nmdm08.pdf
+  - label: 'المجلد التاسع: الفرائض'
+    url: https://archive.org/download/fp84842_202503/nmdm09.pdf
+  - label: 'المجلد العاشر: الوصايا'
+    url: https://archive.org/download/fp84842_202503/nmdm10.pdf
+  - label: 'المجلد الحادي عشر: تابع الوصايا - الوديعة - قسم الفيء والغنيمة'
+    url: https://archive.org/download/fp84842_202503/nmdm11.pdf
+  - label: 'المجلد الثاني عشر: النكاح'
+    url: https://archive.org/download/fp84842_202503/nmdm12.pdf
+  - label: 'المجلد الثالث عشر: الصداق - القسم والنشوز - الخلع'
+    url: https://archive.org/download/fp84842_202503/nmdm13.pdf
+  - label: 'المجلد الرابع عشر: الطلاق - الرجعة - الإيلاء - الظهار'
+    url: https://archive.org/download/fp84842_202503/nmdm14.pdf
+  - label: 'المجلد الخامس عشر: اللعان - العدة - الرضاع - النفقات'
+    url: https://archive.org/download/fp84842_202503/nmdm15.pdf
+  - label: 'المجلد السادس عشر: الجراح - الديات'
+    url: https://archive.org/download/fp84842_202503/nmdm16.pdf
+  - label: 'المجلد السابع عشر: القسامة - الجنايات - الحدود - السرقة - الأشربة والحد فيها - السير'
+    url: https://archive.org/download/fp84842_202503/nmdm17.pdf
+  - label: 'المجلد الثامن عشر: الجزية - الصيد والذبائح - الضحايا - الأطعمة - السبق والرمي - الأيمان - أدب القضاء'
+    url: https://archive.org/download/fp84842_202503/nmdm18.pdf
+  - label: 'المجلد التاسع عشر: الشهادات - الدعاوى والبينات - العتق - التدبير - المكاتب - عتق أمهات الأولاد'
+    url: https://archive.org/download/fp84842_202503/nmdm19.pdf
+  - label: 'المجلد العشرون: الفهارس العامة'
+    url: https://archive.org/download/fp84842_202503/nmdm20.pdf
 - slug: alfwayd-almkya-fyma-yhtajh-tlba-alshafaya
   kind: book
   title: الفوائد المكية فيما يحتاجه طلبة الشافعية
@@ -304,7 +359,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/126293
+  - url: https://practice.univeyes.net/academy/fiqh00000/fiqh06001/fiqh06701.pdf
 - slug: tbsra-almhtaj-bma-khfy-mn-mstlh-almnhaj
   kind: book
   title: تبصرة المحتاج بما خفي من مصطلح المنهاج
@@ -327,4 +382,4 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-المدخل-الفقهي-العام-pdf
+  - url: https://archive.org/download/20200628_20200628_0931/%D8%A7%D9%84%D9%85%D8%AF%D8%AE%D9%84%20%D8%A7%D9%84%D9%81%D9%82%D9%87%D9%8A%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85%20%D9%84%D9%84%D8%B2%D8%B1%D9%82%D8%A7.pdf

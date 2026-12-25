@@ -51,7 +51,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-المدخل-الي-علم-اصوات-العربيه-غانم-قدوري-الحمد-مه-وملتقي-علم-الاصوات-pdf
+  - url: https://archive.org/download/phonetics_20160805/%D8%A7%D9%84%D9%85%D8%AF%D8%AE%D9%84%20%D8%A5%D9%84%D9%89%20%D8%B9%D9%84%D9%85%20%D8%A3%D8%B5%D9%88%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%D9%80%20%D8%BA%D8%A7%D9%86%D9%85%20%D9%82%D8%AF%D9%88%D8%B1%D9%8A%20%D8%A7%D9%84%D8%AD%D9%85%D8%AF%20%D9%80%20%D9%85%D9%83%D8%AA%D8%A8%D8%A9%20%D9%88%D9%85%D9%84%D8%AA%D9%82%D9%89%20%D8%B9%D9%84%D9%85%20%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D8%A7%D8%AA.pdf
 - slug: alm-alaswat
   kind: book
   title: علم الأصوات
@@ -59,7 +59,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-علم-الاصوات-د-كمال-بشر-pdf
+  - url: https://archive.org/download/ar113lang115/%D9%83%D9%85%D8%A7%D9%84%20%D8%A8%D8%B4%D8%B1-%D8%B9%D9%84%D9%85%20%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D8%A7%D8%AA.pdf
 - slug: shrh-almqdma-aljzrya-alshrh-alkbyr
   kind: book
   title: شرح المقدمة الجزرية (الشرح الكبير)
@@ -67,7 +67,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-شرح-المقدمه-الجزريه-غانم-قدوري-الحمد-كتاب-1928-pdf
+  - url: https://archive.org/download/Char7KabirQaddouri/Char7KabirQaddouri.pdf
 - slug: jhd-almql
   kind: book
   title: جهد المقل
@@ -84,7 +84,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/سر-صناعة-الإعراب-b6dea301f8434a82848ad095f2eba238
+  - label: 'الكتاب'
+    url: https://archive.org/download/waq8458/8458.pdf
+  - label: 'مقدمة'
+    url: https://archive.org/download/waq8458/8458p.pdf
 - slug: mfrdat-alfaz-alqran
   kind: book
   title: مفردات ألفاظ القرآن
@@ -92,4 +95,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/مفردات-ألفاظ-القرآن-ت-داوودي-0c9deaf0554041718754abf9439f410e
+  - label: 'الكتاب'
+    url: https://archive.org/download/fp106319_202503/106319.pdf
+  - label: 'المقدمة'
+    url: https://archive.org/download/fp106319_202503/106319p.pdf

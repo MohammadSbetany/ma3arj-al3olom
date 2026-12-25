@@ -118,7 +118,7 @@ resources:
   status: published
   link_note: بعنوان «كرامات الأولياء في ضوء عقيدة أهل السنة والجماعة»
   links:
-  - url: https://www.noor-book.com/كتاب-كرامات-الأولياء-في-ضوء-عقيدة-أهل-السنة-والجماعة-pdf
+  - url: https://archive.org/download/karamatawlyaa/%D9%83%D8%B1%D8%A7%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%8A%D8%A7%D8%A1%20%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D8%B9%D9%82%D8%AF%D9%8A%D8%A9%20%D9%81%D9%8A%20%D8%B6%D9%88%D8%A1%20%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A3%D9%87%D9%84%20%D8%A7%D9%84%D8%B3%D9%86%D8%A9%20%D9%88%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D8%B9%D8%A91.pdf
 - slug: qaada-fy-almajzat-walkramat
   kind: book
   title: قاعدة في المعجزات والكرامات
@@ -152,4 +152,9 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/الآداب-الشرعية-ت-الأرناؤوط-ad090e441ebc4226877b3c7299ebfdd1
+  - label: 'مجلد 1'
+    url: https://archive.org/download/fp47297_202505/adabsh1.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/fp47297_202505/adabsh2.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/fp47297_202505/adabsh3.pdf

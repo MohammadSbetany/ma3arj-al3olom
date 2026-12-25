@@ -82,7 +82,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-علم-التفسير-د-محمد-حسين-الذهبي-pdf
+  - url: https://archive.org/download/noor-book.com-2_20210725/Noor-Book.com%20%20%D8%B9%D9%84%D9%85%20%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1%20%D8%AF%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AD%D8%B3%D9%8A%D9%86%20%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A%202%20.pdf
 - slug: anwaa-altsnyf-almtalqa-btfsyr-alqran-alkrym
   kind: book
   title: أنواع التصنيف المتعلقة بتفسير القرآن الكريم
@@ -120,7 +120,12 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/التفسير-والمفسرون-c852a5715712436f9a62f5feae5cf63c
+  - label: 'الجزء 1'
+    url: https://archive.org/download/WAQTfmfTfmf/01_tfmf.pdf
+  - label: 'الجزء 2'
+    url: https://archive.org/download/WAQTfmfTfmf/02_tfmf.pdf
+  - label: 'الجزء 3'
+    url: https://archive.org/download/WAQTfmfTfmf/03_tfmf.pdf
 - slug: dwra-bdaya-almfsr-1429-w1430h
   kind: video_series
   title: دورة بداية المفسر (1429 و1430هـ)

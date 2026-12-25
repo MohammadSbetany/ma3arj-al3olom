@@ -138,7 +138,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-ازفلد-كولبه-المدخل-الي-الفلسفه-pdf
+  - url: https://archive.org/download/20230627_20230627_1447/%D8%A7%D8%B2%D9%81%D9%84%D8%AF%20%D9%83%D9%88%D9%84%D8%A8%D9%87%20%20-%20%D8%A7%D9%84%D9%85%D8%AF%D8%AE%D9%84%20%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D9%81%D9%84%D8%B3%D9%81%D8%A9%20-%20.pdf
 - slug: qsa-alflsfa-alywnanya
   kind: book
   title: قصة الفلسفة اليونانية
@@ -146,7 +146,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-قصه-الفلسفه-اليونانيه-pdf
+  - url: https://archive.org/download/20250329_20250329_2342/%D9%82%D8%B5%D8%A9%20%D8%A7%D9%84%D9%81%D9%84%D8%B3%D9%81%D8%A9%20%D8%A7%D9%84%D9%8A%D9%88%D9%86%D8%A7%D9%86%D9%8A%D8%A9%20%D8%B2%D9%83%D9%8A%20%D9%86%D8%AC%D9%8A%D8%A8%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%20%D9%88%D8%A3%D8%AD%D9%85%D8%AF%20%D8%A3%D9%85%D9%8A%D9%86.pdf
 - slug: qsa-alflsfa-alhdytha
   kind: book
   title: قصة الفلسفة الحديثة
@@ -154,10 +154,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: ج1
-    url: https://www.noor-book.com/كتاب-قصه-الفلسفه-الحديثه-‪‪-v-1-pdf
-  - label: ج2
-    url: https://www.noor-book.com/كتاب-قصه-الفلسفه-الحديثه-‪‪-v-2-pdf
+  - url: https://archive.org/download/20201119_20201119_0526/%D9%82%D8%B5%D8%A9%20%D8%A7%D9%84%D9%81%D9%84%D8%B3%D9%81%D8%A9%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9%20.pdf
 - slug: ass-alflsfa
   kind: book
   title: أسس الفلسفة
@@ -165,7 +162,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-اسس-الفلسفه-د-توفيق-الطويل-pdf
+  - url: https://archive.org/download/booksscience1_gmail_20160928_1359/%D8%A3%D8%B3%D8%B3%20%D8%A7%D9%84%D9%81%D9%84%D8%B3%D9%81%D8%A9%20%D8%AF.%20%D8%AA%D9%88%D9%81%D9%8A%D9%82%20%D8%A7%D9%84%D8%B7%D9%88%D9%8A%D9%84%20.pdf
 - slug: nqd-alflsfa
   kind: book
   title: نقد الفلسفة
@@ -196,7 +193,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/134868
+  - url: https://ideology.univeyes.net/academy/doctrine00000/doctrine07001/doctrine07324.pdf
 - slug: slsla-tarykh-alflsfa
   kind: book
   title: سلسلة تاريخ الفلسفة
@@ -213,7 +210,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-دراسات-في-الفلسفه-المعاصره-لزكريا-ابراهيم-pdf-1613952115
+  - url: https://archive.org/download/20220125_20220125_2108/%D8%AF%D8%B1%D8%A7%D8%B3%D8%A7%D8%AA%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%81%D9%84%D8%B3%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B5%D8%B1%D8%A9%20%D9%84%D8%B2%D9%83%D8%B1%D9%8A%D8%A7%20%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85%20%20%D9%83%D8%A7%D9%85%D9%84.pdf
 - slug: flsftna
   kind: book
   title: فلسفتنا
@@ -221,7 +218,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-فلسفتنا-للشهيد-محمد-باقر-الصدر-pdf
+  - url: https://archive.org/download/20211203_20211203_2217/%D9%81%D9%84%D8%B3%D9%81%D8%AA%D9%86%D8%A7%20-%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A8%D8%A7%D9%82%D8%B1%20%D8%A7%D9%84%D8%B5%D8%AF%D8%B1.pdf
 - slug: alflsfa-anwaaha-wmshklatha
   kind: book
   title: الفلسفة أنواعها ومشكلاتها
@@ -229,7 +226,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-الفلسفة-أنواعها-ومشكلاتها-pdf
+  - url: https://archive.org/download/BBib-Alex-11936/%D8%A7%D9%84%D9%81%D9%84%D8%B3%D9%81%D8%A9_%D8%A3%D9%86%D9%88%D8%A7%D8%B9%D9%87%D8%A7_%D9%88%D9%85%D8%B4%D9%83%D9%84%D8%A7%D8%AA%D9%87%D8%A7_11936_%D9%87%D9%86%D8%AA%D8%B1_%D9%85%D9%8A%D8%AF.pdf
 - slug: mwswaa-alflsfa
   kind: book
   title: موسوعة الفلسفة
@@ -237,7 +234,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-موسوعة-الفلسفة-لـ-عبد-الرحمن-بدوي-pdf
+  - label: ج1
+    url: https://archive.org/download/123boukrika44_maktoob_20140117/%D9%85%D9%88%D8%B3%D9%88%D8%B9%D8%A9%20%D8%A7%D9%84%D9%81%D9%84%D8%B3%D9%81%D8%A9%20-%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20%D8%A8%D8%AF%D9%88%D9%8A.pdf
+  - label: ج2
+    url: https://archive.org/download/AAlexandrina-064740/064740%20-%20%D9%85%D9%88%D8%B3%D9%88%D8%B9%D8%A9%20%D8%A7%D9%84%D9%81%D9%84%D8%B3%D9%81%D8%A9.pdf
 - slug: nzrya-almarfa-and-mfkry-alislam-wflasfa-alghrb-a
   kind: book
   title: نظرية المعرفة عند مفكري الإسلام وفلاسفة الغرب المعاصرين
@@ -253,7 +253,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-نظريه-المعرفه-والموقف-الطبيعي-للانسان-فؤاد-زكريا-pdf
+  - url: https://archive.org/download/nadharayat_al-maarefa_wa_al-mawqef_al-tabeai/nadharayat_al-maarefa_wa_al-mawqef_al-tabeai.pdf
 - slug: ma-almarfa
   kind: book
   title: ما المعرفة؟

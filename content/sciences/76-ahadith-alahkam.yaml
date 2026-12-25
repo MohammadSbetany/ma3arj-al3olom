@@ -110,7 +110,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/إحكام-الأحكام-شرح-عمدة-الأحكام-fd549d8958624e8f851c63507c916ae3
+  - label: 'الجزء الأول: الطهارة - الزكاة * 1 - 177'
+    url: https://archive.org/download/fp162509_202605/162509-2.pdf
+  - label: 'الجزء الثاني: الصيام - العتق: الصيام - العتق * 178 - 427'
+    url: https://archive.org/download/fp162509_202605/162509-1.pdf
 - slug: shrh-ihkam-alahkam
   kind: video_series
   title: شرح إحكام الأحكام
@@ -125,7 +128,14 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/العدة-حاشية-الصنعاني-على-إحكام-الأحكام-على-شرح-عمدة-الأحكام-b59c60be1035476ebd3c89922999cf1e
+  - label: 'مجلد 1'
+    url: https://archive.org/download/waq15705/01_15705.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/waq15705/02_15706.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/waq15705/03_15707.pdf
+  - label: 'مجلد 4'
+    url: https://archive.org/download/waq15705/04_15708.pdf
 - slug: mnha-alalam-fy-shrh-blwgh-almram
   kind: book
   title: منحة العلام في شرح بلوغ المرام
@@ -133,7 +143,28 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/منحة-العلام-في-شرح-بلوغ-المرام-03c5c11d11ff49a1825fedab851427d4
+  - label: 'الجزء الأول: الطهارة * 1 - 107'
+    url: https://archive.org/download/fp75644_202503/01_75644.pdf
+  - label: 'الجزء الثاني: تابع الطهارة - الصلاة * 108 - 266'
+    url: https://archive.org/download/fp75644_202503/02_75645.pdf
+  - label: 'الجزء الثالث: تابع الصلاة * 267 - 441'
+    url: https://archive.org/download/fp75644_202503/03_75646.pdf
+  - label: 'الجزء الرابع: تابع الصلاة - الزكاة * 445 - 649'
+    url: https://archive.org/download/fp75644_202503/04_75647.pdf
+  - label: 'الجزء الخامس: الصيام - الحج * 650 - 781'
+    url: https://archive.org/download/fp75644_202503/05_75648.pdf
+  - label: 'الجزء السادس: البيوع * 782 - 926'
+    url: https://archive.org/download/fp75644_202503/06_75649.pdf
+  - label: 'الجزء السابع: تابع البيوع - الطلاق * 927 - 1094'
+    url: https://archive.org/download/fp75644_202503/07_103168.pdf
+  - label: 'الجزء الثامن: تابع الطلاق - الحدود * 1095 - 1265'
+    url: https://archive.org/download/fp75644_202503/08_106496.pdf
+  - label: 'الجزء التاسع: الجهاد - العتق * 1266 - 1446'
+    url: https://archive.org/download/fp75644_202503/09_113808.pdf
+  - label: 'الجزء العاشر: الجامع * 1447 - 1576'
+    url: https://archive.org/download/fp75644_202503/10_118260.pdf
+  - label: 'الجزء الحادي عشر: الفهارس'
+    url: https://archive.org/download/fp75644_202503/11_145758.pdf
 - slug: sbl-alslam-shrh-blwgh-almram
   kind: book
   title: سبل السلام شرح بلوغ المرام
@@ -150,7 +181,22 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/طرح-التثريب-في-شرح-التقريب-78e92448fb254e3b8c61bfa7ba436512
+  - label: 'الجزء الأول: تراجم الكتاب'
+    url: https://archive.org/download/fp6002_202503/01_6002.pdf
+  - label: 'الجزء الثاني: الطهارة - الصلاة'
+    url: https://archive.org/download/fp6002_202503/02_6002.pdf
+  - label: 'الجزء الثالث: تابع الصلاة - الجنائز'
+    url: https://archive.org/download/fp6002_202503/03_6003.pdf
+  - label: 'الجزء الرابع: الزكاة - الصوم'
+    url: https://archive.org/download/fp6002_202503/04_6003.pdf
+  - label: 'الجزء الخامس : الحج'
+    url: https://archive.org/download/fp6002_202503/05_6004.pdf
+  - label: 'الجزء السادس: الأطعمة - الفرائض'
+    url: https://archive.org/download/fp6002_202503/06_6004.pdf
+  - label: 'الجزء السابع: النكاح - الجهاد'
+    url: https://archive.org/download/fp6002_202503/07_6005.pdf
+  - label: 'الجزء الثامن: الحدود - البعث وذكر الجنة والنار'
+    url: https://archive.org/download/fp6002_202503/08_6005.pdf
 - slug: nyl-alawtar
   kind: book
   title: نيل الأوطار
@@ -158,4 +204,35 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/نيل-الأوطار-من-أسرار-منتقى-الأخبار-ت-حلاق-88e0e0bec1084aeba7408e16d6f6c1a7
+  - label: 'الجزء الأول: 1الطهارة * 1 - 162'
+    url: https://archive.org/download/FP81241/01_81241.pdf
+  - label: 'الجزء الثاني: تابع 1الطهارة * 163 - 391'
+    url: https://archive.org/download/FP81241/02_81242.pdf
+  - label: 'الجزء الثالث: 2الصلاة * 392 - 653'
+    url: https://archive.org/download/FP81241/03_81243.pdf
+  - label: 'الجزء الرابع: تابع 2الصلاة * 654 - 870'
+    url: https://archive.org/download/FP81241/04_81244.pdf
+  - label: 'الجزء الخامس: تابع 2الصلاة * 871 - 1076'
+    url: https://archive.org/download/FP81241/05_81245.pdf
+  - label: 'الجزء السادس: تابع 2الصلاة * 1077 - 1269'
+    url: https://archive.org/download/FP81241/06_81246.pdf
+  - label: 'الجزء السابع: تابع 2الصلاة - 3الجنائز * 1270 - 1529'
+    url: https://archive.org/download/FP81241/07_81247.pdf
+  - label: 'الجزء الثامن: 4الزكاة - 5الصيام * 1530 - 1782'
+    url: https://archive.org/download/FP81241/08_81248.pdf
+  - label: 'الجزء التاسع: 6المناسك * 1783 - 2157'
+    url: https://archive.org/download/FP81241/09_81249.pdf
+  - label: 'الجزء العاشر: 7البيوع - 17الإجارة * 2158 - 2387'
+    url: https://archive.org/download/FP81241/10_81250.pdf
+  - label: 'الجزء الحادي عشر: 18الوديعة والعارية - 27العتق * 2388 - 2620'
+    url: https://archive.org/download/FP81241/11_81251.pdf
+  - label: 'الجزء الثاني عشر: 28النكاح - 37النفقات * 2621 - 2994'
+    url: https://archive.org/download/FP81241/12_81252.pdf
+  - label: 'الجزء الثالث عشر: 38الدماء - 39الحدود * 2995 - 3232'
+    url: https://archive.org/download/FP81241/13_81253.pdf
+  - label: 'الجزء الرابع عشر: 40الجهاد والسير * 3233 - 3566'
+    url: https://archive.org/download/FP81241/14_81254.pdf
+  - label: 'الجزء الخامس عشر: 41الأطعمة والصيد والذبائح - 46الأقضية والأحكام * 3567 - 3944'
+    url: https://archive.org/download/FP81241/15_81255.pdf
+  - label: 'الجزء السادس عشر: الفهارس العامة'
+    url: https://archive.org/download/FP81241/16_81256.pdf

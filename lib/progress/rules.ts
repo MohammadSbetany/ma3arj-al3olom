@@ -3,8 +3,8 @@ import { total, union, within, type Range } from "./ranges";
 /* ---------- watching ---------- */
 
 export const SAMPLE_S = 5;
-export const COMPLETE_LESSON = 0.9;
-export const COMPLETE_BOOK = 0.95;
+const COMPLETE_LESSON = 0.9;
+const COMPLETE_BOOK = 0.95;
 export const PAGE_READ_MS = 10_000;
 
 /**

@@ -268,7 +268,12 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/جمهرة-خطب-العرب-في-عصور-العربية-الزاهرة-faebfa85ce174d63a7641b66ad469600
+  - label: 'الجزء الأول: العصر الجاهلي - عصر صدر الإسلام'
+    url: https://archive.org/download/FP16994/01_16994.pdf
+  - label: 'الجزء الثاني: العصر الأموي'
+    url: https://archive.org/download/FP16994/02_16995.pdf
+  - label: 'الجزء الثالث: العصر العباسي، الأول ويليه ذيل الجمهرة'
+    url: https://archive.org/download/FP16994/03_16996.pdf
 - slug: jmhra-rsayl-alarb
   kind: book
   title: جمهرة رسائل العرب
@@ -276,7 +281,14 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/جمهرة-رسائل-العرب-في-عصور-العربية-الزاهرة-0debf496561346c0a9bd4bf1a11d3f89
+  - label: 'المجلد الأول: العصر الجاهلي - عصر صدر الإسلام'
+    url: https://archive.org/download/FP73731/01_73731.pdf
+  - label: 'المجلد الثاني: العصر الأموي'
+    url: https://archive.org/download/FP73731/02_73732.pdf
+  - label: 'المجلد الثالث: العصر العباسي الأول 1'
+    url: https://archive.org/download/FP73731/03_73733.pdf
+  - label: 'المجلد الرابع: العصر العباسي الأول 2'
+    url: https://archive.org/download/FP73731/04_73734.pdf
 - slug: alfdyla
   kind: book
   title: الفضيلة
@@ -323,7 +335,12 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/وحي-القلم-ط-العصرية-b080fa55d8b64fa097cc78844ca63503
+  - label: 'مجلد 1'
+    url: https://archive.org/download/WAQwakl/01_wakl.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/WAQwakl/02_wakl.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/WAQwakl/03_wakl.pdf
 - slug: fyd-alkhatr
   kind: book
   title: فيض الخاطر
@@ -332,7 +349,26 @@ resources:
   status: published
   archive_org_id: faydkhater
   links:
-  - url: https://archive.org/details/faydkhater
+  - label: ج1
+    url: https://archive.org/download/faydkhater/fkhater01.pdf
+  - label: ج2
+    url: https://archive.org/download/faydkhater/fkhater02.pdf
+  - label: ج3
+    url: https://archive.org/download/faydkhater/fkhater03.pdf
+  - label: ج4
+    url: https://archive.org/download/faydkhater/fkhater04.pdf
+  - label: ج5
+    url: https://archive.org/download/faydkhater/fkhater05.pdf
+  - label: ج6
+    url: https://archive.org/download/faydkhater/fkhater06.pdf
+  - label: ج7
+    url: https://archive.org/download/faydkhater/fkhater07.pdf
+  - label: ج8
+    url: https://archive.org/download/faydkhater/fkhater08.pdf
+  - label: ج9
+    url: https://archive.org/download/faydkhater/fkhater09.pdf
+  - label: ج10
+    url: https://archive.org/download/faydkhater/fkhater10.pdf
 - slug: albyan-waltbyyn
   kind: book
   title: البيان والتبيين
@@ -340,7 +376,16 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/البيان-والتبيين-ط-الخانجي-ت-هارون-bdeff69f7de34543b4a2125bb91b2275
+  - label: 'مقدمة مجلد 1'
+    url: https://archive.org/download/WAQ54207/01_54207p.pdf
+  - label: 'مجلد 1'
+    url: https://archive.org/download/WAQ54207/01_54207.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/WAQ54207/02_54208.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/WAQ54207/03_54209.pdf
+  - label: 'مجلد 4'
+    url: https://archive.org/download/WAQ54207/04_5410.pdf
 - slug: adb-alkatb
   kind: book
   title: أدب الكاتب
@@ -348,7 +393,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/أدب-الكاتب-c6e3576a01744a4ca8df896e4237bb5d
+  - label: 'الكتاب'
+    url: https://archive.org/download/FP60181/adka.pdf
+  - label: 'المقدمة'
+    url: https://archive.org/download/FP60181/adkap.pdf
 - slug: ashaar-alshara-alsta-aljahlyyn
   kind: book
   title: أشعار الشعراء الستة الجاهليين
@@ -374,7 +422,74 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/نهاية-الأرب-في-فنون-الأدب--ط-العلمية-266af6bfe47e4eedb2d00b208afe9207
+  - label: 'مقدمة مجلد 1'
+    url: https://archive.org/download/waq66201/01-01_66201p.pdf
+  - label: 'الجزء الأول: في السماء والآثار العلوية والأرض والمعالم السفلية'
+    url: https://archive.org/download/waq66201/01-01_66201.pdf
+  - label: 'الجزء الثاني: الإنسان واشتقاقه وتسميته وتنقلاته وطبائعه وتشبيهه والغزل والنسيب'
+    url: https://archive.org/download/waq66201/02-02_66202.pdf
+  - label: 'الجزء الثالث: الأمثال والأحاجي وأوابد العرب وأخبار الكهنة والمدح والهجو والملح والهجاء'
+    url: https://archive.org/download/waq66201/02-03_66202.pdf
+  - label: 'الجزء الرابع: المجون والنوادر والفكاهات والملح والخمر وتحريمها وجناياتها والمغنين'
+    url: https://archive.org/download/waq66201/03-04_66203.pdf
+  - label: 'الجزء الخامس: تابع المغنين والتهاني والبشائر والمراثي والنوادب والزهد والتوكل والأدعية'
+    url: https://archive.org/download/waq66201/03-05_66203.pdf
+  - label: 'الجزء السادس: في الملك وما يشترط فيه والحسبة وأحكامها'
+    url: https://archive.org/download/waq66201/04-06_66204.pdf
+  - label: 'الجزء السابع: الكتابة وما تفرع من أصناف الكتاب'
+    url: https://archive.org/download/waq66201/04-07_66204.pdf
+  - label: 'الجزء الثامن: تابع الكتابة والدواوين والجزية والخراج وأرباب الوظائف'
+    url: https://archive.org/download/waq66201/04-08_66204.pdf
+  - label: 'الجزء التاسع: كتابة الحكم والشروط والفقه والنكاح وكتابة التعليم - الفن الثالث: في الحيوان الصامت'
+    url: https://archive.org/download/waq66201/05-09_66205.pdf
+  - label: 'الجزء العاشر: تابع في الحيوان الصامت'
+    url: https://archive.org/download/waq66201/05-10_66205.pdf
+  - label: 'الجزء الحادي عشر: ما تختص به أرض دون أرض والأشجار والفواكه والرياض والأزهار'
+    url: https://archive.org/download/waq66201/05-11_66205.pdf
+  - label: 'الجزء الثاني عشر: الطيب والبخورات والأدوية'
+    url: https://archive.org/download/waq66201/06-12_66206.pdf
+  - label: 'الجزء الثالث عشر: آدم - موسى'
+    url: https://archive.org/download/waq66201/06-13_66206.pdf
+  - label: 'الجزء الرابع عشر: ما كان بعد موسى - ذو القرنين وملوك الأصقاع والأمم'
+    url: https://archive.org/download/waq66201/06-14_66206.pdf
+  - label: 'الجزء الخامس عشر: تابع ملوك الأصقاع والأمم - أيام العرب'
+    url: https://archive.org/download/waq66201/07-15_66207.pdf
+  - label: 'الجزء السادس عشر: السيرة النبوية: ما قبل المولد - 10 هـ'
+    url: https://archive.org/download/waq66201/07-16_66207.pdf
+  - label: 'الجزء السابع عشر: غزوات الرسول'
+    url: https://archive.org/download/waq66201/08-17_66208.pdf
+  - label: 'الجزء الثامن عشر: الوفود والرسل وأمهات المؤمنين وأعمامه ومواليه وشمائله ومعجزاته ووفاته'
+    url: https://archive.org/download/waq66201/08-18_66208.pdf
+  - label: 'الجزء التاسع عشر: خلافة أبي بكر وعمر وعثمان'
+    url: https://archive.org/download/waq66201/09-19_66209.pdf
+  - label: 'الجزء العشرون: خلافة علي - الدولة الأموية'
+    url: https://archive.org/download/waq66201/09-20_66209.pdf
+  - label: 'الجزء الحادي والعشرون: تابع الدولة الأموية'
+    url: https://archive.org/download/waq66201/10-21_66210.pdf
+  - label: 'الجزء الثاني والعشرون: الدولة العباسية'
+    url: https://archive.org/download/waq66201/10-22_66210.pdf
+  - label: 'الجزء الثالث والعشرون: تابع الدولة العباسية - الدولة الأموية بالأندلس'
+    url: https://archive.org/download/waq66201/11-23_66211.pdf
+  - label: 'الجزء الرابع والعشرون: إفريقيا وبلاد المغرب والأندلس والطالبيين'
+    url: https://archive.org/download/waq66201/11-24_66211.pdf
+  - label: 'الجزء الخامس والعشرون: تابع الطالبيين والزنج والقرامطة والخوارج ومن استقل بالملك والممالك'
+    url: https://archive.org/download/waq66201/11-25_66211.pdf
+  - label: 'الجزء السادس والعشرون: تابع من استقل بالملك والممالك وبنو بويه والسلجوقية'
+    url: https://archive.org/download/waq66201/12-26_66212.pdf
+  - label: 'الجزء السابع والعشرون: تابع الدولة السلجوقية والإسماعيلية والأتابكة والخوارزمية والجنكزخانية 512 - 716 هـ'
+    url: https://archive.org/download/waq66201/12-27_66212.pdf
+  - label: 'الجزء الثامن والعشرون: أخبار ملوك الديار المصرية الدولة الطولونية والإخشيدية والعبيدية والأيوبية 264 - 595 هـ'
+    url: https://archive.org/download/waq66201/13-28_66213.pdf
+  - label: 'الجزء التاسع والعشرون: تابع الدولة الأيوبية والترك 595 - 658 هـ'
+    url: https://archive.org/download/waq66201/13-29_66213.pdf
+  - label: 'الجزء الثلاثون: تابع الترك 658 - 678هـ'
+    url: https://archive.org/download/waq66201/14-30_66214.pdf
+  - label: 'الجزء الحادي والثلاثون: تابع الترك 679 - 700هـ'
+    url: https://archive.org/download/waq66201/14-31_66214.pdf
+  - label: 'الجزء الثاني والثلاثون: تابع الترك 701 - 720هـ'
+    url: https://archive.org/download/waq66201/15-32_66215.pdf
+  - label: 'الجزء الثالث والثلاثون: تابع الترك 721 - 730هـ'
+    url: https://archive.org/download/waq66201/15-33_66215.pdf
 - slug: bmadha-abda-fy-drasa-alshar-alqdym-whfzh
   kind: video_series
   title: بماذا أبدأ في دراسة الشعر القديم وحفظه
@@ -416,7 +531,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/24849
+  - url: https://nations.univeyes.net/academy/arab0000/arab0306001/arab6322.pdf
 - slug: qra-a-fy-aladb-alqdym
   kind: book
   title: قراءة في الأدب القديم
@@ -424,4 +539,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/قراءة-في-الأدب-القديم-2403df374d3a40e2a285a566763f54c1
+  - label: 'الكتاب'
+    url: https://archive.org/download/FP125859/125859.pdf
+  - label: 'المقدمة'
+    url: https://archive.org/download/FP125859/125859p.pdf

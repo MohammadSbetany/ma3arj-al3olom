@@ -106,7 +106,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/90212
+  - url: https://belief.univeyes.net/academy/quraan00000/quran1006001/quran06459.pdf
 - slug: anaya-alma-altfsyr-bbyan-ghryb-alqran-wmnahjhm-f
   kind: book
   title: عناية علماء التفسير ببيان غريب القرآن ومناهجهم في ذلك
@@ -122,7 +122,7 @@ resources:
   status: published
   link_note: بعنوان «كلمات القرآن لابن فارس»
   links:
-  - url: https://www.noor-book.com/كتاب-كلمات-القران-لابن-فارس-pdf
+  - url: https://archive.org/download/20230201_20230201_1539/%D9%83%D8%AA%D8%A7%D8%A8%20%20%D9%83%D9%84%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%20%20%D9%85%D9%86%20%D9%85%D9%82%D8%A7%D9%8A%D9%8A%D8%B3%20%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20%D9%84%D9%84%D8%A5%D9%85%D8%A7%D9%85%20%D8%A3%D8%AD%D9%85%D8%AF%20%D8%A8%D9%86%20%D9%81%D8%A7%D8%B1%D8%B3%20%D9%84%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20%D8%A7%D9%84%D9%8A%D8%AD%D9%8A%D8%A7%D8%8C%20%D9%88%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20%D8%A8%D9%86%20%D9%81%D8%B6%D9%84%20%D8%A5%D9%84%D9%87%D9%8A.pdf
 - slug: amda-alhfaz-fy-tfsyr-ashrf-alalfaz
   kind: book
   title: عمدة الحفاظ في تفسير أشرف الألفاظ
@@ -130,7 +130,14 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/عمدة-الحفاظ-في-تفسير-أشرف-الألفاظ-efbd5caf49d64ccaad31bbe2c3d050f5
+  - label: 'الجزء الأول: الألف - الخاء'
+    url: https://archive.org/download/fp34835_202503/01_34835.pdf
+  - label: 'الجزء الثاني: الدال - الطاء'
+    url: https://archive.org/download/fp34835_202503/02_34836.pdf
+  - label: 'الجزء الثالث: الظاء - الكاف'
+    url: https://archive.org/download/fp34835_202503/03_34837.pdf
+  - label: 'الجزء الرابع: اللام - الياء'
+    url: https://archive.org/download/fp34835_202503/04_34838.pdf
 - slug: almajm-alashtqaqy-almwsl-lalfaz-alqran-alkrym
   kind: book
   title: المعجم الاشتقاقي المؤصل لألفاظ القرآن الكريم

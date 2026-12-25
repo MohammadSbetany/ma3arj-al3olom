@@ -58,7 +58,7 @@ export function ScienceBoard({ science, signedIn, initial, selected, aiReady }: 
                 <div className="my-4 flex flex-wrap items-center gap-2">
                   <span className="text-sm text-soft">{m.science.more}</span>
                   {extra.map((s) => (
-                    <Link key={s.id} href={`?stage=${s.number}`} scroll={false} aria-current={s.id === shown.id ? "true" : undefined}
+                    <Link key={s.id} href={`?stage=${s.number}`} replace scroll={false} aria-current={s.id === shown.id ? "true" : undefined}
                       className="inline-flex min-h-11 items-center rounded-md border border-line bg-surface px-3 text-[0.95rem] hover:border-blue aria-[current]:border-blue aria-[current]:bg-blue-wash aria-[current]:font-medium">
                       {s.title.replace(/^التوسع: /, "")}
                     </Link>
@@ -79,7 +79,7 @@ function Step({ s, slug, value, active, current, rise }: { s: StageView; slug: s
   const edge = done ? "border-green" : current ? "border-saffron" : active ? "border-blue" : "border-line";
   return (
     <li>
-      <Link href={`/science/${slug}?stage=${s.number}`} scroll={false} aria-current={active ? "step" : undefined}
+      <Link href={`/science/${slug}?stage=${s.number}`} replace scroll={false} aria-current={active ? "step" : undefined}
         style={{ "--rise": `${4.75 + rise * 6}rem` } as React.CSSProperties}
         className={`flex items-center gap-3 rounded-md border-s-4 ${edge} px-4 py-3 md:block md:min-h-(--rise) md:rounded-b-none md:border-s-0 md:border-t-4 ${active ? "bg-blue-wash" : "bg-surface hover:bg-sunken"}`}>
         <span className={`block min-w-0 flex-1 ${active ? "font-semibold" : "font-medium"}`}>{s.title}</span>

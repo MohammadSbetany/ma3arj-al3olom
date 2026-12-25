@@ -74,7 +74,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/148430
+  - url: https://records.univeyes.net/academy/hadeeth0000/hadeeth02001/hadeeth2865.pdf
 - slug: allma-fy-asbab-wrwd-alhdyth
   kind: book
   title: اللمع في أسباب ورود الحديث
@@ -91,7 +91,10 @@ resources:
   status: published
   archive_org_id: albayanwaaltarif02amza_201607
   links:
-  - url: https://archive.org/details/albayanwaaltarif02amza_201607
+  - label: ج1
+    url: https://archive.org/download/albayanwaaltarif02amza_201607/albayanwaaltarif01amza.pdf
+  - label: ج2
+    url: https://archive.org/download/albayanwaaltarif02amza_201607/albayanwaaltarif02amza.pdf
 - slug: alsawd-bmarfa-asbab-alwrwd
   kind: book
   title: الصعود بمعرفة أسباب الورود
@@ -106,7 +109,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/145386
+  - url: https://records.univeyes.net/academy/hadeeth0000/hadeeth05001/hadeeth5909.pdf
 - slug: alm-asbab-wrwd-alhdyth-wmkanth-wahmyth-fy-altshr
   kind: book
   title: علم أسباب ورود الحديث ومكانته وأهميته في التشريع الإسلامي

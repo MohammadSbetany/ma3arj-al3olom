@@ -137,7 +137,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/147108
+  - url: https://records.univeyes.net/academy/hadeeth0000/hadeeth04001/hadeeth4187.pdf
 - slug: shrh-all-altrmdhy
   kind: book
   title: شرح علل الترمذي
@@ -145,7 +145,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/شرح-علل-الترمذي-لابن-رجب-7d2b7294ccd94f4eb9b3e49ec17d0480
+  - label: 'الكتاب'
+    url: https://archive.org/download/FPsetset/set.pdf
+  - label: 'المقدمة'
+    url: https://archive.org/download/FPsetset/setp.pdf
 - slug: aljama-fy-alall-walfwayd
   kind: book
   title: الجامع في العلل والفوائد
@@ -176,7 +179,16 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-الاحاديث-المنتقده-في-الصحيحين-pdf
+  - label: مقدمة
+    url: https://archive.org/download/2.0_20230301/%D8%A7%D9%84%D8%A3%D8%AD%D8%A7%D8%AF%D9%8A%D8%AB%20%D8%A7%D9%84%D9%85%D9%86%D8%AA%D9%82%D8%AF%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%AD%D9%8A%D9%86/0.1%20-%20%D9%85%D9%82%D8%AF%D9%85%D8%A9.pdf
+  - label: صحة أحاديث الصحيحين
+    url: https://archive.org/download/2.0_20230301/%D8%A7%D9%84%D8%A3%D8%AD%D8%A7%D8%AF%D9%8A%D8%AB%20%D8%A7%D9%84%D9%85%D9%86%D8%AA%D9%82%D8%AF%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%AD%D9%8A%D9%86/1.0%20-%20%D8%B5%D8%AD%D8%A9%20%D8%A3%D8%AD%D8%A7%D8%AF%D9%8A%D8%AB%20%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%AD%D9%8A%D9%86.pdf
+  - label: سرد الأحاديث المنتقدة والجواب عنها
+    url: https://archive.org/download/2.0_20230301/%D8%A7%D9%84%D8%A3%D8%AD%D8%A7%D8%AF%D9%8A%D8%AB%20%D8%A7%D9%84%D9%85%D9%86%D8%AA%D9%82%D8%AF%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%AD%D9%8A%D9%86/2.0%20-%20%D8%B3%D8%B1%D8%AF%20%D8%A7%D9%84%D8%A3%D8%AD%D8%A7%D8%AF%D9%8A%D8%AB%20%D8%A7%D9%84%D9%85%D9%86%D8%AA%D9%82%D8%AF%D8%A9%20%D9%88%D8%A7%D9%84%D8%AC%D9%88%D8%A7%D8%A8%20%D8%B9%D9%86%D9%87%D8%A7.pdf
+  - label: خاتمة
+    url: https://archive.org/download/2.0_20230301/%D8%A7%D9%84%D8%A3%D8%AD%D8%A7%D8%AF%D9%8A%D8%AB%20%D8%A7%D9%84%D9%85%D9%86%D8%AA%D9%82%D8%AF%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%AD%D9%8A%D9%86/3.0%20-%20%D8%AE%D8%A7%D8%AA%D9%85%D8%A9.pdf
+  - label: المصادر والمراجع
+    url: https://archive.org/download/2.0_20230301/%D8%A7%D9%84%D8%A3%D8%AD%D8%A7%D8%AF%D9%8A%D8%AB%20%D8%A7%D9%84%D9%85%D9%86%D8%AA%D9%82%D8%AF%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%AD%D9%8A%D9%86/4.0%20-%20%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%AF%D8%B1%20%D9%88%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%AC%D8%B9.pdf
 - slug: alall
   kind: book
   title: العلل
@@ -212,7 +224,42 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/علل-الدارقطني-3f32304bce474556b49bd90d293bd9cd
+  - label: 'الجزء الأول: مسند أبي بكر الصديق * 1 - 81'
+    url: https://archive.org/download/FP15226/edc01.pdf
+  - label: 'مقدمة تحقيق الكتاب'
+    url: https://archive.org/download/FP15226/edc01p.pdf
+  - label: 'الجزء الثاني: مسند عمر بن الخطاب * 82 - 253'
+    url: https://archive.org/download/FP15226/edc02.pdf
+  - label: 'الجزء الثالث: عثمان - علي * 254 - 406'
+    url: https://archive.org/download/FP15226/edc03.pdf
+  - label: 'الجزء الرابع: تابع علي - أبو عبيدة بن الجراح * 407 - 679'
+    url: https://archive.org/download/FP15226/edc04.pdf
+  - label: 'الجزء الخامس: عبد الله بن مسعود * 680 - 940'
+    url: https://archive.org/download/FP15226/edc05.pdf
+  - label: 'الجزء السادس: أبو طلحة - أبو ثعلبة * 941 - 1170'
+    url: https://archive.org/download/FP15226/edc06.pdf
+  - label: 'الجزء السابع: أبو رافع - أبو هريرة * 1171 - 1374'
+    url: https://archive.org/download/FP15226/edc07.pdf
+  - label: 'الجزء الثامن: تابع أبي هريرة * 1375 - 1613'
+    url: https://archive.org/download/FP15226/edc08.pdf
+  - label: 'الجزء التاسع: تابع أبي هريرة * 1614 - 1818'
+    url: https://archive.org/download/FP15226/edc09.pdf
+  - label: 'الجزء العاشر: تابع أبي هريرة * 1819 - 2083'
+    url: https://archive.org/download/FP15226/edc10.pdf
+  - label: 'الجزء الحادي عشر: تابع أبي هريرة - أبو سعيد * 2084 - 2336'
+    url: https://archive.org/download/FP15226/edc11.pdf
+  - label: 'التكملة ***** الجزء الثاني عشر: أنس بن مالك - ابن عمر * 2337 - 2892'
+    url: https://archive.org/download/FP15226/edc12.pdf
+  - label: 'مقدمة تحقيق التكملة'
+    url: https://archive.org/download/FP15226/edc12p.pdf
+  - label: 'الجزء الثالث عشر: تابع ابن عمر - جرهد الأسلمي * 2893 - 3374'
+    url: https://archive.org/download/FP15226/edc13.pdf
+  - label: 'الجزء الرابع عشر: جدار - عائشة * 3375 - 3797'
+    url: https://archive.org/download/FP15226/edc14.pdf
+  - label: 'الجزء الخامس عشر: تابع عائشة - آخر مسند النسآء * 3798 - 4128'
+    url: https://archive.org/download/FP15226/edc15.pdf
+  - label: 'الجزء السادس عشر: الفهارس العامة'
+    url: https://archive.org/download/FP15226/edc16.pdf
 - slug: almsnd-almsnf-almall
   kind: book
   title: المسند المصنف المعلل
@@ -220,4 +267,85 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/المسند-المصنف-المعلل-dda0050198284a63b41fb3a920e6e107
+  - label: 'الباب الأول: مسند الصحابة *** المجلد الأول: 1أبي بن عمارة المدني - 25أنس بن مالك * 1 - 540'
+    url: https://archive.org/download/fp141881_202503/01_141881.pdf
+  - label: 'المجلد الثاني: تابع 25أنس بن مالك * 541 - 1190'
+    url: https://archive.org/download/fp141881_202503/02_141882.pdf
+  - label: 'المجلد الثالث: تابع 25أنس بن مالك * 1191 - 1895'
+    url: https://archive.org/download/fp141881_202503/03_141883.pdf
+  - label: 'المجلد الرابع: 26أنس بن مالك الكعبي - 65جابر بن عبد الله بن رئاب * 1896 - 2357'
+    url: https://archive.org/download/fp141881_202503/04_141884.pdf
+  - label: 'المجلد الخامس: 66جابر بن عبد الله الأنصاري * 2358 - 2884'
+    url: https://archive.org/download/fp141881_202503/05_141885.pdf
+  - label: 'المجلد السادس: تابع 66جابر بن عبد الله الأنصاري - 67جابر بن عتيك الأنصاري* 2885 - 3441'
+    url: https://archive.org/download/fp141881_202503/06_141886.pdf
+  - label: 'المجلد السابع: 68جابر بن عمير الأنصاري - 159ذو اليدين * 3442 - 3918'
+    url: https://archive.org/download/fp141881_202503/07_141887.pdf
+  - label: 'المجلد الثامن: 160رافع بن خديج - 210سعد بن المنذر * 3919 - 4257'
+    url: https://archive.org/download/fp141881_202503/08_141888.pdf
+  - label: 'المجلد التاسع: 211سعد بن أبي وقاص - 245سنين أبو جميلة السلمي * 4258 - 4675'
+    url: https://archive.org/download/fp141881_202503/09_141889.pdf
+  - label: 'المجلد العاشر: 246سهل بن أبي حثمة الأنصاري - 306عبد الله بن أقرم الخزاعي * 4676 - 5121'
+    url: https://archive.org/download/fp141881_202503/10_141890.pdf
+  - label: 'المجلد الحادي عشر: 307عبد الله بن أنيس الأنصاري - 341عبد الله بن عباس * 5122 - 5665'
+    url: https://archive.org/download/fp141881_202503/11_141891.pdf
+  - label: 'المجلد الثاني عشر: تابع 341عبد الله بن عباس * 5666 - 6152'
+    url: https://archive.org/download/fp141881_202503/12_141892.pdf
+  - label: 'المجلد الثالث عشر: تابع 341عبد الله بن عباس - 347عبد الله بن عدي الأنصاري * 6153 - 6695'
+    url: https://archive.org/download/fp141881_202503/13_141893.pdf
+  - label: 'المجلد الرابع عشر: 348عبد الله بن عمر بن الخطاب * 6693 - 7106'
+    url: https://archive.org/download/fp141881_202503/14_141894.pdf
+  - label: 'المجلد الخامس عشر: تابع 348عبد الله بن عمر بن الخطاب * 7107 - 7461'
+    url: https://archive.org/download/fp141881_202503/15_141895.pdf
+  - label: 'المجلد السادس عشر: تابع 348عبد الله بن عمر بن الخطاب * 7462 - 7903'
+    url: https://archive.org/download/fp141881_202503/16_141896.pdf
+  - label: 'المجلد السابع عشر: 349عبد الله بن عمرو بن العاص - 352عبد الله بن مالك * 7904 - 8381'
+    url: https://archive.org/download/fp141881_202503/17_141897.pdf
+  - label: 'المجلد الثامن عشر: 353عبد الله بن مسعود * 8382 - 8713'
+    url: https://archive.org/download/fp141881_202503/18_141898.pdf
+  - label: 'المجلد التاسع عشر: تابع 353عبد الله بن مسعود - 380عبد الرحمن بن غنم الأشعري * 8714 - 9068'
+    url: https://archive.org/download/fp141881_202503/19_141899.pdf
+  - label: 'المجلد العشرون: 381عبد الرحمن بن قتادة - 432علي بن شيبان * 9069 - 9431'
+    url: https://archive.org/download/fp141881_202503/20_141900.pdf
+  - label: 'المجلد الحادى والعشرون: 433علي بن أبي طالب * 9432 - 9913'
+    url: https://archive.org/download/fp141881_202503/21_141901.pdf
+  - label: 'المجلد الثاني والعشرون: 434علي بن طلق اليمامي - 441عمر بن الخطاب * 9914 - 10241'
+    url: https://archive.org/download/fp141881_202503/22_141902.pdf
+  - label: 'المجلد الثالث والعشرون: 442عمر بن أبي سلمة - 519كعب بن عجرة * 10242 - 10734'
+    url: https://archive.org/download/fp141881_202503/23_141903.pdf
+  - label: 'المجلد الرابع والعشرون: 520كعب بن عمرو الأنصاري - 593معاوية بن أبي سفيان * 10735 - 11190'
+    url: https://archive.org/download/fp141881_202503/24_141904.pdf
+  - label: 'المجلد الخامس والعشرون: 594معاوية الليثي - 667يونس بن شداد * 11191 - 11604'
+    url: https://archive.org/download/fp141881_202503/25_141905.pdf
+  - label: 'الباب الثاني: أبواب الكنى *** المجلد السادس والعشرون: 668أبو أبي الأنصاري - 685أبو بكرة الثقفي * 11605 - 12082'
+    url: https://archive.org/download/fp141881_202503/26_141906.pdf
+  - label: 'المجلد السابع والعشرون: 686أبو ثعلبة الأشجعي - 718أبو سعيد الأنصاري * 12083 - 12489'
+    url: https://archive.org/download/fp141881_202503/27_141907.pdf
+  - label: 'المجلد الثامن والعشرون: 719أبو سعيد الخدري * 12490 - 13180'
+    url: https://archive.org/download/fp141881_202503/28_141908.pdf
+  - label: 'المجلد التاسع والعشرون: 720أبو سفيان الأموي - 770أبو هاشم بن عتبة القرشي * 13181 - 13627'
+    url: https://archive.org/download/fp141881_202503/29_141909.pdf
+  - label: 'المجلد الثلاثون: 771أبو هريرة الدوسي * 13628 - 14128'
+    url: https://archive.org/download/fp141881_202503/30_141910.pdf
+  - label: 'المجلد الحادى والثلاثون: تابع 771أبو هريرة الدوسي * 14129 - 14620'
+    url: https://archive.org/download/fp141881_202503/31_141911.pdf
+  - label: 'المجلد الثاني والثلاثون: تابع 771أبو هريرة الدوسي * 14621 - 15176'
+    url: https://archive.org/download/fp141881_202503/32_141912.pdf
+  - label: 'المجلد الثالث والثلاثون: تابع 771أبو هريرة الدوسي * 15177 - 15859'
+    url: https://archive.org/download/fp141881_202503/33_141913.pdf
+  - label: 'المجلد الرابع والثلاثون: تابع 771أبو هريرة الدوسي - 782ابن المنتفق * 15860 - 16670'
+    url: https://archive.org/download/fp141881_202503/34_141914.pdf
+  - label: 'الباب الثالث: المبهمات *** المجلد الخامس والثلاثون: 783إبراهيم بن ميسرة - 1105غالب بن القطان * 16671 - 17260'
+    url: https://archive.org/download/fp141881_202503/35_141915.pdf
+  - label: 'الباب الرابع: مسند النساء *** المجلد السادس والثلاثون: 1106أسماء بنت أبي بكر الصديق - 1155عائشة بنت أبي بكر الصديق * 17261 - 17694'
+    url: https://archive.org/download/fp141881_202503/36_141916.pdf
+  - label: 'المجلد السابع والثلاثون: تابع 1155عائشة بنت أبي بكر الصديق * 17695 - 18113'
+    url: https://archive.org/download/fp141881_202503/37_141917.pdf
+  - label: 'المجلد الثامن والثلاثون: تابع 1155عائشة بنت أبي بكر الصديق * 18114 - 18587'
+    url: https://archive.org/download/fp141881_202503/38_141918.pdf
+  - label: 'المجلد التاسع والثلاثون: تابع 1155عائشة بنت أبي بكر الصديق * 18588 - 19052'
+    url: https://archive.org/download/fp141881_202503/39_141919.pdf
+  - label: 'تابع الباب الرابع مسند النساء - الباب الخامس: الكنى - الباب السادس: المبهمات *** المجلد الأربعون: 1159-عائشة بنت قدامة - 1253المبهمات * 19053-19541'
+    url: https://archive.org/download/fp141881_202503/40_141920.pdf
+  - label: 'الفهارس *** المجلد الحادي والأربعون: الفهارس'
+    url: https://archive.org/download/fp141881_202503/41_141921.pdf
