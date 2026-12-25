@@ -21,8 +21,6 @@ async function main() {
   const l = await one<{ id: number }>("select l.id from lessons l join resources r on r.id = l.resource_id join items i on i.resource_id = r.id order by i.id, l.number limit 1");
   for (let i = 0; i < 30; i++) await db.query("insert into transcript_segments (lesson_id, idx, start_s, end_s, content) values ($1,$2,$3,$4,$5)", [l.id, i, i * 10, i * 10 + 10, `سطر تجريبي رقم ${i}`]);
   await db.query("update lessons set text_from = 'faqieh', duration_s = 300 where id = $1", [l.id]);
-  // the first local user is the admin, so the tests' learners must not be first
-  await db.query("insert into auth.users (email) values ('owner@local')");
   await close();
 }
 void main();

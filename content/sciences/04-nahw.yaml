@@ -211,7 +211,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-1301-كتاب-الحلل-الذهبيه-علي-التحفه-السنيه-المقطري-pdf
+  - url: https://archive.org/download/1301pdf_201912/1301%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20%20%20pdf%20%20%20%D8%A7%D9%84%D8%AD%D9%84%D9%84%20%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A%D8%A9%20%D8%B9%D9%84%D9%8A%20%D8%A7%D9%84%D8%AA%D8%AD%D9%81%D8%A9%20%D8%A7%D9%84%D8%B3%D9%86%D9%8A%D8%A9%20-%20%D8%A7%D9%84%D9%85%D9%82%D8%B7%D8%B1%D9%8A.pdf
 - slug: mtn-alajrwmya
   kind: book
   title: متن الآجرومية
@@ -262,7 +262,34 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/خزانة-الأدب-ولب-لباب-لسان-العرب-ت-هارون-b4b19097de584ddf978faa2430b27c2e
+  - label: 'مقدمة'
+    url: https://archive.org/download/WAQkhad/khad01p.pdf
+  - label: 'مجلد 1'
+    url: https://archive.org/download/WAQkhad/khad01.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/WAQkhad/khad02.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/WAQkhad/khad03.pdf
+  - label: 'مجلد 4'
+    url: https://archive.org/download/WAQkhad/khad04.pdf
+  - label: 'مجلد 5'
+    url: https://archive.org/download/WAQkhad/khad05.pdf
+  - label: 'مجلد 6'
+    url: https://archive.org/download/WAQkhad/khad06.pdf
+  - label: 'مجلد 7'
+    url: https://archive.org/download/WAQkhad/khad07.pdf
+  - label: 'مجلد 8'
+    url: https://archive.org/download/WAQkhad/khad08.pdf
+  - label: 'مجلد 9'
+    url: https://archive.org/download/WAQkhad/khad09.pdf
+  - label: 'مجلد 10'
+    url: https://archive.org/download/WAQkhad/khad10.pdf
+  - label: 'مجلد 11'
+    url: https://archive.org/download/WAQkhad/khad11.pdf
+  - label: 'مجلد 12'
+    url: https://archive.org/download/WAQkhad/khad12.pdf
+  - label: 'مجلد 13'
+    url: https://archive.org/download/WAQkhad/khad13.pdf
 - slug: shrh-qtr-alnda
   kind: book
   title: شرح قطر الندى
@@ -301,7 +328,14 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/شرح-ابن-عقيل-ومعه-كتاب-منحة-الجليل-بتحقيق-شرح-ابن-عقيل-5692953458254d2294e4215b1e58e77b
+  - label: 'مجلد 1'
+    url: https://archive.org/download/waqshakeel/shakeel1.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/waqshakeel/shakeel2.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/waqshakeel/shakeel3.pdf
+  - label: 'مجلد 4'
+    url: https://archive.org/download/waqshakeel/shakeel4.pdf
 - slug: shrh-alfya-abn-malk
   kind: video_series
   title: شرح ألفية ابن مالك
@@ -316,7 +350,12 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/دليل-السالك-شرح-ألفية-ابن-مالك-d04fb4753d064e5ca02f4364fa8b9421
+  - label: 'مجلد 1'
+    url: https://archive.org/download/waq0143/01_0143.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/waq0143/02_0144.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/waq0143/03_0145.pdf
 - slug: alfya-abn-malk
   kind: book
   title: ألفية ابن مالك
@@ -332,7 +371,14 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/أوضح-المسالك-إلى-ألفية-ابن-مالك-ت-عبد-الحميد-64dac6f5806b4097a6019077f03a18e4
+  - label: 'مجلد 1'
+    url: https://archive.org/download/fp157014_202505/01_157014.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/fp157014_202505/02_157015.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/fp157014_202505/03_157016.pdf
+  - label: 'مجلد 4'
+    url: https://archive.org/download/fp157014_202505/04_157017.pdf
 - slug: altsryh-ala-altwdyh
   kind: book
   title: التصريح على التوضيح
@@ -360,7 +406,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-الإعراب-عن-نظم-قواعد-الإعراب-pdf
+  - url: https://archive.org/download/a475n/a475n.pdf
 - slug: maany-alnhw
   kind: book
   title: معاني النحو
@@ -368,7 +414,14 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/معاني-النحو-8b87a688bab548a2b0dfb761e6e338df
+  - label: 'مجلد 1'
+    url: https://archive.org/download/waq45265/01_45265.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/waq45265/02_45266.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/waq45265/03_45267.pdf
+  - label: 'مجلد 4'
+    url: https://archive.org/download/waq45265/04_45268.pdf
 - slug: mghny-allbyb-an-ktb-alaaaryb
   kind: book
   title: مغني اللبيب عن كتب الأعاريب
@@ -385,7 +438,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/23086
+  - url: https://nations.univeyes.net/academy/arab0000/arab004001/arab4559-.pdf
 - slug: alfwakh-aljnya-shrh-mtmma-alajrwmya
   kind: book
   title: الفواكه الجنية شرح متممة الآجرومية

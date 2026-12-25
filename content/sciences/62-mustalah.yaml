@@ -122,7 +122,7 @@ resources:
   status: published
   link_note: بعنوان «القول المختصر في توضيح نخبة الفكر»
   links:
-  - url: https://www.noor-book.com/كتاب-القول-المختصر-في-توضيح-نخبه-الفكر-pdf
+  - url: https://archive.org/download/qwl_mkhtsar/%D8%A7%D9%84%D9%82%D9%88%D9%84%20%D8%A7%D9%84%D9%85%D8%AE%D8%AA%D8%B5%D8%B1%20%D9%81%D9%8A%20%D8%AA%D9%88%D8%B6%D9%8A%D8%AD%20%D9%86%D8%AE%D8%A8%D8%A9%20%D8%A7%D9%84%D9%81%D9%83%D8%B1%20-%20%D8%B9%D9%85%D8%B1%20%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84.pdf
 - slug: shrh-nkhba-alfkr
   kind: video_series
   title: شرح نخبة الفكر
@@ -181,7 +181,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/علوم-الحديث-وشرحه-التقييد-والإيضاح-والمصباح-على-مقدمة-ابن-الصلاح-ت-الطباخ-14592aeed0aa4849936eba6ed34deb4d
+  - label: 'الكتاب'
+    url: https://archive.org/download/waqslaah/mibnslaa.pdf
+  - label: 'مقدمة'
+    url: https://archive.org/download/waqslaah/mibnslaap.pdf
 - slug: alnkt-ala-ktab-abn-alslah
   kind: book
   title: النكت على كتاب ابن الصلاح
@@ -212,7 +215,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/الجامع-لأخلاق-الراوي-وآداب-السامع-ط-المعارف-fedfa34b14014ab6a147080c21f82c34
+  - label: 'مجلد 1'
+    url: https://archive.org/download/waq15220/01_15220.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/waq15220/02_5657.pdf
 - slug: alkfaya-fy-alm-alrwaya
   kind: book
   title: الكفاية في علم الرواية
@@ -229,7 +235,18 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/فتح-المغيث-بشرح-ألفية-الحديث-d008e751f4404e0cb9bb5da215730d35
+  - label: 'مقدمة التحقيق'
+    url: https://archive.org/download/fp67097_202505/fmsah1p.pdf
+  - label: 'الجزء الأول: 1 - 160 * أقسام الحديث - التدليس'
+    url: https://archive.org/download/fp67097_202505/fmsah1.pdf
+  - label: 'الجزء الثاني: 161 - 558 * الشاذ - الوجادة'
+    url: https://archive.org/download/fp67097_202505/fmsah2.pdf
+  - label: 'الجزء الثالث: 559 - 785 * كتابة الحديث وضبطه - خفي الإرسال والمزيد في الإسناد'
+    url: https://archive.org/download/fp67097_202505/fmsah3.pdf
+  - label: 'الجزء الرابع: 789 - 1002 * معرفة الصحابة - أوطان الرواة وبلدانهم'
+    url: https://archive.org/download/fp67097_202505/fmsah4.pdf
+  - label: 'الجزء الخامس: الفهارس'
+    url: https://archive.org/download/fp67097_202505/fmsah5.pdf
 - slug: talyq-ala-fth-almghyth
   kind: video_series
   title: تعليق على فتح المغيث
@@ -253,7 +270,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-منهج-النقد-في-علوم-الحديث-pdf
+  - url: https://archive.org/download/20200924_20200924_0302/%D9%85%D9%86%D9%87%D8%AC%20%D8%A7%D9%84%D9%86%D9%82%D8%AF%20%D9%81%D9%8A%20%D8%B9%D9%84%D9%88%D9%85%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%20%D9%86%D9%88%D8%B1%20%D8%A7%D9%84%D8%AF%D9%8A%D9%86%20%D8%B9%D8%AA%D8%B1.pdf
 - slug: thryr-alwm-alhdyth
   kind: book
   title: تحرير علوم الحديث
@@ -270,7 +287,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/تدريب-الراوي-في-شرح-تقريب-النواوي-ت-عويضة-e2fc1d8f79424dff94310772f0034d75
+  - label: 'مجلد 1'
+    url: https://archive.org/download/fp71919_202506/01_71919.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/fp71919_202506/02_71919.pdf
 - slug: almnhj-almqtrh-lfhm-almstlh
   kind: book
   title: المنهج المقترح لفهم المصطلح

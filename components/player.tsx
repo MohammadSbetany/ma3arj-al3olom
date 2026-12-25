@@ -28,7 +28,7 @@ function loadApi(): Promise<YTApi> {
   }));
 }
 
-export type PlayerHandle = { seek(s: number): void; time(): number };
+export type PlayerHandle = { seek(s: number): void; time(): number; duration(): number; restart(): void };
 export type Sample = { time: number; duration: number; watched: Range[]; playing: boolean };
 
 /**
@@ -41,6 +41,7 @@ export function Player({ videoId, title, start, onSample, onSave, onError, ref }
 }) {
   const box = useRef<HTMLDivElement>(null);
   const player = useRef<YTPlayer | null>(null);
+  const watched = useRef<Range[]>([]);
   const [ready, setReady] = useState(false);
   const [failed, setFailed] = useState(false);
   const cb = useRef({ onSample, onSave, onError });
@@ -53,12 +54,19 @@ export function Player({ videoId, title, start, onSample, onSave, onError, ref }
       player.current?.playVideo();
     },
     time: () => player.current?.getCurrentTime() ?? start,
+    duration: () => player.current?.getDuration() ?? 0,
+    restart: () => {
+      watched.current = [];
+      if (!player.current?.getCurrentTime()) return;
+      player.current.seekTo(0, true);
+      player.current.pauseVideo();
+    },
   }));
 
   useEffect(() => {
     let dead = false;
     let playing = false;
-    let watched: Range[] = [];
+    watched.current = [];
     let mark = { t: start, at: 0 };
     let lastSave = performance.now();
     const frame = box.current!;
@@ -66,7 +74,7 @@ export function Player({ videoId, title, start, onSample, onSave, onError, ref }
     frame.append(host);
 
     const now = (): Sample => ({
-      time: player.current?.getCurrentTime() ?? start, duration: player.current?.getDuration() ?? 0, watched, playing,
+      time: player.current?.getCurrentTime() ?? start, duration: player.current?.getDuration() ?? 0, watched: watched.current, playing,
     });
     const gather = () => {
       const p = player.current;
@@ -74,7 +82,7 @@ export function Player({ videoId, title, start, onSample, onSave, onError, ref }
       const t = p.getCurrentTime();
       const at = performance.now();
       const piece = watchedStretch(mark.t, t, (at - mark.at) / 1000, p.getPlaybackRate() || 1);
-      if (piece) watched = normalise([...watched, piece]);
+      if (piece) watched.current = normalise([...watched.current, piece]);
       mark = { t, at };
     };
     const save = (leaving = false) => {

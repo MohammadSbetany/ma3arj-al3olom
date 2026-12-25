@@ -8,8 +8,8 @@ export const metadata = { title: m.login.title };
 
 export default async function Login({ searchParams }: { searchParams: Promise<{ next?: string; sent?: string; failed?: string }> }) {
   const s = await searchParams;
-  if (await getUser()) redirect("/dashboard");
-  const next = <input type="hidden" name="next" value={s.next ?? "/dashboard"} />;
+  if (await getUser()) redirect("/");
+  const next = <input type="hidden" name="next" value={s.next ?? "/"} />;
   return (
     <div className="wrap max-w-md py-12">
       <h1 className="text-2xl font-bold">{isLocalMode ? m.login.localTitle : m.login.title}</h1>

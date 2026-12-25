@@ -153,7 +153,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-0445-اصول-الفقه-تاريخه-ورجاله-شعبان-محمد-اسماعيل-pdf
+  - url: https://archive.org/download/Pdf0445/%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20%20%20pdf%20%200445%20-%20%D8%A3%D8%B5%D9%88%D9%84%20%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%87%20%D9%88%D8%B1%D8%AC%D8%A7%D9%84%D9%87%20-%20%D8%B4%D8%B9%D8%A8%D8%A7%D9%86%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A5%D8%B3%D9%85%D8%A7%D8%B9%D9%8A%D9%84.pdf
 - slug: almdkhl-ila-aswl-alimam-alshafay
   kind: book
   title: المدخل إلى أصول الإمام الشافعي
@@ -169,7 +169,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/131681
+  - url: https://practice.univeyes.net/academy/fiqh00000/fiqh01001/fiqh01313.pdf
 - slug: mnhjya-alimam-mhmd-bn-idrys-alshafay-fy-alfqh-wa
   kind: book
   title: منهجية الإمام محمد بن إدريس الشافعي في الفقه وأصوله
@@ -179,7 +179,7 @@ resources:
   status: published
   link_note: مطبوع مع «منهج البحث في أصول الفقه»
   links:
-  - url: https://ebook.univeyes.com/124476
+  - url: https://practice.univeyes.net/academy/fiqh00000/fiqh08001/fiqh08518.pdf
 - slug: mnhj-albhth-fy-aswl-alfqh
   kind: book
   title: منهج البحث في أصول الفقه
@@ -188,7 +188,7 @@ resources:
   status: published
   link_note: مطبوع مع «منهجية الإمام الشافعي»
   links:
-  - url: https://ebook.univeyes.com/124476
+  - url: https://practice.univeyes.net/academy/fiqh00000/fiqh08001/fiqh08518.pdf
 - slug: alm-aswl-alfqh-mn-altdwyn-ila-nhaya-alqrn-alraba
   kind: book
   title: علم أصول الفقه من التدوين إلى نهاية القرن الرابع
@@ -196,7 +196,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/125938
+  - url: https://practice.univeyes.net/academy/fiqh00000/fiqh07001/fiqh07056.pdf
 - slug: mdkhl-ila-drasa-alm-aswl-alfqh
   kind: video
   title: مدخل إلى دراسة علم أصول الفقه

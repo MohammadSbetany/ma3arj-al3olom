@@ -1,5 +1,5 @@
 "use client";
-import { Dialog, Tabs } from "radix-ui";
+import { Dialog } from "radix-ui";
 import { AArrowDown, AArrowUp, ArrowLeft, ArrowRight, List, Search, X } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { BookPage } from "@/lib/catalog";
@@ -8,7 +8,6 @@ import { digits, fmt, latin, m } from "@/lib/i18n";
 import { union } from "@/lib/progress/ranges";
 import { PAGE_READ_MS, type Progress } from "@/lib/progress/rules";
 import { AssistantPanel } from "./assistant-panel";
-import { NotesPanel } from "./notes-panel";
 import { ReportDialog } from "./report-dialog";
 
 type Page = { seq: number; volume: string | null; label: string | null; body: string; footnotes: string | null; review: boolean };
@@ -25,7 +24,6 @@ export function Reader({ book, head, signedIn, progress, record, openAt, aiReady
   const [failed, setFailed] = useState(false);
   const [size, setSize] = useState(20);
   const [msg, setMsg] = useState("");
-  const [quote, setQuote] = useState("");
   const text = useRef<HTMLDivElement>(null);
   const page = pages[seq];
   const api = `/api/books/${encodeURIComponent(book.slug)}`;
@@ -72,7 +70,6 @@ export function Reader({ book, head, signedIn, progress, record, openAt, aiReady
     if (r.ok) go((await r.json()).seq);
     else setMsg(m.book.noPages);
   }
-  const select = () => setQuote(window.getSelection()?.toString().trim().slice(0, 1000) ?? "");
   const step = (d: number) => setSize((s) => SIZES[Math.min(SIZES.length - 1, Math.max(0, SIZES.indexOf(s) + d))]);
   const place = page && [page.volume && fmt(m.book.volume, { n: digits(page.volume) }), page.label && fmt(m.book.page, { n: digits(page.label) })].filter(Boolean).join("، ");
 
@@ -90,7 +87,7 @@ export function Reader({ book, head, signedIn, progress, record, openAt, aiReady
         </div>
         {msg && <p role="alert" className="mt-2 text-red">{msg}</p>}
         {failed ? <p className="py-10 text-soft">{m.common.error}</p> : !page ? <p className="py-10 text-soft">{m.common.loading}</p> : (
-          <article onMouseUp={select} onTouchEnd={select} aria-label={place || undefined} className="mx-auto max-w-[42rem] py-6">
+          <article aria-label={place || undefined} className="mx-auto max-w-[42rem] py-6">
             {page.review && <p className="mb-4 rounded-md bg-saffron-wash px-3 py-2 text-saffron-ink">{m.book.review}</p>}
             <div className="book-text" style={{ fontSize: size }}>{page.body.split("\n").filter(Boolean).map((p, i) => <p key={i} className="mb-3">{p}</p>)}</div>
             {page.footnotes && <section aria-label={m.book.footnotes} className="book-text mt-6 whitespace-pre-wrap border-t border-line pt-3 text-soft" style={{ fontSize: Math.max(16, size - 4) }}>{page.footnotes}</section>}
@@ -103,15 +100,9 @@ export function Reader({ book, head, signedIn, progress, record, openAt, aiReady
           <button type="button" className="btn-line" disabled={seq >= last} onClick={() => go(seq + 1)}>{m.book.next}<ArrowLeft className="size-4" /></button>
         </nav>
       </div>
-      <Tabs.Root defaultValue="ask" className="flex min-w-0 flex-col lg:sticky lg:top-20 lg:h-[calc(100dvh-6rem)]">
-        <Tabs.List className="flex gap-1 border-b border-line">
-          {(["ask", "notes"] as const).map((t) => <Tabs.Trigger key={t} value={t} className="min-h-12 border-b-2 border-transparent px-3 text-soft hover:text-ink data-[state=active]:border-blue data-[state=active]:font-medium data-[state=active]:text-ink">{m.lesson[t]}</Tabs.Trigger>)}
-        </Tabs.List>
-        <Tabs.Content value="ask" forceMount className="min-h-0 flex-1 data-[state=inactive]:hidden">
-          {book.context && <AssistantPanel signedIn={signedIn} ready={aiReady} mode={book.context.mode} topic={book.context.topicTitle} place={{ kind: "book", id: book.id, title: book.title }} position={() => seq} />}
-        </Tabs.Content>
-        <Tabs.Content value="notes" className="min-h-0 flex-1 overflow-y-auto"><NotesPanel signedIn={signedIn} resourceId={book.id} position={() => seq} now={seq} onSeek={go} quote={quote} onQuoteUsed={() => setQuote("")} /></Tabs.Content>
-      </Tabs.Root>
+      <aside className="min-w-0 lg:sticky lg:top-20 lg:h-[calc(100dvh-6rem)]">
+        {book.context && <AssistantPanel signedIn={signedIn} ready={aiReady} mode={book.context.mode} topic={book.context.topicTitle} place={{ kind: "book", id: book.id, title: book.title }} position={() => seq} />}
+      </aside>
     </div>
   );
 }

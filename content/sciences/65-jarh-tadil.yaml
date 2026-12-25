@@ -95,7 +95,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-ضوابط-الجرح-والتعديل-1-pdf
+  - url: https://archive.org/download/a1701n/a1701n.pdf
 - slug: thryr-qwaad-aljrh-waltadyl
   kind: book
   title: تحرير قواعد الجرح والتعديل
@@ -127,8 +127,9 @@ resources:
   author: أبو الحسن المأربي
   rights: unknown
   status: published
+  link_note: الجزء الأول
   links:
-  - url: https://www.noor-book.com/كتاب-شفاء-العليل-بألفاظ-وقواعد-الجرح-والتعديل-pdf
+  - url: https://archive.org/download/alfirdwsiy2018_gmail_0986/0986%20%20%20%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%B4%D9%81%D8%A7%D8%A1%20%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D9%84%20%D8%A8%D8%A3%D9%84%D9%81%D8%A7%D8%B8%20%D9%88%D9%82%D9%88%D8%A7%D8%B9%D8%AF%20%D8%A7%D9%84%D8%AC%D8%B1%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D8%B9%D8%AF%D9%8A%D9%84.pdf
 - slug: alrfa-waltkmyl-fy-aljrh-waltadyl
   kind: book
   title: الرفع والتكميل في الجرح والتعديل
@@ -136,7 +137,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/الرفع-والتكميل-في-الجرح-والتعديل-8433800af0c347ee84c35d84eee527ce
+  - label: 'الكتاب'
+    url: https://archive.org/download/FP15279/15279.pdf
+  - label: 'المقدمة'
+    url: https://archive.org/download/FP15279/15279p.pdf
 - slug: drasat-fy-aljrh-waltadyl
   kind: book
   title: دراسات في الجرح والتعديل
@@ -144,7 +148,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/37968
+  - url: https://legacy.univeyes.net/academy/hadith0000/hadith202001/2251-.zip
 - slug: mbahth-fy-alm-aljrh-waltadyl
   kind: book
   title: مباحث في علم الجرح والتعديل
@@ -152,7 +156,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-مباحث-في-علم-الجرح-والتعديل-pdf
+  - url: https://archive.org/download/rain_bow2020_yahoo_20180208_1907/%D9%85%D8%A8%D8%A7%D8%AD%D8%AB%20%D9%81%D9%8A%20%D8%B9%D9%84%D9%85%20%D8%A7%D9%84%D8%AC%D8%B1%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D8%B9%D8%AF%D9%8A%D9%84.pdf
 - slug: altnkyl-bma-fy-tanyb-alkwthry-mn-alabatyl
   kind: book
   title: التنكيل بما في تأنيب الكوثري من الأباطيل

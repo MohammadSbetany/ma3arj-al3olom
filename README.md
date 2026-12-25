@@ -12,7 +12,7 @@ pnpm install
 pnpm dev
 ```
 
-Open http://localhost:3000. The first page takes a few seconds while the local database is built. Press «دخول» and type any name: the first user becomes the admin and sees «الإدارة».
+Open http://localhost:3000. The first page takes a few seconds while the local database is built. Press «دخول» and type any name.
 
 ## Files
 

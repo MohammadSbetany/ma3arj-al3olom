@@ -102,6 +102,18 @@ describe("privacy", () => {
   });
 });
 
+describe("owner tasks", () => {
+  it("every statement in SETUP.md runs", async () => {
+    const sql = readFileSync("SETUP.md", "utf8").split("## Owner tasks")[1].match(/```sql\n([\s\S]*?)```/)![1];
+    const statements = sql.replace(/^--.*$/gm, "").split(";").map((s) => s.trim()).filter(Boolean);
+    expect(statements.length).toBeGreaterThanOrEqual(9);
+    await expect(service(db, async (q) => {
+      for (const s of statements) await q(s);
+      throw new Error("all ran");
+    })).rejects.toThrow("all ran");
+  });
+});
+
 describe("progress", () => {
   it("merges two devices and keeps the newest position", async () => {
     const r = await service(db, async (q) => {

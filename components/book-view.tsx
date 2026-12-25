@@ -4,8 +4,8 @@ import { Circle, CircleCheck, ExternalLink } from "lucide-react";
 import { useEffect } from "react";
 import type { BookPage } from "@/lib/catalog";
 import { setLast, useProgress } from "@/lib/client/progress-store";
-import { hostName } from "@/lib/hrefs";
-import { fmt, m } from "@/lib/i18n";
+import { isFile, openLinks } from "@/lib/hrefs";
+import { fmt, m, num } from "@/lib/i18n";
 import type { Progress } from "@/lib/progress/rules";
 import { PdfReader } from "./pdf-reader";
 import { Reader } from "./reader";
@@ -15,9 +15,9 @@ export function BookView({ book, signedIn, initial, openAt, aiReady }: { book: B
   const { progress, record } = useProgress(signedIn, initial);
   const { context } = book;
   useEffect(() => {
-    setLast({ href: `/learn/book/${book.slug}`, title: book.title, sub: book.person ?? "" });
+    setLast({ href: `/learn/book/${book.slug}${book.itemId ? `?item=${book.itemId}` : ""}`, title: book.title, sub: book.person ?? "" });
     if (context) record({ type: "enroll", id: context.scienceId });
-  }, [book.slug, book.title, book.person, context, record]);
+  }, [book.slug, book.itemId, book.title, book.person, context, record]);
 
   const done = book.itemId ? Boolean(progress.items[book.itemId]) : false;
   const head = (
@@ -30,13 +30,13 @@ export function BookView({ book, signedIn, initial, openAt, aiReady }: { book: B
     </header>
   );
   const mark = book.itemId && (
-    <button type="button" aria-pressed={done} onClick={() => record({ type: "item", id: book.itemId!, done: !done })} className={`btn-line ${done ? "border-green text-green" : ""}`}>
+    <button type="button" aria-pressed={done} onClick={() => record({ type: "item", id: book.itemId!, done: !done })} title={done ? m.item.unmark : undefined} className={`btn-line ${done ? "border-green text-green" : ""}`}>
       {done ? <CircleCheck className="size-5" /> : <Circle className="size-5" />}{done ? m.item.done : m.item.markRead}
     </button>
   );
 
-  if (book.access === "text") return <Reader book={book} head={head} signedIn={signedIn} progress={progress} record={record} openAt={openAt} aiReady={aiReady} />;
-  if (book.access === "pdf") return <div className="wrap py-6">{head}<PdfReader slug={book.slug} id={book.id} state={progress.books[book.id]} record={record} openAt={openAt} /></div>;
+  if (book.access === "text") return <Reader book={book} head={<>{head}{mark && <div className="mt-3">{mark}</div>}</>} signedIn={signedIn} progress={progress} record={record} openAt={openAt} aiReady={aiReady} />;
+  if (book.access === "pdf") return <div className="wrap py-6">{head}{mark && <div className="mt-3">{mark}</div>}<PdfReader slug={book.slug} id={book.id} state={progress.books[book.id]} record={record} openAt={openAt} /></div>;
   if (book.access === "embed" && book.archiveId)
     return (
       <div className="wrap py-6">
@@ -49,7 +49,6 @@ export function BookView({ book, signedIn, initial, openAt, aiReady }: { book: B
     <div className="wrap max-w-3xl py-8">
       {head}
       <div className="mt-6 border-t border-line pt-5">
-        {book.kind === "book" && <><p className="font-medium">{m.book.notInApp}</p><p className="text-soft">{m.book.notInAppNote}</p></>}
         <Links book={book} />
         <div className="mt-5 flex flex-wrap items-center gap-2">{mark}<ReportDialog target={{ resourceId: book.id }} kinds={["rights", "text_error", "other"]} /></div>
       </div>
@@ -58,16 +57,22 @@ export function BookView({ book, signedIn, initial, openAt, aiReady }: { book: B
 }
 
 function Links({ book }: { book: BookPage }) {
-  if (!book.links.length) return null;
+  const links = openLinks(book.links);
+  if (!links.length) return null;
+  const open = book.kind === "article" ? m.item.openArticle : links.some((l) => isFile(l.url)) ? m.item.openBook : m.item.bookPage;
+  const to = (url: string) => ({ href: url, target: "_blank", rel: "noopener" });
+  const outside = <span className="sr-only">({m.item.external})</span>;
+  if (links.length === 1) return <a {...to(links[0].url)} className="btn-main"><ExternalLink className="size-4" />{open}{outside}</a>;
   return (
-    <ul className="mt-4 flex flex-wrap gap-2">
-      {book.links.map((l) => (
-        <li key={l.url}>
-          <a href={l.url} target="_blank" rel="noopener" className="btn-line">
-            <ExternalLink className="size-4" />{l.label ?? fmt(book.kind === "article" ? m.item.openSite : m.item.download, { h: hostName(l.host) })}<span className="sr-only">({m.item.external})</span>
-          </a>
-        </li>
-      ))}
-    </ul>
+    <section aria-labelledby="open">
+      <h2 id="open" className="text-lg">{open}</h2>
+      <ul className="mt-2 grid gap-2 sm:grid-cols-2">
+        {links.map((l, n) => (
+          <li key={l.url}>
+            <a {...to(l.url)} className="btn-line h-full w-full justify-start"><ExternalLink className="size-4 shrink-0" /><bdi className="min-w-0">{l.part ?? num(n + 1)}</bdi>{book.kind !== "article" && open === m.item.openBook && !isFile(l.url) && <span className="text-sm text-soft">({m.item.bookPage})</span>}{outside}</a>
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }

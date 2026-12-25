@@ -184,7 +184,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-تدبر-القران-الكريم-عبد-اللطيف-بن-عبد-الله-التويجري-pdf
+  - url: https://archive.org/download/4-._20230228/4-%20%D8%AA%D8%AF%D8%A8%D8%B1%20%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%20%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85.%D9%84%D9%84%D8%AA%D9%88%D9%8A%D8%AC%D8%B1%D9%8A.pdf
 - slug: alkharta-aldhhnya-llqran-alkrym-swra-albqra-anmw
   kind: book
   title: الخارطة الذهنية للقرآن الكريم سورة البقرة أنموذجا
@@ -208,7 +208,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/127674
+  - url: https://practice.univeyes.net/academy/fiqh00000/fiqh05001/fiqh05320.pdf
 - slug: tdbr-alqran-alkrym-drasa-tasylya
   kind: book
   title: تدبر القرآن الكريم دراسة تأصيلية
@@ -238,7 +238,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/التفسير-البياني-للقرآن-الكريم-f53ab59d61f14b75bbca4f6294ba997e
+  - label: 'مجلد 1'
+    url: https://archive.org/download/tbqkwaq/tbqk1.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/tbqkwaq/tbqk2.pdf
 - slug: lmsat-byanya-fy-nsws-mn-altnzyl
   kind: book
   title: لمسات بيانية في نصوص من التنزيل

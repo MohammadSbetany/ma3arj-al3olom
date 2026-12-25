@@ -240,7 +240,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-البلاغه-تطور-وتاريخ-شوقي-ضيف-pdf
+  - url: https://archive.org/download/20211231_20211231_1854/%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%BA%D8%A9%20%D8%AA%D8%B7%D9%88%D8%B1%20%D9%88%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20-%20%D8%B4%D9%88%D9%82%D9%89%20%D8%B6%D9%8A%D9%81.pdf
 - slug: arws-alafrah-fy-shrh-tlkhys-almftah
   kind: book
   title: عروس الأفراح في شرح تلخيص المفتاح
@@ -259,7 +259,8 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-البلاغه-فنونها-و-افنانها-pdf
+  - label: علم المعاني
+    url: https://archive.org/download/ar114rhet48/%D9%81%D8%B6%D9%84%20%D8%AD%D8%B3%D9%86%20%D8%B9%D8%A8%D8%A7%D8%B3-%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%BA%D8%A9%20%D9%81%D9%86%D9%88%D9%86%D9%87%D8%A7%20%D9%88%D8%A3%D9%81%D9%86%D8%A7%D9%86%D9%87%D8%A7.pdf
   - label: علم البيان والبديع
     url: https://www.noor-book.com/كتاب-البلاغه-فنونها-وافنانها-علم-البيان-والبديع-pdf
 - slug: dlayl-aliajaz
@@ -269,7 +270,12 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/دلائل-الإعجاز--ت-محمود-شاكر-abd871fba8e84e7d9b0cbbe641b8493a
+  - label: 'الكتاب'
+    url: https://archive.org/download/waq4438/4438.pdf
+  - label: 'مقدمة'
+    url: https://archive.org/download/waq4438/4438p1.pdf
+  - label: 'المدخل'
+    url: https://archive.org/download/waq4438/4438p2.pdf
 - slug: shrh-dlayl-aliajaz
   kind: book
   title: شرح دلائل الإعجاز
@@ -277,7 +283,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-شرح-دلائل-الاعجاز-د-محمد-ابراهيم-شادي-pdf
+  - url: https://archive.org/download/20211108_20211108_1610/%D8%B4%D8%B1%D8%AD%20%D8%AF%D9%84%D8%A7%D8%A6%D9%84%20%D8%A7%D9%84%D8%A5%D8%B9%D8%AC%D8%A7%D8%B2%D8%8C%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85%20%D8%B4%D8%A7%D8%AF%D9%8A.pdf
 - slug: shrh-dlayl-aliajaz-2
   kind: video_series
   title: شرح دلائل الإعجاز
@@ -327,7 +333,68 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/تفسير-التحرير-والتنوير-ededed17d08645d8a3bb7aec2078a35a
+  - label: 'مجلد 1'
+    url: https://archive.org/download/FPthtn/thtn01.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/FPthtn/thtn02.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/FPthtn/thtn03.pdf
+  - label: 'مجلد 4'
+    url: https://archive.org/download/FPthtn/thtn04.pdf
+  - label: 'مجلد 5'
+    url: https://archive.org/download/FPthtn/thtn05.pdf
+  - label: 'مجلد 6'
+    url: https://archive.org/download/FPthtn/thtn06.pdf
+  - label: 'مجلد 7'
+    url: https://archive.org/download/FPthtn/thtn07.pdf
+  - label: 'مجلد 8 أ'
+    url: https://archive.org/download/FPthtn/thtn08a.pdf
+  - label: 'مجلد 8 ب'
+    url: https://archive.org/download/FPthtn/thtn08b.pdf
+  - label: 'مجلد 9'
+    url: https://archive.org/download/FPthtn/thtn09.pdf
+  - label: 'مجلد 10'
+    url: https://archive.org/download/FPthtn/thtn10.pdf
+  - label: 'مجلد 11'
+    url: https://archive.org/download/FPthtn/thtn11.pdf
+  - label: 'مجلد 12'
+    url: https://archive.org/download/FPthtn/thtn12.pdf
+  - label: 'مجلد 13'
+    url: https://archive.org/download/FPthtn/thtn13.pdf
+  - label: 'مجلد 14'
+    url: https://archive.org/download/FPthtn/thtn14.pdf
+  - label: 'مجلد 15'
+    url: https://archive.org/download/FPthtn/thtn15.pdf
+  - label: 'مجلد 16'
+    url: https://archive.org/download/FPthtn/thtn16.pdf
+  - label: 'مجلد 17'
+    url: https://archive.org/download/FPthtn/thtn17.pdf
+  - label: 'مجلد 18'
+    url: https://archive.org/download/FPthtn/thtn18.pdf
+  - label: 'مجلد 19'
+    url: https://archive.org/download/FPthtn/thtn19.pdf
+  - label: 'مجلد 20'
+    url: https://archive.org/download/FPthtn/thtn20.pdf
+  - label: 'مجلد 21'
+    url: https://archive.org/download/FPthtn/thtn21.pdf
+  - label: 'مجلد 22'
+    url: https://archive.org/download/FPthtn/thtn22.pdf
+  - label: 'مجلد 23'
+    url: https://archive.org/download/FPthtn/thtn23.pdf
+  - label: 'مجلد 24'
+    url: https://archive.org/download/FPthtn/thtn24.pdf
+  - label: 'مجلد 25'
+    url: https://archive.org/download/FPthtn/thtn25.pdf
+  - label: 'مجلد 26'
+    url: https://archive.org/download/FPthtn/thtn26.pdf
+  - label: 'مجلد 27'
+    url: https://archive.org/download/FPthtn/thtn27.pdf
+  - label: 'مجلد 28'
+    url: https://archive.org/download/FPthtn/thtn28.pdf
+  - label: 'مجلد 29'
+    url: https://archive.org/download/FPthtn/thtn29.pdf
+  - label: 'مجلد 30'
+    url: https://archive.org/download/FPthtn/thtn30.pdf
 - slug: dywan-almaany
   kind: book
   title: ديوان المعاني
@@ -352,7 +419,14 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/المثل-السائر-في-أدب-الكاتب-والشاعر-ويليه-الفلك-الدائر-على-الأدب-الثائر-ccc0497c0fd342478c48cbedfc460f96
+  - label: 'القسم الأول: الصناعة اللفظية'
+    url: https://archive.org/download/fp4441_202505/mtsa1.pdf
+  - label: 'القسم الثاني: الصناعة المعنوية'
+    url: https://archive.org/download/fp4441_202505/mtsa2.pdf
+  - label: 'القسم الثالث: تابع الصناعة المعنوية'
+    url: https://archive.org/download/fp4441_202505/mtsa3.pdf
+  - label: 'القسم الرابع: تابع الصناعة المعنوية - الفلك الدائر'
+    url: https://archive.org/download/fp4441_202505/mtsa4.pdf
 - slug: altswyr-albyany-drasa-thlylya-lmsayl-albyan
   kind: book
   title: 'التصوير البياني: دراسة تحليلية لمسائل البيان'
@@ -360,7 +434,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/112866
+  - url: https://language.univeyes.net/academy/arabic00000/arabic02001/arabic02105.pdf
 - slug: aliajaz-alblaghy-drasa-thlylya-ltrath-ahl-alalm
   kind: book
   title: 'الإعجاز البلاغي: دراسة تحليلية لتراث أهل العلم'
@@ -376,7 +450,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-دلالات-التراكيب-دراسه-بلاغيه-pdf
+  - url: https://archive.org/download/3154pdf_202001/3154%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20%20%20pdf%20%20%20%D8%AF%D9%84%D8%A7%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D9%83%D9%8A%D8%A8%20%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D8%A8%D9%84%D8%A7%D8%BA%D9%8A%D8%A9.pdf
 - slug: khsays-altrakyb
   kind: book
   title: خصائص التراكيب
@@ -401,4 +475,4 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-دراسه-في-البلاغه-والشعر-pdf
+  - url: https://archive.org/download/dirada.fi.balara.chi3r.mohamed.abu.moussa/%D9%85%D8%AD%D9%85%D8%AF%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A3%D8%A8%D9%88%20%D9%85%D9%88%D8%B3%D9%89%20%20%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%BA%D8%A9%20%D9%88%D8%A7%D9%84%D8%B4%D8%B9%D8%B1.pdf

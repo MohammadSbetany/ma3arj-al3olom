@@ -20,7 +20,7 @@ export type FlowInput = {
 
 const plain = (text: string): Block[] => [{ text, citations: [] }];
 const fixed = (outcome: Result["outcome"], text: string, more: Partial<Result> = {}): Result => ({ outcome, blocks: plain(text), nearby: [], generated: false, chunkIds: [], ...more });
-export const FATWA = () => fixed("fatwa_declined", m.replies.fatwa);
+const FATWA = () => fixed("fatwa_declined", m.replies.fatwa);
 
 /** Guide 10.3. Nothing is returned that has not passed 10.6. */
 export async function runFlow(i: FlowInput, brain: Brain, store: Store, onStage: (s: "searching" | "checking") => void = () => {}): Promise<Result> {
@@ -47,10 +47,12 @@ export async function runFlow(i: FlowInput, brain: Brain, store: Store, onStage:
 
   onStage("searching");
   const open = await store.openPassages();
-  const found = (await store.search([c.question, ...c.phrasings])).filter((p) => !open.some((o) => o.id === p.id)).slice(0, 40);
+  const isOpen = (p: Passage) => open.some((o) => o.id === p.id);
+  // in fiqh the open text is always sent, so it is not ranked again; elsewhere it counts like any other result
+  const found = (await store.search([c.question, ...c.phrasings])).filter((p) => !explain || !isOpen(p)).slice(0, 40);
   const ranked = await rank(c.question, found, brain);
   const passages = explain ? [...open.slice(0, 4), ...ranked].slice(0, 10) : ranked;
-  const nearby = near(ranked.length ? ranked : [...open, ...found]);
+  const nearby = near(ranked.length ? ranked : [...open, ...found.filter((p) => !isOpen(p))]);
   const sentIds = passages.map((p) => p.id);
   const none = () => explain
     ? fixed("no_reliable_source", context.placeKind === "lesson" ? m.replies.notInLesson : m.replies.notInBook, { nearby, chunkIds: sentIds })

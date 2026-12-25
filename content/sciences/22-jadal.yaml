@@ -72,7 +72,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-تاريخ-الجدل-pdf
+  - url: https://archive.org/download/20260712_20260712_1435/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D8%A7%D9%84%D8%AC%D8%AF%D9%84%20%23%20%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A3%D8%A8%D9%88%20%D8%B2%D9%87%D8%B1%D8%A9.pdf
 - slug: almawna-fy-aljdl
   kind: book
   title: المعونة في الجدل
@@ -88,7 +88,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/128744
+  - url: https://practice.univeyes.net/academy/fiqh00000/fiqh04001/fiqh04250.pdf
 - slug: almnhaj-fy-trtyb-alhjaj
   kind: book
   title: المنهاج في ترتيب الحجاج
@@ -114,7 +114,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/125933
+  - url: https://practice.univeyes.net/academy/fiqh00000/fiqh07001/fiqh07061.pdf
 - slug: shrh-alfswl-fy-alm-aljdl
   kind: book
   title: شرح الفصول في علم الجدل

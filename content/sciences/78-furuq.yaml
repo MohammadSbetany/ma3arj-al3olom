@@ -64,7 +64,10 @@ resources:
   status: published
   archive_org_id: '20230811_20230811_2028'
   links:
-  - url: https://archive.org/details/20230811_20230811_2028
+  - label: ج1
+    url: https://archive.org/download/20230811_20230811_2028/%D9%83%D8%AA%D8%A7%D8%A8_%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%8A%D8%A7%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D9%81%D9%82%D9%87_%D8%B9%D9%84%D9%89_%D9%85%D8%B0%D9%87%D8%A8_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85_%D8%A7%D9%84%D8%B4%D8%A7%D9%81%D8%B9%D9%8A_%D8%AA%D8%A3%D9%84%D9%8A%D9%81_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D9%85%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%AC%D8%B1%D8%AC%D8%A7%D9%86%D9%8A_-_%D8%AA%D8%AD%D9%82%D9%8A%D9%82_%D9%88%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9_%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%A3%D9%88%D9%84_%D8%B1%D8%B3%D8%A7%D9%84%D8%A9_%D8%AF%D9%83%D8%AA%D9%88%D8%B1%D8%A7%D8%A9.pdf
+  - label: ج2
+    url: https://archive.org/download/20230811_20230811_2028/%D9%83%D8%AA%D8%A7%D8%A8_%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%8A%D8%A7%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D9%81%D9%82%D9%87_%D8%B9%D9%84%D9%89_%D9%85%D8%B0%D9%87%D8%A8_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85_%D8%A7%D9%84%D8%B4%D8%A7%D9%81%D8%B9%D9%8A_%D8%AA%D8%A3%D9%84%D9%8A%D9%81_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D9%85%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%AC%D8%B1%D8%AC%D8%A7%D9%86%D9%8A_-_%D8%AA%D8%AD%D9%82%D9%8A%D9%82_%D9%88%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9_%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A_%D8%B1%D8%B3%D8%A7%D9%84%D8%A9_%D8%AF%D9%83%D8%AA%D9%88%D8%B1%D8%A7%D8%A9.pdf
 - slug: aljma-walfrq
   kind: book
   title: الجمع والفرق
@@ -73,7 +76,12 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/الجمع-والفرق-b9ce30ee2d2b4867ab6e4a4eaf708d80
+  - label: 'الجزء الأول: الطهارة - الصلاة'
+    url: https://archive.org/download/WAQ65595/01_65895.pdf
+  - label: 'الجزء الثاني: الزكاة - الإجارات'
+    url: https://archive.org/download/WAQ65595/02_65896.pdf
+  - label: 'الجزء الثالث: إحياء الموات - أمهات الأولاد'
+    url: https://archive.org/download/WAQ65595/03_65867.pdf
 - slug: mtala-aldqayq-fy-thryr-aljwama-walfwarq
   kind: book
   title: مطالع الدقائق في تحرير الجوامع والفوارق
@@ -83,7 +91,10 @@ resources:
   status: published
   archive_org_id: mohammad_mado10_hotmail_1
   links:
-  - url: https://archive.org/details/mohammad_mado10_hotmail_1
+  - label: ج1
+    url: https://archive.org/download/mohammad_mado10_hotmail_1/%D9%85%D8%B7%D8%A7%D9%84%D8%B9%20%D8%A7%D9%84%D8%AF%D9%82%D8%A7%D8%A6%D9%82%20%D9%81%D9%8A%20%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1%20%D8%A7%D9%84%D8%AC%D9%88%D8%A7%D9%85%D8%B9%20%D9%88%D8%A7%D9%84%D9%81%D9%88%D8%A7%D8%B1%D9%82%20%201.pdf
+  - label: ج2
+    url: https://archive.org/download/mohammad_mado10_hotmail_1/%D9%85%D8%B7%D8%A7%D9%84%D8%B9%20%D8%A7%D9%84%D8%AF%D9%82%D8%A7%D8%A6%D9%82%20%D9%81%D9%8A%20%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1%20%D8%A7%D9%84%D8%AC%D9%88%D8%A7%D9%85%D8%B9%20%D9%88%D8%A7%D9%84%D9%81%D9%88%D8%A7%D8%B1%D9%82%20%202.pdf
 - slug: alfrwq-anwar-albrwq-fy-anwa-alfrwq
   kind: book
   title: الفروق (أنوار البروق في أنواء الفروق)
@@ -91,4 +102,11 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/الفروق-المسمى-بأنوار-البروق-في-أنواء-الفروق-وبهامشه-تهذيب-الفروق-والقواعد-السنية-في-الأسرار-الفقهية-ط-الأوقاف-السعودية-50ed6bc68f5a443790651182514bf391
+  - label: 'مجلد 1'
+    url: https://archive.org/download/FP35878/01_35878.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/FP35878/02_35878.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/FP35878/03_35879.pdf
+  - label: 'مجلد 4'
+    url: https://archive.org/download/FP35878/04_35879.pdf

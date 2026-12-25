@@ -206,7 +206,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-4370-كتاب-فتح-اقفال-لاميه-الافعال-علال-نوريم-pdf
+  - url: https://archive.org/download/4370pdf/4370%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20%20%20pdf%20%20%20%D9%81%D8%AA%D8%AD%20%D8%A3%D9%82%D9%81%D8%A7%D9%84%20%D9%84%D8%A7%D9%85%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A3%D9%81%D8%B9%D8%A7%D9%84%20%D8%B9%D9%84%D8%A7%D9%84%20%D9%86%D9%88%D8%B1%D9%8A%D9%85.pdf
 - slug: shrh-lamya-alafaal
   kind: video_series
   title: شرح لامية الأفعال
@@ -233,7 +233,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/113097
+  - url: https://language.univeyes.net/academy/arabic00000/arabic01001/arabic01874.pdf
 - slug: hswl-almsra-btshyl-lamya-alafaal
   kind: book
   title: حصول المسرة بتسهيل لامية الأفعال
@@ -330,7 +330,14 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/شرح-ابن-عقيل-ومعه-كتاب-منحة-الجليل-بتحقيق-شرح-ابن-عقيل-5692953458254d2294e4215b1e58e77b
+  - label: 'مجلد 1'
+    url: https://archive.org/download/waqshakeel/shakeel1.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/waqshakeel/shakeel2.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/waqshakeel/shakeel3.pdf
+  - label: 'مجلد 4'
+    url: https://archive.org/download/waqshakeel/shakeel4.pdf
 - slug: awdh-almsalk-ila-alfya-abn-malk-abwab-alsrf
   kind: book
   title: أوضح المسالك إلى ألفية ابن مالك (أبواب الصرف)
@@ -338,7 +345,14 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/أوضح-المسالك-إلى-ألفية-ابن-مالك-ت-عبد-الحميد-64dac6f5806b4097a6019077f03a18e4
+  - label: 'مجلد 1'
+    url: https://archive.org/download/fp157014_202505/01_157014.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/fp157014_202505/02_157015.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/fp157014_202505/03_157016.pdf
+  - label: 'مجلد 4'
+    url: https://archive.org/download/fp157014_202505/04_157017.pdf
 - slug: shrh-shafya-abn-alhajb
   kind: book
   title: شرح شافية ابن الحاجب
@@ -356,7 +370,7 @@ resources:
   status: published
   link_note: ملف مضغوط ZIP
   links:
-  - url: https://ebook.univeyes.com/107607
+  - url: https://language.univeyes.net/academy/arabic00000/arabic007001/arabic07364.zip
 - slug: almstqsa-fy-alm-altsryf
   kind: book
   title: المستقصى في علم التصريف
@@ -364,7 +378,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-المستقصى-في-علم-التصريف-pdf
+  - url: https://archive.org/download/20210129_20210129_2318/%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%B5%D9%89%20%D9%81%D9%8A%20%D8%B9%D9%84%D9%85%20%D8%A7%D9%84%D8%AA%D8%B5%D8%B1%D9%8A%D9%81.pdf
 - slug: fth-alaqfal-whl-alishkal-bshrh-lamya-alafaal-als
   kind: book
   title: فتح الأقفال وحل الإشكال بشرح لامية الأفعال (الشرح الكبير)
@@ -382,7 +396,10 @@ resources:
   status: published
   archive_org_id: BSA0026
   links:
-  - url: https://archive.org/details/BSA0026
+  - label: ج1
+    url: https://archive.org/download/BSA0026/BSA0026_01.pdf
+  - label: ج2
+    url: https://archive.org/download/BSA0026/BSA0026_02.pdf
 - slug: artshaf-aldrb-mn-lsan-alarb
   kind: book
   title: ارتشاف الضرب من لسان العرب
@@ -390,4 +407,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/ارتشاف-الضرب-من-لسان-العرب-7858ec2bfd2c4ff7ae81d2a529d6c253
+  - label: 'الكتاب'
+    url: https://archive.org/download/waqedla/edla.pdf
+  - label: 'المقدمة'
+    url: https://archive.org/download/waqedla/edlap.pdf

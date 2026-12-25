@@ -233,7 +233,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/135608
+  - url: https://ideology.univeyes.net/academy/doctrine00000/doctrine06001/doctrine06584.doc
 - slug: kwashf-zywf-fy-almdhahb-alfkrya-almaasra
   kind: book
   title: كواشف زيوف في المذاهب الفكرية المعاصرة
@@ -249,7 +249,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-مذاهب-فكرية-معاصرة-pdf
+  - url: https://archive.org/download/Al-Basira.12/%D9%85%D8%AD%D9%85%D8%AF%20%D9%82%D8%B7%D8%A8%20-%20%D9%85%D8%B0%D8%A7%D9%87%D8%A8%20%D9%81%D9%83%D8%B1%D9%8A%D8%A9%20%D9%85%D8%B9%D8%A7%D8%B5%D8%B1%D8%A9.pdf
 - slug: almdhahb-alfkrya-almaasra
   kind: book
   title: المذاهب الفكرية المعاصرة
@@ -275,7 +275,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/138197
+  - url: https://ideology.univeyes.net/academy/doctrine00000/doctrine03001/doctrine03995.zip
 - slug: sabghat-kyf-ntaaml-ma-alshbhat-alfkrya-almaasra
   kind: book
   title: سابغات كيف نتعامل مع الشبهات الفكرية المعاصرة
@@ -283,7 +283,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/134524
+  - url: https://ideology.univeyes.net/academy/doctrine00000/doctrine07001/doctrine07668.pdf
 - slug: kaml-alswra
   kind: book
   title: كامل الصورة
@@ -301,9 +301,9 @@ resources:
   link_note: بعنوان «ظاهرة نقد الدين في الفكر الغربي الحديث»
   links:
   - label: ج1
-    url: https://www.noor-book.com/كتاب-ظاهره-نقد-الدين-1-pdf
+    url: https://archive.org/download/1_20200512_20200512_2203/%D8%B8%D8%A7%D9%87%D8%B1%D8%A9%20%D9%86%D9%82%D8%AF%20%D8%A7%D9%84%D8%AF%D9%8A%D9%86%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%81%D9%83%D8%B1%20%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%20%281%29.pdf
   - label: ج2
-    url: https://www.noor-book.com/كتاب-ظاهره-نقد-الدين-في-الفكر-الغربي-الحديث-٢-pdf
+    url: https://archive.org/download/2_20200512_20200512_2205/%D8%B8%D8%A7%D9%87%D8%B1%D8%A9%20%D9%86%D9%82%D8%AF%20%D8%A7%D9%84%D8%AF%D9%8A%D9%86%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%81%D9%83%D8%B1%20%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%20%282%29.pdf
 - slug: alaalmanya-taawn-alasr
   kind: book
   title: العالمانية طاعون العصر
@@ -347,7 +347,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-حقيقه-الليبراليه-وموقف-الاسلام-منها-pdf
+  - url: https://archive.org/download/fresh_soul2030_yahoo_20170605_1044/%D8%AD%D9%82%D9%8A%D9%82%D8%A9%20%D8%A7%D9%84%D9%84%D9%8A%D8%A8%D8%B1%D8%A7%D9%84%D9%8A%D8%A9%20%D9%88%D9%85%D9%88%D9%82%D9%81%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%20%D9%85%D9%86%D9%87%D8%A7.pdf
 - slug: alaqlya-allybralya-fy-rsf-alaql-wwsf-alnql
   kind: book
   title: العقلية الليبرالية في رصف العقل ووصف النقل
@@ -372,7 +372,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-سلطه-الثقافه-الغالبه-pdf
+  - url: https://archive.org/download/20250114_20250114_1819/%D8%B3%D9%84%D8%B7%D8%A9%20%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D8%A9%20%D8%A7%D9%84%D8%BA%D8%A7%D9%84%D8%A8%D8%A9%20_%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85%20%D8%A7%D9%84%D8%B3%D9%83%D8%B1%D8%A7%D9%86.pdf
 - slug: malat-alkhtab-almdny
   kind: book
   title: مآلات الخطاب المدني
@@ -388,7 +388,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/التأويل-الحداثي-للتراث-التقنيات-والاستمدادات-0c4ca4435d8c4bb8a79d727768ac6cae
+  - url: https://archive.org/download/thttiFP/thtti.pdf
 - slug: alatjahat-alaqlanya-alhdytha
   kind: book
   title: الاتجاهات العقلانية الحديثة
@@ -443,7 +443,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-ميليشيا-الالحاد-للعجيري-pdf
+  - url: https://archive.org/download/20230827_20230827_1421/%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%84%D9%87%20%D8%A7%D9%84%D8%B9%D8%AC%D9%8A%D8%B1%D9%8A%20-%20%D9%85%D9%8A%D9%84%D9%8A%D8%B4%D9%8A%D8%A7%20%D8%A7%D9%84%D8%A5%D9%84%D8%AD%D8%A7%D8%AF.pdf
 - slug: shmwa-alnhar
   kind: book
   title: شموع النهار
@@ -483,7 +483,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-وحي-الله-حقائقه-وخصائصه-في-الكتاب-السنة-نقض-مزاعم-المستشرقين-pdf
+  - url: https://archive.org/download/3335Pdf_201812/3335-%20%D9%88%D8%AD%D9%8A%20%D8%A7%D9%84%D9%84%D9%87%20%D8%AD%D9%82%D8%A7%D8%A6%D9%82%D9%87%20%D9%88%D8%AE%D8%B5%D8%A7%D8%A6%D8%B5%D9%87%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8%20%D9%88%D8%A7%D9%84%D8%B3%D9%86%D8%A9%20%20%20%20pdf%20%20.pdf
 - slug: afy-alsna-shk
   kind: book
   title: أفي السنة شك؟

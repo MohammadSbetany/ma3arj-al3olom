@@ -45,7 +45,12 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/غريب-الحديث-الخطابي-9699c3b95c1d4f849dc7e2f4c2c0ad08
+  - label: 'مجلد 1'
+    url: https://archive.org/download/waq1243waq/01_1243.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/waq1243waq/02_1244.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/waq1243waq/03_1245.pdf
 - slug: ghryb-alhdyth-2
   kind: book
   title: غريب الحديث
@@ -53,7 +58,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/غريب-الحديث--أبو-عبيد--ط-العلمية-d86e73b69b984c57a03cb7e7b6b53c42
+  - label: 'مجلد 1'
+    url: https://archive.org/download/waq70655/01_70655.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/waq70655/02_70656.pdf
 - slug: alnhaya-fy-ghryb-alhdyth-walathr
   kind: book
   title: النهاية في غريب الحديث والأثر
@@ -70,7 +78,12 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/غريب-الحديث--ابن-الجوزي-b4f91233b9e448479ee0352c3446137d
+  - label: 'المقدمة'
+    url: https://archive.org/download/waq72577/01_72577p.pdf
+  - label: 'مجلد 1'
+    url: https://archive.org/download/waq72577/01_72577.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/waq72577/02_72578.pdf
 - slug: alfayq-fy-ghryb-alhdyth-walathr
   kind: book
   title: الفائق في غريب الحديث والأثر
@@ -78,4 +91,11 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/الفائق-في-غريب-الحديث-bd678d7c30a0493eb3baf5f34696122c
+  - label: 'الجزء الأول: الألف - الدال'
+    url: https://archive.org/download/FP15257/01_15257.pdf
+  - label: 'الجزء الثاني: الذال - عط'
+    url: https://archive.org/download/FP15257/02_15258.pdf
+  - label: 'الجزء الثالث: عظ - نظ'
+    url: https://archive.org/download/FP15257/03_15259.pdf
+  - label: 'الجزء الرابع: نع - الياء'
+    url: https://archive.org/download/FP15257/04_15260.pdf

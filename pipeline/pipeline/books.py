@@ -30,7 +30,7 @@ def _resource(db, slug: str) -> int:
     if not row:
         raise SystemExit(f"no resource {slug}")
     if row[1] not in HOSTABLE:
-        raise SystemExit(f"«{row[2]}»: rights = {row[1]}. The owner must first set a hosting right in /admin/content, "
+        raise SystemExit(f"«{row[2]}»: rights = {row[1]}. The owner must first set a hosting right (SETUP.md, Owner tasks), "
                          "with proof in content/source/permissions.csv. Nothing was stored.")
     return row[0]
 

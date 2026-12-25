@@ -26,10 +26,6 @@ Without the `gh` tool: create an empty **private** repository on github.com, the
    (`uv` comes from https://docs.astral.sh/uv.)
 4. **Authentication > URL Configuration**: set the site URL, and add `https://YOUR-DOMAIN/auth/callback` and `http://localhost:3000/auth/callback` to the redirect URLs.
 5. Google login: **Authentication > Providers > Google**, and follow the link there to create the Google credentials.
-6. Sign in once on the site, then make yourself the admin in the Supabase SQL editor:
-   ```sql
-   update profiles set is_admin = true where user_id = (select id from auth.users where email = 'YOUR-EMAIL');
-   ```
 
 ## 3. Vercel (hosting)
 
@@ -55,7 +51,7 @@ The assistant can only quote text that is in the database.
 |---|---|---|
 | Lesson transcripts from Faqieh | `uv run pipeline faqieh` | Takes hours. It can resume. Ask Faqieh for permission before the public launch |
 | Transcripts you made with `tafrigh` | put the files in `content/source/transcripts/`, then `uv run pipeline asr` | Only for audio you may use |
-| A book | `uv run pipeline books ...` (run it alone to see the options) | Set the book's rights in `/admin/content` first, with the reason |
+| A book | `uv run pipeline books ...` (run it alone to see the options) | Set the book's rights first, with the reason (see Owner tasks) |
 | The Quran text used to check quotations | `uv run pipeline quran` | Download it from tanzil.net first. Until then, any answer containing an aya is rejected |
 
 Then build the index. The second command prints the cost and spends nothing until you add `CONFIRM=yes`:
@@ -71,7 +67,7 @@ Without `GEMINI_API_KEY` the assistant still works, searching by words only.
 
 1. Set `ANTHROPIC_API_KEY`, `DAILY_QUESTION_LIMIT` and `MONTHLY_AI_BUDGET_USD`. The assistant stops at the monthly budget; the rest of the app keeps working. Also set a spending limit in the Claude Console.
 2. Test that the three kinds of citation work together: `pnpm ai:citations www.alukah.net` (web search must be enabled in the Console).
-3. Outside references stay off until you approve each one, by name and per topic, in `/admin/sources`.
+3. Outside references stay off until you approve each one, by name and per topic, with the SQL in Owner tasks.
 4. Have a qualified person review and extend `evals/questions.yaml`, then run `pnpm ai:eval`. Open the assistant to the public only when every row passes.
 
 ## 7. Optional
@@ -82,5 +78,37 @@ Without `GEMINI_API_KEY` the assistant still works, searching by words only.
 ## Everyday work
 
 - **Change a science:** edit its file in `content/sciences/`, then `pnpm seed`. Locally, the change appears at the next start. Online, run `pipeline import`.
-- **Show the Shafi'i content later:** `/admin` > المذاهب > إظهار.
+- **Show or hide the Shafi'i content:** see Owner tasks.
 - **Start the local database from zero:** `pnpm db:reset`.
+
+## Owner tasks
+
+There are no admin pages. Run these in the Supabase SQL editor, one at a time.
+
+```sql
+-- Reports from learners, and removal requests (kind = 'rights'). Check these regularly.
+select r.id, r.kind, r.body, r.created_at, coalesce(l.title, b.title) title
+from reports r left join lessons l on l.id = r.lesson_id left join resources b on b.id = r.resource_id
+where r.resolved_at is null order by r.id desc;
+update reports set resolved_at = now() where id = 1;
+
+-- Allow a book's text to be shown. The reason is required.
+update resources set rights = 'permission_granted', rights_note = 'REASON' where slug = 'BOOK-SLUG';
+-- Hide a book or series. An import will not publish it again.
+update resources set status = 'reviewed' where slug = 'SLUG';
+
+-- Show or hide the Shafi'i content. Review content/madhhab_review.csv first.
+update madhhabs set enabled = true where slug = 'shafii';
+
+-- Approve an outside reference, then choose its topics (never fiqh: the database refuses it).
+update trusted_sources set enabled = true, approved_by = 'NAME', approved_at = now() where host = 'HOST';
+insert into trusted_source_topics (source_id, science_id)
+select t.id, s.id from trusted_sources t, sciences s where t.host = 'HOST' and s.slug = 'TOPIC-SLUG';
+
+-- Correct a transcript line. A re-import keeps it.
+update transcript_segments set content = 'TEXT', corrected = true where lesson_id = 1 and idx = 1;
+
+-- What the assistant cost this month.
+select count(*) questions, sum(cost_usd) usd from messages
+where role = 'assistant' and created_at >= date_trunc('month', now());
+```

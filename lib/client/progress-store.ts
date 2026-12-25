@@ -5,6 +5,7 @@ import type { Range } from "../progress/ranges";
 
 export type Entry =
   | { type: "lesson"; id: number; position: number; watched: Range[]; done: boolean; at: number }
+  | { type: "undo"; id: number; position: number; watched: Range[]; at: number }
   | { type: "book"; id: number; last: number; read: Range[]; at: number }
   | { type: "item"; id: number; done: boolean }
   | { type: "choice"; id: number; options: number[] }
@@ -36,6 +37,8 @@ export function apply(p: Progress, e: Entry): Progress {
   switch (e.type) {
     case "lesson":
       return merge(p, { ...emptyProgress(), lessons: { [e.id]: { position: e.position, watched: e.watched, done: e.done, at: e.at } } });
+    case "undo":
+      return { ...p, lessons: { ...p.lessons, [e.id]: { position: e.position, watched: e.watched, done: false, at: e.at } } };
     case "book":
       return merge(p, { ...emptyProgress(), books: { [e.id]: { last: e.last, read: e.read, at: e.at } } });
     case "item": {
@@ -50,6 +53,10 @@ export function apply(p: Progress, e: Entry): Progress {
       return p;
   }
 }
+
+/** Adds an entry, dropping the ones it makes useless. Undoing a lesson also cancels its earlier saves. */
+export const supersede = (list: Entry[], e: Entry): Entry[] =>
+  [...list.filter((x) => x.id !== e.id || (x.type !== e.type && !(e.type === "undo" && x.type === "lesson"))), e];
 
 /* ---------- guest: kept in this browser ---------- */
 
@@ -105,19 +112,31 @@ async function post(entries: Entry[]): Promise<boolean> {
 
 export async function flushQueue() {
   const q = read<Entry[]>(QUEUE, []);
-  if (q.length && (await post(q))) write(QUEUE, []);
+  if (!q.length || !(await post(q))) return;
+  const sent = new Set(q.map((x) => JSON.stringify(x)));
+  write(QUEUE, read<Entry[]>(QUEUE, []).filter((x) => !sent.has(JSON.stringify(x))));
 }
 
-async function send(e: Entry) {
-  if (!(await post([e]))) {
-    const q = read<Entry[]>(QUEUE, []).filter((x) => !(x.type === e.type && x.id === e.id));
-    write(QUEUE, [...q, e]);
-  }
+/** One at a time, so that marking and unmarking quickly arrive in the order they were pressed. */
+let sending: Promise<void> = Promise.resolve();
+const send = (e: Entry) => (sending = sending.then(() => deliver(e)));
+
+async function deliver(e: Entry) {
+  // older saves still waiting must reach the server first, or they would override this one
+  const waiting = read<Entry[]>(QUEUE, []).length > 0;
+  if (!waiting && (await post([e]))) return;
+  write(QUEUE, supersede(read<Entry[]>(QUEUE, []), e));
+  if (waiting) await flushQueue();
 }
+
+/** This visit's saves: a page restored by "back" still carries the progress it was first loaded with. */
+let recent: Entry[] = [];
+export const forgetRecent = () => void (recent = []);
 
 /** Last save while the page is closing. */
 export function beacon(signedIn: boolean, e: Entry) {
   if (!signedIn) return guestRecord(e);
+  recent = supersede(recent, e);
   const body = new Blob([JSON.stringify({ entries: [e] })], { type: "application/json" });
   if (!navigator.sendBeacon?.("/api/progress", body)) void send(e);
 }
@@ -125,9 +144,10 @@ export function beacon(signedIn: boolean, e: Entry) {
 /** The same interface for guests and signed-in learners. */
 export function useProgress(signedIn: boolean, initial: Progress) {
   const local = useSyncExternalStore(subscribe, getGuest, () => serverGuest);
-  const [mine, setMine] = useState(initial);
+  const [mine, setMine] = useState(() => recent.reduce(apply, initial));
   const record = useCallback((e: Entry) => {
     if (signedIn) {
+      recent = supersede(recent, e);
       setMine((p) => apply(p, e));
       void send(e);
     } else guestRecord(e);

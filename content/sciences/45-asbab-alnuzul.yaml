@@ -63,7 +63,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-أسباب-النزول-وأثرها-في-بيان-النصوص-دراسة-مقارنة-بين-أصول-التفسير-وأصول-الفقه-pdf
+  - url: https://archive.org/download/20210923_20210923_1017/%D8%A3%D8%B3%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D9%86%D8%B2%D9%88%D9%84%20%D9%88%D8%A3%D8%AB%D8%B1%D9%87%D8%A7%20%D9%81%D9%8A%20%D8%A8%D9%8A%D8%A7%D9%86%20%D8%A7%D9%84%D9%86%D8%B5%D9%88%D8%B5%20%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%85%D9%82%D8%A7%D8%B1%D9%86%D8%A9%20%D8%A8%D9%8A%D9%86%20%D8%A3%D8%B5%D9%88%D9%84%20%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1%20%D9%88%D8%A3%D8%B5%D9%88%D9%84%20%D8%A7%D9%84%D9%81%D9%82%D9%87%20-%20%D8%B9%D9%85%D8%A7%D8%AF%20%D8%A7%D9%84%D8%AF%D9%8A%D9%86%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D8%B1%D8%B4%D9%8A%D8%AF.pdf
 - slug: almhrr-fy-asbab-nzwl-alqran-mn-khlal-alktb-altsa
   kind: book
   title: المحرر في أسباب نزول القرآن من خلال الكتب التسعة
@@ -80,7 +80,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/أسباب-نزول-القرآن-الواحدي-ت-صقر-73e922b705d647fe95756d7fa89c4af6
+  - label: 'الكتاب'
+    url: https://archive.org/download/waq52850/52850.pdf
+  - label: 'مقدمة'
+    url: https://archive.org/download/waq52850/52850p.pdf
 - slug: alshyh-mn-asbab-alnzwl
   kind: book
   title: الصحيح من أسباب النزول
@@ -88,7 +91,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-الصحيح-من-أسباب-النزول-pdf
+  - url: https://archive.org/download/alfirdwsiy2018_gmail_1172_201809/%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%AD%20%D9%85%D9%86%20%D8%A3%D8%B3%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D9%86%D8%B2%D9%88%D9%84-%20%D8%B9%D8%B5%D8%A7%D9%85%20%D8%A8%D9%86%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%85%D8%AD%D8%B3%D9%86%20%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF%D8%A7%D9%86%20%20%D9%83%D8%AA%D8%A7%D8%A8%20%20%20%D8%A7%D9%82%D8%B1%D8%A7%20%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%201172.pdf
 - slug: alastyaab-fy-byan-alasbab
   kind: book
   title: الاستيعاب في بيان الأسباب
@@ -96,4 +99,9 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/الاستيعاب-في-بيان-الأسباب-7b8128f60c9f4288b5f7fac0fa11bdd1
+  - label: 'المجلد الأول: الفاتحة - النساء'
+    url: https://archive.org/download/fp64177_202505/01_64177.pdf
+  - label: 'المجلد الثاني: المائدة - النور'
+    url: https://archive.org/download/fp64177_202505/02_64178.pdf
+  - label: 'المجلد الثالث: الفرقان - الناس'
+    url: https://archive.org/download/fp64177_202505/03_64179.pdf

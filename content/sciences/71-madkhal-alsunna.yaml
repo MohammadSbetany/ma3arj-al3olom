@@ -107,7 +107,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/السنة-قبل-التدوين-7fd84ddad09a4f329d1ae8b138026d4d
+  - label: 'الكتاب'
+    url: https://archive.org/download/WAQ54783/54783.pdf
+  - label: 'مقدمة'
+    url: https://archive.org/download/WAQ54783/54783p.pdf
 - slug: drasat-fy-alhdyth-alnbwy-wtarykh-tdwynh
   kind: book
   title: دراسات في الحديث النبوي وتاريخ تدوينه
@@ -115,7 +118,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/148905
+  - url: https://records.univeyes.net/academy/hadeeth0000/hadeeth02001/hadeeth2390.zip
 - slug: hjya-alsna
   kind: book
   title: حجية السنة
@@ -132,7 +135,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/السنة-ومكانتها-في-التشريع-الإسلامي-ط-المكتب-الإسلامي-305e20974b50414cbe756d228815ad91
+  - label: 'الكتاب'
+    url: https://archive.org/download/waq22514/22514.pdf
+  - label: 'مقدمة الكتاب'
+    url: https://archive.org/download/waq22514/22514p.pdf
 - slug: dfaa-an-alsna-wrd-shbh-almstshrqyn-walktab-almaa
   kind: book
   title: دفاع عن السنة ورد شبه المستشرقين والكتاب المعاصرين
@@ -140,7 +146,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/دفاع-عن-السنة-ورد-شبه-المستشرقين-والكتاب-المعاصرين-ط-البحوث-34b6dfb687bd498aaca8bad0255cbd3e
+  - label: 'الكتاب'
+    url: https://archive.org/download/dsrsmkmdsrsmkm/dsrsmkm.pdf
+  - label: 'مقدمة'
+    url: https://archive.org/download/dsrsmkmdsrsmkm/dsrsmkmp.pdf
 - slug: alsna-alnbwya-fy-ktabat-aada-alislam
   kind: book
   title: السنة النبوية في كتابات أعداء الإسلام

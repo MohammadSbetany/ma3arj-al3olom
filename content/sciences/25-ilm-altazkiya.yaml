@@ -306,7 +306,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-رد-إلي-روحي-¦-د-خالد-أبو-شادي-pdf
+  - url: https://archive.org/download/20221127_20221127_0401/%D8%B1%D8%AF%20%D8%A5%D9%84%D9%8A%20%D8%B1%D9%88%D8%AD%D9%8A%20%28%D9%A1-%D9%A2%29.pdf
 - slug: bay-qlb-nlqah
   kind: book
   title: بأي قلب نلقاه؟
@@ -322,7 +322,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-جرعات-الدواء-خالد-ابو-شادي-pdf
+  - url: https://archive.org/download/shamse/%D8%AC%D8%B1%D8%B9%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AF%D9%88%D8%A7%D8%A1.pdf
 - slug: althfa-alaraqya-fy-alaamal-alqlbya
   kind: book
   title: التحفة العراقية في الأعمال القلبية
@@ -512,7 +512,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/177097
+  - url: https://humanities.univeyes.net/academy/tarbyah0000/tarbyah00001/tarbyah00455.pdf
 - slug: alfwayd
   kind: book
   title: الفوائد
@@ -520,7 +520,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/الفوائد-ت-عيون-d58fb095a3c14e3d82557d3d2c5b7c89
+  - label: 'الكتاب'
+    url: https://archive.org/download/waq40081/fwaef.pdf
+  - label: 'المقدمة'
+    url: https://archive.org/download/waq40081/fwaefp.pdf
 - slug: thdhyb-mdarj-alsalkyn
   kind: book
   title: تهذيب مدارج السالكين
@@ -551,7 +554,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-فی-ظلال-القران-سید-قطب-pdf
+  - url: https://archive.org/download/20200508_20200508_0322/%D9%81%D9%8A%20%D8%B8%D9%84%D8%A7%D9%84%20%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86.pdf
 - slug: altdhkra-bahwal-almwta-wamwr-alakhra
   kind: book
   title: التذكرة بأحوال الموتى وأمور الآخرة
@@ -605,7 +608,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-ايات-الله-في-الافاق-pdf-1613750583
+  - url: https://archive.org/download/20260301_20260301_1121/%D8%A2%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D9%84%D9%87%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A2%D9%81%D8%A7%D9%82.pdf
 - slug: ihya-alwm-aldyn
   kind: book
   title: إحياء علوم الدين
@@ -622,4 +625,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/المهذب-من-إحياء-علوم-الدين-795d10cbfe8c4257a2ca0f0e78379f4c
+  - label: 'الجزء الأول: العبادات - العادات'
+    url: https://archive.org/download/FP9886/01_9886.pdf
+  - label: 'الجزء الثاني: المهلكات - المنجيات'
+    url: https://archive.org/download/FP9886/02_9887.pdf

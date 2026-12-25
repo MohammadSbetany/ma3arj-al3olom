@@ -319,3 +319,32 @@
 - ص 583: «الحيل الفقهية في المعاملات المالية» – محمد بن إبراهيم
 - ص 583: «الاستثمار أحكامه وضوابطه في الفقه الإسلامي» – قطب مصطفى سانو
 - ص 583: «طبقات الشافعية» – ابن هداية الله الحسيني
+
+## كتب بلا ملف مباشر: يفتح زرها صفحة الكتاب في موقعه
+
+لم يوجد لها ملف يُتحقق من عنوانه ومؤلفه. إن وُجد رابط ملف صحيح فضعه في links.
+
+- «المفصل في تاريخ الأدب العربي» – علي الجارم وأصحابه: `almfsl-fy-tarykh-aladb-alarby` في 11-adab.yaml
+- «كن شاعرًا» – عمر خلوف: `kn-shaara` في 12-arud.yaml
+- «تطور علم أصول الفقه وتجدده» – عبد السلام بلاجي: `ttwr-alm-aswl-alfqh-wtjddh` في 18-tarikh-alusul.yaml
+- «أعمال القلوب» – خالد السبت: `aamal-alqlwb` في 25-ilm-altazkiya.yaml
+- «شرح الرسالة التدمرية» – فخر الدين المحسي: `shrh-alrsala-altdmrya-3` في 28-arkan-aliman.yaml
+- «دليل المكتبة العقدية» – محمد بن عبد العزيز الشايع: `dlyl-almktba-alaqdya` في 28-arkan-aliman.yaml
+- «مدخل إلى نظرية المعرفة» – أحمد الكرساوي: `mdkhl-ila-nzrya-almarfa` في 34-falsafa.yaml
+- «نظرية المعرفة عند مفكري الإسلام وفلاسفة الغرب المعاصرين» – محمود زيدان: `nzrya-almarfa-and-mfkry-alislam-wflasfa-alghrb-a` في 34-falsafa.yaml
+- «الإجماع في التفسير» – عمار الجماعي: `alijmaa-fy-altfsyr-2` في 39-kutub-altafsir.yaml
+- «إعجاز القرآن الكريم» – فضل عباس: `iajaz-alqran-alkrym` في 39-kutub-altafsir.yaml
+- «التفسير الموضوعي التأصيل والتمثيل» – زيد عمر عبد الله: `altfsyr-almwdway-altasyl-waltmthyl` في 39-kutub-altafsir.yaml
+- «تفسير النابلسي» – محمد راتب النابلسي: `tfsyr-alnablsy` في 39-kutub-altafsir.yaml
+- «ترتيب وتهذيب كتاب الإتقان» – محمد بازمول: `trtyb-wthdhyb-ktab-alitqan` في 42-ulum-alquran.yaml
+- «الوجوه والنظائر في القرآن الكريم» – سليمان القرعاوي: `alwjwh-walnzayr-fy-alqran-alkrym` في 49-wujuh-nazair.yaml
+- «المغني في علم التجويد» – عبد الرحمن الجمل: `almghny-fy-alm-altjwyd` في 52-tajwid.yaml
+- «الروض النضير في تحرير أوجه الكتاب المنير» – محمد بن أحمد المتولي: `alrwd-alndyr-fy-thryr-awjh-alktab-almnyr` في 53-qiraat.yaml
+- «فواصل الآيات القرآنية دراسة بلاغية دلالية» – السيد خضر: `fwasl-alayat-alqranya-drasa-blaghya-dlalya` في 54-rasm-dabt.yaml
+- «الزهراوان في متشابهات القرآن» – بلا مؤلف: `alzhrawan-fy-mtshabhat-alqran` في 54-rasm-dabt.yaml
+- «تيسير علوم الحديث للمبتدئين: تخريج الأحاديث» – عمرو عبد المنعم سليم: `tysyr-alwm-alhdyth-llmbtdyyn-tkhryj-alahadyth` في 63-takhrij.yaml
+- «التخطيط في حياة الرسول» – خيري الأغا: `altkhtyt-fy-hyaa-alrswl` في 69-sira.yaml
+- «الصناعة الفقهية» – مولود السريري: `alsnaaa-alfqhya` في 74-fiqh-madhhabi.yaml
+- «الفقه الميسر (مجلدات النوازل)» – عبد الله الطيار وآخرون: `alfqh-almysr-mjldat-alnwazl` في 80-fiqh-muasir.yaml
+- «نظرية الضمان» – وهبة الزحيلي: `nzrya-aldman` في 83-iqtisad.yaml
+- «سلسلة علوم البلاغة (البلاغة فنونها وأفنانها)» – فضل عباس (علم البيان والبديع): `slsla-alwm-alblagha-alblagha-fnwnha-wafnanha` في 06-balagha.yaml

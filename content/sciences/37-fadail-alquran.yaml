@@ -64,7 +64,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/فضائل-القرآن-ومعالمه-وآدابه-dc5842c7403247cca5d55d7596135a94
+  - label: 'مجلد 1'
+    url: https://archive.org/download/FP43317/01_43317.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/FP43317/02_43318.pdf
 - slug: shrh-ktab-fdayl-alqran-mn-shyh-albkhary
   kind: book
   title: شرح كتاب فضائل القرآن من صحيح البخاري

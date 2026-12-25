@@ -8,7 +8,7 @@ async function login(page: Page, name: string) {
   await page.goto("/login");
   await page.getByLabel("الاسم").fill(name);
   await page.locator("main").getByRole("button", { name: "دخول" }).click();
-  await page.waitForURL("**/dashboard");
+  await page.waitForURL((u) => u.pathname === "/");
 }
 async function firstLesson(page: Page) {
   await page.goto("/science/tarikh-alnahw");
@@ -41,11 +41,11 @@ test("a guest's place is kept, skipping does not finish a lesson, and signing up
   await page.goto(url);
   await page.waitForFunction(() => "fake" in window);
   expect(Math.abs((await time(page)) - 42)).toBeLessThan(15);
-  await page.goto("/dashboard");
-  await expect(page.getByRole("heading", { name: "تاريخ النحو والمدخل إلى دراسته" })).toBeVisible();
+  await page.goto("/");
+  await expect(page.getByText("تابع من حيث توقفت")).toBeVisible();
 });
 
-test("transcript follows the video, seeks and searches; notes are pinned", async ({ page }) => {
+test("transcript follows the video, seeks and searches", async ({ page }) => {
   await fakeYouTube(page);
   await login(page, "طالب أول");
   await firstLesson(page);
@@ -56,11 +56,6 @@ test("transcript follows the video, seeks and searches; notes are pinned", async
   await expect(page.locator("[data-i='12']")).toHaveAttribute("aria-current", "true");
   await page.getByPlaceholder("ابحث في التفريغ").fill("رقم 17");
   await expect(page.locator("[data-i]")).toHaveCount(1);
-  await page.getByRole("tab", { name: "الملاحظات" }).click();
-  await page.getByPlaceholder("اكتب ملاحظتك…").fill("ملاحظة تجريبية");
-  await page.getByRole("button", { name: /إضافة عند/ }).click();
-  await page.goto("/notes");
-  await expect(page.getByText("ملاحظة تجريبية")).toBeVisible();
 });
 
 test("a video that cannot be embedded shows the way to YouTube", async ({ page }) => {
@@ -109,9 +104,6 @@ test("assistant: cited answer, unsourced paragraph removed, citation opens the p
   await expect(page.getByText("لا أقدّم فتاوى. أنا هنا لأعينك")).toBeVisible();
   await ask("كيف الطقس اليوم؟");
   await expect(page.getByText(/أنت الآن تدرس اللغة العربية/)).toBeVisible();
-  await page.goto("/assistant");
-  await page.getByText("ما معنى الزعفران في النص؟").first().click();
-  await expect(page.getByText("هذا جواب تجريبي طويل")).toBeVisible();
 });
 
 test("assistant in الفقه: strict title, no wider search, no ruling on a near miss", async ({ page }) => {
@@ -126,7 +118,76 @@ test("assistant in الفقه: strict title, no wider search, no ruling on a nea
   await expect(page.getByRole("button", { name: "ابحث في مراجع أوسع" })).toHaveCount(0);
 });
 
-test("admin is closed to learners", async ({ page }) => {
+test("the removed pages are gone, and nothing links to them", async ({ page }) => {
   await login(page, "متعلم عادي");
-  expect((await page.goto("/admin"))?.status()).toBe(404);
+  await expect(page.locator("header nav")).toHaveCount(0);
+  await page.goto("/science/nahw");
+  await page.locator("header").getByRole("link", { name: "معارج العلوم" }).click();
+  await page.waitForURL((u) => u.pathname === "/");
+  for (const p of ["/dashboard", "/notes", "/assistant", "/admin", "/admin/content", "/api/notes", "/api/conversations", "/api/feedback"])
+    expect((await page.request.get(p)).status(), p).toBe(404);
+});
+
+test("the account page changes the name, signs out and deletes the account", async ({ page }) => {
+  await login(page, "صاحب حساب");
+  await page.goto("/account");
+  await page.getByLabel("الاسم الظاهر").fill("اسم جديد");
+  await page.getByRole("button", { name: "حفظ" }).click();
+  await expect(page.locator("header").getByText("اسم جديد")).toBeVisible();
+  await page.getByRole("button", { name: "خروج" }).click();
+  await expect(page.locator("header").getByRole("link", { name: "دخول" })).toBeVisible();
+  await login(page, "صاحب حساب");
+  await page.goto("/account");
+  await page.getByLabel("اكتب «حذف» للتأكيد").fill("حذف");
+  await page.getByRole("button", { name: "حذف الحساب وكل بياناته" }).click();
+  await expect(page.locator("header").getByRole("link", { name: "دخول" })).toBeVisible();
+});
+
+for (const who of ["guest", "learner"] as const)
+  test(`a finished lesson can be unmarked and stays unmarked (${who})`, async ({ page }) => {
+    await fakeYouTube(page);
+    if (who === "learner") await login(page, "متراجع");
+    await firstLesson(page);
+    const url = page.url();
+    await page.getByRole("button", { name: "أنهيت الدرس" }).click();
+    const done = page.getByRole("button", { name: "أُنجز هذا الدرس" });
+    await expect(done).toHaveAttribute("aria-pressed", "true");
+    await page.waitForTimeout(500);
+    await page.goto(url);
+    await done.click();
+    await expect(page.getByRole("button", { name: "أنهيت الدرس" })).toBeVisible();
+    await page.waitForTimeout(500);
+    await page.goto(url);
+    await page.waitForFunction(() => "fake" in window);
+    await expect(page.getByRole("button", { name: "أنهيت الدرس" })).toBeVisible();
+    await expect(done).toHaveCount(0);
+  });
+
+test("a book is opened and marked on its own page, and the back button shows the new state", async ({ page }) => {
+  await login(page, "صاحب كتاب");
+  await page.goto("/science/nahw?stage=1");
+  const list = page.locator("main section");
+  await expect(list.getByRole("button", { name: /مقروء/ })).toHaveCount(0);
+  await expect(list.locator("a[target=_blank]")).toHaveCount(0);
+  const row = list.locator("li", { has: page.locator('a[href^="/learn/book/shrh-alajrwmya?item="]') }).last();
+  await row.getByRole("link").click();
+  await page.waitForURL("**/learn/book/shrh-alajrwmya?item=*");
+  await expect(page.getByText("غير متاح داخل التطبيق")).toHaveCount(0);
+  await expect(page.getByRole("link", { name: /^فتح الكتب/ }).first()).toHaveAttribute("target", "_blank");
+  await page.getByRole("button", { name: "وضع علامة مقروء" }).click();
+  await expect(page.getByRole("button", { name: "مكتمل" })).toBeVisible();
+  await page.getByRole("button", { name: "رجوع" }).click();
+  await page.waitForURL("**/science/nahw?stage=1");
+  await expect(row.locator("svg").first()).toHaveClass(/text-green/);
+});
+
+test("the button leads to the book's own file, not to a page about it", async ({ page }) => {
+  await page.goto("/learn/book/mrahl-ttwr-aldrs-alnhwy");
+  await expect(page.getByRole("link", { name: /^فتح الكتب/ })).toHaveAttribute("href", /^https:\/\/.+\.pdf$/);
+});
+
+test("the back button goes home from a page opened directly", async ({ page }) => {
+  await page.goto("/science/tarikh-alnahw");
+  await page.getByRole("button", { name: "رجوع" }).click();
+  await page.waitForURL((u) => u.pathname === "/");
 });

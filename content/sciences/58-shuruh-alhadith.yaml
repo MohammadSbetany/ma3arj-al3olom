@@ -175,7 +175,24 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/دليل-الفالحين-لطرق-رياض-الصالحين-4419fa650f89482e977131b473db7080
+  - label: 'مقدمة'
+    url: https://archive.org/download/FP64257/01_64257p.pdf
+  - label: 'مجلد 1'
+    url: https://archive.org/download/FP64257/01_64257.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/FP64257/02_64258.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/FP64257/03_64259.pdf
+  - label: 'مجلد 4'
+    url: https://archive.org/download/FP64257/04_64260.pdf
+  - label: 'مجلد 5'
+    url: https://archive.org/download/FP64257/05_40815.pdf
+  - label: 'مجلد 6'
+    url: https://archive.org/download/FP64257/06_40816.pdf
+  - label: 'مجلد 7'
+    url: https://archive.org/download/FP64257/07_40817.pdf
+  - label: 'مجلد 8'
+    url: https://archive.org/download/FP64257/08_40818.pdf
 - slug: fyd-alqdyr-shrh-aljama-alsghyr
   kind: book
   title: فيض القدير شرح الجامع الصغير
@@ -183,7 +200,18 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/فيض-القدير-شرح-الجامع-الصغير-ط-العلمية-b6fa23be58d54769a99df88cd7f0d5ed
+  - label: 'الجزء الأول: إنما الأعمال بالنيات - أعطيت سبعين ألفا * 1 - 1175'
+    url: https://archive.org/download/fp77621_202504/01_77621.pdf
+  - label: 'الجزء الثاني: أعطيت أمتي - إنما سمي الخضر * 1176 - 2594'
+    url: https://archive.org/download/fp77621_202504/02_77622.pdf
+  - label: 'الجزء الثالث: إنما سمي القلب - رأس العقل بعد * 2595 - 4367'
+    url: https://archive.org/download/fp77621_202504/03_77623.pdf
+  - label: 'الجزء الرابع: رأس العقل المداراة - كفى بالمرء علما * 4368 - 6240'
+    url: https://archive.org/download/fp77621_202504/04_77624.pdf
+  - label: 'الجزء الخامس: كفى بالمرء فقها - مكارم الأخلاق من * 6241 - 8195'
+    url: https://archive.org/download/fp77621_202504/05_77625.pdf
+  - label: 'الجزء السادس: مكارم الأخلاق عشرة - الياء * 8196 - 10031'
+    url: https://archive.org/download/fp77621_202504/06_77626.pdf
 - slug: altnwyr-shrh-aljama-alsghyr
   kind: book
   title: التنوير شرح الجامع الصغير
@@ -191,7 +219,28 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/التنوير-شرح-الجامع-الصغير-f00b6f72c90c40de8c43a331845cf128
+  - label: 'المجلد الأول: إنما الأعمال - إذا تناول * 1 - 531'
+    url: https://archive.org/download/FP116201/01_116201.pdf
+  - label: 'المجلد الثاني: إذا تنخم - اقرءوا القرآن * 532 - 1335'
+    url: https://archive.org/download/FP116201/02_116202.pdf
+  - label: 'المجلد الثالث: اقرءوا سورة البقرة - إن شهابا * 1336 - 2279'
+    url: https://archive.org/download/FP116201/03_116203.pdf
+  - label: 'المجلد الرابع: إن شهداء البحر - تبلغ الحلية * 2280 - 3217'
+    url: https://archive.org/download/FP116201/04_116204.pdf
+  - label: 'المجلد الخامس: تجافوا عن عقوبة ذي المرؤة - خير أسمائكم عبد الله * 3218 - 4034'
+    url: https://archive.org/download/FP116201/05_116205.pdf
+  - label: 'المجلد السادس: خير أمراء - صنفان من أهل * 4035 - 5028'
+    url: https://archive.org/download/FP116201/06_116206.pdf
+  - label: 'المجلد السابع: صنفان من أمتي لا يردان - قال الله تعالى إذا تقرب * 5029 - 6011'
+    url: https://archive.org/download/FP116201/07_116207.pdf
+  - label: 'المجلد الثامن: قال الله تعالى لا ينبغي - كان آخر كلام ما تكلم به * 6012 - 7173'
+    url: https://archive.org/download/FP116201/08_116208.pdf
+  - label: 'المجلد التاسع: لله أشد فرحا - من شكر النعمة * 7174 - 8236'
+    url: https://archive.org/download/FP116201/09_116209.pdf
+  - label: 'المجلد العاشر: من فقه الرجل - نهى أن يستوفز * 8238 - 9530'
+    url: https://archive.org/download/FP116201/10_116210.pdf
+  - label: 'المجلد الحادي عشر: نهى أن يكون الإمام - اليوم الموعود * 9531 - 10013 والفهارس'
+    url: https://archive.org/download/FP116201/11_116211.pdf
 - slug: shrh-alnwwy-ala-mslm-almnhaj
   kind: book
   title: شرح النووي على مسلم (المنهاج)
@@ -199,7 +248,44 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/المنهاج-في-شرح-صحيح-مسلم-بن-الحجاج-صحيح-مسلم-بشرح-النووي-ط-المصرية-القديمة-b7b7a03127aa47649b524930316e1aca
+  - label: 'مقدمة'
+    url: https://archive.org/download/FP48131/01_48131-1p.pdf
+  - label: 'الجزء الأول: المقدمة - 1الإيمان * 1 - 33'
+    url: https://archive.org/download/FP48131/01_48131-1.pdf
+  - label: 'الجزء الثاني: تابع 1الإيمان * 34 - 172'
+    url: https://archive.org/download/FP48131/02_48131-2.pdf
+  - label: 'الجزء الثالث: تابع 1الإيمان - 3الحيض * 173 - 318'
+    url: https://archive.org/download/FP48131/03_48132-1.pdf
+  - label: 'الجزء الرابع: تابع 3الحيض - 4الصلاة * 319 - 519'
+    url: https://archive.org/download/FP48131/04_48132-2.pdf
+  - label: 'الجزء الخامس: 5المساجد ومواضع الصلاة - 6صلاة المسافرين وقصرها * 520 - 722'
+    url: https://archive.org/download/FP48131/05_48133-1.pdf
+  - label: 'الجزء السادس: تابع 6صلاة المسافرين وقصرها - 11الجنائز * 723 - 937'
+    url: https://archive.org/download/FP48131/06_48133-2.pdf
+  - label: 'الجزء السابع: تابع 11الجنائز - 13الصيام * 938 - 1122'
+    url: https://archive.org/download/FP48131/07_48134-1.pdf
+  - label: 'الجزء الثامن: تابع 13الصيام - 15الحج * 1123 - 1255'
+    url: https://archive.org/download/FP48131/08_48134-2.pdf
+  - label: 'الجزء التاسع: تابع 15الحج - 16النكاح * 1256 - 1432'
+    url: https://archive.org/download/FP48131/09_48134-3.pdf
+  - label: 'الجزء العاشر: تابع 16النكاح - 22المساقاة والمزارعة * 1433 - 1577'
+    url: https://archive.org/download/FP48131/10_48135-1.pdf
+  - label: 'الجزء الحادي عشر: تابع 22المساقاة والمزارعة - 29الحدود * 1578 - 1710'
+    url: https://archive.org/download/FP48131/11_48135-2.pdf
+  - label: 'الجزء الثاني عشر: 30الأقضية - 33الإمارة * 1711 - 1855'
+    url: https://archive.org/download/FP48131/12_48136-1.pdf
+  - label: 'الجزء الثالث عشر: تابع 33الإمارة - 36الأشربة * 1856 - 2046'
+    url: https://archive.org/download/FP48131/13_48136-2.pdf
+  - label: 'الجزء الرابع عشر: تابع 36الأشربة - 39السلام * 2047 - 2245'
+    url: https://archive.org/download/FP48131/14_48137-1.pdf
+  - label: 'الجزء الخامس عشر: 40الألفاظ من الأدب وغيرها - 44فضائل الصحابة * 2246 - 2448'
+    url: https://archive.org/download/FP48131/15_48137-2.pdf
+  - label: 'الجزء السادس عشر: تابع 44فضائل الصحابة - 47العلم * 2449 - 2674'
+    url: https://archive.org/download/FP48131/16_48138-1.pdf
+  - label: 'الجزء السابع عشر: 48الذكر والدعاء - 51صفة الجنة * 2675 - 2879'
+    url: https://archive.org/download/FP48131/17_48138-2.pdf
+  - label: 'الجزء الثامن عشر: 52الفتن وأشراط الساعة - 54التفسير * 2880 - 3033'
+    url: https://archive.org/download/FP48131/18_48138-3.pdf
 - slug: ikmal-almalm-bfwayd-mslm
   kind: book
   title: إكمال المعلم بفوائد مسلم
@@ -207,7 +293,24 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/إكمال-المعلم-بفوائد-مسلم-ت-إسماعيل-d89c245073b8404b91124364ebcf5ebe
+  - label: 'الجزء الأول: 1الإيمان * 1 - 222'
+    url: https://archive.org/download/fp38327_202503/emfm1.pdf
+  - label: 'الجزء الثاني: 2الطهارة - 5المساجد ومواضع الصلاة * 223 - 684'
+    url: https://archive.org/download/fp38327_202503/emfm2.pdf
+  - label: 'الجزء الثالث: 6صلاة المسافرين وقصرها - 12الزكاة * 685 - 1078'
+    url: https://archive.org/download/fp38327_202503/emfm3.pdf
+  - label: 'الجزء الرابع: 13الصيام - 17الرضاع * 1079 - 1470'
+    url: https://archive.org/download/fp38327_202503/emfm4.pdf
+  - label: 'الجزء الخامس: 18الطلاق - 30الأقضية * 1471 - 1721'
+    url: https://archive.org/download/fp38327_202503/emfm5.pdf
+  - label: 'الجزء السادس: 31اللقطة - 37اللباس والزينة * 1722 - 2130'
+    url: https://archive.org/download/fp38327_202503/emfm6.pdf
+  - label: 'الجزء السابع: 38الآداب - 44فضائل الصحابة * 2131 - 2547'
+    url: https://archive.org/download/fp38327_202503/emfm7.pdf
+  - label: 'الجزء الثامن: 45البر والصلة والآداب - 54التفسير * 2548 - 3033'
+    url: https://archive.org/download/fp38327_202503/emfm8.pdf
+  - label: 'الجزء التاسع: الفهارس'
+    url: https://archive.org/download/fp38327_202503/emfm9.pdf
 - slug: almfhm-lma-ashkl-mn-tlkhys-ktab-mslm
   kind: book
   title: المفهم لما أشكل من تلخيص كتاب مسلم
@@ -215,7 +318,20 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/المفهم-لما-أشكل-من-كتاب-تلخيص-مسلم-b77e50cb7f2e49ef959e67210e0bd3da
+  - label: 'الجزء الأول: 1الإيمان - 2الطهارة * 1 - 295'
+    url: https://archive.org/download/fp84101_202504/01_84101.pdf
+  - label: 'الجزء الثاني: 3الصلاة - 8الجنائز * 296 - 786'
+    url: https://archive.org/download/fp84101_202504/02_84102.pdf
+  - label: 'الجزء الثالث: 9الزكاة - 13الجهاد والسير * 848 - 1394'
+    url: https://archive.org/download/fp84101_202504/03_84103.pdf
+  - label: 'الجزء الرابع: 14الإمارة والبيعة - 21النذور والأيمان * 1395 - 1758'
+    url: https://archive.org/download/fp84101_202504/04_84104.pdf
+  - label: 'الجزء الخامس: 22القسامة والقصص والديات - 31الرقى والطب * 1759 - 2172'
+    url: https://archive.org/download/fp84101_202504/05_84105.pdf
+  - label: 'الجزء السادس: 32الرؤيا - 36العلم * 2173 - 2612'
+    url: https://archive.org/download/fp84101_202504/06_84106.pdf
+  - label: 'الجزء السابع: 37الأذكار والدعوات - 42التفسير * 2613 - 2934'
+    url: https://archive.org/download/fp84101_202504/07_84107.pdf
 - slug: fth-almnam-shrh-shyh-mslm
   kind: book
   title: فتح المنعم شرح صحيح مسلم
@@ -223,7 +339,26 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/فتح-المنعم-شرح-صحيح-مسلم-6ca5db62b01d4b72bb31f6f6310858f6
+  - label: 'الجزء الأول: الإيمان * 1 - 344'
+    url: https://archive.org/download/fp61032_202504/01_61032.pdf
+  - label: 'الجزء الثاني: تابع الإيمان - الصلاة * 345 - 825'
+    url: https://archive.org/download/fp61032_202504/02_61033.pdf
+  - label: 'الجزء الثالث: تابع الصلاة - صلاة المسافرين * 826 - 1642'
+    url: https://archive.org/download/fp61032_202504/03_61034.pdf
+  - label: 'الجزء الرابع: تابع صلاة المسافرين - الصوم * 1643 - 2359'
+    url: https://archive.org/download/fp61032_202504/04_61035.pdf
+  - label: 'الجزء الخامس: تابع الصوم - الرضاع * 2360 - 3194'
+    url: https://archive.org/download/fp61032_202504/05_61036.pdf
+  - label: 'الجزء السادس: تابع الرضاع - الحدود والنهي عن الشفاعة فيها * 3195 - 3925'
+    url: https://archive.org/download/fp61032_202504/06_61037.pdf
+  - label: 'الجزء السابع: الأقضية - الصيد والذبائح * 3926 - 4367'
+    url: https://archive.org/download/fp61032_202504/07_61038.pdf
+  - label: 'الجزء الثامن: تابع الصيد والذبائح - الطب والمرض * 4368 - 5076'
+    url: https://archive.org/download/fp61032_202504/08_61039.pdf
+  - label: 'الجزء التاسع: تابع الطب والمرض - البر والصلة والآداب * 5077 - 5670'
+    url: https://archive.org/download/fp61032_202504/09_61040.pdf
+  - label: 'الجزء العاشر: تابع البر والصلة والآداب - التفسير * 5671 - 6571'
+    url: https://archive.org/download/fp61032_202504/10_61041.pdf
 - slug: albhr-almhyt-althjaj-fy-shrh-shyh-alimam-mslm-bn
   kind: book
   title: البحر المحيط الثجاج في شرح صحيح الإمام مسلم بن الحجاج
@@ -231,7 +366,94 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/البحر-المحيط-الثجاج-في-شرح-صحيح-الإمام-مسلم-بن-الحجاج-81a88744293e46f791613bc037689e21
+  - label: 'المجلد الأول: 1الإيمان * 1 - 158'
+    url: https://archive.org/download/FP66871/01_66871.pdf
+  - label: 'المجلد الثاني: تابع 1الإيمان * 159 - 263'
+    url: https://archive.org/download/FP66871/02_66872.pdf
+  - label: 'المجلد الثالث: تابع 1الإيمان * 264 - 359'
+    url: https://archive.org/download/FP66871/03_66873.pdf
+  - label: 'المجلد الرابع: تابع 1الإيمان * 360 - 438'
+    url: https://archive.org/download/FP66871/04_66874.pdf
+  - label: 'المجلد الخامس: تابع 1الإيمان * 439 - 539'
+    url: https://archive.org/download/FP66871/05_66875.pdf
+  - label: 'المجلد السادس: 2الطهارة * 540 - 621'
+    url: https://archive.org/download/FP66871/06_86670.pdf
+  - label: 'المجلد السابع: تابع 2الطهارة - 3الحيض * 622 - 730'
+    url: https://archive.org/download/FP66871/07_86671.pdf
+  - label: 'المجلد الثامن: تابع 3الحيض * 731 - 842'
+    url: https://archive.org/download/FP66871/08_86672.pdf
+  - label: 'المجلد التاسع: 4الصلاة * 843 - 917'
+    url: https://archive.org/download/FP66871/09_95411.pdf
+  - label: 'المجلد العاشر: تابع 4الصلاة * 918 - 1041'
+    url: https://archive.org/download/FP66871/10_95412.pdf
+  - label: 'المجلد الحادي عشر: تابع 4الصلاة * 1042 - 1165'
+    url: https://archive.org/download/FP66871/11_95413.pdf
+  - label: 'المجلد الثاني عشر: 5المساجد ومواضع الصلاة * 1166 - 1297'
+    url: https://archive.org/download/FP66871/12_101262.pdf
+  - label: 'المجلد الثالث عشر: تابع 5المساجد ومواضع الصلاة * 1298 - 1430'
+    url: https://archive.org/download/FP66871/13_101263.pdf
+  - label: 'المجلد الرابع عشر: تابع 5المساجد ومواضع الصلاة * 1431 - 1569'
+    url: https://archive.org/download/FP66871/14_101264.pdf
+  - label: 'المجلد الخامس عشر: 6صلاة المسافرين وقصرها * 1570 - 1787'
+    url: https://archive.org/download/FP66871/15_114769.pdf
+  - label: 'المجلد السادس عشر: تابع 6صلاة المسافرين وقصرها * 1788 - 1950'
+    url: https://archive.org/download/FP66871/16_114770.pdf
+  - label: 'المجلد السابع عشر: 7الجمعة - 9الإستسقاء * 1951 - 2088'
+    url: https://archive.org/download/FP66871/17_114771.pdf
+  - label: 'المجلد الثامن عشر: 10الكسوف - 11الجنائز * 2089 - 2262'
+    url: https://archive.org/download/FP66871/18_115931.pdf
+  - label: 'المجلد التاسع عشر: 12الزكاة * 2263 - 2403'
+    url: https://archive.org/download/FP66871/19_115932.pdf
+  - label: 'المجلد العشرون: تابع 12الزكاة - 13الصيام * 2404 - 2588'
+    url: https://archive.org/download/FP66871/20_115933.pdf
+  - label: 'المجلد الحادي والعشرون: تابع 13الصيام * 2589 - 2779'
+    url: https://archive.org/download/FP66871/21_115934.pdf
+  - label: 'المجلد الثاني والعشرون: 14الإعتكاف - 15الحج * 2780 - 2949'
+    url: https://archive.org/download/FP66871/22_121531.pdf
+  - label: 'المجلد الثالث والعشرون: تابع 15الحج * 2950 - 3177'
+    url: https://archive.org/download/FP66871/23_121532.pdf
+  - label: 'المجلد الرابع والعشرون: تابع 15الحج * 3178 - 3398'
+    url: https://archive.org/download/FP66871/24_121533.pdf
+  - label: 'المجلد الخامس والعشرون: 16النكاح - 17الرضاع * 3399 - 3651'
+    url: https://archive.org/download/FP66871/25_133861.pdf
+  - label: 'المجلد السادس والعشرون: 18الطلاق - 21البيوع * 3652 - 3830'
+    url: https://archive.org/download/FP66871/26_133862.pdf
+  - label: 'المجلد السابع والعشرون: تابع 21البيوع * 3831 - 4100'
+    url: https://archive.org/download/FP66871/27_133863.pdf
+  - label: 'المجلد الثامن والعشرون: تابع 21البيوع - 26الأيمان * 4101 - 4289'
+    url: https://archive.org/download/FP66871/28_139326.pdf
+  - label: 'المجلد التاسع والعشرون: تابع 26الأيمان - 28الحدود * 4290 - 4461'
+    url: https://archive.org/download/FP66871/29_139327.pdf
+  - label: 'المجلد الثلاثون: 29الأقضية - 31الجهاد والسير 4462 - 4597'
+    url: https://archive.org/download/FP66871/30_139328.pdf
+  - label: 'المجلد الحادي والثلاثون: تابع 31الجهاد والسير - 32الإمارة * 4598 - 4724'
+    url: https://archive.org/download/FP66871/31_142806.pdf
+  - label: 'المجلد الثالث والثلاثون: تابع 32الإمارة - 35الأشربة * 4938 - 5214'
+    url: https://archive.org/download/FP66871/32_142807.pdf
+  - label: 'المجلد الرابع والثلاثون: تابع 35الأشربة - 37اللباس والزينة * 5215 - 5482'
+    url: https://archive.org/download/FP66871/34_154754.pdf
+  - label: 'المجلد الخامس والثلاثون: تابع 37اللباس والزينة - 40كتاب الطب والمرضى والرقى * 5483 - 5690'
+    url: https://archive.org/download/FP66871/35_154755.pdf
+  - label: 'المجلد السادس والثلاثون: تابع 40الطب والمرضى والرقى - 43الشعر * 5691 - 5882'
+    url: https://archive.org/download/FP66871/36_154756.pdf
+  - label: 'المجلد السابع والثلاثون: 44الرؤيا - 45الفضائل * 5583 - 6097'
+    url: https://archive.org/download/FP66871/37_154757.pdf
+  - label: 'المجلد الثامن والثلاثون: تابع 45الفضائل - 46فضائل الصحابة * 6098 - 6250'
+    url: https://archive.org/download/FP66871/38_154758.pdf
+  - label: 'المجلد التاسع والثلاثون: تابع 46فضائل الصحابة * 6251 - 6416'
+    url: https://archive.org/download/FP66871/39_154759.pdf
+  - label: 'المجلد الأربعون: تابع 46فضائل الصحابة - 47البر والصلة والآداب * 6417 - 6606'
+    url: https://archive.org/download/FP66871/40_154760.pdf
+  - label: 'المجلد الحادي والأربعون: تابع 47البر والصلة والآداب - 50الذكر والدعاء والتوبة * 6607 - 6784'
+    url: https://archive.org/download/FP66871/41_154761.pdf
+  - label: 'المجلد الثاني والأربعون: تابع 50الذكر والدعاء والتوبة - 52التوبة * 6785 - 6989'
+    url: https://archive.org/download/FP66871/42_154762.pdf
+  - label: 'المجلد الثالث والأربعون: تابع 52التوبة - 54الجنة ونعيمها وأهلها * 6990 - 7168'
+    url: https://archive.org/download/FP66871/43_bmtssimh.pdf
+  - label: 'المجلد الرابع والأربعون: تابع 54الجنة نعيمها وأهلها - 55الفتن وأشراط الساعة * 7169 - 7369'
+    url: https://archive.org/download/FP66871/44_bmtssimh.pdf
+  - label: 'المجلد الخامس والأربعون: تابع 55الفتن والملاحم - 57التفسير * 7370 - 7524'
+    url: https://archive.org/download/FP66871/45_bmtssimh.pdf
 - slug: fth-albary-shrh-shyh-albkhary
   kind: book
   title: فتح الباري شرح صحيح البخاري
@@ -239,7 +461,32 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/فتح-الباري-شرح-صحيح-البخاري-ط-السلفية-ط-1-89cbc6b0946f4b45ae09df464eaef102
+  - label: 'الجزء الأول: 1بدء الوحي - 8الصلاة * 1 - 520'
+    url: https://archive.org/download/fp2021_202501/01_2022.pdf
+  - label: 'هدي الساري مقدمة فتح الباري'
+    url: https://archive.org/download/fp2021_202501/01p_2021.pdf
+  - label: 'الجزء الثاني: 9مواقيت الصلاة - 18تقصير الصلاة * 521 - 1119'
+    url: https://archive.org/download/fp2021_202501/02_2023.pdf
+  - label: 'الجزء الثالث: 19التهجد - 26العمرة * 1120 - 1805'
+    url: https://archive.org/download/fp2021_202501/03_2024.pdf
+  - label: 'الجزء الرابع: 27المحصر - 40الوكالة * 1806 - 2139'
+    url: https://archive.org/download/fp2021_202501/04_2025.pdf
+  - label: 'الجزء الخامس: 41الحرث والمزارعة - 55الوصايا * 2320 - 2781'
+    url: https://archive.org/download/fp2021_202501/05_2026.pdf
+  - label: 'الجزء السادس: 56الجهاد والسير - 61المناقب * 2782 - 3648'
+    url: https://archive.org/download/fp2021_202501/06_2027.pdf
+  - label: 'الجزء السابع: 62فضائل الصحابة - 64المغازي * 3649 - 4274'
+    url: https://archive.org/download/fp2021_202501/07_2028.pdf
+  - label: 'الجزء الثامن: تابع 64المغازي - 65تفسير القرآن * 4275 - 4977'
+    url: https://archive.org/download/fp2021_202501/08_2029.pdf
+  - label: 'الجزء التاسع: 66فضائل القرآن - 72الذبائح والصيد * 4978 - 5544'
+    url: https://archive.org/download/fp2021_202501/09_2030.pdf
+  - label: 'الجزء الحادي عشر: 79الإستئذان - 84كفارات الأيمان * 6227 - 6722'
+    url: https://archive.org/download/fp2021_202501/10_2031.pdf
+  - label: 'الجزء الثاني عشر: 85الفرائض - 91التعبير * 6723 - 7047'
+    url: https://archive.org/download/fp2021_202501/12_2033.pdf
+  - label: 'الجزء الثالث عشر: 92الفتن - 97التوحيد * 7048 - 7563'
+    url: https://archive.org/download/fp2021_202501/13_2034.pdf
 - slug: aalam-alhdyth-shrh-shyh-albkhary
   kind: book
   title: أعلام الحديث (شرح صحيح البخاري)
@@ -256,7 +503,58 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/عمدة-القاري-شرح-صحيح-البخاري-ط-المنيرية-660fc2ad29b74dc0aa7e553066da4a91
+  - label: 'الجزء الأول: بدء الوحي - 2الإيمان * 1 - 58'
+    url: https://archive.org/download/waq68701/01_68701-01.pdf
+  - label: 'مقدمة'
+    url: https://archive.org/download/waq68701/01_68701-01p.pdf
+  - label: 'الجزء الثاني: 3العلم - 4الوضوء * 59 - 156'
+    url: https://archive.org/download/waq68701/02_68701-02.pdf
+  - label: 'الجزء الثالث: تابع 4الوضوء - 6الحيض * 157 - 332'
+    url: https://archive.org/download/waq68701/03_68702-01.pdf
+  - label: 'الجزء الرابع: 7التيمم - 8الصلاة * 333 - 520'
+    url: https://archive.org/download/waq68701/04_68702-02.pdf
+  - label: 'الجزء الخامس: 9مواقيت الصلاة - 10الأذان * 521 - 752'
+    url: https://archive.org/download/waq68701/05_68703-01.pdf
+  - label: 'الجزء السادس: تابع 10الأذان - 13العيدين * 753 - 989'
+    url: https://archive.org/download/waq68701/06_68703-02.pdf
+  - label: 'الجزء السابع: 14الوتر - 22السهو * 990 - 1236'
+    url: https://archive.org/download/waq68701/07_68704-01.pdf
+  - label: 'الجزء الثامن: 23الجنائز - 24كتاب الزكاة * 1237 - 1446'
+    url: https://archive.org/download/waq68701/08_68704-02.pdf
+  - label: 'الجزء التاسع: تابع 24الزكاة - 25الحج * 1447 - 1663'
+    url: https://archive.org/download/waq68701/09_68705-01.pdf
+  - label: 'الجزء العاشر: تابع 25الحج - 30الصوم * 1664 - 1924'
+    url: https://archive.org/download/waq68701/10_68705-02.pdf
+  - label: 'الجزء الحادي عشر: تابع 30الصوم - 34البيوع * 1925 - 2238'
+    url: https://archive.org/download/waq68701/11_68706-01.pdf
+  - label: 'الجزء الثاني عشر: 35السلم - 46المظالم والغصب * 2239 - 2454'
+    url: https://archive.org/download/waq68701/12_68706-02.pdf
+  - label: 'الجزء الثالث عشر: تابع 46المظالم والغضب - 54الشروط * 2455 - 2730'
+    url: https://archive.org/download/waq68701/13_68707-01.pdf
+  - label: 'الجزء الرابع عشر: تابع 54الشروط - 56الجهاد والسير * 2731 - 3066'
+    url: https://archive.org/download/waq68701/14_68707-02.pdf
+  - label: 'الجزء الخامس عشر: تابع 56الجهاد والسير - 60أحاديث الأنبياء * 3067 - 3411'
+    url: https://archive.org/download/waq68701/15_68708-01.pdf
+  - label: 'الجزء السادس عشر: تابع 60أحاديث الأنبياء - 63مناقب الأنصار * 3412 - 3860'
+    url: https://archive.org/download/waq68701/16_68708-02.pdf
+  - label: 'الجزء السابع عشر: تابع 63مناقب الأنصار - 64المغازي * 3861 - 4340'
+    url: https://archive.org/download/waq68701/17_68709-01.pdf
+  - label: 'الجزء الثامن عشر: تابع 64كتاب المغازي - 65 تفسير القرآن * 4341 - 4697'
+    url: https://archive.org/download/waq68701/18_68709-02.pdf
+  - label: 'الجزء التاسع عشر: تابع 65تفسير القرآن * 4698 - 4943'
+    url: https://archive.org/download/waq68701/19_68710-01.pdf
+  - label: 'الجزء العشرون: تابع 65تفسير القرآن - 68الطلاق * 4964 - 5332'
+    url: https://archive.org/download/waq68701/20_68710-02.pdf
+  - label: 'الجزء الحادي والعشرن: تابع 68الطلاق - 77اللباس * 5333 - 5814'
+    url: https://archive.org/download/waq68701/21_68711-01.pdf
+  - label: 'الجزء الثاني والعشرون: تابع 77اللباس - 80الدعوات * 5815 - 6362'
+    url: https://archive.org/download/waq68701/22_68711-02.pdf
+  - label: 'الجزء الثالث والعشرون: تابع 80الدعوات - 86الحدود * 6363 - 6822'
+    url: https://archive.org/download/waq68701/23_68712-01.pdf
+  - label: 'الجزء الرابع والعشرون: تابع 86الحدود - 93الأحكام * 6823 - 7225'
+    url: https://archive.org/download/waq68701/24_68712-02.pdf
+  - label: 'الجزء الخامس والعشرون: 94التمني - 97التوحيد * 7226 - 7563'
+    url: https://archive.org/download/waq68701/25_68712-03.pdf
 - slug: altwdyh-lshrh-aljama-alshyh
   kind: book
   title: التوضيح لشرح الجامع الصحيح
@@ -264,7 +562,78 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/التوضيح-لشرح-الجامع-الصحيح-ط-أوقاف-قطر-839254a943c04ad082a76107410bbed9
+  - label: 'المجلد الأول : مقدمة'
+    url: https://archive.org/download/FP93981/01_93981.pdf
+  - label: 'المجلد الثاني : 1بدء الوحي - 2الإيمان * 1 - 29'
+    url: https://archive.org/download/FP93981/02_93982.pdf
+  - label: 'المجلد الثالث : تابع الإيمان - 3العلم * 30 - 134'
+    url: https://archive.org/download/FP93981/03_93983.pdf
+  - label: 'المجلد الرابع : 4الوضوء - 5الغسل * 135 - 293'
+    url: https://archive.org/download/FP93981/04_93984.pdf
+  - label: 'المجلد الخامس : 6الحيض - 8الصلاة * 294 - 475'
+    url: https://archive.org/download/FP93981/05_93985.pdf
+  - label: 'المجلد السادس : تابع الصلاة - 10الأذان * 476 - 740'
+    url: https://archive.org/download/FP93981/06_93986.pdf
+  - label: 'المجلد السابع : تابع الأذان - 11الجمعة * 741 - 941'
+    url: https://archive.org/download/FP93981/07_93987.pdf
+  - label: 'المجلد الثامن : 12صلاة الخوف - 18تقصير الصلاة * 942 - 1119'
+    url: https://archive.org/download/FP93981/08_93988.pdf
+  - label: 'المجلد التاسع : 19التهجد - 23الجنائز * 1120 - 1326'
+    url: https://archive.org/download/FP93981/09_93989.pdf
+  - label: 'المجلد العاشر : تابع الجنائز - 24الزكاة * 1327 - 1512'
+    url: https://archive.org/download/FP93981/10_93990.pdf
+  - label: 'المجلد الحادي عشر : 25الحج * 1513 - 1681'
+    url: https://archive.org/download/FP93981/11_93991.pdf
+  - label: 'المجلد الثاني عشر : تابع الحج - 29فضائل المدينة * 1682 - 1890'
+    url: https://archive.org/download/FP93981/12_93992.pdf
+  - label: 'المجلد الثالث عشر : 30الصوم - 33الإعتكاف * 1891 - 2046'
+    url: https://archive.org/download/FP93981/13_93993.pdf
+  - label: 'المجلد الرابع عشر : 34البيوع - 35السلم * 2047 - 2256'
+    url: https://archive.org/download/FP93981/14_93994.pdf
+  - label: 'المجلد الخامس عشر : 36الشفعة - 46المظالم * 2257 - 2469'
+    url: https://archive.org/download/FP93981/15_93995.pdf
+  - label: 'المجلد السادس عشر : تابع المظالم - 52الشهادات * 2470 - 2689'
+    url: https://archive.org/download/FP93981/16_93996.pdf
+  - label: 'المجلد السابع عشر : 53الصلح - 56الجهاد والسير * 2690 - 2928'
+    url: https://archive.org/download/FP93981/17_93997.pdf
+  - label: 'المجلد الثامن عشر : تابع الجهاد والسير - 58الجزية والموادعة * 2929 - 3189'
+    url: https://archive.org/download/FP93981/18_93998.pdf
+  - label: 'المجلد التاسع عشر : 59بدء الخلق - 60الأنبياء * 3190 - 3488'
+    url: https://archive.org/download/FP93981/19_93999.pdf
+  - label: 'المجلد العشرون : 61المناقب - 63مناقب الأنصار * 3489 - 3948'
+    url: https://archive.org/download/FP93981/20_94000.pdf
+  - label: 'المجلد الحادي والعشرون : 64المغازي * 3949 - 4473'
+    url: https://archive.org/download/FP93981/21_94001.pdf
+  - label: 'المجلد الثاني والعشرون : 65التفسير * 4474 - 4740'
+    url: https://archive.org/download/FP93981/22_94002.pdf
+  - label: 'المجلد الثالث والعشرون : تابع التفسير * 4741 - 4977'
+    url: https://archive.org/download/FP93981/23_94003.pdf
+  - label: 'المجلد الرابع والعشرون : 66فضائل القرآن - 67النكاح * 4978 - 5191'
+    url: https://archive.org/download/FP93981/24_94004.pdf
+  - label: 'المجلد الخامس والعشرون : تابع النكاح - 68الطلاق * 5192 - 5350'
+    url: https://archive.org/download/FP93981/25_94005.pdf
+  - label: 'المجلد السادس والعشرون : 69النفقات - 73الأضاحي * 5351 - 5574'
+    url: https://archive.org/download/FP93981/26_94006.pdf
+  - label: 'المجلد السابع والعشرون : 74الأشربة - 77اللباس * 5575 - 5839'
+    url: https://archive.org/download/FP93981/27_94007.pdf
+  - label: 'المجلد الثامن والعشرون : تابع اللباس - 78الأدب * 5840 - 6226'
+    url: https://archive.org/download/FP93981/28_94008.pdf
+  - label: 'المجلد التاسع والعشرون : 79الإستئذان - 81الرقاق * 6227 - 6518'
+    url: https://archive.org/download/FP93981/29_94009.pdf
+  - label: 'المجلد الثلاثون : تابع الرقاق - 85الفرائض * 6519 - 6771'
+    url: https://archive.org/download/FP93981/30_94010.pdf
+  - label: 'المجلد الحادي والثلاثون : 86الحدود - 88استتابة المرتدين والمعاندين وقتالهم * 6772 - 6939'
+    url: https://archive.org/download/FP93981/31_94011.pdf
+  - label: 'المجلد الثاني والثلاثون : 89الإكراه - 95أخبار الآحاد * 6940 - 7267'
+    url: https://archive.org/download/FP93981/32_94012.pdf
+  - label: 'المجلد الثالث والثلاثون : 96اللإعتصام بالكتاب والسنة - 97التوحيد والرد على الجهمية * 7268 - 7563'
+    url: https://archive.org/download/FP93981/33_94013.pdf
+  - label: 'المجلد الرابع والثلاثون : فهارس'
+    url: https://archive.org/download/FP93981/34_94014.pdf
+  - label: 'المجلد الخامس والثلاثون : فهارس'
+    url: https://archive.org/download/FP93981/35_94015.pdf
+  - label: 'المجلد السادس والثلاثون : فهارس'
+    url: https://archive.org/download/FP93981/36_94016.pdf
 - slug: maalm-alsnn
   kind: book
   title: معالم السنن
@@ -272,7 +641,16 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/معالم-السنن-ت-الطباخ-1d5c165c017745b2866b072e4896e5bf
+  - label: 'مقدمة التحقيق'
+    url: https://archive.org/download/FPms4/ms1p.pdf
+  - label: 'الجزء الأول: الطهارة - الصلاة'
+    url: https://archive.org/download/FPms4/ms1.pdf
+  - label: 'الجزء الثاني: الزكاة - الجهاد'
+    url: https://archive.org/download/FPms4/ms2.pdf
+  - label: 'الجزء الثالث: الإمارة - الحدود'
+    url: https://archive.org/download/FPms4/ms3.pdf
+  - label: 'الجزء الرابع: الديات - الفتن'
+    url: https://archive.org/download/FPms4/ms4.pdf
 - slug: shrh-snn-aby-dawd
   kind: book
   title: شرح سنن أبي داود
@@ -280,7 +658,46 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/شرح-سنن-أبي-داود-af141e3362174335b0c4e42720562578
+  - label: 'المجلد الأول: 1الطهارة*1-105'
+    url: https://archive.org/download/fp158561_202503/01_158561.pdf
+  - label: 'المجلد الثاني: تابع 1الطهارة*106-354'
+    url: https://archive.org/download/fp158561_202503/02_158562.pdf
+  - label: 'المجلد الثالث: تابع 1الطهارة-2الصلاة*355-607'
+    url: https://archive.org/download/fp158561_202503/03_158563.pdf
+  - label: 'المجلد الرابع: تابع 2الصلاة*608-879'
+    url: https://archive.org/download/fp158561_202503/04_158564.pdf
+  - label: 'المجلد الخامس: تابع 2الصلاة*880-1160'
+    url: https://archive.org/download/fp158561_202503/05_158565.pdf
+  - label: 'المجلد السادس: تابع 2الصلاة*1161-1400'
+    url: https://archive.org/download/fp158561_202503/06_158566.pdf
+  - label: 'المجلد السابع: تابع 2الصلاة-الزكاة*1401-1641'
+    url: https://archive.org/download/fp158561_202503/07_158567.pdf
+  - label: 'المجلد الثامن: تابع الزكاة-المناسك*1642-1925'
+    url: https://archive.org/download/fp158561_202503/08_158568.pdf
+  - label: 'المجلد التاسع: تابع المناسك-الطلاق*1926-2225'
+    url: https://archive.org/download/fp158561_202503/09_158569.pdf
+  - label: 'المجلد العاشر: تابع الطلاق-الاعتكاف*2226-2476'
+    url: https://archive.org/download/fp158561_202503/10_158570.pdf
+  - label: 'المجلد الحادي عشر: الجهاد*2477-2747'
+    url: https://archive.org/download/fp158561_202503/11_158571.pdf
+  - label: 'المجلد الثاني عشر: تابع الجهاد-الخراج والإمارة والفئ*2748-2990'
+    url: https://archive.org/download/fp158561_202503/12_158572.pdf
+  - label: 'المجلد الثالث عشر: تابع الخراج والإمارة والفئ-الأيمان والنذور*2991-3325'
+    url: https://archive.org/download/fp158561_202503/13_158573.pdf
+  - label: 'المجلد الرابع عشر: البيوع-الأقضية*3326-3618'
+    url: https://archive.org/download/fp158561_202503/14_158574.pdf
+  - label: 'المجلد الخامس عشر: تابع الأقضية-الطب*3619-3925'
+    url: https://archive.org/download/fp158561_202503/15_158575.pdf
+  - label: 'المجلد السادس عشر: العتق-الفتن*3926-4255'
+    url: https://archive.org/download/fp158561_202503/16_158576.pdf
+  - label: 'المجلد السابع عشر: تابع الفتن-الديات*4256-4555'
+    url: https://archive.org/download/fp158561_202503/17_158577.pdf
+  - label: 'المجلد الثامن عشر: تابع الديات-الأدب*4556-4927'
+    url: https://archive.org/download/fp158561_202503/18_158578.pdf
+  - label: 'المجلد التاسع عشر: تابع الأدب*4928-5274'
+    url: https://archive.org/download/fp158561_202503/19_158579.pdf
+  - label: 'المجلد العشرون: الفهارس'
+    url: https://archive.org/download/fp158561_202503/20_158580.pdf
 - slug: awn-almabwd-shrh-snn-aby-dawd
   kind: book
   title: عون المعبود شرح سنن أبي داود
@@ -298,7 +715,34 @@ resources:
   status: published
   link_note: ضمن «عون المعبود»
   links:
-  - url: https://waqfeya.net/books/عون-المعبود-على-سنن-أبي-داود-ومعه-شرح-ابن-القيم-dde10b70c8a64bd483ab414fbc90486a
+  - label: 'الجزء الأول: الطهارة * 1 - 335'
+    url: https://archive.org/download/WAQ69641/amssad01.pdf
+  - label: 'الجزء الثاني: تابع الطهارة - الصلاة * 336 - 774'
+    url: https://archive.org/download/WAQ69641/amssad02.pdf
+  - label: 'الجزء الثالث: تابع الصلاة * 775 - 1133'
+    url: https://archive.org/download/WAQ69641/amssad03.pdf
+  - label: 'الجزء الرابع: تابع الصلاة - الزكاة * 1134 - 1593'
+    url: https://archive.org/download/WAQ69641/amssad04.pdf
+  - label: 'الجزء الخامس: تابع الزكاة - المناسك * 1594 - 2005'
+    url: https://archive.org/download/WAQ69641/amssad05.pdf
+  - label: 'الجزء السادس: تابع المناسك - الصيام * 2006 - 2358'
+    url: https://archive.org/download/WAQ69641/amssad06.pdf
+  - label: 'الجزء السابع: تابع الصيام - الضحايا * 2359 - 2792'
+    url: https://archive.org/download/WAQ69641/amssad07.pdf
+  - label: 'الجزء الثامن: تابع الضحايا - الجنائز * 2793 - 3186'
+    url: https://archive.org/download/WAQ69641/amssad08.pdf
+  - label: 'الجزء التاسع: تابع الجنائز - القضاء * 3187 - 3578'
+    url: https://archive.org/download/WAQ69641/amssad09.pdf
+  - label: 'الجزء العاشر: تابع القضاء - العتق * 3579 - 3549'
+    url: https://archive.org/download/WAQ69641/amssad10.pdf
+  - label: 'الجزء الحادي عشر: الحروف والقراءات - الملاحم * 3950 - 4328'
+    url: https://archive.org/download/WAQ69641/amssad11.pdf
+  - label: 'الجزء الثاني عشر: الحدود - السنة * 4329 - 4694'
+    url: https://archive.org/download/WAQ69641/amssad12.pdf
+  - label: 'الجزء الثالث عشر: تابع السنة - الأدب * 4695 - 5074'
+    url: https://archive.org/download/WAQ69641/amssad13.pdf
+  - label: 'الجزء الرابع عشر: تابع كتاب الأدب * 5075 - 5252'
+    url: https://archive.org/download/WAQ69641/amssad14.pdf
 - slug: shrh-snn-aby-dawd-2
   kind: book
   title: شرح سنن أبي داود
@@ -306,7 +750,20 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/سنن-أبي-داود-بشرح-العيني-f3d653ee3a94414eb770614e91aef3cc
+  - label: 'مجلد 1'
+    url: https://archive.org/download/fp40248_202502/shsudaai1.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/fp40248_202502/shsudaai2.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/fp40248_202502/shsudaai3.pdf
+  - label: 'مجلد 4'
+    url: https://archive.org/download/fp40248_202502/shsudaai4.pdf
+  - label: 'مجلد 5'
+    url: https://archive.org/download/fp40248_202502/shsudaai5.pdf
+  - label: 'مجلد 6'
+    url: https://archive.org/download/fp40248_202502/shsudaai6.pdf
+  - label: 'مجلد 7'
+    url: https://archive.org/download/fp40248_202502/shsudaai7.pdf
 - slug: thfa-alahwdhy-bshrh-jama-altrmdhy
   kind: book
   title: تحفة الأحوذي بشرح جامع الترمذي
@@ -314,7 +771,30 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/تحفة-الأحوذي-شرح-جامع-الترمذي-57b181ee8dae42db946e4cb6f62eb851
+  - label: 'مقدمة 1'
+    url: https://archive.org/download/WAQ32771/tasgt00p1.pdf
+  - label: 'مقدمة 2'
+    url: https://archive.org/download/WAQ32771/tasgt00p2.pdf
+  - label: 'الجزء الأول: الطهارة - الصلاة * 1 - 218'
+    url: https://archive.org/download/WAQ32771/tasgt01.pdf
+  - label: 'الجزء الثاني: تابع الصلاة - الجمعة * 219 - 493'
+    url: https://archive.org/download/WAQ32771/tasgt02.pdf
+  - label: 'الجزء الثالث: تابع الجمعة - الحج * 494 - 937'
+    url: https://archive.org/download/WAQ32771/tasgt03.pdf
+  - label: 'الجزء الرابع: تابع الحج - الحدود * 938 - 1468'
+    url: https://archive.org/download/WAQ32771/tasgt04.pdf
+  - label: 'الجزء الخامس: تابع الحدود - الأشربة * 1469 - 1941'
+    url: https://archive.org/download/WAQ32771/tasgt05.pdf
+  - label: 'الجزء السادس: تابع الأشربة - الزهد * 1942 - 2442'
+    url: https://archive.org/download/WAQ32771/tasgt06.pdf
+  - label: 'الجزء السابع: تابع الزهد - الاستئذان والآداب * 2443 - 2877'
+    url: https://archive.org/download/WAQ32771/tasgt07.pdf
+  - label: 'الجزء الثامن: تابع الاستئذان والآداب - تفسير القرآن * 2878 - 3211'
+    url: https://archive.org/download/WAQ32771/tasgt08.pdf
+  - label: 'الجزء التاسع: تابع تفسير القرآن - الدعوات * 3212 - 3628'
+    url: https://archive.org/download/WAQ32771/tasgt09.pdf
+  - label: 'الجزء العاشر: تابع الدعوات - المناقب - شرح كتاب العلل * 3629 - 4051'
+    url: https://archive.org/download/WAQ32771/tasgt10.pdf
 - slug: hashya-alsywty-ala-snn-alnsayy
   kind: book
   title: حاشية السيوطي على سنن النسائي
@@ -322,7 +802,18 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/سنن-النسائي-بشرح-السيوطي-وحاشية-السندي-ط-المعرفة-ad072904a09e472bbebf954871dad505
+  - label: 'مقدمة التحقيق'
+    url: https://archive.org/download/fp5902_202503/01-02_5902p.pdf
+  - label: 'مجلد 1'
+    url: https://archive.org/download/fp5902_202503/01-02_5902.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/fp5902_202503/03-04_5903.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/fp5902_202503/05-06_5904.pdf
+  - label: 'مجلد 4'
+    url: https://archive.org/download/fp5902_202503/07-08_5905.pdf
+  - label: 'مجلد 5: الفهارس'
+    url: https://archive.org/download/fp5902_202503/09_5906.pdf
 - slug: dhkhyra-alaqba-fy-shrh-almjtba
   kind: book
   title: ذخيرة العقبى في شرح المجتبى
@@ -330,7 +821,88 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/شرح-سنن-النسائي-المسمى-ذخيرة-العقبى-في-شرح-المجتبى-1d813ea03d6246278842279f8346fb54
+  - label: 'الجزء الأول: 1الطهارة * 1-51'
+    url: https://archive.org/download/WAQ87761/shsuns01.pdf
+  - label: 'الجزء الثاني: تابع 1الطهارة * 52-108'
+    url: https://archive.org/download/WAQ87761/shsuns02.pdf
+  - label: 'الجزء الثالث: تابع 1الطهارة * 109-165'
+    url: https://archive.org/download/WAQ87761/shsuns03.pdf
+  - label: 'الجزء الرابع: تابع 1الطهارة * 166-278'
+    url: https://archive.org/download/WAQ87761/shsuns04.pdf
+  - label: 'الجزء الخامس: تابع 1الطهارة - 4الغسل والتيمم * 279-447'
+    url: https://archive.org/download/WAQ87761/shsuns05.pdf
+  - label: 'الجزء السادس: 5الصلاة - 6المواقيت * 448-518'
+    url: https://archive.org/download/WAQ87761/shsuns06.pdf
+  - label: 'الجزء السابع: تابع 6المواقيت - 7الأذان * 519-630'
+    url: https://archive.org/download/WAQ87761/shsuns07.pdf
+  - label: 'الجزء الثامن: تابع 7الأذان - 8المساجد * 631-711'
+    url: https://archive.org/download/WAQ87761/shsuns08.pdf
+  - label: 'الجزء التاسع: تابع 8المساجد - 10الإمامة * 712-784'
+    url: https://archive.org/download/WAQ87761/shsuns09.pdf
+  - label: 'الجزء العاشر: تابع 10الإمامة * 785-861'
+    url: https://archive.org/download/WAQ87761/shsuns10.pdf
+  - label: 'الجزء الحادي عشر: تابع 10الإمامة - 11الافتتاح * 862-923'
+    url: https://archive.org/download/WAQ87761/shsuns11.pdf
+  - label: 'الجزء الثاني عشر: تابع 11الافتتاح * 924-1013'
+    url: https://archive.org/download/WAQ87761/shsuns12.pdf
+  - label: 'الجزء الثالث عشر: تابع 11الافتتاح * 1014-1136'
+    url: https://archive.org/download/WAQ87761/shsuns13.pdf
+  - label: 'الجزء الرابع عشر: تابع 11الافتتاح - 12السهو * 1137-1231'
+    url: https://archive.org/download/WAQ87761/shsuns14.pdf
+  - label: 'الجزء الخامس عشر: تابع 12السهو * 1232-1355'
+    url: https://archive.org/download/WAQ87761/shsuns15.pdf
+  - label: 'الجزء السادس عشر: تابع 12السهو - 15الكسوف * 1356-1483'
+    url: https://archive.org/download/WAQ87761/shsuns16.pdf
+  - label: 'الجزء السابع عشر: تابع 15الكسوف - 19قيام الليل وتطوع النهار * 1484-1660'
+    url: https://archive.org/download/WAQ87761/shsuns17.pdf
+  - label: 'الجزء الثامن عشر: تابع 19قيام الليل وتطوع النهار - 20الجنائز * 1661-1884'
+    url: https://archive.org/download/WAQ87761/shsuns18.pdf
+  - label: 'الجزء التاسع عشر: تابع 20الجنائز * 1885-2025'
+    url: https://archive.org/download/WAQ87761/shsuns19.pdf
+  - label: 'الجزء العشرون: تابع 20الجنائز - 21الصيام * 2026-2172'
+    url: https://archive.org/download/WAQ87761/shsuns20.pdf
+  - label: 'الجزء الحادي والعشرون: تابع 21الصيام - 22الزكاة * 2173-2439'
+    url: https://archive.org/download/WAQ87761/shsuns21.pdf
+  - label: 'الجزء الثاني والعشرون: تابع 22الزكاة * 2440-2541'
+    url: https://archive.org/download/WAQ87761/shsuns22.pdf
+  - label: 'الجزء الثالث والعشرون: تابع 22الزكاة - 23مناسك الحج * 2542-2655'
+    url: https://archive.org/download/WAQ87761/shsuns23.pdf
+  - label: 'الجزء الرابع والعشرون: تابع 23مناسك الحج * 2656-2831'
+    url: https://archive.org/download/WAQ87761/shsuns24.pdf
+  - label: 'الجزء الخامس والعشرون: تابع 23مناسك الحج * 2832-3039'
+    url: https://archive.org/download/WAQ87761/shsuns25.pdf
+  - label: 'الجزء السادس والعشرون: تابع 23مناسك الحج - 25النكاح * 3040-3201'
+    url: https://archive.org/download/WAQ87761/shsuns26.pdf
+  - label: 'الجزء السابع والعشرون: تابع 25النكاح * 3202-3340'
+    url: https://archive.org/download/WAQ87761/shsuns27.pdf
+  - label: 'الجزء الثامن والعشرون: تابع 25النكاح - 26الطلاق * 3341-3473'
+    url: https://archive.org/download/WAQ87761/shsuns28.pdf
+  - label: 'الجزء التاسع والعشرون: تابع 26الطلاق - 27الخيل * 3474-3598'
+    url: https://archive.org/download/WAQ87761/shsuns29.pdf
+  - label: 'الجزء الثلاثون: تابع 27الخيل - 34الأيمان والنذور * 3599-3835'
+    url: https://archive.org/download/WAQ87761/shsuns30.pdf
+  - label: 'الجزء الحادي والثلاثون: تابع 34الأيمان والنذور - 36المحاربة * 3836-4069'
+    url: https://archive.org/download/WAQ87761/shsuns31.pdf
+  - label: 'الجزء الثاني والثلاثون: تابع 36المحاربة - 40الفرع والعتيرة * 4070-4229'
+    url: https://archive.org/download/WAQ87761/shsuns32.pdf
+  - label: 'الجزء الثالث والثلاثون: تابع 40الفرع والعتيرة - 42الضحايا * 4230-4416'
+    url: https://archive.org/download/WAQ87761/shsuns33.pdf
+  - label: 'الجزء الرابع والثلاثون: تابع 42الضحايا - 43البيوع * 4417-4579'
+    url: https://archive.org/download/WAQ87761/shsuns34.pdf
+  - label: 'الجزء الخامس والثلاثون: تابع 43البيوع - 44القسامة * 4580-4733'
+    url: https://archive.org/download/WAQ87761/shsuns35.pdf
+  - label: 'الجزء السادس والثلاثون: تابع 44القسامة - 45قطع السارق * 4734-4895'
+    url: https://archive.org/download/WAQ87761/shsuns36.pdf
+  - label: 'الجزء السابع والثلاثون: تابع 45قطع السارق - 47الزينة * 4896-5046'
+    url: https://archive.org/download/WAQ87761/shsuns37.pdf
+  - label: 'الجزء الثامن والثلاثون: تابع 47الزينة * 5047-5296'
+    url: https://archive.org/download/WAQ87761/shsuns38.pdf
+  - label: 'الجزء التاسع والثلاثون: تابع 47الزينة - 49الاستعاذة * 5297-5456'
+    url: https://archive.org/download/WAQ87761/shsuns39.pdf
+  - label: 'الجزء الأربعون: تابع 49الاستعاذة - 50الأشربة * 5457-5761'
+    url: https://archive.org/download/WAQ87761/shsuns40.pdf
+  - label: 'الجزءان الحادي والأريعون والثاني والأربعون: الفهارس'
+    url: https://archive.org/download/WAQ87761/41-42_87761.pdf
 - slug: msbah-alzjaja-hashya-alsywty-ala-snn-abn-majh
   kind: book
   title: مصباح الزجاجة (حاشية السيوطي على سنن ابن ماجه)
@@ -345,7 +917,14 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/مشارق-الأنوار-الوهاجة-ومطالع-الأسرار-الوهاجة-في-شرح-سنن-الإمام-ابن-ماجه-3e83e333e51749b0b4741a5df0968c20
+  - label: 'مجلد 1'
+    url: https://archive.org/download/fp78461_202503/01_78461.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/fp78461_202503/02_78462.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/fp78461_202503/03_78463.pdf
+  - label: 'مجلد 4'
+    url: https://archive.org/download/fp78461_202503/04_78464.pdf
 - slug: altmhyd-lma-fy-almwta-mn-almaany-walasanyd
   kind: book
   title: التمهيد لما في الموطأ من المعاني والأسانيد
@@ -353,7 +932,74 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/التمهيد-لما-في-الموطأ-من-المعاني-والأسانيد-ط-الأوقاف-المغربية-0ef0f2442b2e4107b7d7cd29fdb7265f
+  - label: 'مقدمة مجلد 1'
+    url: https://archive.org/download/waq2076/tmheed01p.pdf
+  - label: 'مقدمة مجلد 2'
+    url: https://archive.org/download/waq2076/tmheed02p.pdf
+  - label: 'مقدمة مجلد 3'
+    url: https://archive.org/download/waq2076/tmheed03p.pdf
+  - label: 'مقدمة مجلد 4'
+    url: https://archive.org/download/waq2076/tmheed04p.pdf
+  - label: 'مقدمة مجلد 5'
+    url: https://archive.org/download/waq2076/tmheed05p.pdf
+  - label: 'مقدمة مجلد 6'
+    url: https://archive.org/download/waq2076/tmheed06p.pdf
+  - label: 'مقدمة مجلد 19'
+    url: https://archive.org/download/waq2076/tmheed19p.pdf
+  - label: 'مقدمة مجلد 20'
+    url: https://archive.org/download/waq2076/tmheed20p.pdf
+  - label: 'الجزء الأول: إبراهيم بن عقبة - أيوب بن حبيب'
+    url: https://archive.org/download/waq2076/tmheed01.pdf
+  - label: 'الجزء الثاني: ثور بن زيد - داود بن الحصين'
+    url: https://archive.org/download/waq2076/tmheed02.pdf
+  - label: 'الجزء الثالث: ربيعة بن أبي عبد الرحمن - زيد بن أسلم'
+    url: https://archive.org/download/waq2076/tmheed03.pdf
+  - label: 'الجزء الرابع: تابع زيد بن أسلم'
+    url: https://archive.org/download/waq2076/tmheed04.pdf
+  - label: 'الجزء الخامس: تابع زيد بن أسلم'
+    url: https://archive.org/download/waq2076/tmheed05.pdf
+  - label: 'الجزء السادس: زيد بن أبي أنيسة'
+    url: https://archive.org/download/waq2076/tmheed06.pdf
+  - label: 'الجزء السابع: ابن شهاب'
+    url: https://archive.org/download/waq2076/tmheed07.pdf
+  - label: 'الجزء الثامن: تابع ابن شهاب'
+    url: https://archive.org/download/waq2076/tmheed08.pdf
+  - label: 'الجزء التاسع: تابع ابن شهاب'
+    url: https://archive.org/download/waq2076/tmheed09.pdf
+  - label: 'الجزء العاشر: تابع ابن شهاب'
+    url: https://archive.org/download/waq2076/tmheed10.pdf
+  - label: 'الجزء الحادي عشر: تابع ابن شهاب'
+    url: https://archive.org/download/waq2076/tmheed11.pdf
+  - label: 'الجزء الثاني عشر: ابن شهاب - محمد بن المنكدر'
+    url: https://archive.org/download/waq2076/tmheed12.pdf
+  - label: 'الجزء الثالث عشر: محمد بن يحي بن حبان - نافع'
+    url: https://archive.org/download/waq2076/tmheed13.pdf
+  - label: 'الجزء الرابع عشر: تابع نافع'
+    url: https://archive.org/download/waq2076/tmheed14.pdf
+  - label: 'الجزء الخامس عشر: تابع نافع'
+    url: https://archive.org/download/waq2076/tmheed15.pdf
+  - label: 'الجزء السادس عشر: تابع نافع - عبد الله بن دينار'
+    url: https://archive.org/download/waq2076/tmheed16.pdf
+  - label: 'الجزء السابع عشر: عبد الله بن دينار - أبو طوالة'
+    url: https://archive.org/download/waq2076/tmheed17.pdf
+  - label: 'الجزء الثامن عشر: أبو الزناد عبد الله بن ذكوان'
+    url: https://archive.org/download/waq2076/tmheed18.pdf
+  - label: 'الجزء التاسع عشر: تابع أبو الزناد عبد الله بن ذكوان'
+    url: https://archive.org/download/waq2076/tmheed19.pdf
+  - label: 'الجزء العشرون: تابع أبو الزناد عبد الله بن ذكوان - عبد الرحمن بن القاسم'
+    url: https://archive.org/download/waq2076/tmheed20.pdf
+  - label: 'الجزء الحادي والعشرون: عطاء الخرساني - سهيل بن أبي صالح'
+    url: https://archive.org/download/waq2076/tmheed21.pdf
+  - label: 'الجزء الثاني والعشرون: سمي مولى أبي بكر - هشام بن عروة'
+    url: https://archive.org/download/waq2076/tmheed22.pdf
+  - label: 'الجزء الثالث والعشرون: وهب بن كيسان - يحي بن سعيد'
+    url: https://archive.org/download/waq2076/tmheed23.pdf
+  - label: 'الجزء الرابع والعشرون: تابع يحي بن سعيد - البلاغات'
+    url: https://archive.org/download/waq2076/tmheed24.pdf
+  - label: 'الجزء الخامس والعشرون: فهرس الموضوعات والأحاديث'
+    url: https://archive.org/download/waq2076/tmheed25.pdf
+  - label: 'الجزء السادس والعشرون: فهرس الآيات وفهارس أخرى'
+    url: https://archive.org/download/waq2076/tmheed26.pdf
 - slug: mrqaa-almfatyh-shrh-mshkaa-almsabyh
   kind: book
   title: مرقاة المفاتيح شرح مشكاة المصابيح
@@ -361,4 +1007,27 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/مرقاة-المفاتيح-شرح-مشكاة-المصابيح-ويليه-الإكمال-في-أسماء-الرجال-ط-العلمية-de9e9f0503ac4f909ca4ff05e3855a21
+  - label: 'الجزء الأول : الإيمان - العلم * 1 - 280'
+    url: https://archive.org/download/FP73311/mmsmm01.pdf
+  - label: 'الجزء الثاني : الطهارة - الصلاة * 281 - 918'
+    url: https://archive.org/download/FP73311/mmsmm02.pdf
+  - label: 'الجزء الثالث : تابع الصلاة * 919 - 1522'
+    url: https://archive.org/download/FP73311/mmsmm03.pdf
+  - label: 'الجزء الرابع : الجنائز - الزكاة - الصوم * 1523 - 2108'
+    url: https://archive.org/download/FP73311/mmsmm04.pdf
+  - label: 'الجزء الخامس : فضائل القرآن - الدعوات - المناسك * 2109 - 2758'
+    url: https://archive.org/download/FP73311/mmsmm05.pdf
+  - label: 'الجزء السادس : البيوع - الفرائض والوصايا - النكاح - العتق * 2759 - 3445'
+    url: https://archive.org/download/FP73311/mmsmm06.pdf
+  - label: 'الجزء السابع : القصاص - الديات - الحدود - الإمارة والقضاء - الجهاد * 3446 - 4063'
+    url: https://archive.org/download/FP73311/mmsmm07.pdf
+  - label: 'الجزء الثامن : الصيد والذبائح - الطعمة - اللباس - الطب والرقى - الرؤيا -الآداب * 4064 - 4744'
+    url: https://archive.org/download/FP73311/mmsmm08.pdf
+  - label: 'الجزء التاسع : تابع الآداب - الرقاق * 4745 - 5378'
+    url: https://archive.org/download/FP73311/mmsmm09.pdf
+  - label: 'الجزء العاشر : الفتن - أحوال القيامة وبدء الخلق - الفضائل والشمائل * 5379 - 5867'
+    url: https://archive.org/download/FP73311/mmsmm10.pdf
+  - label: 'الجزء الحادي عشر : تابع الفضائل والشمائل - المناقب * 5868 - 6294'
+    url: https://archive.org/download/FP73311/mmsmm11.pdf
+  - label: 'الإكمال في أسماء الرجال'
+    url: https://archive.org/download/FP73311/mmsmm12.pdf

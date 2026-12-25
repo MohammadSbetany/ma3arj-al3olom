@@ -177,7 +177,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/96257
+  - url: https://belief.univeyes.net/academy/quraan00000/quran100001/quran00414.pdf
 - slug: iajaz-rsm-alqran-wiajaz-altlawa
   kind: book
   title: إعجاز رسم القرآن وإعجاز التلاوة
@@ -185,7 +185,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/87806
+  - url: https://belief.univeyes.net/academy/quraan00000/quran08002/quran08866.pdf
 - slug: dlyl-alhyran-ala-mwrd-alzman
   kind: book
   title: دليل الحيران على مورد الظمآن
@@ -211,7 +211,12 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/مختصر-التبيين-لهجاء-التنزيل-ط-الأوقاف-السعودية-47d5c026036a4bb5a6c3335d931ed459
+  - label: 'مجلد 1'
+    url: https://archive.org/download/waq62816/01_62816.pdf
+  - label: 'التقديم'
+    url: https://archive.org/download/waq62816/01_62816p.pdf
+  - label: 'المجلدات من 2 إلى 5'
+    url: https://archive.org/download/waq62816/02_62817.pdf
 - slug: alnsayj-alhsan-fy-ad-ay-alqran
   kind: book
   title: النسائج الحسان في عد آي القرآن
@@ -252,7 +257,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-القول-الوجيز-في-فواصل-الكتاب-العزيز-على-ناظمة-الزهر-للإمام-الشاطبي-شرح-العلامة-المخللاتي-على-ناظمة-الزهر-pdf
+  - url: https://archive.org/download/20260427_20260427_0621/%D8%A7%D9%84%D9%82%D9%88%D9%84%20%D8%A7%D9%84%D9%88%D8%AC%D9%8A%D8%B2%D9%81%D9%8A%20%D9%81%D9%88%D8%A7%D8%B5%D9%84%20%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D8%B2%DB%8C%D8%B2%D8%8C%20%D8%B9%D9%84%D9%85%20%D8%A7%D9%84%D9%81%D9%88%D8%A7%D8%B5%D9%84%D8%8C%20%D9%84%D9%84%D9%85%D8%AE%D9%84%D9%84%D8%A7%D8%AA%D9%8A%D8%8C%20%D8%B9%D8%B1%D8%A8%DB%8C%DB%94%20%D8%AD%D9%82.pdf
 - slug: mshf-altbyan-fy-mtshabhat-alqran
   kind: book
   title: مصحف التبيان في متشابهات القرآن
@@ -284,7 +289,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-دليل-الايات-متشابهه-الالفاظ-في-كتاب-الله-العزيز-pdf
+  - url: https://archive.org/download/20231024_20231024_1755/%D8%AF%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D8%A2%D9%8A%D8%A7%D8%AA%20%D9%85%D8%AA%D8%B4%D8%A7%D8%A8%D9%87%D8%A9%20%D8%A7%D9%84%D8%A3%D9%84%D9%81%D8%A7%D8%B8%20%D9%81%D9%8A%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D9%84%D9%87%20%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2.pdf
 - slug: aldbt-baltqayd-llmtshabh-allfzy-fy-alqran-almjyd
   kind: book
   title: الضبط بالتقعيد للمتشابه اللفظي في القرآن المجيد

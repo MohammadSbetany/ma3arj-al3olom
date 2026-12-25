@@ -78,11 +78,13 @@ function Choice({ g, options, main, progress, record }: { g: GroupView; options:
 
 const ICON = { video_series: Play, video: Play, book: BookOpen, article: FileText };
 
-export function ItemRow({ i, progress, record, quiet = false }: { i: ItemView; progress: Progress; record: Rec; quiet?: boolean }) {
+function ItemRow({ i, progress, record, quiet = false }: { i: ItemView; progress: Progress; record: Rec; quiet?: boolean }) {
   const Icon = ICON[i.kind];
   const v = itemProgress(i, progress);
   const done = v >= 1;
-  const byHand = i.role === "memorize" || i.access === "link" || i.access === "embed";
+  // a book or article is opened and marked on its own page
+  const video = i.kind === "video" || i.kind === "video_series";
+  const byHand = video && (i.role === "memorize" || i.access === "link");
   const seen = i.access === "video" ? lessonsInRange(i).filter((l) => lessonProgress(l, progress) >= 1).length : 0;
   const meta = [m.kind[i.kind], i.person, i.access === "video" && i.lessonCount > 1 ? count(i.lessonCount, "lesson") : null, i.note].filter(Boolean);
   return (
@@ -98,17 +100,16 @@ export function ItemRow({ i, progress, record, quiet = false }: { i: ItemView; p
         )}
       </div>
       <div className="flex shrink-0 items-center gap-1 max-sm:w-full max-sm:ps-8">
-        {i.access === "link" && i.links.length === 1 && (
+        {video && i.access === "link" && i.links.length === 1 && (
           <a href={i.links[0].url} target="_blank" rel="noopener" className="btn-quiet">
             <ExternalLink className="size-4" /><bdi dir="ltr">{hostName(i.links[0].host)}</bdi><span className="sr-only">{m.item.external}</span>
           </a>
         )}
-        {i.access === "link" && i.links.length > 1 && <Link href={`/learn/book/${i.slug}`} className="btn-quiet">{count(i.links.length, "volume")}</Link>}
         {byHand && (
           <button type="button" aria-pressed={done} onClick={() => record({ type: "item", id: i.id, done: !done })}
-            className={`icon-btn ${done ? "text-green" : ""}`} title={done ? m.item.unmark : i.role === "memorize" ? m.item.markDone : m.item.markRead}>
+            className={`icon-btn ${done ? "text-green" : ""}`} title={done ? m.item.unmark : m.item.markDone}>
             {done ? <CircleCheck className="size-6" /> : <Circle className="size-6" />}
-            <span className="sr-only">{done ? m.item.unmark : m.item.markRead}: {i.title}</span>
+            <span className="sr-only">{done ? m.item.unmark : m.item.markDone}: {i.title}</span>
           </button>
         )}
       </div>

@@ -24,11 +24,11 @@ Full spec: BUILD_GUIDE.md. Read the relevant section before starting a task.
 - One SQL path for both databases: `withActor()` in lib/db sets the Postgres role, so row policies apply everywhere. `asVisitor` for anything public, `asService` only for server work.
 - Local mode (no env vars): PGlite in .data/db runs the same migrations and supabase/seed.sql. Cloud mode: Supabase + DATABASE_URL.
 - content/*.yaml and content/youtube.json are the source of truth. `pipeline seed` turns them into supabase/seed.sql. Commit both.
-- Imports never override what the owner set in /admin (rights, hidden entries).
+- Imports never override what the owner set in the database (rights, hidden entries).
 - The assistant: lib/ai/flow.ts holds the rules and talks to a `Brain` (lib/ai/claude.ts) and a `Store` (lib/ai/store.ts). Test rules with fakes in tests/unit/assistant.test.ts.
 - What is done and what waits for the owner: STATUS.md.
 
 ## Commands
-pnpm dev | pnpm typecheck | pnpm lint | pnpm test | pnpm build && pnpm e2e | pnpm db:reset
+pnpm dev | pnpm typecheck | pnpm lint | pnpm test | pnpm test:coverage | pnpm build && pnpm e2e | pnpm db:reset
 pnpm ai:citations <host> | pnpm ai:eval [--drafts]
 cd pipeline && uv run pipeline validate|seed|import|youtube|faqieh|asr|books|quran|chunk|embed|eval

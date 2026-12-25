@@ -350,7 +350,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-الجواهر-الثمينه-في-الادله-السفينه-الصلاه-pdf
+  - url: https://archive.org/download/ar_240/%D8%A7%D9%84%D8%AC%D9%88%D8%A7%D9%87%D8%B1%20%D8%A7%D9%84%D8%AB%D9%85%D9%8A%D9%86%D8%A9%20%D9%81%D9%8A%20%D8%A3%D8%AF%D9%84%D8%A9%20%D8%A7%D9%84%D8%B3%D9%81%D9%8A%D9%86%D8%A9%20-%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D8%B4%D8%A8%D9%84%D9%8A.pdf
 - slug: shrh-mtn-sfyna-alnja
   kind: video_series
   title: شرح متن سفينة النجاء
@@ -405,7 +405,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-مؤنس-الجليس-بشرح-الياقوت-النفيس--pdf
+  - label: ج1
+    url: https://archive.org/download/1_20240709_20240709_1055/%D9%85%D8%A4%D9%86%D8%B3_%D8%A7%D9%84%D8%AC%D9%84%D9%8A%D8%B3_%D8%A8%D8%B4%D8%B1%D8%AD_%D8%A7%D9%84%D9%8A%D8%A7%D9%82%D9%88%D8%AA_%D8%A7%D9%84%D9%86%D9%81%D9%8A%D8%B3_%D8%B7%D8%A8%D8%B9%D8%A9_%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D8%B6%D9%8A%D8%A7%D8%A1_%D8%AC1.pdf
+  - label: ج2
+    url: https://archive.org/download/1_20240709_20240709_1055/%D9%85%D8%A4%D9%86%D8%B3_%D8%A7%D9%84%D8%AC%D9%84%D9%8A%D8%B3_%D8%A8%D8%B4%D8%B1%D8%AD_%D8%A7%D9%84%D9%8A%D8%A7%D9%82%D9%88%D8%AA_%D8%A7%D9%84%D9%86%D9%81%D9%8A%D8%B3_%D8%B7%D8%A8%D8%B9%D8%A9_%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D8%B6%D9%8A%D8%A7%D8%A1_%D8%AC2.pdf
 - slug: shrh-alyaqwt-alnfys
   kind: video_series
   title: شرح الياقوت النفيس
@@ -422,7 +425,12 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/شرح-الياقوت-النفيس-80260af1131b4fbbbf3c0c488bb23256
+  - label: 'مجلد 1'
+    url: https://archive.org/download/waq62491/01_62491.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/waq62491/02_62492.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/waq62491/03_62493.pdf
 - slug: mtn-aby-shjaa-alghaya-waltqryb
   kind: book
   title: متن أبي شجاع (الغاية والتقريب)
@@ -479,7 +487,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/128264
+  - url: https://practice.univeyes.net/academy/fiqh00000/fiqh04001/fiqh04730.pdf
 - slug: shrh-amda-alsalk
   kind: video_series
   title: شرح عمدة السالك
@@ -750,7 +758,22 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/الفقه-المنهجي-على-مذهب-الإمام-الشافعي-f48d96feb9364ca2aa09cc14b7b0a1c7
+  - label: 'الجزء الأول: الطهارة والصلاة'
+    url: https://archive.org/download/waq8452/01_8452.pdf
+  - label: 'الجزء الثاني: الزكاة والصيام والحج'
+    url: https://archive.org/download/waq8452/02_8453.pdf
+  - label: 'الجزء الثالث: الأيمان والنذور - الكفارات'
+    url: https://archive.org/download/waq8452/03_8454.pdf
+  - label: 'الجزء الرابع: الأحوال الشخصية'
+    url: https://archive.org/download/waq8452/04_8455.pdf
+  - label: 'الجزء الخامس: الوقف والوصية والفرائض'
+    url: https://archive.org/download/waq8452/05_8456.pdf
+  - label: 'الجزء السادس: المعاوضات وما يلحق بها'
+    url: https://archive.org/download/waq8452/06_8457.pdf
+  - label: 'الجزء السابع: المعاملات'
+    url: https://archive.org/download/waq8452/07_8458.pdf
+  - label: 'الجزء الثامن: الجنايات والحدود وتوابعها - الإمامة العظمى'
+    url: https://archive.org/download/waq8452/08_8459.pdf
 - slug: aliqnaa-fy-hl-alfaz-aby-shjaa
   kind: book
   title: الإقناع في حل ألفاظ أبي شجاع
@@ -759,7 +782,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/الإقناع-في-حل-ألفاظ-أبي-شجاع-2672fb30cc504f3cad5076eafb99b6fd
+  - label: 'مجلد 1'
+    url: https://archive.org/download/waq77829/01_77829.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/waq77829/02_77830.pdf
 - slug: hashya-albjyrmy-ala-alkhtyb
   kind: book
   title: حاشية البجيرمي على الخطيب
@@ -768,7 +794,14 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/حاشية-البجيرمي-على-الخطيب-المسماة-تحفة-الحبيب-على-شرح-الخطيب-المعروف-بالإقناع-في-حل-ألفاظ-أبي-شجاع-b0a5fa71bc694c96a3c99a632bc245f3
+  - label: 'الجزء الاْول: الطهارة - الصلاة'
+    url: https://archive.org/download/fp171574_202503/01_171574.pdf
+  - label: 'الجزء الثاني: تابع الصلاة - الحج'
+    url: https://archive.org/download/fp171574_202503/02_171575.pdf
+  - label: 'الجزء الثالث: البيوع - النكاح'
+    url: https://archive.org/download/fp171574_202503/03_171576.pdf
+  - label: 'الجزء الرابع: تابع النكاح - العتق'
+    url: https://archive.org/download/fp171574_202503/04_171577.pdf
 - slug: kfaya-alakhyar-fy-hl-ghaya-alakhtsar
   kind: book
   title: كفاية الأخيار في حل غاية الاختصار
@@ -932,7 +965,22 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/نهاية-المحتاج-إلي-شرح-المنهاج-ومعه-حاشية-الشبراملسي-وحاشية-المغربي-الرشيدي-ae36f41abca34cf3b189289990c39145
+  - label: 'الجزء الأول: الطهارة - الصلاة'
+    url: https://archive.org/download/waq75251/01_75251.pdf
+  - label: 'الجزء الثاني: تابع الصلاة - الجنائز'
+    url: https://archive.org/download/waq75251/02_75252.pdf
+  - label: 'الجزء الثالث: تابع الجنائز - البيع'
+    url: https://archive.org/download/waq75251/03_75253.pdf
+  - label: 'الجزء الرابع: تابع البيع - الحوالة'
+    url: https://archive.org/download/waq75251/04_75254.pdf
+  - label: 'الجزء الخامس: الشركة - الجعالة'
+    url: https://archive.org/download/waq75251/05_75255.pdf
+  - label: 'الجزء السادس: الفرائض - الطلاق'
+    url: https://archive.org/download/waq75251/06_75256.pdf
+  - label: 'الجزء السابع: تابع الطلاق - قطع السرقة'
+    url: https://archive.org/download/waq75251/07_75257.pdf
+  - label: 'الجزء الثامن: تابع قطع السرقة - أمهات الأولاد'
+    url: https://archive.org/download/waq75251/08_75258.pdf
 - slug: mghny-almhtaj
   kind: book
   title: مغني المحتاج
@@ -941,7 +989,14 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/مغني-المحتاج-إلى-معرفة-معاني-ألفاظ-المنهاج-ط-المعرفة-369e473c0c3e449fbc7b05da4384d1e1
+  - label: 'الجزء الأول: الطهارة - الحج'
+    url: https://archive.org/download/WAQ44502/mmmmam1.pdf
+  - label: 'الجزء الثاني: البيع - اللقيط'
+    url: https://archive.org/download/WAQ44502/mmmmam2.pdf
+  - label: 'الجزء الثالث: الفرائض - النفقات'
+    url: https://archive.org/download/WAQ44502/mmmmam3.pdf
+  - label: 'الجزء الرابع: الجراح - أمهات الأولاد'
+    url: https://archive.org/download/WAQ44502/mmmmam4.pdf
 - slug: knz-alraghbyn-shrh-mnhaj-altalbyn
   kind: book
   title: كنز الراغبين شرح منهاج الطالبين
@@ -950,7 +1005,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/كنز-الراغبين-شرح-منهاج-الطالبين-55bd36f77a18445184e6ff6724bcc97c
+  - label: 'الجزء الأول'
+    url: https://archive.org/download/FP148979/01_148979.pdf
+  - label: 'الجزء الثاني'
+    url: https://archive.org/download/FP148979/02_148980.pdf
 - slug: shrh-mnhaj-altalbyn
   kind: video_series
   title: شرح منهاج الطالبين
@@ -975,7 +1033,26 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/النجم-الوهاج-في-شرح-المنهاج-ade808c3e0464a58814cb7b20d7ab272
+  - label: 'المجلد الأول: المقدمات - الطهارة'
+    url: https://archive.org/download/WAQ62367/01_62367.pdf
+  - label: 'المجلد الثاني: الصلاة - صلاة الجماعة'
+    url: https://archive.org/download/WAQ62367/02_62368.pdf
+  - label: 'المجلد الثالث: الجنائز - الحج'
+    url: https://archive.org/download/WAQ62367/03_62369.pdf
+  - label: 'المجلد الرابع: البيع - التفليس'
+    url: https://archive.org/download/WAQ62367/04_62370.pdf
+  - label: 'المجلد الخامس: الشركة - الهبة'
+    url: https://archive.org/download/WAQ62367/05_62371.pdf
+  - label: 'المجلد السادس: اللقطة - قسم الصدقات'
+    url: https://archive.org/download/WAQ62367/06_62372.pdf
+  - label: 'المجلد السابع: النكاح - الطلاق'
+    url: https://archive.org/download/WAQ62367/07_62373.pdf
+  - label: 'المجلد الثامن: الرجعة - الديات'
+    url: https://archive.org/download/WAQ62367/08_62374.pdf
+  - label: 'المجلد التاسع: دعوى الدم والقسامة - المسابقة والمناضلة'
+    url: https://archive.org/download/WAQ62367/09_62375.pdf
+  - label: 'المجلد العاشر: الأيمان - أمهات الأولاد'
+    url: https://archive.org/download/WAQ62367/10_62376.pdf
 - slug: hashya-alshrwany-ala-thfa-almhtaj
   kind: book
   title: حاشية الشرواني على تحفة المحتاج
@@ -1013,8 +1090,28 @@ resources:
   rights: unknown
   status: published
   archive_org_id: aafsmz
+  link_note: المجلد الثاني غير متاح في المصدر
   links:
-  - url: https://archive.org/details/aafsmz
+  - label: ج1
+    url: https://archive.org/download/aafsmz/alghrr-albheh-fy-shrh-mnzwm-zkr-1-ar_ptiff.pdf
+  - label: ج3
+    url: https://archive.org/download/aafsmz/alghrr-albheh-fy-shrh-mnzwm-zkr-3-ar_ptiff.pdf
+  - label: ج4
+    url: https://archive.org/download/aafsmz/alghrr-albheh-fy-shrh-mnzwm-zkr-4-ar_ptiff.pdf
+  - label: ج5
+    url: https://archive.org/download/aafsmz/alghrr-albheh-fy-shrh-mnzwm-zkr-5-ar_ptiff.pdf
+  - label: ج6
+    url: https://archive.org/download/aafsmz/alghrr-albheh-fy-shrh-mnzwm-zkr-6-ar_ptiff.pdf
+  - label: ج7
+    url: https://archive.org/download/aafsmz/alghrr-albheh-fy-shrh-mnzwm-zkr-7-ar_ptiff.pdf
+  - label: ج8
+    url: https://archive.org/download/aafsmz/alghrr-albheh-fy-shrh-mnzwm-zkr-8-ar_ptiff.pdf
+  - label: ج9
+    url: https://archive.org/download/aafsmz/alghrr-albheh-fy-shrh-mnzwm-zkr-9-ar_ptiff.pdf
+  - label: ج10
+    url: https://archive.org/download/aafsmz/alghrr-albheh-fy-shrh-mnzwm-zkr-10-ar_ptiff.pdf
+  - label: ج11
+    url: https://archive.org/download/aafsmz/alghrr-albheh-fy-shrh-mnzwm-zkr-11-ar_ptiff.pdf
 - slug: hashyta-qlywby-wamyra
   kind: book
   title: حاشيتا قليوبي وعميرة
@@ -1023,7 +1120,14 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/حاشيتا-قليوبي-وعميرة-على-شرح-المحلى-على-منهاج-الطالبين-54114381b9b34ef0a6f38b7a70938b2a
+  - label: 'الجزء الأول : الطهارة - الجنائز'
+    url: https://archive.org/download/WAQ60017/hqum1.pdf
+  - label: 'الجزء الثاني : الزكاة - الوكالة'
+    url: https://archive.org/download/WAQ60017/hqum2.pdf
+  - label: 'الجزء الثالث : الإقرار - الطلاق'
+    url: https://archive.org/download/WAQ60017/hqum3.pdf
+  - label: 'الجزء الرابع : الرجعة - أمهات الأولاد'
+    url: https://archive.org/download/WAQ60017/hqum4.pdf
 - slug: hashya-albajwry-ala-abn-qasm-alghzy
   kind: book
   title: حاشية الباجوري على ابن قاسم الغزي
@@ -1033,7 +1137,14 @@ resources:
   status: published
   archive_org_id: '20230629_20230629_1536'
   links:
-  - url: https://archive.org/details/20230629_20230629_1536
+  - label: ج1
+    url: https://archive.org/download/20230629_20230629_1536/%D8%A7%D9%84%D8%A8%D8%A7%D8%AC%D9%88%D8%B1%D9%8A%20%D8%B9%D9%84%D9%89%20%D9%81%D8%AA%D8%AD%20%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A8%20%D9%A1.pdf
+  - label: ج2
+    url: https://archive.org/download/20230629_20230629_1536/%D8%A7%D9%84%D8%A8%D8%A7%D8%AC%D9%88%D8%B1%D9%8A%20%D8%B9%D9%84%D9%89%20%D9%81%D8%AA%D8%AD%20%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A8%20%D9%A2.pdf
+  - label: ج3
+    url: https://archive.org/download/20230629_20230629_1536/%D8%A7%D9%84%D8%A8%D8%A7%D8%AC%D9%88%D8%B1%D9%8A%20%D8%B9%D9%84%D9%89%20%D9%81%D8%AA%D8%AD%20%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A8%20%D9%A3.pdf
+  - label: ج4
+    url: https://archive.org/download/20230629_20230629_1536/%D8%A7%D9%84%D8%A8%D8%A7%D8%AC%D9%88%D8%B1%D9%8A%20%D8%B9%D9%84%D9%89%20%D9%81%D8%AA%D8%AD%20%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A8%20%D9%A4.pdf
 - slug: alhwashy-almdnya-ala-shrh-almqdma-alhdrmya
   kind: book
   title: الحواشي المدنية على شرح المقدمة الحضرمية
@@ -1043,7 +1154,10 @@ resources:
   status: published
   archive_org_id: '1_20260211_20260211'
   links:
-  - url: https://archive.org/details/1_20260211_20260211
+  - label: ج1
+    url: https://archive.org/download/1_20260211_20260211/%D8%A7%D9%84%D8%AD%D9%88%D8%A7%D8%B4%D9%8A_%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9_%D8%B9%D9%84%D9%89_%D8%B4%D8%B1%D8%AD_%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%85%D8%A9_%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%85%D9%8A%D8%A9_%D8%AC_1.pdf
+  - label: ج2
+    url: https://archive.org/download/1_20260211_20260211/%D8%A7%D9%84%D8%AD%D9%88%D8%A7%D8%B4%D9%8A_%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9_%D8%B9%D9%84%D9%89_%D8%B4%D8%B1%D8%AD_%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%85%D8%A9_%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%85%D9%8A%D8%A9_%D8%AC_2.pdf
 - slug: thfa-almhtaj-ila-adla-almnhaj
   kind: book
   title: تحفة المحتاج إلى أدلة المنهاج
@@ -1052,7 +1166,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/تحفة-المحتاج-إلى-أدلة-المنهاج-5d18d99c6fb6419d98d3d833729b8ef0
+  - label: 'مجلد 1'
+    url: https://archive.org/download/waq16017/01_16017.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/waq16017/02_16018.pdf
 - slug: alqdym-waljdyd-mn-aqwal-alimam-alshafay-mn-khlal
   kind: book
   title: القديم والجديد من أقوال الإمام الشافعي من خلال كتاب منهاج الطالبين
@@ -1071,7 +1188,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/124617
+  - url: https://practice.univeyes.net/academy/fiqh00000/fiqh08001/fiqh08377.pdf
 - slug: mkhtsr-thfa-almhtaj-bshrh-almnhaj
   kind: book
   title: مختصر تحفة المحتاج بشرح المنهاج
@@ -1081,7 +1198,14 @@ resources:
   status: published
   link_note: ملف مضغوط ZIP
   links:
-  - url: https://ebook.univeyes.com/115624
+  - label: ج1
+    url: https://archive.org/download/mkhtthfmnhg/01_143821.pdf
+  - label: ج2
+    url: https://archive.org/download/mkhtthfmnhg/02_143822.pdf
+  - label: ج3
+    url: https://archive.org/download/mkhtthfmnhg/03_143823.pdf
+  - label: ج4
+    url: https://archive.org/download/mkhtthfmnhg/04_143824.pdf
 - slug: fth-alaly-bjma-alkhlaf-byn-abn-hjr-wabn-alrmly
   kind: book
   title: فتح العلي بجمع الخلاف بين ابن حجر وابن الرملي

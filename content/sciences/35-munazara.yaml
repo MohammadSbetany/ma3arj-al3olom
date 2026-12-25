@@ -110,7 +110,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-صناعة-التفكير-العقدى-pdf
+  - url: https://archive.org/download/a1712n/a1712n.pdf
 - slug: hsn-almhawra-fy-adab-albhth-walmnazra
   kind: book
   title: حسن المحاورة في آداب البحث والمناظرة
@@ -125,7 +125,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/136026
+  - url: https://ideology.univeyes.net/academy/doctrine00000/doctrine06001/doctrine06166.pdf
 - slug: mnahj-aljdl-fy-alqran-alkrym
   kind: book
   title: مناهج الجدل في القرآن الكريم
@@ -133,7 +133,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-مناهج-الجدل-في-القرآن-الكريم-pdf
+  - url: https://archive.org/download/library-elhamma-2742022/Library%20Elhamma_2742022.pdf
 - slug: fn-adab-albhth-walmnazra
   kind: book
   title: فن آداب البحث والمناظرة
@@ -149,4 +149,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/تنبيه-الرجل-العاقل-على-تمويه-الجدل-الباطل-ط-مجمع-الفقه-3a2c52cde9a7487b818b3b620474a1ca
+  - label: 'الكتاب'
+    url: https://archive.org/download/64302/64302.pdf
+  - label: 'مقدمة التحقيق'
+    url: https://archive.org/download/64302/64302p.pdf

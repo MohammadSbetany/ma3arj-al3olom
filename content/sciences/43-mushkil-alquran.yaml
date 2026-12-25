@@ -57,7 +57,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-مشكل-القران-الكريم-pdf
+  - url: https://archive.org/download/20251104_20251104_0936/%D9%85%D8%B4%D9%83%D9%84%20%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D9%86%20%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85%D8%8C%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%DB%81%20%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%DB%94%20%D8%B9%D8%B1%D8%A8%DB%8C%20%DB%94%D8%AD%D9%82%20.pdf
 - slug: tawyl-mshkl-alqran
   kind: book
   title: تأويل مشكل القرآن
@@ -65,7 +65,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/تأويل-مشكل-القرآن-ت-صقر-a2bf9cd85d9b4473abaf4427f54f5c72
+  - label: 'الكتاب'
+    url: https://archive.org/download/fp14945_202506/14945.pdf
+  - label: 'مقدمة'
+    url: https://archive.org/download/fp14945_202506/14945p.pdf
 - slug: dfa-iyham-aladtrab-an-ayat-alktab
   kind: book
   title: دفع إيهام الاضطراب عن آيات الكتاب
@@ -107,4 +110,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/مسائل-الرازي-وأجوبتها-من-غرائب-آي-التنزيل-0214f12561e8444d9772d026dd4a919a
+  - label: 'الكتاب'
+    url: https://archive.org/download/waq72759/72759.pdf
+  - label: 'مقدمة'
+    url: https://archive.org/download/waq72759/72759p.pdf

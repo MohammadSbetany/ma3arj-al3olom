@@ -136,7 +136,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-الفتوي-بين-الانضباط-والتسيب-pdf
+  - url: https://archive.org/download/bgvg_asia_20171127_0939/%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D8%A7%D9%84%D9%82%D8%B1%D8%B6%D8%A7%D9%88%D9%89%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D9%81%D8%AA%D9%88%D9%89%20%D8%A8%D9%8A%D9%86%20%D8%A7%D9%84%D8%A7%D9%86%D8%B6%D8%A8%D8%A7%D8%B7%20%D9%88%20%D8%A7%D9%84%D8%AA%D8%B3%D9%8A%D8%A8.pdf
 - slug: mythaq-alifta-almaasr
   kind: book
   title: ميثاق الإفتاء المعاصر
@@ -167,7 +167,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/125598
+  - url: https://practice.univeyes.net/academy/fiqh00000/fiqh07001/fiqh07396.pdf
 - slug: irsal-alshwaz-ala-mn-ttba-alshwadh
   kind: book
   title: إرسال الشواظ على من تتبع الشواذ
@@ -189,7 +189,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/118483
+  - url: https://practice.univeyes.net/academy/fiqh00000/fiqh14001/fiqh14511.pdf
 - slug: ftawa-alqady-hsyn
   kind: book
   title: فتاوى القاضي حسين
@@ -218,7 +218,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/فتاوى-ومسائل-ابن-الصلاح-في-التفسير-والحديث-والأصول-والفقه-ومعه-أدب-المفتي-والمستفتي-ت-قلعجي-0c7ce5aab12c4475a1ed77f1650ef5c5
+  - label: 'الكتاب'
+    url: https://archive.org/download/waq16823/16823.pdf
+  - label: 'مقدمة'
+    url: https://archive.org/download/waq16823/16823p.pdf
 - slug: ftawa-alnwwy
   kind: book
   title: فتاوى النووي
@@ -303,7 +306,66 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/مجموع-فتاوى-ومقالات-متنوعة-e63fd8595828435f85eb4d13bf6936c5
+  - label: 'الجزء الأول : التوحيد وما يلحق به 1'
+    url: https://archive.org/download/FP43044/mfmm01.pdf
+  - label: 'الجزء الثاني : التوحيد وما يلحق به 2'
+    url: https://archive.org/download/FP43044/mfmm02.pdf
+  - label: 'الجزء الثالث : التوحيد وما يلحق به 2'
+    url: https://archive.org/download/FP43044/mfmm03.pdf
+  - label: 'الجزء الرابع : التوحيد وما يلحق به 4'
+    url: https://archive.org/download/FP43044/mfmm04.pdf
+  - label: 'الجزء الخامس : التوحيد وما يلحق به 5'
+    url: https://archive.org/download/FP43044/mfmm05.pdf
+  - label: 'الجزء السادس : التوحيد وما يلحق به 6'
+    url: https://archive.org/download/FP43044/mfmm06.pdf
+  - label: 'الجزء السابع : التوحيد وما يلحق به 7'
+    url: https://archive.org/download/FP43044/mfmm07.pdf
+  - label: 'الجزء الثامن : التوحيد وما يلحق به 8'
+    url: https://archive.org/download/FP43044/mfmm08.pdf
+  - label: 'الجزء التاسع : التوحيد وما يلحق به 9'
+    url: https://archive.org/download/FP43044/mfmm09.pdf
+  - label: 'الجزء العاشر : الصلاة 1'
+    url: https://archive.org/download/FP43044/mfmm10.pdf
+  - label: 'الجزء الحادي عشر : الصلاة 2'
+    url: https://archive.org/download/FP43044/mfmm11.pdf
+  - label: 'الجزء الثاني عشر : الصلاة 3'
+    url: https://archive.org/download/FP43044/mfmm12.pdf
+  - label: 'الجزء الثالث عشر : الصلاة 4 - الجنائز'
+    url: https://archive.org/download/FP43044/mfmm13.pdf
+  - label: 'الجزء الرابع عشر : الزكاة'
+    url: https://archive.org/download/FP43044/mfmm14.pdf
+  - label: 'الجزء الخامس عشر : الصيام'
+    url: https://archive.org/download/FP43044/mfmm15.pdf
+  - label: 'الجزء السادس عشر : الحج 1'
+    url: https://archive.org/download/FP43044/mfmm16.pdf
+  - label: 'الجزء السابع عشر : الحج 2'
+    url: https://archive.org/download/FP43044/mfmm17.pdf
+  - label: 'الجزء الثامن عشر : الحج 3 - الجهاد'
+    url: https://archive.org/download/FP43044/mfmm18.pdf
+  - label: 'الجزء التاسع عشر : البيوع'
+    url: https://archive.org/download/FP43044/mfmm19.pdf
+  - label: 'الجزء العشرون : الوقف - النكاح'
+    url: https://archive.org/download/FP43044/mfmm20.pdf
+  - label: 'الجزء الحادي والعشرون : النكاح 2 - الطلاق 1'
+    url: https://archive.org/download/FP43044/mfmm21.pdf
+  - label: 'الجزء الثاني والعشرون : الطلاق 2 - الحدود'
+    url: https://archive.org/download/FP43044/mfmm22.pdf
+  - label: 'الجزء الثالث والعشرون : الأطعمة - العلم 1'
+    url: https://archive.org/download/FP43044/mfmm23.pdf
+  - label: 'الجزء الرابع والعشرون : العلم 2 - التفسير'
+    url: https://archive.org/download/FP43044/mfmm24.pdf
+  - label: 'الجزء الخامس والعشرون: الحديث 1'
+    url: https://archive.org/download/FP43044/mfmm25.pdf
+  - label: 'الجزء السادس والعشرون: الحديث 2'
+    url: https://archive.org/download/FP43044/mfmm26.pdf
+  - label: 'الجزء السابع والعشرون: الدعوة إلى الله - الأمر بالمعرف والنهي عن المنكر'
+    url: https://archive.org/download/FP43044/mfmm27.pdf
+  - label: 'الجزء الثامن والعشرون: ملحقات العقيدة'
+    url: https://archive.org/download/FP43044/mfmm28.pdf
+  - label: 'الجزء التاسع والعشرون: ملحقات الطهارة والصلاة 1'
+    url: https://archive.org/download/FP43044/mfmm29.pdf
+  - label: 'الجزء الثلاثون: ملحقات الطهارة والصلاة 2'
+    url: https://archive.org/download/FP43044/mfmm30.pdf
 - slug: mjmwa-ftawa-wrsayl-alathymyn
   kind: book
   title: مجموع فتاوى ورسائل العثيمين
@@ -311,7 +373,62 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/مجموع-فتاوى-ورسائل-فضيلة-الشيخ-محمد-بن-صالح-العثيمين-cfc23a959ad24089ba194df249ad601e
+  - label: 'المجلد الأول : العقيدة 1'
+    url: https://archive.org/download/FP16805/mfrfsmso01.pdf
+  - label: 'المجلد الثاني : العقيدة 2'
+    url: https://archive.org/download/FP16805/mfrfsmso02.pdf
+  - label: 'المجلد الثالث : العقيدة 3'
+    url: https://archive.org/download/FP16805/mfrfsmso03.pdf
+  - label: 'المجلد الرابع : العقيدة 4'
+    url: https://archive.org/download/FP16805/mfrfsmso04.pdf
+  - label: 'المجلد الخامس : العقيدة 5'
+    url: https://archive.org/download/FP16805/mfrfsmso05.pdf
+  - label: 'المجلد السادس : العقيدة 6'
+    url: https://archive.org/download/FP16805/mfrfsmso06.pdf
+  - label: 'المجلد السابع : العقيدة 7'
+    url: https://archive.org/download/FP16805/mfrfsmso07.pdf
+  - label: 'المجلد الثامن : العقيدة 8'
+    url: https://archive.org/download/FP16805/mfrfsmso08.pdf
+  - label: 'المجلدان التاسع والعاشر : العقيدة 9، 10'
+    url: https://archive.org/download/FP16805/mfrfsmso09-10.pdf
+  - label: 'المجلد الحادي عشر : الفقه 1 الأصول - الطهارة'
+    url: https://archive.org/download/FP16805/mfrfsmso11.pdf
+  - label: 'المجلد الثاني عشر : الفقه 2 الصلاة 1'
+    url: https://archive.org/download/FP16805/mfrfsmso12.pdf
+  - label: 'المجلد الثالث عشر : الفقه 3 الصلاة 2'
+    url: https://archive.org/download/FP16805/mfrfsmso13.pdf
+  - label: 'المجلد الرابع العشر : الفقه 4 الصلاة 3'
+    url: https://archive.org/download/FP16805/mfrfsmso14.pdf
+  - label: 'المجلد الخامس عشر : الفقه 5 الصلاة 4'
+    url: https://archive.org/download/FP16805/mfrfsmso15.pdf
+  - label: 'المجلد السادس عشر : الفقه 6 الجمعة العيدين الكسوف الاستسقاء'
+    url: https://archive.org/download/FP16805/mfrfsmso16.pdf
+  - label: 'المجلد السابع عشر : الفقه 7 الجنائز'
+    url: https://archive.org/download/FP16805/mfrfsmso17.pdf
+  - label: 'المجلد الثامن عشر : الفقه 8 الزكاة'
+    url: https://archive.org/download/FP16805/mfrfsmso18.pdf
+  - label: 'المجلد التاسع عشر : الفقه 9 الصيام 1'
+    url: https://archive.org/download/FP16805/mfrfsmso19.pdf
+  - label: 'المجلد العشرون : الفقه 10 الصيام 2'
+    url: https://archive.org/download/FP16805/mfrfsmso20.pdf
+  - label: 'المجلد الحادي والعشرون : الفقه 11 الحج والعمرة 1'
+    url: https://archive.org/download/FP16805/mfrfsmso21.pdf
+  - label: 'المجلد الثاني والعشرون : الفقه 12 الحج والعمرة 2'
+    url: https://archive.org/download/FP16805/mfrfsmso22.pdf
+  - label: 'المجلد الثالث والعشرون : الفقه 13 الحج والعمرة 3'
+    url: https://archive.org/download/FP16805/mfrfsmso23.pdf
+  - label: 'المجلد الرابع والعشرون : الفقه 14 الحج والعمرة 4'
+    url: https://archive.org/download/FP16805/mfrfsmso24.pdf
+  - label: 'المجلد الخامس والعشرون : الفقه 15 الهدي والأضحية والجهاد'
+    url: https://archive.org/download/FP16805/mfrfsmso25.pdf
+  - label: 'المجلد السادس والعشرون : الفقه 16 العلم'
+    url: https://archive.org/download/FP16805/mfrfsmso26.pdf
+  - label: 'المجلد السابع والعشرون: الدعوة والأمر بالمعروف والنهي عن المنكر'
+    url: https://archive.org/download/FP16805/mfrfsmso27.pdf
+  - label: 'المجلد الثامن والعشرون: البيع'
+    url: https://archive.org/download/FP16805/mfrfsmso28.pdf
+  - label: 'المجلد التاسع والعشرون: فتاوى الفقه - كتاب الربا'
+    url: https://archive.org/download/FP16805/mfrfsmso29.pdf
 - slug: ftawa-maasra
   kind: book
   title: فتاوى معاصرة
@@ -319,7 +436,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/118115
+  - url: https://practice.univeyes.net/academy/fiqh00000/fiqh14001/fiqh14879.pdf
 - slug: ftawa-alimam-mhmd-rshyd-rda
   kind: book
   title: فتاوى الإمام محمد رشيد رضا
@@ -336,7 +453,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ebook.univeyes.com/118083
+  - url: https://practice.univeyes.net/academy/fiqh00000/fiqh14001/fiqh14911.pdf
 - slug: mjmwa-alftawa
   kind: book
   title: مجموع الفتاوى
@@ -344,4 +461,21 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://waqfeya.net/books/مجموعة-فتاوى-ابن-تيمية-مجموع-الفتاوى-ط-العلمية-ae59ef817bc24d3990c06e66eba3c673
+  - label: 'المجلد الاْول'
+    url: https://archive.org/download/fp151463_202505/01_151463.pdf
+  - label: 'المجلد الثاني'
+    url: https://archive.org/download/fp151463_202505/02_151464.pdf
+  - label: 'المجلد الثالث القسم الأول'
+    url: https://archive.org/download/fp151463_202505/03_151465-1.pdf
+  - label: 'المجلد الثالث القسم الثاني: إقامة الدليل على إبطال التحليل'
+    url: https://archive.org/download/fp151463_202505/03_151465-2.pdf
+  - label: 'المجلد الرابع القسم الأول'
+    url: https://archive.org/download/fp151463_202505/04_151466-1.pdf
+  - label: 'المجلد الرابع القسم الثاني: الاختيارات العلمية'
+    url: https://archive.org/download/fp151463_202505/04_151466-2.pdf
+  - label: 'المجلد الخامس القسم الأول: التسعينية'
+    url: https://archive.org/download/fp151463_202505/05_151467-1.pdf
+  - label: 'المجلد الخامس القسم الثاني: السبعينية'
+    url: https://archive.org/download/fp151463_202505/05_151467-2.pdf
+  - label: 'المجلد الخامس القسم الثالث: شرح العقيدة الأصبهانية'
+    url: https://archive.org/download/fp151463_202505/05_151467-3.pdf

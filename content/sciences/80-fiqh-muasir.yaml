@@ -175,7 +175,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-فقه-الزكاه-يوسف-القرضاوي-pdf
+  - label: ج1
+    url: https://archive.org/download/Pdf4114/%D9%83%D8%AA%D8%A7%D8%A8%20%20%20pdf%20%20%20%20%20%20%20%D8%A7%D9%82%D8%B1%D8%A7%20%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%204114%20-%20%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%B2%D9%83%D8%A7%D8%A9-%D8%A7%D9%84%D9%82%D8%B1%D8%B6%D8%A7%D9%88%D9%8A.pdf
+  - label: ج2
+    url: https://archive.org/download/AAlexandrina-174504/174504_%D9%81%D9%82%D9%87_%D8%A7%D9%84%D8%B2%D9%83%D8%A7%D8%A9_%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9_%D9%85%D9%82%D8%A7%D8%B1%D9%86%D8%A9_%D9%84%D8%A7%D8%AD%D9%83%D8%A7%D9%85%D9%87%D8%A7_%D9%88%D9%81%D9%84%D8%B3%D9%81%D8%AA%D9%87%D8%A7_%D9%81%D9%89_%D8%B6%D9%88%D8%A1_%D9%88%D8%A7%D9%84%D8%B3%D9%86%D8%A9.pdf
 - slug: fqh-aljhad
   kind: book
   title: فقه الجهاد
@@ -183,4 +186,4 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://www.noor-book.com/كتاب-فقه-الجهاد-دراسة-مقارنة-لأحكامه-وفلسفته-في-ضوء-القرآن-والسنة-pdf
+  - url: https://archive.org/download/elshandawily9674/%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%AF%20%D9%84%D9%84%D9%82%D8%B1%D8%B6%D8%A7%D9%88%D9%8A.pdf

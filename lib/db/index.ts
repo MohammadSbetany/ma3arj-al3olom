@@ -24,7 +24,7 @@ function driver(): Promise<Driver> {
   }));
 }
 
-export async function withActor<T>(actor: Actor, fn: (q: Query) => Promise<T>): Promise<T> {
+async function withActor<T>(actor: Actor, fn: (q: Query) => Promise<T>): Promise<T> {
   const d = await driver();
   return d.tx(async (q) => {
     await applyActor(q, actor);
