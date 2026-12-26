@@ -24,6 +24,9 @@ Full spec: BUILD_GUIDE.md. Read the relevant section before starting a task.
 - One SQL path for both databases: `withActor()` in lib/db sets the Postgres role, so row policies apply everywhere. `asVisitor` for anything public, `asService` only for server work.
 - Local mode (no env vars): PGlite in .data/db runs the same migrations and supabase/seed.sql. Cloud mode: Supabase + DATABASE_URL.
 - content/*.yaml and content/youtube.json are the source of truth. `pipeline seed` turns them into supabase/seed.sql. Commit both.
+- The Shafi'i school is enabled (migration 0005). Which schools show is kept in two places: madhhabs.enabled and SHOWN in pipeline/pipeline/curriculum.py. Change both.
+- content/book-list.xlsx is a snapshot of the content for the owner. Nothing reads it, and it does not update by itself.
+- Login is Google only; browsing works as a guest. There are no dashboard, notes, past-conversations, admin, export, sources, privacy or terms pages. Do not bring them back unless the owner asks.
 - Imports never override what the owner set in the database (rights, hidden entries).
 - The assistant: lib/ai/flow.ts holds the rules and talks to a `Brain` (lib/ai/claude.ts) and a `Store` (lib/ai/store.ts). Test rules with fakes in tests/unit/assistant.test.ts.
 - What is done and what waits for the owner: STATUS.md.

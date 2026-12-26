@@ -111,6 +111,10 @@ stages:
       resource: alfwayd-almdnya-fymn-yfta-bqwlh-mn-ayma-alshafay
       role: core
       source_text: ١- الفوائد المكية فيما يحتاجه طلبة الشافعية للشيخ العلامة علوي السقاف ط. دار الفاروق، وللمؤلف نفسه اختصارُ عليه ط دار البشائر بتحقيق الدكتور يوسف المرعشلي. - الفوائد المدنية فيمن يفتى بقوله من الأئمة الشافعية للعلامة محمد بن سليمان الكردي.
+    - option: 3
+      resource: mkhtsr-alfwayd-almkya
+      role: optional
+      source_text: ١- الفوائد المكية فيما يحتاجه طلبة الشافعية للشيخ العلامة علوي السقاف ط. دار الفاروق، وللمؤلف نفسه اختصارُ عليه ط دار البشائر بتحقيق الدكتور يوسف المرعشلي. - الفوائد المدنية فيمن يفتى بقوله من الأئمة الشافعية للعلامة محمد بن سليمان الكردي.
   - rule: all
     items:
     - option: 1
@@ -338,6 +342,13 @@ resources:
   archive_org_id: AAlexandrina-431146
   links:
   - url: https://archive.org/download/AAlexandrina-431146/431146_%D8%A7%D9%84%D9%81%D9%88%D8%A7%D8%A6%D8%AF_%D8%A7%D9%84%D9%85%D9%83%D9%8A%D8%A9_%D9%81%D9%8A%D9%85%D8%A7_%D9%8A%D8%AD%D8%AA%D8%A7%D8%AC%D9%87_%D8%B7%D9%84%D8%A8%D8%A9_%D8%A7%D9%84%D8%B4%D8%A7%D9%81%D8%B9%D9%8A%D8%A9_%D9%85%D9%86_%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A6%D9%84_%D9%88_%D8%A7%D9%84%D9%83%D9%84%D9%8A%D8%A9.pdf
+- slug: mkhtsr-alfwayd-almkya
+  kind: book
+  title: اختصار الفوائد المكية
+  author: علوي السقاف
+  madhhab: shafii
+  rights: unknown
+  status: draft
 - slug: alfwayd-almdnya-fymn-yfta-bqwlh-mn-ayma-alshafay
   kind: book
   title: الفوائد المدنية فيمن يفتى بقوله من أئمة الشافعية

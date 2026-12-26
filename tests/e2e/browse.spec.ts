@@ -33,8 +33,11 @@ for (const path of ["/", "/science/nahw", "/science/kutub-altafsir", "/search?q=
   }
 }
 
-test("a hidden school is not reachable by address or search", async ({ page }) => {
-  for (const p of ["/science/fiqh-madhhabi", "/science/masail-alusul", "/learn/book/mnhaj-altalbyn"]) expect((await page.goto(p))?.status(), p).toBe(404);
+test("the Shafi'i section opens by address and by search", async ({ page }) => {
+  for (const p of ["/science/fiqh-madhhabi", "/science/masail-alusul", "/science/qawaid-usuliyya", "/science/qawaid-fiqhiyya", "/learn/book/mnhaj-altalbyn"]) {
+    expect((await page.goto(p))?.status(), p).toBe(200);
+    await noOverflow(page);
+  }
   await page.goto(`/search?q=${encodeURIComponent("منهاج الطالبين")}`);
-  await expect(page.getByRole("link", { name: /منهاج الطالبين/ })).toHaveCount(0);
+  await expect(page.getByRole("link", { name: /منهاج الطالبين/ }).first()).toBeVisible();
 });

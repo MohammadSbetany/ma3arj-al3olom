@@ -13,6 +13,7 @@ KINDS = {"video_series", "video", "book", "article"}
 RIGHTS = {"public_domain", "licensed", "permission_granted", "embed_only", "link_only", "unknown"}
 STATUS = {"draft", "reviewed", "published"}
 SCHOOLS = {None, "hanafi", "maliki", "shafii", "hanbali"}
+SHOWN = {None, "shafii"}  # keep in step with madhhabs.enabled (migration 0005)
 SLUG = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 
 
@@ -97,16 +98,16 @@ def validate(sciences: list[dict]) -> tuple[list[str], list[str]]:
                     r = res.get(i["resource"])
                     if r is None:
                         err.append(f"{here}: resource {i['resource']} does not exist")
-                    elif (i["role"] not in ("optional", "reference") and not r.get("madhhab")
+                    elif (i["role"] not in ("optional", "reference") and r.get("madhhab") in SHOWN
                           and r.get("status") == "published"):
                         visible_core += 1
-            if not visible_core and not d.get("madhhab"):
+            if not visible_core and d.get("madhhab") in SHOWN:
                 rep.append(f"{here}: لا يظهر للطالب فيها مرجع أساسي (مخفي أو قيد المراجعة أو كلها للتوسع)")
     for here, reqs in edges.items():
         for q in reqs:
             if q not in edges:
                 err.append(f"{here}: prerequisite {q} does not exist")
-            elif by[q.split("/")[0]].get("madhhab") and not by[here.split("/")[0]].get("madhhab"):
+            elif by[q.split("/")[0]].get("madhhab") not in SHOWN and by[here.split("/")[0]].get("madhhab") in SHOWN:
                 rep.append(f"{here}: يعتمد على مرحلة مخفية {q}")
     state: dict[str, int] = {}
 
@@ -193,7 +194,7 @@ def table(sciences: list[dict]) -> str:
         if not d["stages"]:
             continue
         used = {i["resource"] for s in d["stages"] for g in s["groups"] for i in g["items"]}
-        hid = {u for u in used if d.get("madhhab") or res[u].get("madhhab")}
+        hid = {u for u in used if d.get("madhhab") not in SHOWN or res[u].get("madhhab") not in SHOWN}
         pub = {u for u in used - hid if res[u]["status"] == "published"}
         v = [len(d["stages"]), len(used), len(pub), len(used) - len(pub) - len(hid), len(hid)]
         tot = [a + b for a, b in zip(tot, v)]

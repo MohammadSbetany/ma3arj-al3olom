@@ -32,6 +32,9 @@ export async function signIn(name: string): Promise<string> {
 }
 export const one = <T>(sql: string, params: unknown[] = []): Promise<T> => asService(async (q: Query) => (await q<T>(sql, params))[0]);
 
+/** Shows or hides the Shafi'i content, as the owner can. */
+export const school = (on: boolean) => asService((q) => q("update madhhabs set enabled = $1 where slug = 'shafii'", [on]));
+
 export const post = (path: string, body: unknown, headers: Record<string, string> = { origin: "http://app.test" }) =>
   new Request(`http://app.test${path}`, { method: "POST", headers: { host: "app.test", ...headers }, body: typeof body === "string" ? body : JSON.stringify(body) });
 export const get = (path: string, headers: Record<string, string> = {}) => new Request(`http://app.test${path}`, { headers: { host: "app.test", ...headers } });

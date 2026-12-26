@@ -6,7 +6,7 @@ import { GET as transcript } from "@/app/api/lessons/[id]/transcript/route";
 import { POST as progress } from "@/app/api/progress/route";
 import { POST as report } from "@/app/api/reports/route";
 import { loadProgress } from "@/lib/user-progress";
-import { BOOK, get, hostBook, LINKED, one, params, post, signIn, transcribedLesson, withDatabase } from "./helpers";
+import { BOOK, get, hostBook, LINKED, one, params, post, school, signIn, transcribedLesson, withDatabase } from "./helpers";
 
 withDatabase();
 const lesson = () => one<{ id: number }>("select l.id from lessons l join resources r on r.id = l.resource_id where r.status = 'published' and r.madhhab is null and l.duration_s is null and l.available order by l.id limit 1");
@@ -61,7 +61,9 @@ describe("saving progress", () => {
   it("ignores lessons and books the visitor cannot see, and a clock in the future", async () => {
     const user = await signIn("ساعة خاطئة");
     const hidden = await one<{ id: number }>("select l.id from lessons l join resources r on r.id = l.resource_id where r.madhhab = 'shafii' limit 1");
+    await school(false);
     expect(await (await save({ type: "lesson", id: hidden.id, position: 1, watched: [], done: true, at: 1 }, { type: "book", id: 999_999, last: 1, read: [], at: 1 })).json()).toEqual({ saved: 0 });
+    await school(true);
     const { id } = await lesson();
     await save({ type: "lesson", id, position: 1, watched: [], done: false, at: Date.now() + 1e9 });
     expect((await loadProgress(user)).lessons[id].at).toBeLessThanOrEqual(Date.now() + 1000);
@@ -152,7 +154,9 @@ describe("reports", () => {
     expect((await send({ kind: "wrong_answer" })).status).toBe(400);
     expect((await send({ kind: "other", lessonId: 99_999_999 })).status).toBe(404);
     const hidden = await one<{ id: number }>("select id from resources where madhhab = 'shafii' limit 1");
+    await school(false);
     expect((await send({ kind: "rights", resourceId: hidden.id })).status).toBe(404);
+    await school(true);
     for (let i = 0; i < 10; i++) await send({ kind: "nope" });
     expect((await send({ kind: "rights" })).status).toBe(429);
   });
