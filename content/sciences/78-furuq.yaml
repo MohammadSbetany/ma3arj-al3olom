@@ -76,11 +76,11 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول: الطهارة - الصلاة'
+  - label: 'الجزء 1: الطهارة - الصلاة'
     url: https://archive.org/download/WAQ65595/01_65895.pdf
-  - label: 'الجزء الثاني: الزكاة - الإجارات'
+  - label: 'الجزء 2: الزكاة - الإجارات'
     url: https://archive.org/download/WAQ65595/02_65896.pdf
-  - label: 'الجزء الثالث: إحياء الموات - أمهات الأولاد'
+  - label: 'الجزء 3: إحياء الموات - أمهات الأولاد'
     url: https://archive.org/download/WAQ65595/03_65867.pdf
 - slug: mtala-aldqayq-fy-thryr-aljwama-walfwarq
   kind: book

@@ -220,8 +220,6 @@ resources:
   links:
   - label: 'الكتاب'
     url: https://archive.org/download/waq16823/16823.pdf
-  - label: 'مقدمة'
-    url: https://archive.org/download/waq16823/16823p.pdf
 - slug: ftawa-alnwwy
   kind: book
   title: فتاوى النووي
@@ -306,65 +304,65 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول : التوحيد وما يلحق به 1'
+  - label: 'الجزء 1: التوحيد وما يلحق به 1'
     url: https://archive.org/download/FP43044/mfmm01.pdf
-  - label: 'الجزء الثاني : التوحيد وما يلحق به 2'
+  - label: 'الجزء 2: التوحيد وما يلحق به 2'
     url: https://archive.org/download/FP43044/mfmm02.pdf
-  - label: 'الجزء الثالث : التوحيد وما يلحق به 2'
+  - label: 'الجزء 3: التوحيد وما يلحق به 2'
     url: https://archive.org/download/FP43044/mfmm03.pdf
-  - label: 'الجزء الرابع : التوحيد وما يلحق به 4'
+  - label: 'الجزء 4: التوحيد وما يلحق به 4'
     url: https://archive.org/download/FP43044/mfmm04.pdf
-  - label: 'الجزء الخامس : التوحيد وما يلحق به 5'
+  - label: 'الجزء 5: التوحيد وما يلحق به 5'
     url: https://archive.org/download/FP43044/mfmm05.pdf
-  - label: 'الجزء السادس : التوحيد وما يلحق به 6'
+  - label: 'الجزء 6: التوحيد وما يلحق به 6'
     url: https://archive.org/download/FP43044/mfmm06.pdf
-  - label: 'الجزء السابع : التوحيد وما يلحق به 7'
+  - label: 'الجزء 7: التوحيد وما يلحق به 7'
     url: https://archive.org/download/FP43044/mfmm07.pdf
-  - label: 'الجزء الثامن : التوحيد وما يلحق به 8'
+  - label: 'الجزء 8: التوحيد وما يلحق به 8'
     url: https://archive.org/download/FP43044/mfmm08.pdf
-  - label: 'الجزء التاسع : التوحيد وما يلحق به 9'
+  - label: 'الجزء 9: التوحيد وما يلحق به 9'
     url: https://archive.org/download/FP43044/mfmm09.pdf
-  - label: 'الجزء العاشر : الصلاة 1'
+  - label: 'الجزء 10: الصلاة 1'
     url: https://archive.org/download/FP43044/mfmm10.pdf
-  - label: 'الجزء الحادي عشر : الصلاة 2'
+  - label: 'الجزء 11: الصلاة 2'
     url: https://archive.org/download/FP43044/mfmm11.pdf
-  - label: 'الجزء الثاني عشر : الصلاة 3'
+  - label: 'الجزء 12: الصلاة 3'
     url: https://archive.org/download/FP43044/mfmm12.pdf
-  - label: 'الجزء الثالث عشر : الصلاة 4 - الجنائز'
+  - label: 'الجزء 13: الصلاة 4 - الجنائز'
     url: https://archive.org/download/FP43044/mfmm13.pdf
-  - label: 'الجزء الرابع عشر : الزكاة'
+  - label: 'الجزء 14: الزكاة'
     url: https://archive.org/download/FP43044/mfmm14.pdf
-  - label: 'الجزء الخامس عشر : الصيام'
+  - label: 'الجزء 15: الصيام'
     url: https://archive.org/download/FP43044/mfmm15.pdf
-  - label: 'الجزء السادس عشر : الحج 1'
+  - label: 'الجزء 16: الحج 1'
     url: https://archive.org/download/FP43044/mfmm16.pdf
-  - label: 'الجزء السابع عشر : الحج 2'
+  - label: 'الجزء 17: الحج 2'
     url: https://archive.org/download/FP43044/mfmm17.pdf
-  - label: 'الجزء الثامن عشر : الحج 3 - الجهاد'
+  - label: 'الجزء 18: الحج 3 - الجهاد'
     url: https://archive.org/download/FP43044/mfmm18.pdf
-  - label: 'الجزء التاسع عشر : البيوع'
+  - label: 'الجزء 19: البيوع'
     url: https://archive.org/download/FP43044/mfmm19.pdf
-  - label: 'الجزء العشرون : الوقف - النكاح'
+  - label: 'الجزء 20: الوقف - النكاح'
     url: https://archive.org/download/FP43044/mfmm20.pdf
-  - label: 'الجزء الحادي والعشرون : النكاح 2 - الطلاق 1'
+  - label: 'الجزء 21: النكاح 2 - الطلاق 1'
     url: https://archive.org/download/FP43044/mfmm21.pdf
-  - label: 'الجزء الثاني والعشرون : الطلاق 2 - الحدود'
+  - label: 'الجزء 22: الطلاق 2 - الحدود'
     url: https://archive.org/download/FP43044/mfmm22.pdf
-  - label: 'الجزء الثالث والعشرون : الأطعمة - العلم 1'
+  - label: 'الجزء 23: الأطعمة - العلم 1'
     url: https://archive.org/download/FP43044/mfmm23.pdf
-  - label: 'الجزء الرابع والعشرون : العلم 2 - التفسير'
+  - label: 'الجزء 24: العلم 2 - التفسير'
     url: https://archive.org/download/FP43044/mfmm24.pdf
-  - label: 'الجزء الخامس والعشرون: الحديث 1'
+  - label: 'الجزء 25: الحديث 1'
     url: https://archive.org/download/FP43044/mfmm25.pdf
-  - label: 'الجزء السادس والعشرون: الحديث 2'
+  - label: 'الجزء 26: الحديث 2'
     url: https://archive.org/download/FP43044/mfmm26.pdf
-  - label: 'الجزء السابع والعشرون: الدعوة إلى الله - الأمر بالمعرف والنهي عن المنكر'
+  - label: 'الجزء 27: الدعوة إلى الله - الأمر بالمعرف والنهي عن المنكر'
     url: https://archive.org/download/FP43044/mfmm27.pdf
-  - label: 'الجزء الثامن والعشرون: ملحقات العقيدة'
+  - label: 'الجزء 28: ملحقات العقيدة'
     url: https://archive.org/download/FP43044/mfmm28.pdf
-  - label: 'الجزء التاسع والعشرون: ملحقات الطهارة والصلاة 1'
+  - label: 'الجزء 29: ملحقات الطهارة والصلاة 1'
     url: https://archive.org/download/FP43044/mfmm29.pdf
-  - label: 'الجزء الثلاثون: ملحقات الطهارة والصلاة 2'
+  - label: 'الجزء 30: ملحقات الطهارة والصلاة 2'
     url: https://archive.org/download/FP43044/mfmm30.pdf
 - slug: mjmwa-ftawa-wrsayl-alathymyn
   kind: book
@@ -373,61 +371,61 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'المجلد الأول : العقيدة 1'
+  - label: 'المجلد 1: العقيدة 1'
     url: https://archive.org/download/FP16805/mfrfsmso01.pdf
-  - label: 'المجلد الثاني : العقيدة 2'
+  - label: 'المجلد 2: العقيدة 2'
     url: https://archive.org/download/FP16805/mfrfsmso02.pdf
-  - label: 'المجلد الثالث : العقيدة 3'
+  - label: 'المجلد 3: العقيدة 3'
     url: https://archive.org/download/FP16805/mfrfsmso03.pdf
-  - label: 'المجلد الرابع : العقيدة 4'
+  - label: 'المجلد 4: العقيدة 4'
     url: https://archive.org/download/FP16805/mfrfsmso04.pdf
-  - label: 'المجلد الخامس : العقيدة 5'
+  - label: 'المجلد 5: العقيدة 5'
     url: https://archive.org/download/FP16805/mfrfsmso05.pdf
-  - label: 'المجلد السادس : العقيدة 6'
+  - label: 'المجلد 6: العقيدة 6'
     url: https://archive.org/download/FP16805/mfrfsmso06.pdf
-  - label: 'المجلد السابع : العقيدة 7'
+  - label: 'المجلد 7: العقيدة 7'
     url: https://archive.org/download/FP16805/mfrfsmso07.pdf
-  - label: 'المجلد الثامن : العقيدة 8'
+  - label: 'المجلد 8: العقيدة 8'
     url: https://archive.org/download/FP16805/mfrfsmso08.pdf
-  - label: 'المجلدان التاسع والعاشر : العقيدة 9، 10'
+  - label: 'المجلدان 9 و10: العقيدة 9، 10'
     url: https://archive.org/download/FP16805/mfrfsmso09-10.pdf
-  - label: 'المجلد الحادي عشر : الفقه 1 الأصول - الطهارة'
+  - label: 'المجلد 11: الفقه 1 الأصول - الطهارة'
     url: https://archive.org/download/FP16805/mfrfsmso11.pdf
-  - label: 'المجلد الثاني عشر : الفقه 2 الصلاة 1'
+  - label: 'المجلد 12: الفقه 2 الصلاة 1'
     url: https://archive.org/download/FP16805/mfrfsmso12.pdf
-  - label: 'المجلد الثالث عشر : الفقه 3 الصلاة 2'
+  - label: 'المجلد 13: الفقه 3 الصلاة 2'
     url: https://archive.org/download/FP16805/mfrfsmso13.pdf
-  - label: 'المجلد الرابع العشر : الفقه 4 الصلاة 3'
+  - label: 'المجلد 14: العشر : الفقه 4 الصلاة 3'
     url: https://archive.org/download/FP16805/mfrfsmso14.pdf
-  - label: 'المجلد الخامس عشر : الفقه 5 الصلاة 4'
+  - label: 'المجلد 15: الفقه 5 الصلاة 4'
     url: https://archive.org/download/FP16805/mfrfsmso15.pdf
-  - label: 'المجلد السادس عشر : الفقه 6 الجمعة العيدين الكسوف الاستسقاء'
+  - label: 'المجلد 16: الفقه 6 الجمعة العيدين الكسوف الاستسقاء'
     url: https://archive.org/download/FP16805/mfrfsmso16.pdf
-  - label: 'المجلد السابع عشر : الفقه 7 الجنائز'
+  - label: 'المجلد 17: الفقه 7 الجنائز'
     url: https://archive.org/download/FP16805/mfrfsmso17.pdf
-  - label: 'المجلد الثامن عشر : الفقه 8 الزكاة'
+  - label: 'المجلد 18: الفقه 8 الزكاة'
     url: https://archive.org/download/FP16805/mfrfsmso18.pdf
-  - label: 'المجلد التاسع عشر : الفقه 9 الصيام 1'
+  - label: 'المجلد 19: الفقه 9 الصيام 1'
     url: https://archive.org/download/FP16805/mfrfsmso19.pdf
-  - label: 'المجلد العشرون : الفقه 10 الصيام 2'
+  - label: 'المجلد 20: الفقه 10 الصيام 2'
     url: https://archive.org/download/FP16805/mfrfsmso20.pdf
-  - label: 'المجلد الحادي والعشرون : الفقه 11 الحج والعمرة 1'
+  - label: 'المجلد 21: الفقه 11 الحج والعمرة 1'
     url: https://archive.org/download/FP16805/mfrfsmso21.pdf
-  - label: 'المجلد الثاني والعشرون : الفقه 12 الحج والعمرة 2'
+  - label: 'المجلد 22: الفقه 12 الحج والعمرة 2'
     url: https://archive.org/download/FP16805/mfrfsmso22.pdf
-  - label: 'المجلد الثالث والعشرون : الفقه 13 الحج والعمرة 3'
+  - label: 'المجلد 23: الفقه 13 الحج والعمرة 3'
     url: https://archive.org/download/FP16805/mfrfsmso23.pdf
-  - label: 'المجلد الرابع والعشرون : الفقه 14 الحج والعمرة 4'
+  - label: 'المجلد 24: الفقه 14 الحج والعمرة 4'
     url: https://archive.org/download/FP16805/mfrfsmso24.pdf
-  - label: 'المجلد الخامس والعشرون : الفقه 15 الهدي والأضحية والجهاد'
+  - label: 'المجلد 25: الفقه 15 الهدي والأضحية والجهاد'
     url: https://archive.org/download/FP16805/mfrfsmso25.pdf
-  - label: 'المجلد السادس والعشرون : الفقه 16 العلم'
+  - label: 'المجلد 26: الفقه 16 العلم'
     url: https://archive.org/download/FP16805/mfrfsmso26.pdf
-  - label: 'المجلد السابع والعشرون: الدعوة والأمر بالمعروف والنهي عن المنكر'
+  - label: 'المجلد 27: الدعوة والأمر بالمعروف والنهي عن المنكر'
     url: https://archive.org/download/FP16805/mfrfsmso27.pdf
-  - label: 'المجلد الثامن والعشرون: البيع'
+  - label: 'المجلد 28: البيع'
     url: https://archive.org/download/FP16805/mfrfsmso28.pdf
-  - label: 'المجلد التاسع والعشرون: فتاوى الفقه - كتاب الربا'
+  - label: 'المجلد 29: فتاوى الفقه - كتاب الربا'
     url: https://archive.org/download/FP16805/mfrfsmso29.pdf
 - slug: ftawa-maasra
   kind: book
@@ -461,21 +459,21 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'المجلد الاْول'
+  - label: 'المجلد 1'
     url: https://archive.org/download/fp151463_202505/01_151463.pdf
-  - label: 'المجلد الثاني'
+  - label: 'المجلد 2'
     url: https://archive.org/download/fp151463_202505/02_151464.pdf
-  - label: 'المجلد الثالث القسم الأول'
+  - label: 'المجلد 3: القسم الأول'
     url: https://archive.org/download/fp151463_202505/03_151465-1.pdf
-  - label: 'المجلد الثالث القسم الثاني: إقامة الدليل على إبطال التحليل'
+  - label: 'المجلد 3: القسم الثاني : إقامة الدليل على إبطال التحليل'
     url: https://archive.org/download/fp151463_202505/03_151465-2.pdf
-  - label: 'المجلد الرابع القسم الأول'
+  - label: 'المجلد 4: القسم الأول'
     url: https://archive.org/download/fp151463_202505/04_151466-1.pdf
-  - label: 'المجلد الرابع القسم الثاني: الاختيارات العلمية'
+  - label: 'المجلد 4: القسم الثاني : الاختيارات العلمية'
     url: https://archive.org/download/fp151463_202505/04_151466-2.pdf
-  - label: 'المجلد الخامس القسم الأول: التسعينية'
+  - label: 'المجلد 5: القسم الأول : التسعينية'
     url: https://archive.org/download/fp151463_202505/05_151467-1.pdf
-  - label: 'المجلد الخامس القسم الثاني: السبعينية'
+  - label: 'المجلد 5: القسم الثاني : السبعينية'
     url: https://archive.org/download/fp151463_202505/05_151467-2.pdf
-  - label: 'المجلد الخامس القسم الثالث: شرح العقيدة الأصبهانية'
+  - label: 'المجلد 5: القسم الثالث : شرح العقيدة الأصبهانية'
     url: https://archive.org/download/fp151463_202505/05_151467-3.pdf

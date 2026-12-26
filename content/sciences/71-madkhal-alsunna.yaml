@@ -109,8 +109,6 @@ resources:
   links:
   - label: 'الكتاب'
     url: https://archive.org/download/WAQ54783/54783.pdf
-  - label: 'مقدمة'
-    url: https://archive.org/download/WAQ54783/54783p.pdf
 - slug: drasat-fy-alhdyth-alnbwy-wtarykh-tdwynh
   kind: book
   title: دراسات في الحديث النبوي وتاريخ تدوينه
@@ -137,8 +135,6 @@ resources:
   links:
   - label: 'الكتاب'
     url: https://archive.org/download/waq22514/22514.pdf
-  - label: 'مقدمة الكتاب'
-    url: https://archive.org/download/waq22514/22514p.pdf
 - slug: dfaa-an-alsna-wrd-shbh-almstshrqyn-walktab-almaa
   kind: book
   title: دفاع عن السنة ورد شبه المستشرقين والكتاب المعاصرين
@@ -148,8 +144,6 @@ resources:
   links:
   - label: 'الكتاب'
     url: https://archive.org/download/dsrsmkmdsrsmkm/dsrsmkm.pdf
-  - label: 'مقدمة'
-    url: https://archive.org/download/dsrsmkmdsrsmkm/dsrsmkmp.pdf
 - slug: alsna-alnbwya-fy-ktabat-aada-alislam
   kind: book
   title: السنة النبوية في كتابات أعداء الإسلام

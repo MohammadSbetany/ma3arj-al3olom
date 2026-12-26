@@ -267,8 +267,6 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'مقدمة مجلد 1'
-    url: https://archive.org/download/fp3565_202503/01_3565p.pdf
   - label: 'مجلد 1'
     url: https://archive.org/download/fp3565_202503/01_356.pdf
   - label: 'مجلد 2'
@@ -301,9 +299,9 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'المجلد الأول'
+  - label: 'المجلد 1'
     url: https://archive.org/download/FP60066/01_60066.pdf
-  - label: 'المجلد الثاني'
+  - label: 'المجلد 2'
     url: https://archive.org/download/FP60066/02_60067.pdf
 - slug: alamthal-fy-alqran
   kind: book

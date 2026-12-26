@@ -9,7 +9,7 @@ import { request } from "../request";
 const ID = "11111111-1111-4111-8111-111111111111";
 type Result = { error: object | null };
 const auth = {
-  getUser: vi.fn(async () => ({ data: { user: { id: ID } as { id: string } | null } })), signInWithOtp: vi.fn<(o: object) => Promise<Result>>(async () => ({ error: null })),
+  getUser: vi.fn(async () => ({ data: { user: { id: ID } as { id: string } | null } })),
   signInWithOAuth: vi.fn<(o: object) => Promise<Result & { data: { url: string | null } }>>(async () => ({ data: { url: "https://accounts.google.com/x" }, error: null })),
   exchangeCodeForSession: vi.fn<(code: string) => Promise<Result>>(async () => ({ error: null })), signOut: vi.fn(async () => {}),
   admin: { deleteUser: vi.fn<(id: string) => Promise<Result>>(async () => ({ error: null })) },
@@ -59,25 +59,23 @@ describe("Postgres over the network", () => {
       await q("update profiles set display_name = 'خطأ' where user_id = $1", [ID]);
       throw new Error("stop");
     })).rejects.toThrow("stop");
-    await asService((q) => q("update profiles set display_name = 'سحابي' where user_id = $1 and display_name <> 'خطأ'", [ID]));
-    const { getUser, localSignIn } = await import("@/lib/auth");
+    await asService((q) => q("update profiles set display_name = 'سحابي' where user_id = $1 and display_name is distinct from 'خطأ'", [ID]));
+    const { getUser, localAccount } = await import("@/lib/auth");
     expect(await getUser()).toEqual({ id: ID, name: "سحابي" });
-    await expect(localSignIn("x")).rejects.toThrow("disabled");
+    await expect(localAccount("x")).rejects.toThrow("disabled");
     auth.getUser.mockResolvedValueOnce({ data: { user: null } });
     expect(await getUser()).toBeNull();
   });
 });
 
 describe("signing in with Supabase", () => {
-  it("sends the email link and Google's page back to this site", async () => {
-    const { signInEmail, signInGoogle } = await import("@/app/actions");
-    await expect(signInEmail(form({ email: "a@b.c", next: "/account" }))).rejects.toThrow("/login?sent=1");
-    expect(auth.signInWithOtp.mock.calls[0][0]).toEqual({ email: "a@b.c", options: { emailRedirectTo: "https://app.test/auth/callback?next=%2Faccount" } });
-    auth.signInWithOtp.mockResolvedValueOnce({ error: {} });
-    await expect(signInEmail(form({ email: "a@b.c" }))).rejects.toThrow("/login?failed=1");
-    await expect(signInGoogle(form({}))).rejects.toThrow("REDIRECT https://accounts.google.com/x");
+  it("sends the learner to Google, which returns to this site", async () => {
+    const { GET } = await import("@/app/auth/google/route");
+    const to = async (q = "") => (await GET(new Request(`https://app.test/auth/google${q}`))).headers.get("location");
+    expect(await to("?next=/account")).toBe("https://accounts.google.com/x");
+    expect(auth.signInWithOAuth.mock.calls[0][0]).toEqual({ provider: "google", options: { redirectTo: "https://app.test/auth/callback?next=%2Faccount" } });
     auth.signInWithOAuth.mockResolvedValueOnce({ data: { url: null }, error: null });
-    await expect(signInGoogle(form({}))).rejects.toThrow("/login?failed=1");
+    expect(await to()).toBe("https://app.test/login?failed=1");
   });
   it("finishes on the callback, and never redirects to another site", async () => {
     const { GET } = await import("@/app/auth/callback/route");
@@ -89,12 +87,13 @@ describe("signing in with Supabase", () => {
     auth.exchangeCodeForSession.mockResolvedValueOnce({ error: {} });
     expect(await to("?code=1")).toBe("https://app.test/login?failed=1");
   });
-  it("shows email and Google on the login page", async () => {
+  it("shows only Google on the login page", async () => {
     auth.getUser.mockResolvedValueOnce({ data: { user: null } });
     const { default: Login } = await import("@/app/(public)/login/page");
     const { renderToStaticMarkup } = await import("react-dom/server");
     const h = renderToStaticMarkup(await Login({ searchParams: Promise.resolve({}) }));
-    for (const t of [m.login.google, m.login.sendLink, m.login.why]) expect(h).toContain(t);
+    for (const t of [m.login.google, m.login.why, m.login.guest]) expect(h).toContain(t);
+    expect(h).not.toContain("<input");
   });
   it("signs out and deletes through Supabase", async () => {
     const { deleteAccount, signOut } = await import("@/app/actions");
@@ -138,6 +137,15 @@ describe("the security policy on every response", () => {
     const [a, b] = [(await visit()).headers.get("content-security-policy")!, (await visit()).headers.get("content-security-policy")!];
     expect(a).not.toBe(b);
     expect(a).not.toContain("supabase");
+  });
+  it("renews the local session when a page is opened, and at no other time", async () => {
+    vi.stubEnv("NEXT_PUBLIC_SUPABASE_URL", "");
+    vi.resetModules();
+    const { proxy } = await import("@/proxy");
+    const go = async (headers: Record<string, string>, method = "GET") => (await proxy(new NextRequest("https://app.test/", { method, headers }))).cookies.get("maarij_local_user");
+    const cookie = "maarij_local_user=abc";
+    expect(await go({ cookie, "sec-fetch-dest": "document" })).toMatchObject({ value: "abc", httpOnly: true, maxAge: 34_560_000 });
+    for (const other of [go({ cookie, "sec-fetch-dest": "empty" }), go({ cookie, "sec-fetch-dest": "document" }, "POST"), go({ "sec-fetch-dest": "document" })]) expect(await other).toBeUndefined();
   });
 });
 

@@ -12,7 +12,19 @@ gh repo create ma3arj-al3olom --private --source . --push
 
 Without the `gh` tool: create an empty **private** repository on github.com, then run the two commands it shows under "push an existing repository". CI starts by itself.
 
-## 2. Supabase (database and login)
+## 2. Google login, then Supabase
+
+Google is the only way to log in. Create the keys once; they work on your computer first and online later.
+
+1. At console.cloud.google.com create a project, open **Google Auth Platform**, press **Get started**, and choose **External** as the audience. While the app is in testing, add your Gmail address under **Audience > Test users**.
+2. **Clients > Create client**, type **Web application**. Under **Authorized redirect URIs** add `http://localhost:3000/auth/callback`.
+3. Put the two values it shows in `.env.local`, then restart `pnpm dev`:
+   ```sh
+   GOOGLE_CLIENT_ID=...
+   GOOGLE_CLIENT_SECRET=...
+   ```
+
+That is all you need on your computer. The rest of this section is for going online.
 
 1. Create a project at supabase.com, in a region near your students.
 2. From **Project Settings**, copy into `.env.local`: the project URL, the anon (publishable) key, the service role (secret) key, and the connection string in **transaction pooler** mode as `DATABASE_URL`.
@@ -25,7 +37,7 @@ Without the `gh` tool: create an empty **private** repository on github.com, the
    ```
    (`uv` comes from https://docs.astral.sh/uv.)
 4. **Authentication > URL Configuration**: set the site URL, and add `https://YOUR-DOMAIN/auth/callback` and `http://localhost:3000/auth/callback` to the redirect URLs.
-5. Google login: **Authentication > Providers > Google**, and follow the link there to create the Google credentials.
+5. **Authentication > Providers**: turn on **Google** and paste the same client ID and secret. Turn **Email** off. In Google, add the callback address that Supabase shows there to the client's redirect URIs.
 
 ## 3. Vercel (hosting)
 

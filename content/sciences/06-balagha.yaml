@@ -272,8 +272,6 @@ resources:
   links:
   - label: 'الكتاب'
     url: https://archive.org/download/waq4438/4438.pdf
-  - label: 'مقدمة'
-    url: https://archive.org/download/waq4438/4438p1.pdf
   - label: 'المدخل'
     url: https://archive.org/download/waq4438/4438p2.pdf
 - slug: shrh-dlayl-aliajaz
@@ -299,7 +297,7 @@ resources:
   status: published
   archive_org_id: FP0157
   links:
-  - url: https://archive.org/download/FP0157/0157p.pdf
+  - url: https://archive.org/download/FP0157/0157.pdf
 - slug: shrh-asrar-alblagha
   kind: video_series
   title: شرح أسرار البلاغة
@@ -419,13 +417,13 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'القسم الأول: الصناعة اللفظية'
+  - label: 'القسم 1: الصناعة اللفظية'
     url: https://archive.org/download/fp4441_202505/mtsa1.pdf
-  - label: 'القسم الثاني: الصناعة المعنوية'
+  - label: 'القسم 2: الصناعة المعنوية'
     url: https://archive.org/download/fp4441_202505/mtsa2.pdf
-  - label: 'القسم الثالث: تابع الصناعة المعنوية'
+  - label: 'القسم 3: تابع الصناعة المعنوية'
     url: https://archive.org/download/fp4441_202505/mtsa3.pdf
-  - label: 'القسم الرابع: تابع الصناعة المعنوية - الفلك الدائر'
+  - label: 'القسم 4: تابع الصناعة المعنوية - الفلك الدائر'
     url: https://archive.org/download/fp4441_202505/mtsa4.pdf
 - slug: altswyr-albyany-drasa-thlylya-lmsayl-albyan
   kind: book

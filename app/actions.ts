@@ -1,44 +1,14 @@
 "use server";
-import { cookies, headers } from "next/headers";
+import { cookies } from "next/headers";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
-import { getUser, LOCAL_COOKIE, localSignIn } from "@/lib/auth";
+import { getUser } from "@/lib/auth";
 import { asService } from "@/lib/db";
-import { hasSupabase, isLocalMode } from "@/lib/env";
+import { hasSupabase, LOCAL_COOKIE } from "@/lib/env";
 import { m } from "@/lib/i18n";
 import { supabaseAdmin, supabaseServer } from "@/lib/supabase";
 
 const str = (f: FormData, k: string) => String(f.get(k) ?? "").trim();
-const safeNext = (s: string) => (s.startsWith("/") && !s.startsWith("//") && !s.startsWith("/\\") ? s : "/");
-
-async function origin() {
-  const h = await headers();
-  return `${h.get("x-forwarded-proto") ?? "http"}://${h.get("x-forwarded-host") ?? h.get("host")}`;
-}
-
-export async function signInLocal(f: FormData) {
-  const name = str(f, "name");
-  if (!isLocalMode || name.length < 2) redirect("/login?failed=1");
-  const id = await localSignIn(name);
-  (await cookies()).set(LOCAL_COOKIE, id, { httpOnly: true, sameSite: "lax", path: "/", maxAge: 60 * 60 * 24 * 365 });
-  redirect(safeNext(str(f, "next")));
-}
-
-export async function signInEmail(f: FormData) {
-  if (!hasSupabase) redirect("/login?failed=1");
-  const { error } = await (await supabaseServer()).auth.signInWithOtp({
-    email: str(f, "email"), options: { emailRedirectTo: `${await origin()}/auth/callback?next=${encodeURIComponent(safeNext(str(f, "next")))}` },
-  });
-  redirect(error ? "/login?failed=1" : "/login?sent=1");
-}
-
-export async function signInGoogle(f: FormData) {
-  if (!hasSupabase) redirect("/login?failed=1");
-  const { data, error } = await (await supabaseServer()).auth.signInWithOAuth({
-    provider: "google", options: { redirectTo: `${await origin()}/auth/callback?next=${encodeURIComponent(safeNext(str(f, "next")))}` },
-  });
-  redirect(error || !data.url ? "/login?failed=1" : data.url);
-}
 
 export async function signOut() {
   if (hasSupabase) await (await supabaseServer()).auth.signOut();
@@ -48,8 +18,9 @@ export async function signOut() {
 
 export async function saveName(f: FormData) {
   const user = await getUser();
-  if (!user) return;
-  await asService((q) => q("update profiles set display_name = $2 where user_id = $1", [user.id, str(f, "name").slice(0, 60) || null]));
+  const name = str(f, "name").slice(0, 60);
+  if (!user || name.length < 2) return;
+  await asService((q) => q("update profiles set display_name = $2 where user_id = $1", [user.id, name]));
   revalidatePath("/", "layout");
 }
 

@@ -193,9 +193,9 @@ resources:
   - label: 'مجلد 1'
     url: https://archive.org/download/fpfikrsam_202503/fikrsam01.pdf
   - label: 'مجلد 2'
-    url: https://archive.org/download/fpfikrsam_202503/fikrsam03.pdf
-  - label: 'مجلد 3'
     url: https://archive.org/download/fpfikrsam_202503/fikrsam02.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/fpfikrsam_202503/fikrsam03.pdf
   - label: 'مجلد 4'
     url: https://archive.org/download/fpfikrsam_202503/fikrsam04.pdf
 - slug: tarykh-altshrya-alislamy
@@ -235,8 +235,6 @@ resources:
   links:
   - label: 'الكتاب'
     url: https://archive.org/download/FP138955/138955.pdf
-  - label: 'التصدير'
-    url: https://archive.org/download/FP138955/138955p.pdf
 - slug: almdhhb-alshafay-drasa-an-ahm-mstlhath-washhr-ms
   kind: book
   title: المذهب الشافعي دراسة عن أهم مصطلحاته وأشهر مصنفاته
@@ -290,47 +288,45 @@ resources:
   links:
   - label: 'المقدمات'
     url: https://archive.org/download/fp84842_202503/nmdm00m.pdf
-  - label: 'المجلد الأول: الطهارة'
+  - label: 'المجلد 1: الطهارة'
     url: https://archive.org/download/fp84842_202503/nmdm01.pdf
-  - label: 'يين يدي الكتاب'
-    url: https://archive.org/download/fp84842_202503/nmdm01p.pdf
-  - label: 'المجلد الثاني: الصلاة - الجمعة - صلاة العيدين - صلاة الخسوف'
+  - label: 'المجلد 2: الصلاة - الجمعة - صلاة العيدين - صلاة الخسوف'
     url: https://archive.org/download/fp84842_202503/nmdm02.pdf
-  - label: 'المجلد الثالث: الجنائز - الزكاة'
+  - label: 'المجلد 3: الجنائز - الزكاة'
     url: https://archive.org/download/fp84842_202503/nmdm03.pdf
-  - label: 'المجلد الرابع: الصيام - الإعتكاف - ليلة القدر - الحج'
+  - label: 'المجلد 4: الصيام - الإعتكاف - ليلة القدر - الحج'
     url: https://archive.org/download/fp84842_202503/nmdm04.pdf
-  - label: 'المجلد الخامس: البيع'
+  - label: 'المجلد 5: البيع'
     url: https://archive.org/download/fp84842_202503/nmdm05.pdf
-  - label: 'المجلد السادس: السلم - الرهن - التفليس - الحجر - الصلح - الحوالة'
+  - label: 'المجلد 6: السلم - الرهن - التفليس - الحجر - الصلح - الحوالة'
     url: https://archive.org/download/fp84842_202503/nmdm06.pdf
-  - label: 'المجلد السابع: الضمان - الشركة - الوكالة - الإقرار - العارية - الغضب - الشفعة - القراض'
+  - label: 'المجلد 7: الضمان - الشركة - الوكالة - الإقرار - العارية - الغضب - الشفعة - القراض'
     url: https://archive.org/download/fp84842_202503/nmdm07.pdf
-  - label: 'المجلد الثامن: المساقاة - الإجارة - المزارعة - إحياء الموات - الهبات - العطايا والحبس والصدقات - اللقطة'
+  - label: 'المجلد 8: المساقاة - الإجارة - المزارعة - إحياء الموات - الهبات - العطايا والحبس والصدقات - اللقطة'
     url: https://archive.org/download/fp84842_202503/nmdm08.pdf
-  - label: 'المجلد التاسع: الفرائض'
+  - label: 'المجلد 9: الفرائض'
     url: https://archive.org/download/fp84842_202503/nmdm09.pdf
-  - label: 'المجلد العاشر: الوصايا'
+  - label: 'المجلد 10: الوصايا'
     url: https://archive.org/download/fp84842_202503/nmdm10.pdf
-  - label: 'المجلد الحادي عشر: تابع الوصايا - الوديعة - قسم الفيء والغنيمة'
+  - label: 'المجلد 11: تابع الوصايا - الوديعة - قسم الفيء والغنيمة'
     url: https://archive.org/download/fp84842_202503/nmdm11.pdf
-  - label: 'المجلد الثاني عشر: النكاح'
+  - label: 'المجلد 12: النكاح'
     url: https://archive.org/download/fp84842_202503/nmdm12.pdf
-  - label: 'المجلد الثالث عشر: الصداق - القسم والنشوز - الخلع'
+  - label: 'المجلد 13: الصداق - القسم والنشوز - الخلع'
     url: https://archive.org/download/fp84842_202503/nmdm13.pdf
-  - label: 'المجلد الرابع عشر: الطلاق - الرجعة - الإيلاء - الظهار'
+  - label: 'المجلد 14: الطلاق - الرجعة - الإيلاء - الظهار'
     url: https://archive.org/download/fp84842_202503/nmdm14.pdf
-  - label: 'المجلد الخامس عشر: اللعان - العدة - الرضاع - النفقات'
+  - label: 'المجلد 15: اللعان - العدة - الرضاع - النفقات'
     url: https://archive.org/download/fp84842_202503/nmdm15.pdf
-  - label: 'المجلد السادس عشر: الجراح - الديات'
+  - label: 'المجلد 16: الجراح - الديات'
     url: https://archive.org/download/fp84842_202503/nmdm16.pdf
-  - label: 'المجلد السابع عشر: القسامة - الجنايات - الحدود - السرقة - الأشربة والحد فيها - السير'
+  - label: 'المجلد 17: القسامة - الجنايات - الحدود - السرقة - الأشربة والحد فيها - السير'
     url: https://archive.org/download/fp84842_202503/nmdm17.pdf
-  - label: 'المجلد الثامن عشر: الجزية - الصيد والذبائح - الضحايا - الأطعمة - السبق والرمي - الأيمان - أدب القضاء'
+  - label: 'المجلد 18: الجزية - الصيد والذبائح - الضحايا - الأطعمة - السبق والرمي - الأيمان - أدب القضاء'
     url: https://archive.org/download/fp84842_202503/nmdm18.pdf
-  - label: 'المجلد التاسع عشر: الشهادات - الدعاوى والبينات - العتق - التدبير - المكاتب - عتق أمهات الأولاد'
+  - label: 'المجلد 19: الشهادات - الدعاوى والبينات - العتق - التدبير - المكاتب - عتق أمهات الأولاد'
     url: https://archive.org/download/fp84842_202503/nmdm19.pdf
-  - label: 'المجلد العشرون: الفهارس العامة'
+  - label: 'المجلد 20: الفهارس العامة'
     url: https://archive.org/download/fp84842_202503/nmdm20.pdf
 - slug: alfwayd-almkya-fyma-yhtajh-tlba-alshafaya
   kind: book

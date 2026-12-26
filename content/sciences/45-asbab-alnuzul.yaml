@@ -82,8 +82,6 @@ resources:
   links:
   - label: 'الكتاب'
     url: https://archive.org/download/waq52850/52850.pdf
-  - label: 'مقدمة'
-    url: https://archive.org/download/waq52850/52850p.pdf
 - slug: alshyh-mn-asbab-alnzwl
   kind: book
   title: الصحيح من أسباب النزول
@@ -99,9 +97,9 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'المجلد الأول: الفاتحة - النساء'
+  - label: 'المجلد 1: الفاتحة - النساء'
     url: https://archive.org/download/fp64177_202505/01_64177.pdf
-  - label: 'المجلد الثاني: المائدة - النور'
+  - label: 'المجلد 2: المائدة - النور'
     url: https://archive.org/download/fp64177_202505/02_64178.pdf
-  - label: 'المجلد الثالث: الفرقان - الناس'
+  - label: 'المجلد 3: الفرقان - الناس'
     url: https://archive.org/download/fp64177_202505/03_64179.pdf

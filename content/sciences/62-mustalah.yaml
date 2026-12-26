@@ -183,8 +183,6 @@ resources:
   links:
   - label: 'الكتاب'
     url: https://archive.org/download/waqslaah/mibnslaa.pdf
-  - label: 'مقدمة'
-    url: https://archive.org/download/waqslaah/mibnslaap.pdf
 - slug: alnkt-ala-ktab-abn-alslah
   kind: book
   title: النكت على كتاب ابن الصلاح
@@ -237,15 +235,15 @@ resources:
   links:
   - label: 'مقدمة التحقيق'
     url: https://archive.org/download/fp67097_202505/fmsah1p.pdf
-  - label: 'الجزء الأول: 1 - 160 * أقسام الحديث - التدليس'
+  - label: 'الجزء 1: 1 - 160 * أقسام الحديث - التدليس'
     url: https://archive.org/download/fp67097_202505/fmsah1.pdf
-  - label: 'الجزء الثاني: 161 - 558 * الشاذ - الوجادة'
+  - label: 'الجزء 2: 161 - 558 * الشاذ - الوجادة'
     url: https://archive.org/download/fp67097_202505/fmsah2.pdf
-  - label: 'الجزء الثالث: 559 - 785 * كتابة الحديث وضبطه - خفي الإرسال والمزيد في الإسناد'
+  - label: 'الجزء 3: 559 - 785 * كتابة الحديث وضبطه - خفي الإرسال والمزيد في الإسناد'
     url: https://archive.org/download/fp67097_202505/fmsah3.pdf
-  - label: 'الجزء الرابع: 789 - 1002 * معرفة الصحابة - أوطان الرواة وبلدانهم'
+  - label: 'الجزء 4: 789 - 1002 * معرفة الصحابة - أوطان الرواة وبلدانهم'
     url: https://archive.org/download/fp67097_202505/fmsah4.pdf
-  - label: 'الجزء الخامس: الفهارس'
+  - label: 'الجزء 5: الفهارس'
     url: https://archive.org/download/fp67097_202505/fmsah5.pdf
 - slug: talyq-ala-fth-almghyth
   kind: video_series

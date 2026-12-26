@@ -20,14 +20,14 @@ Titles come from the links file made earlier from the book's PDF. Steps and alte
 
 | Phase | Result |
 |---|---|
-| 0 Foundation | **Passed**, with the built-in database. Migrations also pass over a real Postgres connection. Google and email login need your Supabase project to be tested |
+| 0 Foundation | **Passed**, with the built-in database. Migrations also pass over a real Postgres connection. Google is the only login; it was tested with a stand-in for Google and needs your keys (`SETUP.md`, section 2) for a real test |
 | 1 Curriculum | **Passed**: counts table, importing twice changes nothing, the hidden school is unreachable by page, search and database, and appears with one switch. Durations are missing until the YouTube key is used |
 | 2 Browse | **Passed** at 360 and 1440 px. Lighthouse (mobile): accessibility 100, performance 95 or more on the pages measured |
 | 3 Video and progress | **Passed** with a simulated player: skipping does not complete a lesson, resume, guest merge, unavailable videos. The real YouTube player was tested separately with the same settings and played |
 | 4 Books | **Reader passed with placeholder text. No book text is loaded.** No book has a documented right to be hosted, so every book opens at its source |
 | 5 Text and search | **Code only.** Import, splitting and word search were tested with placeholder text. Faqieh, embeddings and OCR have not been run |
 | 6 Assistant | **Code only, never run against the real models.** 26 rule tests pass with a stand-in. The evaluation table in 10.9 has not been measured |
-| 7 Admin and launch | Reports, budget, account deletion and export are built. The admin, dashboard, notes and past-conversations pages were removed at the owner's request; owner tasks are SQL in `SETUP.md`. Not done: load test, backup restore test |
+| 7 Admin and launch | Reports, budget and account deletion are built. The admin, dashboard, notes, past-conversations, data export, sources, privacy and terms pages were removed at the owner's request; owner tasks are SQL in `SETUP.md`. Not done: load test, backup restore test |
 
 ## Waiting for you
 
@@ -36,6 +36,7 @@ Titles come from the links file made earlier from the book's PDF. Steps and alte
 3. Permissions (guide, section 15): the book's author or publisher, then Faqieh, then every book you want to host.
 4. A qualified person: approves outside references, and reviews and extends the evaluation questions (30 drafts now; the guide asks for at least 25 per topic, plus 150 special ones).
 5. Accounts and keys: see `SETUP.md`.
+6. Before a public launch: a privacy page (Google asks for one when an app leaves testing) and a page that credits sources. tanzil.net must be credited if its Quran text is loaded.
 
 ## Differences from the guide, and why
 

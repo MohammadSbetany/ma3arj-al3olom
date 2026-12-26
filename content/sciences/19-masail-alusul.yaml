@@ -618,8 +618,6 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'مقدمة التحقيق'
-    url: https://archive.org/download/FPnssmo/nssmo1p.pdf
   - label: 'مجلد 1'
     url: https://archive.org/download/FPnssmo/nssmo1.pdf
   - label: 'مجلد 2'
@@ -828,9 +826,9 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول'
+  - label: 'الجزء 1'
     url: https://archive.org/download/fp28914_202506/famu1.pdf
-  - label: 'الجزء الثاني'
+  - label: 'الجزء 2'
     url: https://archive.org/download/fp28914_202506/famu2.pdf
 - slug: albhr-almhyt-fy-aswl-alfqh
   kind: book
@@ -840,8 +838,6 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'مقدمة التحقيق'
-    url: https://archive.org/download/fp2504_202504/bmoheet1p.pdf
   - label: 'مجلد 1'
     url: https://archive.org/download/fp2504_202504/bmoheet1.pdf
   - label: 'مجلد 2'
@@ -863,17 +859,17 @@ resources:
   links:
   - label: 'المقدمة'
     url: https://archive.org/download/muafkatFP/muafkat1p.pdf
-  - label: 'المجلد الأول : المقدمات - الأحكام'
+  - label: 'المجلد 1: المقدمات - الأحكام'
     url: https://archive.org/download/muafkatFP/muafkat1.pdf
-  - label: 'المجلد الثاني : المقاصد'
+  - label: 'المجلد 2: المقاصد'
     url: https://archive.org/download/muafkatFP/muafkat2.pdf
-  - label: 'المجلد الثالث : تابع المقاصد - الأدلة الشرعية'
+  - label: 'المجلد 3: تابع المقاصد - الأدلة الشرعية'
     url: https://archive.org/download/muafkatFP/muafkat3.pdf
-  - label: 'المجلد الرابع : تابع الأدلة الشرعية'
+  - label: 'المجلد 4: تابع الأدلة الشرعية'
     url: https://archive.org/download/muafkatFP/muafkat4.pdf
-  - label: 'المجلد الخامس : أحكام الاجتهاد والتقليد'
+  - label: 'المجلد 5: أحكام الاجتهاد والتقليد'
     url: https://archive.org/download/muafkatFP/muafkat5.pdf
-  - label: 'المجلد السادس: التراجم والفهارس'
+  - label: 'المجلد 6: التراجم والفهارس'
     url: https://archive.org/download/muafkatFP/muafkat6.pdf
 - slug: ialam-almwqayn-an-rb-alaalmyn
   kind: book

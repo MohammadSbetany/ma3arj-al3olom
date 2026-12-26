@@ -547,39 +547,37 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'مقدمة'
-    url: https://archive.org/download/FP110922/taftab01p.pdf
-  - label: 'المجلد الأول : الفاتحة - 42 البقرة'
+  - label: 'المجلد 1: الفاتحة - 42 البقرة'
     url: https://archive.org/download/FP110922/taftab01.pdf
-  - label: 'المجلد الثاني : البقرة 43 - 123'
+  - label: 'المجلد 2: البقرة 43 - 123'
     url: https://archive.org/download/FP110922/taftab02.pdf
-  - label: 'المجلد الثالث : البقرة 124 - 195'
+  - label: 'المجلد 3: البقرة 124 - 195'
     url: https://archive.org/download/FP110922/taftab03.pdf
-  - label: 'المجلد الرابع : البقرة 196 - 230'
+  - label: 'المجلد 4: البقرة 196 - 230'
     url: https://archive.org/download/FP110922/taftab04.pdf
-  - label: 'المجلد الخامس : البقرة 231 - 274'
+  - label: 'المجلد 5: البقرة 231 - 274'
     url: https://archive.org/download/FP110922/taftab05.pdf
-  - label: 'المجلد السادس : 275 البقرة - 92 آل عمرآن'
+  - label: 'المجلد 6: 275 البقرة - 92 آل عمرآن'
     url: https://archive.org/download/FP110922/taftab06.pdf
-  - label: 'المجلد السابع : 93 آل عمران - 7 النسآء'
+  - label: 'المجلد 7: 93 آل عمران - 7 النسآء'
     url: https://archive.org/download/FP110922/taftab07.pdf
-  - label: 'المجلد الثامن : النسآء 8 - 87'
+  - label: 'المجلد 8: النسآء 8 - 87'
     url: https://archive.org/download/FP110922/taftab08.pdf
-  - label: 'المجلد التاسع : 88 النسآء - 5 المائدة'
+  - label: 'المجلد 9: 88 النسآء - 5 المائدة'
     url: https://archive.org/download/FP110922/taftab09.pdf
-  - label: 'المجلد العاشر : المائدة 6 - 94'
+  - label: 'المجلد 10: المائدة 6 - 94'
     url: https://archive.org/download/FP110922/taftab10.pdf
-  - label: 'المجلد الحادي عشر : 95 المائدة - 99 الأنعام'
+  - label: 'المجلد 11: 95 المائدة - 99 الأنعام'
     url: https://archive.org/download/FP110922/taftab11.pdf
-  - label: 'المجلد الثاني عشر : 100 الأنعام - 100 الأعراف'
+  - label: 'المجلد 12: 100 الأنعام - 100 الأعراف'
     url: https://archive.org/download/FP110922/taftab12.pdf
-  - label: 'المجلد الثالث عشر : 101 الأعراف - 47 الأنفال'
+  - label: 'المجلد 13: 101 الأعراف - 47 الأنفال'
     url: https://archive.org/download/FP110922/taftab13.pdf
-  - label: 'المجلد الرابع عشر : 48 الأنفال - التوبة'
+  - label: 'المجلد 14: 48 الأنفال - التوبة'
     url: https://archive.org/download/FP110922/taftab14.pdf
-  - label: 'المجلد الخامس عشر : يونس - 18 يوسف'
+  - label: 'المجلد 15: يونس - 18 يوسف'
     url: https://archive.org/download/FP110922/taftab15.pdf
-  - label: 'المجلد السادس عشر : 19 يوسف - 27 إبراهيم'
+  - label: 'المجلد 16: 19 يوسف - 27 إبراهيم'
     url: https://archive.org/download/FP110922/taftab16.pdf
 - slug: thdhyb-tfsyr-altbry
   kind: book
@@ -653,25 +651,23 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'مقدمة التحقيق'
-    url: https://archive.org/download/FPzmser/zmser1p.pdf
-  - label: 'الجزء الأول: الفاتحة - آل عمران'
+  - label: 'الجزء 1: الفاتحة - آل عمران'
     url: https://archive.org/download/FPzmser/zmser1.pdf
-  - label: 'الجزء الثاني: النسآء - المائدة'
+  - label: 'الجزء 2: النسآء - المائدة'
     url: https://archive.org/download/FPzmser/zmser2.pdf
-  - label: 'الجزء الثالث: الأنعام - التوبة'
+  - label: 'الجزء 3: الأنعام - التوبة'
     url: https://archive.org/download/FPzmser/zmser3.pdf
-  - label: 'الجزء الرابع: يونس - النحل'
+  - label: 'الجزء 4: يونس - النحل'
     url: https://archive.org/download/FPzmser/zmser4.pdf
-  - label: 'الجزء الخامس: الإسراء - المؤمنون'
+  - label: 'الجزء 5: الإسراء - المؤمنون'
     url: https://archive.org/download/FPzmser/zmser5.pdf
-  - label: 'الجزء السادس: النور - فاطر'
+  - label: 'الجزء 6: النور - فاطر'
     url: https://archive.org/download/FPzmser/zmser6.pdf
-  - label: 'الجزء السابع: يس - الحجرات'
+  - label: 'الجزء 7: يس - الحجرات'
     url: https://archive.org/download/FPzmser/zmser7.pdf
-  - label: 'الجزء الثامن: ق - المرسلات'
+  - label: 'الجزء 8: ق - المرسلات'
     url: https://archive.org/download/FPzmser/zmser8.pdf
-  - label: 'الجزء التاسع: النبأ - الناس'
+  - label: 'الجزء 9: النبأ - الناس'
     url: https://archive.org/download/FPzmser/zmser9.pdf
 - slug: almhrr-alwjyz-fy-tfsyr-alktab-alazyz
   kind: book
@@ -680,15 +676,15 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول: الفاتحة - آل عمران'
+  - label: 'الجزء 1: الفاتحة - آل عمران'
     url: https://archive.org/download/fp72241_202504/01_72241.pdf
-  - label: 'الجزء الثاني: النساء - الأنفال'
+  - label: 'الجزء 2: النساء - الأنفال'
     url: https://archive.org/download/fp72241_202504/02_72242.pdf
-  - label: 'الجزء الثالث: التوبة - الكهف'
+  - label: 'الجزء 3: التوبة - الكهف'
     url: https://archive.org/download/fp72241_202504/03_72243.pdf
-  - label: 'الجزء الرابع: التوبة - الكهف'
+  - label: 'الجزء 4: التوبة - الكهف'
     url: https://archive.org/download/fp72241_202504/04_72244.pdf
-  - label: 'الجزء الخامس: فصلت - الناس'
+  - label: 'الجزء 5: فصلت - الناس'
     url: https://archive.org/download/fp72241_202504/05_72245.pdf
   - label: 'الفهارس'
     url: https://archive.org/download/fp72241_202504/06_72246.pdf
@@ -708,21 +704,21 @@ resources:
   links:
   - label: 'المقدمة'
     url: https://archive.org/download/FP43005/tqa1p.pdf
-  - label: 'المجلد الأول: 1الفاتحة - 2البقرة'
+  - label: 'المجلد 1: 1الفاتحة - 2البقرة'
     url: https://archive.org/download/FP43005/tqa1.pdf
-  - label: 'المجلد الثاني: 3آل عمران - 4النسآء'
+  - label: 'المجلد 2: 3آل عمران - 4النسآء'
     url: https://archive.org/download/FP43005/tqa2.pdf
-  - label: 'المجلد الثالث: 5المائدة - 7الأعراف'
+  - label: 'المجلد 3: 5المائدة - 7الأعراف'
     url: https://archive.org/download/FP43005/tqa3.pdf
-  - label: 'المجلد الرابع: 8الأنفال - 16النحل'
+  - label: 'المجلد 4: 8الأنفال - 16النحل'
     url: https://archive.org/download/FP43005/tqa4.pdf
-  - label: 'المجلد الخامس: 17الإسراء - 23 المؤمنون'
+  - label: 'المجلد 5: 17الإسراء - 23 المؤمنون'
     url: https://archive.org/download/FP43005/tqa5.pdf
-  - label: 'المجلد السادس: 24النور - 36يس'
+  - label: 'المجلد 6: 24النور - 36يس'
     url: https://archive.org/download/FP43005/tqa6.pdf
-  - label: 'المجلد السابع: 37الصافات - 56الواقعة'
+  - label: 'المجلد 7: 37الصافات - 56الواقعة'
     url: https://archive.org/download/FP43005/tqa7.pdf
-  - label: 'المجلد الثامن: 57الحديد - 114الناس'
+  - label: 'المجلد 8: 57الحديد - 114الناس'
     url: https://archive.org/download/FP43005/tqa8.pdf
 - slug: rwh-almaany
   kind: book
@@ -853,21 +849,21 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول: الفاتحة - البقرة'
+  - label: 'الجزء 1: الفاتحة - البقرة'
     url: https://archive.org/download/fp150270_202503/01_150270.pdf
-  - label: 'الجزء الثاني: آل عمران - الأنعام92'
+  - label: 'الجزء 2: آل عمران - الأنعام92'
     url: https://archive.org/download/fp150270_202503/02_150271.pdf
-  - label: 'الجزء الثالث: الأنعام93 - يونس'
+  - label: 'الجزء 3: الأنعام93 - يونس'
     url: https://archive.org/download/fp150270_202503/03_150272.pdf
-  - label: 'الجزء الرابع: هود - مريم'
+  - label: 'الجزء 4: هود - مريم'
     url: https://archive.org/download/fp150270_202503/04_150273.pdf
-  - label: 'الجزء الخامس: طه - العنكبوت45'
+  - label: 'الجزء 5: طه - العنكبوت45'
     url: https://archive.org/download/fp150270_202503/05_150274.pdf
-  - label: 'الجزء السادس: العنكبوت46 - الزمر59'
+  - label: 'الجزء 6: العنكبوت46 - الزمر59'
     url: https://archive.org/download/fp150270_202503/06_150275.pdf
-  - label: 'الجزء السابع: الزمر60 - الحشر'
+  - label: 'الجزء 7: الزمر60 - الحشر'
     url: https://archive.org/download/fp150270_202503/07_150276.pdf
-  - label: 'الجزء الثامن: الممتحنة - الناس'
+  - label: 'الجزء 8: الممتحنة - الناس'
     url: https://archive.org/download/fp150270_202503/08_150277.pdf
 - slug: hdayq-alrwh-walryhan-fy-rwaby-alwm-alqran
   kind: book
@@ -949,53 +945,53 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'مقدمة التحقيق'
-    url: https://archive.org/download/FP73651/01_73651p.pdf
-  - label: 'الجزء الأول: الفاتحة - 39البقرة'
+  - label: 'الجزء 1: الفاتحة - 39البقرة'
     url: https://archive.org/download/FP73651/01_73651.pdf
-  - label: 'الجزء الثاني: البقرة 40 - 164'
+  - label: 'الجزء 2: البقرة 40 - 164'
     url: https://archive.org/download/FP73651/02_73652.pdf
-  - label: 'الجزء الثالث: البقرة 165 - 222'
+  - label: 'الجزء 3: البقرة 165 - 222'
     url: https://archive.org/download/FP73651/03_73653.pdf
-  - label: 'الجزء الرابع: البقرة 223 - آخرها'
+  - label: 'الجزء 4: البقرة 223 - آخرها'
     url: https://archive.org/download/FP73651/04_73654.pdf
-  - label: 'الجزء الخامس: آل عمران'
+  - label: 'الجزء 5: آل عمران'
     url: https://archive.org/download/FP73651/05_73655.pdf
-  - label: 'الجزء السابع: 92 النسآء - 44المائدة'
+  - label: 'الجزء 6'
     url: https://archive.org/download/FP73651/06_73656.pdf
-  - label: 'الجزء الثامن: 45المائدة - 113الأنعام'
+  - label: 'الجزء 7: 92 النسآء - 44المائدة'
+    url: https://archive.org/download/FP73651/07_73657.pdf
+  - label: 'الجزء 8: 45المائدة - 113الأنعام'
     url: https://archive.org/download/FP73651/08_73658.pdf
-  - label: 'الجزء التاسع: 114الأنعام - 40الأنفال'
+  - label: 'الجزء 9: 114الأنعام - 40الأنفال'
     url: https://archive.org/download/FP73651/09_73659.pdf
-  - label: 'الجزء العاشر: 41الأنفال - 46يونس'
+  - label: 'الجزء 10: 41الأنفال - 46يونس'
     url: https://archive.org/download/FP73651/10_73660.pdf
-  - label: 'الجزء الحادي عشر: 47 يونس - يوسف'
+  - label: 'الجزء 11: 47 يونس - يوسف'
     url: https://archive.org/download/FP73651/11_73661.pdf
-  - label: 'الجزء الثاني عشر: الرعد - النحل'
+  - label: 'الجزء 12: الرعد - النحل'
     url: https://archive.org/download/FP73651/12_73662.pdf
-  - label: 'الجزء الثالث عشر: الإسراء - مريم'
+  - label: 'الجزء 13: الإسراء - مريم'
     url: https://archive.org/download/FP73651/13_73663.pdf
-  - label: 'الجزء الرابع عشر: طه - الحج'
+  - label: 'الجزء 14: طه - الحج'
     url: https://archive.org/download/FP73651/14_73664.pdf
-  - label: 'الجزء الخامس عشر: المؤمنون - الفرقان'
+  - label: 'الجزء 15: المؤمنون - الفرقان'
     url: https://archive.org/download/FP73651/15_73665.pdf
-  - label: 'الجزء السادس عشر: الشعرآء - لقمان'
+  - label: 'الجزء 16: الشعرآء - لقمان'
     url: https://archive.org/download/FP73651/16_73666.pdf
-  - label: 'الجزء السابع عشر: السجدة - يس~'
+  - label: 'الجزء 17: السجدة - يس~'
     url: https://archive.org/download/FP73651/17_73667.pdf
-  - label: 'الجزء الثامن عشر: الصافات - الشورى'
+  - label: 'الجزء 18: الصافات - الشورى'
     url: https://archive.org/download/FP73651/18_73668.pdf
-  - label: 'الجزء التاسع عشر: الزخرف - الطور'
+  - label: 'الجزء 19: الزخرف - الطور'
     url: https://archive.org/download/FP73651/19_73669.pdf
-  - label: 'الجزء العشرون: النجم - المنافقون'
+  - label: 'الجزء 20: النجم - المنافقون'
     url: https://archive.org/download/FP73651/20_73670.pdf
-  - label: 'الجزء الحادي والعشرون: التغابن - المرسلات'
+  - label: 'الجزء 21: التغابن - المرسلات'
     url: https://archive.org/download/FP73651/21_73671.pdf
-  - label: 'الجزء الثاني والعشرون: النبأ - الناس'
+  - label: 'الجزء 22: النبأ - الناس'
     url: https://archive.org/download/FP73651/22_73672.pdf
-  - label: 'الجزء الثالث والعشرون: الفهارس: الأحاديث والأثار-الأشعار'
+  - label: 'الجزء 23: الفهارس: الأحاديث والأثار-الأشعار'
     url: https://archive.org/download/FP73651/23_73673.pdf
-  - label: 'الجزء الرابع والعشرون: الفهارس العامة: الأعلام-الموضوعات-اللغة'
+  - label: 'الجزء 24: الفهارس العامة: الأعلام-الموضوعات-اللغة'
     url: https://archive.org/download/FP73651/24_73674.pdf
 - slug: ahkam-alqran
   kind: book
@@ -1016,9 +1012,9 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'المجلد الأول من الجزء الأول'
+  - label: 'المجلد 1: من الجزء الأول'
     url: https://archive.org/download/fp45899_202503/01_45899.pdf
-  - label: 'المجلد الثاني من الجزء الأول'
+  - label: 'المجلد 2: من الجزء الأول'
     url: https://archive.org/download/fp45899_202503/02_45900.pdf
 - slug: ahkam-alqran-3
   kind: book
@@ -1027,15 +1023,13 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'القسم الأول: الفاتحة - النسآء'
+  - label: 'القسم 1: الفاتحة - النسآء'
     url: https://archive.org/download/FPakquiaakquia/akquia1.pdf
-  - label: 'مقدمة التحقيق'
-    url: https://archive.org/download/FPakquiaakquia/akquia1p.pdf
-  - label: 'القسم الثاني: المائدة - التوبة'
+  - label: 'القسم 2: المائدة - التوبة'
     url: https://archive.org/download/FPakquiaakquia/akquia2.pdf
-  - label: 'القسم الثالث: يونس - الأحزاب'
+  - label: 'القسم 3: يونس - الأحزاب'
     url: https://archive.org/download/FPakquiaakquia/akquia3.pdf
-  - label: 'القسم الرابع: سبأ - الناس'
+  - label: 'القسم 4: سبأ - الناس'
     url: https://archive.org/download/FPakquiaakquia/akquia4.pdf
 - slug: ahkam-alqran-4
   kind: book
@@ -1061,27 +1055,27 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول: الفاتحة - البقرة 141'
+  - label: 'الجزء 1: الفاتحة - البقرة 141'
     url: https://archive.org/download/FP71581/01_171581.pdf
-  - label: 'الجزء الثاني: البقرة 142 - آخرها'
+  - label: 'الجزء 2: البقرة 142 - آخرها'
     url: https://archive.org/download/FP71581/02_171582.pdf
-  - label: 'الجزء الثالث: آل عمران - النساء 86'
+  - label: 'الجزء 3: آل عمران - النساء 86'
     url: https://archive.org/download/FP71581/03_171583.pdf
-  - label: 'الجزء الرابع: النساء 87 - الأنعام'
+  - label: 'الجزء 4: النساء 87 - الأنعام'
     url: https://archive.org/download/FP71581/04_171584.pdf
-  - label: 'الجزء الخامس: الأعراف - التوبة'
+  - label: 'الجزء 5: الأعراف - التوبة'
     url: https://archive.org/download/FP71581/05_171585.pdf
-  - label: 'الجزء السادس: يونس - النحل'
+  - label: 'الجزء 6: يونس - النحل'
     url: https://archive.org/download/FP71581/06_171586.pdf
-  - label: 'الجزء السابع: الإسراء - المؤمنون'
+  - label: 'الجزء 7: الإسراء - المؤمنون'
     url: https://archive.org/download/FP71581/07_171587.pdf
-  - label: 'الجزء الثامن: النور - سبأ'
+  - label: 'الجزء 8: النور - سبأ'
     url: https://archive.org/download/FP71581/08_171588.pdf
-  - label: 'الجزء التاسع: فاطر - الطور'
+  - label: 'الجزء 9: فاطر - الطور'
     url: https://archive.org/download/FP71581/09_171589.pdf
-  - label: 'الجزء العاشر: النجم - الناس'
+  - label: 'الجزء 10: النجم - الناس'
     url: https://archive.org/download/FP71581/10_171590.pdf
-  - label: 'الجزء الحادي عشر: الفهارس'
+  - label: 'الجزء 11: الفهارس'
     url: https://archive.org/download/FP71581/11_171591.pdf
 - slug: aldr-almswn-fy-alwm-alktab-almknwn
   kind: book
@@ -1092,27 +1086,27 @@ resources:
   links:
   - label: 'مقدمة'
     url: https://archive.org/download/fp5635_202503/dmokm01p.pdf
-  - label: 'الجزء الأول : الفاتحة - البقرة 91'
+  - label: 'الجزء 1: الفاتحة - البقرة 91'
     url: https://archive.org/download/fp5635_202503/dmokm01.pdf
-  - label: 'الجزء الثاني : البقرة 92 - 286'
+  - label: 'الجزء 2: البقرة 92 - 286'
     url: https://archive.org/download/fp5635_202503/dmokm02.pdf
-  - label: 'الجزء الثالث : آل عمران - النساء 49'
+  - label: 'الجزء 3: آل عمران - النساء 49'
     url: https://archive.org/download/fp5635_202503/dmokm03.pdf
-  - label: 'الجزء الرابع : النساء 50 - الأنعام 74'
+  - label: 'الجزء 4: النساء 50 - الأنعام 74'
     url: https://archive.org/download/fp5635_202503/dmokm04.pdf
-  - label: 'الجزء الخامس : الأنعام 75 - الأنفال'
+  - label: 'الجزء 5: الأنعام 75 - الأنفال'
     url: https://archive.org/download/fp5635_202503/dmokm05.pdf
-  - label: 'الجزء السادس : التوبة - يوسف'
+  - label: 'الجزء 6: التوبة - يوسف'
     url: https://archive.org/download/fp5635_202503/dmokm06.pdf
-  - label: 'الجزء السابع : الرعد - مريم'
+  - label: 'الجزء 7: الرعد - مريم'
     url: https://archive.org/download/fp5635_202503/dmokm07.pdf
-  - label: 'الجزء الثامن : طه - القصص'
+  - label: 'الجزء 8: طه - القصص'
     url: https://archive.org/download/fp5635_202503/dmokm08.pdf
-  - label: 'الجزء التاسع : العنكبوت - الفتح'
+  - label: 'الجزء 9: العنكبوت - الفتح'
     url: https://archive.org/download/fp5635_202503/dmokm09.pdf
-  - label: 'الجزء العاشر : الحجرات - الفجر'
+  - label: 'الجزء 10: الحجرات - الفجر'
     url: https://archive.org/download/fp5635_202503/dmokm10.pdf
-  - label: 'الجزء الحادي عشر : البلد - الناس'
+  - label: 'الجزء 11: البلد - الناس'
     url: https://archive.org/download/fp5635_202503/dmokm11.pdf
 - slug: drasat-laslwb-alqran-alkrym
   kind: book
@@ -1121,29 +1115,27 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: '1القسم الأول: الجزء الأول'
+  - label: 'القسم 1، الجزء 1'
     url: https://archive.org/download/fp10450_202503/01_10450.pdf
-  - label: 'مقدمة'
-    url: https://archive.org/download/fp10450_202503/01_10450p.pdf
-  - label: '2القسم الأول: الجزء الثاني'
+  - label: 'القسم 1، الجزء 2'
     url: https://archive.org/download/fp10450_202503/02_10451.pdf
-  - label: '3القسم الأول: الجزء الثالث'
+  - label: 'القسم 1، الجزء 3'
     url: https://archive.org/download/fp10450_202503/03_10452.pdf
-  - label: '4القسم الثاني: الجزء الأول'
+  - label: 'القسم 2، الجزء 1'
     url: https://archive.org/download/fp10450_202503/04_10453.pdf
-  - label: '5القسم الثاني: الجزء الثاني'
+  - label: 'القسم 2، الجزء 2'
     url: https://archive.org/download/fp10450_202503/05_10454.pdf
-  - label: '6القسم الثاني: الجزء الثالث'
+  - label: 'القسم 2، الجزء 3'
     url: https://archive.org/download/fp10450_202503/06_10455.pdf
-  - label: '7القسم الثاني: الجزء الرابع'
+  - label: 'القسم 2، الجزء 4'
     url: https://archive.org/download/fp10450_202503/07_10456.pdf
-  - label: '8القسم الثالث: الجزء الأول'
+  - label: 'القسم 3، الجزء 1'
     url: https://archive.org/download/fp10450_202503/08_10457.pdf
-  - label: '9القسم الثالث: الجزء الثاني'
+  - label: 'القسم 3، الجزء 2'
     url: https://archive.org/download/fp10450_202503/09_10458.pdf
-  - label: '10القسم الثالث: الجزء الثالث'
+  - label: 'القسم 3، الجزء 3'
     url: https://archive.org/download/fp10450_202503/10_10459.pdf
-  - label: '11القسم الثالث: الجزء الرابع'
+  - label: 'القسم 3، الجزء 4'
     url: https://archive.org/download/fp10450_202503/11_10460.pdf
 - slug: irshad-alaql-alslym-tfsyr-aby-alsawd
   kind: book
@@ -1152,23 +1144,23 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول: الفاتحة - البقرة'
+  - label: 'الجزء 1: الفاتحة - البقرة'
     url: https://archive.org/download/fp293_202503/01_293-1.pdf
-  - label: 'الجزء الثاني: آل عمران - النسآء'
+  - label: 'الجزء 2: آل عمران - النسآء'
     url: https://archive.org/download/fp293_202503/02_293-2.pdf
-  - label: 'الجزء الثالث: المائدة - الأعراف'
+  - label: 'الجزء 3: المائدة - الأعراف'
     url: https://archive.org/download/fp293_202503/03_294-1.pdf
-  - label: 'الجزء الرابع: الأنفال - يوسف'
+  - label: 'الجزء 4: الأنفال - يوسف'
     url: https://archive.org/download/fp293_202503/04_294-2.pdf
-  - label: 'الجزء الخامس: الرعد - مريم'
+  - label: 'الجزء 5: الرعد - مريم'
     url: https://archive.org/download/fp293_202503/05_295-1.pdf
-  - label: 'الجزء السادس: طه - النمل'
+  - label: 'الجزء 6: طه - النمل'
     url: https://archive.org/download/fp293_202503/06_295-2.pdf
-  - label: 'الجزء السابع: القصص - غافر'
+  - label: 'الجزء 7: القصص - غافر'
     url: https://archive.org/download/fp293_202503/07_296-1.pdf
-  - label: 'الجزء الثامن: فصلت - التحريم'
+  - label: 'الجزء 8: فصلت - التحريم'
     url: https://archive.org/download/fp293_202503/08_296-2.pdf
-  - label: 'الجزء التاسع: الملك - الناس'
+  - label: 'الجزء 9: الملك - الناس'
     url: https://archive.org/download/fp293_202503/09_297.pdf
 - slug: tfsyr-alsharawy
   kind: book
@@ -1253,21 +1245,21 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'المجلد الأول: الفاتحة - البقرة 252'
+  - label: 'المجلد 1: الفاتحة - البقرة 252'
     url: https://archive.org/download/fp171593_202503/01_171593.pdf
-  - label: 'المجلد الثاني: البقرة 253 - النساء'
+  - label: 'المجلد 2: البقرة 253 - النساء'
     url: https://archive.org/download/fp171593_202503/02_171594.pdf
-  - label: 'المجلد الثالث: المائدة - الأعراف'
+  - label: 'المجلد 3: المائدة - الأعراف'
     url: https://archive.org/download/fp171593_202503/03_171595.pdf
-  - label: 'المجلد الرابع: الأنفال - الرعد'
+  - label: 'المجلد 4: الأنفال - الرعد'
     url: https://archive.org/download/fp171593_202503/04_171596.pdf
-  - label: 'المجلد الخامس: إبراهيم - الأنبياء'
+  - label: 'المجلد 5: إبراهيم - الأنبياء'
     url: https://archive.org/download/fp171593_202503/05_171597.pdf
-  - label: 'المجلد السادس: الحج - سبأ'
+  - label: 'المجلد 6: الحج - سبأ'
     url: https://archive.org/download/fp171593_202503/06_171598.pdf
-  - label: 'المجلد السابع: فاطر - الرحمن'
+  - label: 'المجلد 7: فاطر - الرحمن'
     url: https://archive.org/download/fp171593_202503/07_171599.pdf
-  - label: 'المجلد الثامن: الواقعة - الناس'
+  - label: 'المجلد 8: الواقعة - الناس'
     url: https://archive.org/download/fp171593_202503/08_171600.pdf
 - slug: alshyh-almsbwr-mn-altfsyr-balmathwr
   kind: book
@@ -1276,13 +1268,13 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'المجلد الأول: الفاتحة - آل عمران'
+  - label: 'المجلد 1: الفاتحة - آل عمران'
     url: https://archive.org/download/fp48858_202503/01_48858.pdf
-  - label: 'المجلد الثاني: النساء - التوبة'
+  - label: 'المجلد 2: النساء - التوبة'
     url: https://archive.org/download/fp48858_202503/02_48859.pdf
-  - label: 'المجلد الثالث: يونس - الفرقان'
+  - label: 'المجلد 3: يونس - الفرقان'
     url: https://archive.org/download/fp48858_202503/03_48860.pdf
-  - label: 'المجلد الرابع: الشعراء - الناس'
+  - label: 'المجلد 4: الشعراء - الناس'
     url: https://archive.org/download/fp48858_202503/04_48861.pdf
 - slug: mwswaa-altfsyr-almathwr
   kind: book
@@ -1382,21 +1374,19 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'مقدمة المجلد الأول'
-    url: https://archive.org/download/WAQ69939/01_69939sp.pdf
-  - label: 'المجلد الأول: الفاتحة - النساء'
+  - label: 'المجلد 1: الفاتحة - النساء'
     url: https://archive.org/download/WAQ69939/01_69939s.pdf
-  - label: 'المجلد الثاني: المائدة - يونس'
+  - label: 'المجلد 2: المائدة - يونس'
     url: https://archive.org/download/WAQ69939/02_69940s.pdf
-  - label: 'المجلد الثالث: هود - الإسراء'
+  - label: 'المجلد 3: هود - الإسراء'
     url: https://archive.org/download/WAQ69939/03_69941s.pdf
-  - label: 'المجلد الرابع: الكهف - الأنبياء'
+  - label: 'المجلد 4: الكهف - الأنبياء'
     url: https://archive.org/download/WAQ69939/04_69942s.pdf
-  - label: 'المجلد الخامس: الحج - المؤمنون'
+  - label: 'المجلد 5: الحج - المؤمنون'
     url: https://archive.org/download/WAQ69939/05_69943s.pdf
-  - label: 'المجلد السادس: النور - الصافات'
+  - label: 'المجلد 6: النور - الصافات'
     url: https://archive.org/download/WAQ69939/06_69944s.pdf
-  - label: 'المجلد السابع: ص - المجادلة'
+  - label: 'المجلد 7: ص - المجادلة'
     url: https://archive.org/download/WAQ69939/07_69945s.pdf
 - slug: tfsyr-alqran-balqran-mn-adwa-albyan
   kind: book
@@ -1512,49 +1502,49 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول : الفاتحة - البقرة 82'
+  - label: 'الجزء 1: الفاتحة - البقرة 82'
     url: https://archive.org/download/FP3994/ndrr01.pdf
-  - label: 'الجزء الثاني : البقرة 83 - 176'
+  - label: 'الجزء 2: البقرة 83 - 176'
     url: https://archive.org/download/FP3994/ndrr02.pdf
-  - label: 'الجزء الثالث : البقرة 177 - 252'
+  - label: 'الجزء 3: البقرة 177 - 252'
     url: https://archive.org/download/FP3994/ndrr03.pdf
-  - label: 'الجزء الرابع : البقرة 253 - آل عمران 91'
+  - label: 'الجزء 4: البقرة 253 - آل عمران 91'
     url: https://archive.org/download/FP3994/ndrr04.pdf
-  - label: 'الجزء الخامس : آل عمران 92 - النساء'
+  - label: 'الجزء 5: آل عمران 92 - النساء'
     url: https://archive.org/download/FP3994/ndrr05.pdf
-  - label: 'الجزء السادس : المائدة'
+  - label: 'الجزء 6: المائدة'
     url: https://archive.org/download/FP3994/ndrr06.pdf
-  - label: 'الجزء السابع : الأنعام - الأعراف 87'
+  - label: 'الجزء 7: الأنعام - الأعراف 87'
     url: https://archive.org/download/FP3994/ndrr07.pdf
-  - label: 'الجزء الثامن : الأعراف 88 - التوبة 93'
+  - label: 'الجزء 8: الأعراف 88 - التوبة 93'
     url: https://archive.org/download/FP3994/ndrr08.pdf
-  - label: 'الجزء التاسع : التوبة 94 - هود'
+  - label: 'الجزء 9: التوبة 94 - هود'
     url: https://archive.org/download/FP3994/ndrr09.pdf
-  - label: 'الجزء العاشر : يوسف - إبراهيم'
+  - label: 'الجزء 10: يوسف - إبراهيم'
     url: https://archive.org/download/FP3994/ndrr10.pdf
-  - label: 'الجزء الحادي عشر : الحجر - الإسراء'
+  - label: 'الجزء 11: الحجر - الإسراء'
     url: https://archive.org/download/FP3994/ndrr11.pdf
-  - label: 'الجزء الثاني عشر : الكهف - الأنبياء'
+  - label: 'الجزء 12: الكهف - الأنبياء'
     url: https://archive.org/download/FP3994/ndrr12.pdf
-  - label: 'الجزء الثالث عشر : الحج - الفرقان'
+  - label: 'الجزء 13: الحج - الفرقان'
     url: https://archive.org/download/FP3994/ndrr13.pdf
-  - label: 'الجزء الرابع عشر : الشعراء - العنكبوت'
+  - label: 'الجزء 14: الشعراء - العنكبوت'
     url: https://archive.org/download/FP3994/ndrr14.pdf
-  - label: 'الجزء الخامس عشر : الروم - سبأ'
+  - label: 'الجزء 15: الروم - سبأ'
     url: https://archive.org/download/FP3994/ndrr15.pdf
-  - label: 'الجزء السادس عشر : فاطر - الزمر'
+  - label: 'الجزء 16: فاطر - الزمر'
     url: https://archive.org/download/FP3994/ndrr16.pdf
-  - label: 'الجزء السابع عشر : غافر - الزخرف'
+  - label: 'الجزء 17: غافر - الزخرف'
     url: https://archive.org/download/FP3994/ndrr17.pdf
-  - label: 'الجزء الثامن عشر : الدخان - الذاريات'
+  - label: 'الجزء 18: الدخان - الذاريات'
     url: https://archive.org/download/FP3994/ndrr18.pdf
-  - label: 'الجزء التاسع عشر : الطور - الممتحنة'
+  - label: 'الجزء 19: الطور - الممتحنة'
     url: https://archive.org/download/FP3994/ndrr19.pdf
-  - label: 'الجزء العشرون : الصف - الجن'
+  - label: 'الجزء 20: الصف - الجن'
     url: https://archive.org/download/FP3994/ndrr20.pdf
-  - label: 'الجزء الواحد والعشرون : المزمل - الأعلى'
+  - label: 'الجزء 21: المزمل - الأعلى'
     url: https://archive.org/download/FP3994/ndrr21.pdf
-  - label: 'الجزء الثاني والعشرون : الغاشية - الناس'
+  - label: 'الجزء 22: الغاشية - الناس'
     url: https://archive.org/download/FP3994/ndrr22.pdf
 - slug: mfatyh-alghyb-altfsyr-alkbyr
   kind: book
@@ -1563,69 +1553,69 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول: الفاتحة'
+  - label: 'الجزء 1: الفاتحة'
     url: https://archive.org/download/FPtrazi/trazi01.pdf
-  - label: 'الجزء الثاني: البقرة 1 - 34'
+  - label: 'الجزء 2: البقرة 1 - 34'
     url: https://archive.org/download/FPtrazi/trazi02.pdf
-  - label: 'الجزء الثالث: البقرة 35 - 109'
+  - label: 'الجزء 3: البقرة 35 - 109'
     url: https://archive.org/download/FPtrazi/trazi03.pdf
-  - label: 'الجزء الرابع: البقرة 110 - 167'
+  - label: 'الجزء 4: البقرة 110 - 167'
     url: https://archive.org/download/FPtrazi/trazi04.pdf
-  - label: 'الجزء الخامس: البقرة 168 - 210'
+  - label: 'الجزء 5: البقرة 168 - 210'
     url: https://archive.org/download/FPtrazi/trazi05.pdf
-  - label: 'الجزء السادس: البقرة 211 - 254'
+  - label: 'الجزء 6: البقرة 211 - 254'
     url: https://archive.org/download/FPtrazi/trazi06.pdf
-  - label: 'الجزء السابع: البقرة 255 - آل عمران 25'
+  - label: 'الجزء 7: البقرة 255 - آل عمران 25'
     url: https://archive.org/download/FPtrazi/trazi07.pdf
-  - label: 'الجزء الثامن: آل عمران 26 - 129'
+  - label: 'الجزء 8: آل عمران 26 - 129'
     url: https://archive.org/download/FPtrazi/trazi08.pdf
-  - label: 'الجزء التاسع: آل عمران 130 - النساء 16'
+  - label: 'الجزء 9: آل عمران 130 - النساء 16'
     url: https://archive.org/download/FPtrazi/trazi09.pdf
-  - label: 'الجزء العاشر: النساء 17 - 93'
+  - label: 'الجزء 10: النساء 17 - 93'
     url: https://archive.org/download/FPtrazi/trazi10.pdf
-  - label: 'الجزء الحادي عشر: النساء 94 - المائدة 43'
+  - label: 'الجزء 11: النساء 94 - المائدة 43'
     url: https://archive.org/download/FPtrazi/trazi11.pdf
-  - label: 'الجزء الثاني عشر: المائدة 44 - الأنعام 53'
+  - label: 'الجزء 12: المائدة 44 - الأنعام 53'
     url: https://archive.org/download/FPtrazi/trazi12.pdf
-  - label: 'الجزء الثالث عشر: الأنعام 54 - 152'
+  - label: 'الجزء 13: الأنعام 54 - 152'
     url: https://archive.org/download/FPtrazi/trazi13.pdf
-  - label: 'الجزء الرابع عشر: الأنعام 153 - الأعراف 145'
+  - label: 'الجزء 14: الأنعام 153 - الأعراف 145'
     url: https://archive.org/download/FPtrazi/trazi14.pdf
-  - label: 'الجزء الخامس عشر: الأعراف 146 - التوبة 13'
+  - label: 'الجزء 15: الأعراف 146 - التوبة 13'
     url: https://archive.org/download/FPtrazi/trazi15.pdf
-  - label: 'الجزء السادس عشر: التوبة 14 - آخرها'
+  - label: 'الجزء 16: التوبة 14 - آخرها'
     url: https://archive.org/download/FPtrazi/trazi16.pdf
-  - label: 'الجزء السابع عشر: يونس - هود 44'
+  - label: 'الجزء 17: يونس - هود 44'
     url: https://archive.org/download/FPtrazi/trazi17.pdf
-  - label: 'الجزء الثامن عشر: هود 45 - الرعد 2'
+  - label: 'الجزء 18: هود 45 - الرعد 2'
     url: https://archive.org/download/FPtrazi/trazi18.pdf
-  - label: 'الجزء التاسع عشر: الرعد 3 - النحل 11'
+  - label: 'الجزء 19: الرعد 3 - النحل 11'
     url: https://archive.org/download/FPtrazi/trazi19.pdf
-  - label: 'الجزء العشرون: النحل 12 - الإسراء 60'
+  - label: 'الجزء 20: النحل 12 - الإسراء 60'
     url: https://archive.org/download/FPtrazi/trazi20.pdf
-  - label: 'الجزء الحادي والعشرون: الإسراء 61 - مريم'
+  - label: 'الجزء 21: الإسراء 61 - مريم'
     url: https://archive.org/download/FPtrazi/trazi21.pdf
-  - label: 'الجزء الثاني والعشرون: طه - الأنبياء'
+  - label: 'الجزء 22: طه - الأنبياء'
     url: https://archive.org/download/FPtrazi/trazi22.pdf
-  - label: 'الجزء الثالث والعشرون: الحج - النور 35'
+  - label: 'الجزء 23: الحج - النور 35'
     url: https://archive.org/download/FPtrazi/trazi23.pdf
-  - label: 'الجزء الرابع والعشرون: النور 36 - القصص 55'
+  - label: 'الجزء 24: النور 36 - القصص 55'
     url: https://archive.org/download/FPtrazi/trazi24.pdf
-  - label: 'الجزء الخامس والعشرون: القصص 56 - سبأ'
+  - label: 'الجزء 25: القصص 56 - سبأ'
     url: https://archive.org/download/FPtrazi/trazi25.pdf
-  - label: 'الجزء السادس والعشرون: فاطر - الزمر 52'
+  - label: 'الجزء 26: فاطر - الزمر 52'
     url: https://archive.org/download/FPtrazi/trazi26.pdf
-  - label: 'الجزء السابع والعشرون: الزمر 53 - الجاثية'
+  - label: 'الجزء 27: الزمر 53 - الجاثية'
     url: https://archive.org/download/FPtrazi/trazi27.pdf
-  - label: 'الجزء الثامن والعشرون: الأحقاف - النجم 29'
+  - label: 'الجزء 28: الأحقاف - النجم 29'
     url: https://archive.org/download/FPtrazi/trazi28.pdf
-  - label: 'الجزء التاسع والعشرون: النجم 30 - الصف'
+  - label: 'الجزء 29: النجم 30 - الصف'
     url: https://archive.org/download/FPtrazi/trazi29.pdf
-  - label: 'الجزء الثلاثون: الجمعة - المرسلات'
+  - label: 'الجزء 30: الجمعة - المرسلات'
     url: https://archive.org/download/FPtrazi/trazi30.pdf
-  - label: 'الجزء الحادي والثلاثون: النبأ - الضحى'
+  - label: 'الجزء 31: النبأ - الضحى'
     url: https://archive.org/download/FPtrazi/trazi31.pdf
-  - label: 'الجزء الثاني والثلاثون: الشرح - الناس'
+  - label: 'الجزء 32: الشرح - الناس'
     url: https://archive.org/download/FPtrazi/trazi32.pdf
 - slug: alsraj-almnyr
   kind: book
@@ -1705,31 +1695,31 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول: الفاتحة - آل عمران'
+  - label: 'الجزء 1: الفاتحة - آل عمران'
     url: https://archive.org/download/fp137831_202504/01_137831.pdf
-  - label: 'الجزء الثاني: النساء - المائدة'
+  - label: 'الجزء 2: النساء - المائدة'
     url: https://archive.org/download/fp137831_202504/02_137832.pdf
-  - label: 'الجزء الثالث: الأنعام - الأعراف'
+  - label: 'الجزء 3: الأنعام - الأعراف'
     url: https://archive.org/download/fp137831_202504/03_137833.pdf
-  - label: 'الجزء الرابع: الأنفال - يونس'
+  - label: 'الجزء 4: الأنفال - يونس'
     url: https://archive.org/download/fp137831_202504/04_137834.pdf
-  - label: 'الجزء الخامس: هود - النحل'
+  - label: 'الجزء 5: هود - النحل'
     url: https://archive.org/download/fp137831_202504/05_137835.pdf
-  - label: 'الجزء السادس: الإسراء - مريم'
+  - label: 'الجزء 6: الإسراء - مريم'
     url: https://archive.org/download/fp137831_202504/06_137836.pdf
-  - label: 'الجزء السابع: طه -المؤمنون'
+  - label: 'الجزء 7: طه -المؤمنون'
     url: https://archive.org/download/fp137831_202504/07_137837.pdf
-  - label: 'الجزء الثامن: النور - النمل'
+  - label: 'الجزء 8: النور - النمل'
     url: https://archive.org/download/fp137831_202504/08_137838.pdf
-  - label: 'الجزء التاسع: القصص - الأحزاب'
+  - label: 'الجزء 9: القصص - الأحزاب'
     url: https://archive.org/download/fp137831_202504/09_137839.pdf
-  - label: 'الجزء العاشر: سبأ - ص'
+  - label: 'الجزء 10: سبأ - ص'
     url: https://archive.org/download/fp137831_202504/10_137839.pdf
-  - label: 'الجزء الحادي عشر: الزمر - محمد'
+  - label: 'الجزء 11: الزمر - محمد'
     url: https://archive.org/download/fp137831_202504/11_137840.pdf
-  - label: 'الجزء الثاني عشر: الفتح - المنافقون'
+  - label: 'الجزء 12: الفتح - المنافقون'
     url: https://archive.org/download/fp137831_202504/12_137841.pdf
-  - label: 'الجزء الثالث عشر: التغابن - الناس'
+  - label: 'الجزء 13: التغابن - الناس'
     url: https://archive.org/download/fp137831_202504/13_137842.pdf
 - slug: akhtlaf-alqra-at-wathrh-fy-altfsyr-wastnbat-alah
   kind: book

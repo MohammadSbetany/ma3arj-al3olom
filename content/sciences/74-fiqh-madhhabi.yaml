@@ -758,21 +758,21 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول: الطهارة والصلاة'
+  - label: 'الجزء 1: الطهارة والصلاة'
     url: https://archive.org/download/waq8452/01_8452.pdf
-  - label: 'الجزء الثاني: الزكاة والصيام والحج'
+  - label: 'الجزء 2: الزكاة والصيام والحج'
     url: https://archive.org/download/waq8452/02_8453.pdf
-  - label: 'الجزء الثالث: الأيمان والنذور - الكفارات'
+  - label: 'الجزء 3: الأيمان والنذور - الكفارات'
     url: https://archive.org/download/waq8452/03_8454.pdf
-  - label: 'الجزء الرابع: الأحوال الشخصية'
+  - label: 'الجزء 4: الأحوال الشخصية'
     url: https://archive.org/download/waq8452/04_8455.pdf
-  - label: 'الجزء الخامس: الوقف والوصية والفرائض'
+  - label: 'الجزء 5: الوقف والوصية والفرائض'
     url: https://archive.org/download/waq8452/05_8456.pdf
-  - label: 'الجزء السادس: المعاوضات وما يلحق بها'
+  - label: 'الجزء 6: المعاوضات وما يلحق بها'
     url: https://archive.org/download/waq8452/06_8457.pdf
-  - label: 'الجزء السابع: المعاملات'
+  - label: 'الجزء 7: المعاملات'
     url: https://archive.org/download/waq8452/07_8458.pdf
-  - label: 'الجزء الثامن: الجنايات والحدود وتوابعها - الإمامة العظمى'
+  - label: 'الجزء 8: الجنايات والحدود وتوابعها - الإمامة العظمى'
     url: https://archive.org/download/waq8452/08_8459.pdf
 - slug: aliqnaa-fy-hl-alfaz-aby-shjaa
   kind: book
@@ -794,13 +794,13 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الاْول: الطهارة - الصلاة'
+  - label: 'الجزء 1: الطهارة - الصلاة'
     url: https://archive.org/download/fp171574_202503/01_171574.pdf
-  - label: 'الجزء الثاني: تابع الصلاة - الحج'
+  - label: 'الجزء 2: تابع الصلاة - الحج'
     url: https://archive.org/download/fp171574_202503/02_171575.pdf
-  - label: 'الجزء الثالث: البيوع - النكاح'
+  - label: 'الجزء 3: البيوع - النكاح'
     url: https://archive.org/download/fp171574_202503/03_171576.pdf
-  - label: 'الجزء الرابع: تابع النكاح - العتق'
+  - label: 'الجزء 4: تابع النكاح - العتق'
     url: https://archive.org/download/fp171574_202503/04_171577.pdf
 - slug: kfaya-alakhyar-fy-hl-ghaya-alakhtsar
   kind: book
@@ -965,21 +965,21 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول: الطهارة - الصلاة'
+  - label: 'الجزء 1: الطهارة - الصلاة'
     url: https://archive.org/download/waq75251/01_75251.pdf
-  - label: 'الجزء الثاني: تابع الصلاة - الجنائز'
+  - label: 'الجزء 2: تابع الصلاة - الجنائز'
     url: https://archive.org/download/waq75251/02_75252.pdf
-  - label: 'الجزء الثالث: تابع الجنائز - البيع'
+  - label: 'الجزء 3: تابع الجنائز - البيع'
     url: https://archive.org/download/waq75251/03_75253.pdf
-  - label: 'الجزء الرابع: تابع البيع - الحوالة'
+  - label: 'الجزء 4: تابع البيع - الحوالة'
     url: https://archive.org/download/waq75251/04_75254.pdf
-  - label: 'الجزء الخامس: الشركة - الجعالة'
+  - label: 'الجزء 5: الشركة - الجعالة'
     url: https://archive.org/download/waq75251/05_75255.pdf
-  - label: 'الجزء السادس: الفرائض - الطلاق'
+  - label: 'الجزء 6: الفرائض - الطلاق'
     url: https://archive.org/download/waq75251/06_75256.pdf
-  - label: 'الجزء السابع: تابع الطلاق - قطع السرقة'
+  - label: 'الجزء 7: تابع الطلاق - قطع السرقة'
     url: https://archive.org/download/waq75251/07_75257.pdf
-  - label: 'الجزء الثامن: تابع قطع السرقة - أمهات الأولاد'
+  - label: 'الجزء 8: تابع قطع السرقة - أمهات الأولاد'
     url: https://archive.org/download/waq75251/08_75258.pdf
 - slug: mghny-almhtaj
   kind: book
@@ -989,13 +989,13 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول: الطهارة - الحج'
+  - label: 'الجزء 1: الطهارة - الحج'
     url: https://archive.org/download/WAQ44502/mmmmam1.pdf
-  - label: 'الجزء الثاني: البيع - اللقيط'
+  - label: 'الجزء 2: البيع - اللقيط'
     url: https://archive.org/download/WAQ44502/mmmmam2.pdf
-  - label: 'الجزء الثالث: الفرائض - النفقات'
+  - label: 'الجزء 3: الفرائض - النفقات'
     url: https://archive.org/download/WAQ44502/mmmmam3.pdf
-  - label: 'الجزء الرابع: الجراح - أمهات الأولاد'
+  - label: 'الجزء 4: الجراح - أمهات الأولاد'
     url: https://archive.org/download/WAQ44502/mmmmam4.pdf
 - slug: knz-alraghbyn-shrh-mnhaj-altalbyn
   kind: book
@@ -1005,9 +1005,9 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول'
+  - label: 'الجزء 1'
     url: https://archive.org/download/FP148979/01_148979.pdf
-  - label: 'الجزء الثاني'
+  - label: 'الجزء 2'
     url: https://archive.org/download/FP148979/02_148980.pdf
 - slug: shrh-mnhaj-altalbyn
   kind: video_series
@@ -1033,25 +1033,25 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'المجلد الأول: المقدمات - الطهارة'
+  - label: 'المجلد 1: المقدمات - الطهارة'
     url: https://archive.org/download/WAQ62367/01_62367.pdf
-  - label: 'المجلد الثاني: الصلاة - صلاة الجماعة'
+  - label: 'المجلد 2: الصلاة - صلاة الجماعة'
     url: https://archive.org/download/WAQ62367/02_62368.pdf
-  - label: 'المجلد الثالث: الجنائز - الحج'
+  - label: 'المجلد 3: الجنائز - الحج'
     url: https://archive.org/download/WAQ62367/03_62369.pdf
-  - label: 'المجلد الرابع: البيع - التفليس'
+  - label: 'المجلد 4: البيع - التفليس'
     url: https://archive.org/download/WAQ62367/04_62370.pdf
-  - label: 'المجلد الخامس: الشركة - الهبة'
+  - label: 'المجلد 5: الشركة - الهبة'
     url: https://archive.org/download/WAQ62367/05_62371.pdf
-  - label: 'المجلد السادس: اللقطة - قسم الصدقات'
+  - label: 'المجلد 6: اللقطة - قسم الصدقات'
     url: https://archive.org/download/WAQ62367/06_62372.pdf
-  - label: 'المجلد السابع: النكاح - الطلاق'
+  - label: 'المجلد 7: النكاح - الطلاق'
     url: https://archive.org/download/WAQ62367/07_62373.pdf
-  - label: 'المجلد الثامن: الرجعة - الديات'
+  - label: 'المجلد 8: الرجعة - الديات'
     url: https://archive.org/download/WAQ62367/08_62374.pdf
-  - label: 'المجلد التاسع: دعوى الدم والقسامة - المسابقة والمناضلة'
+  - label: 'المجلد 9: دعوى الدم والقسامة - المسابقة والمناضلة'
     url: https://archive.org/download/WAQ62367/09_62375.pdf
-  - label: 'المجلد العاشر: الأيمان - أمهات الأولاد'
+  - label: 'المجلد 10: الأيمان - أمهات الأولاد'
     url: https://archive.org/download/WAQ62367/10_62376.pdf
 - slug: hashya-alshrwany-ala-thfa-almhtaj
   kind: book
@@ -1120,13 +1120,13 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول : الطهارة - الجنائز'
+  - label: 'الجزء 1: الطهارة - الجنائز'
     url: https://archive.org/download/WAQ60017/hqum1.pdf
-  - label: 'الجزء الثاني : الزكاة - الوكالة'
+  - label: 'الجزء 2: الزكاة - الوكالة'
     url: https://archive.org/download/WAQ60017/hqum2.pdf
-  - label: 'الجزء الثالث : الإقرار - الطلاق'
+  - label: 'الجزء 3: الإقرار - الطلاق'
     url: https://archive.org/download/WAQ60017/hqum3.pdf
-  - label: 'الجزء الرابع : الرجعة - أمهات الأولاد'
+  - label: 'الجزء 4: الرجعة - أمهات الأولاد'
     url: https://archive.org/download/WAQ60017/hqum4.pdf
 - slug: hashya-albajwry-ala-abn-qasm-alghzy
   kind: book

@@ -344,15 +344,13 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'مقدمة التحقيق'
-    url: https://archive.org/download/fp9666_202505/01_9666p.pdf
-  - label: 'الجزء الأول: ذكر النسب الذكي - إسلام عامر بن فهيرة'
+  - label: 'الجزء 1: ذكر النسب الذكي - إسلام عامر بن فهيرة'
     url: https://archive.org/download/fp9666_202505/01_9666.pdf
-  - label: 'الجزء الثاني: مبادأة رسول الله صلى الله عليه وسلم قومه - المرجومة من اليهود'
+  - label: 'الجزء 2: مبادأة رسول الله صلى الله عليه وسلم قومه - المرجومة من اليهود'
     url: https://archive.org/download/fp9666_202505/02_9667.pdf
-  - label: 'الجزء الثالث: ذكر نصارى نجران - غزوة بني لحيان'
+  - label: 'الجزء 3: ذكر نصارى نجران - غزوة بني لحيان'
     url: https://archive.org/download/fp9666_202505/03_9668.pdf
-  - label: 'الجزء الرابع: غزوة ذي قرد - وفاة رسول الله صلى الله عليه وسلم'
+  - label: 'الجزء 4: غزوة ذي قرد - وفاة رسول الله صلى الله عليه وسلم'
     url: https://archive.org/download/fp9666_202505/04_9669.pdf
 - slug: zad-almaad-fy-hdy-khyr-alabad
   kind: book
@@ -385,13 +383,13 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول: من قبل مولده - بيعة العقبة الثانية'
+  - label: 'الجزء 1: من قبل مولده - بيعة العقبة الثانية'
     url: https://archive.org/download/FP146058/01_146058.pdf
-  - label: 'الجزء الثاني: الهجرة - غزوة حمراء الأسد'
+  - label: 'الجزء 2: الهجرة - غزوة حمراء الأسد'
     url: https://archive.org/download/FP146058/02_146059.pdf
-  - label: 'الجزء الثالث: ما قبل غزوة الخندق - ذات السلاسل'
+  - label: 'الجزء 3: ما قبل غزوة الخندق - ذات السلاسل'
     url: https://archive.org/download/FP146058/03_146060.pdf
-  - label: 'الجزء الرابع: فتح مكة - الوفاة'
+  - label: 'الجزء 4: فتح مكة - الوفاة'
     url: https://archive.org/download/FP146058/04_146061.pdf
 - slug: sbl-alhda-walrshad-fy-syra-khyr-alabad
   kind: book
@@ -400,31 +398,29 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'المقدمة'
-    url: https://archive.org/download/FP39848/01_39849P.pdf
-  - label: 'الجزء الأول: بعض الفضائل والآيات الواقعة قبل مولده - أسمائه وكناه'
+  - label: 'الجزء 1: بعض الفضائل والآيات الواقعة قبل مولده - أسمائه وكناه'
     url: https://archive.org/download/FP39848/01_39849.pdf
-  - label: 'الجزء الثاني: صفة جسده الشريف - بعض الأمور الكائنة بعد بعثته صلى الله عليه وسلم'
+  - label: 'الجزء 2: صفة جسده الشريف - بعض الأمور الكائنة بعد بعثته صلى الله عليه وسلم'
     url: https://archive.org/download/FP39848/02_39850.pdf
-  - label: 'الجزء الثالث: معراجه - بعض أمور دارت بين رسول الله وبين اليهود والمنافقين ونزول صدر من سورة البقرة وغيره من القرآن في ذلك'
+  - label: 'الجزء 3: معراجه - بعض أمور دارت بين رسول الله وبين اليهود والمنافقين ونزول صدر من سورة البقرة وغيره من القرآن في ذلك'
     url: https://archive.org/download/FP39848/03_39851.pdf
-  - label: 'الجزء الرابع: جماع أبواب المغازى التى غزا فيها رسول الله صلى الله عليه وسلم بنفسه الكريمة'
+  - label: 'الجزء 4: جماع أبواب المغازى التى غزا فيها رسول الله صلى الله عليه وسلم بنفسه الكريمة'
     url: https://archive.org/download/FP39848/04_39852.pdf
-  - label: 'الجزء الخامس: تابع جماع أبواب المغازى التى غزا فيها رسول الله صلى الله عليه وسلم بنفسه الكريمة'
+  - label: 'الجزء 5: تابع جماع أبواب المغازى التى غزا فيها رسول الله صلى الله عليه وسلم بنفسه الكريمة'
     url: https://archive.org/download/FP39848/05_1941.pdf
-  - label: 'الجزء السادس: سراياه وبعوثه - بعض الوفود إليه'
+  - label: 'الجزء 6: سراياه وبعوثه - بعض الوفود إليه'
     url: https://archive.org/download/FP39848/06_39852.pdf
-  - label: 'الجزء السابع: صفاته المعنوية - سيرته في السفر والرجوع منه'
+  - label: 'الجزء 7: صفاته المعنوية - سيرته في السفر والرجوع منه'
     url: https://archive.org/download/FP39848/07_39853.pdf
-  - label: 'الجزء الثامن: في الطهارة للصلاة - أذكاره ودعواته'
+  - label: 'الجزء 8: في الطهارة للصلاة - أذكاره ودعواته'
     url: https://archive.org/download/FP39848/08_39854.pdf
-  - label: 'الجزء التاسع: في المعاملات وما يلحق بها - معجزاته السماوية'
+  - label: 'الجزء 9: في المعاملات وما يلحق بها - معجزاته السماوية'
     url: https://archive.org/download/FP39848/09_39855.pdf
-  - label: 'الجزء العاشر: في المياه وعذوبة ما كان منها مالحا - موازاة الأنبياء في فضائلهم بفضائل نبينا صلى الله عليه وسلم'
+  - label: 'الجزء 10: في المياه وعذوبة ما كان منها مالحا - موازاة الأنبياء في فضائلهم بفضائل نبينا صلى الله عليه وسلم'
     url: https://archive.org/download/FP39848/10_39856.pdf
-  - label: 'الجزء الحادي عشر: خصائصه - أعمامه وعماته وأولادهم وأخواله'
+  - label: 'الجزء 11: خصائصه - أعمامه وعماته وأولادهم وأخواله'
     url: https://archive.org/download/FP39848/11_39857.pdf
-  - label: 'الجزء الثاني عشر: ذكر أزواجه - ما يخصه من الأمور الدنيوية وما يطرأ عليه من العوارض البشرية وكذا سائر الأنبياء'
+  - label: 'الجزء 12: ذكر أزواجه - ما يخصه من الأمور الدنيوية وما يطرأ عليه من العوارض البشرية وكذا سائر الأنبياء'
     url: https://archive.org/download/FP39848/12_39858.pdf
 - slug: albdaya-walnhaya-alsyra-alnbwya
   kind: book
@@ -433,54 +429,50 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول : بدء الخلق - قصة ذي الكفل'
+  - label: 'الجزء 1: بدء الخلق - قصة ذي الكفل'
     url: https://archive.org/download/fp41905_202501/bn01.pdf
   - label: 'مقدمة التحقيق'
     url: https://archive.org/download/fp41905_202501/bn01p.pdf
-  - label: 'الجزء الثاني : ذكر أمم - أصحاب الأيلة'
+  - label: 'الجزء 2: ذكر أمم - أصحاب الأيلة'
     url: https://archive.org/download/fp41905_202501/bn02.pdf
-  - label: 'الجزء الثالث : لقمان - بدء السيرة البنوية'
+  - label: 'الجزء 3: لقمان - بدء السيرة البنوية'
     url: https://archive.org/download/fp41905_202501/bn03.pdf
-  - label: 'الجزء الرابع : بدء الوحي - 1 هـ'
+  - label: 'الجزء 4: بدء الوحي - 1 هـ'
     url: https://archive.org/download/fp41905_202501/bn04.pdf
-  - label: 'الجزء الخامس : 2 هـ - 4 هـ'
+  - label: 'الجزء 5: 2 هـ - 4 هـ'
     url: https://archive.org/download/fp41905_202501/bn05.pdf
-  - label: 'الجزء السادس : 5 هـ - 8 هـ'
+  - label: 'الجزء 6: 5 هـ - 8 هـ'
     url: https://archive.org/download/fp41905_202501/bn06.pdf
-  - label: 'الجزء السابع : 8 هـ - 10 هـ'
+  - label: 'الجزء 7: 8 هـ - 10 هـ'
     url: https://archive.org/download/fp41905_202501/bn07.pdf
-  - label: 'الجزء الثامن : 11 هـ - الشمائل ودلائل النبوة'
+  - label: 'الجزء 8: 11 هـ - الشمائل ودلائل النبوة'
     url: https://archive.org/download/fp41905_202501/bn08.pdf
-  - label: 'الجزء التاسع : 11 - 15 هـ'
+  - label: 'الجزء 9: 11 - 15 هـ'
     url: https://archive.org/download/fp41905_202501/bn09.pdf
-  - label: 'الجزء العاشر : 16 - 40 هـ'
+  - label: 'الجزء 10: 16 - 40 هـ'
     url: https://archive.org/download/fp41905_202501/bn10.pdf
-  - label: 'الجزء الحادي عشر : 40 - 65 هـ'
+  - label: 'الجزء 11: 40 - 65 هـ'
     url: https://archive.org/download/fp41905_202501/bn11.pdf
-  - label: 'الجزء الثاني عشر : 66 - 102 هـ'
+  - label: 'الجزء 12: 66 - 102 هـ'
     url: https://archive.org/download/fp41905_202501/bn12.pdf
-  - label: 'الجزء الثالث عشر : 103 - 191 هـ'
+  - label: 'الجزء 13: 103 - 191 هـ'
     url: https://archive.org/download/fp41905_202501/bn13.pdf
-  - label: 'الجزء الرابع عشر : 191 - 310 هـ'
+  - label: 'الجزء 14: 191 - 310 هـ'
     url: https://archive.org/download/fp41905_202501/bn14.pdf
-  - label: 'الجزء الخامس عشر : 311 - 456 هـ'
+  - label: 'الجزء 15: 311 - 456 هـ'
     url: https://archive.org/download/fp41905_202501/bn15.pdf
-  - label: 'الجزء السادس عشر : 457 - 605 هـ'
+  - label: 'الجزء 16: 457 - 605 هـ'
     url: https://archive.org/download/fp41905_202501/bn16.pdf
-  - label: 'الجزء السابع عشر : 606 - 700 هـ'
+  - label: 'الجزء 17: 606 - 700 هـ'
     url: https://archive.org/download/fp41905_202501/bn17.pdf
-  - label: 'الجزء الثامن عشر : 701 - 768 هـ'
+  - label: 'الجزء 18: 701 - 768 هـ'
     url: https://archive.org/download/fp41905_202501/bn18.pdf
-  - label: 'النهاية في الفتن والملاحم: الجزء التاسع عشر : خبر أبلة - الميزان'
+  - label: 'الجزء 19: النهاية في الفتن والملاحم: خبر أبلة - الميزان'
     url: https://archive.org/download/fp41905_202501/bn19.pdf
-  - label: 'مقدمة مجلد 19'
-    url: https://archive.org/download/fp41905_202501/bn19p.pdf
-  - label: 'مجلد 20الجزء العشرون : العرض - آخر الكتاب'
+  - label: 'مجلد 20: العرض - آخر الكتاب'
     url: https://archive.org/download/fp41905_202501/bn20.pdf
-  - label: 'الجزء الحادي والعشرون: الفهارس'
+  - label: 'الجزء 21: الفهارس'
     url: https://archive.org/download/fp41905_202501/bn21.pdf
-  - label: 'مقدمة مجلد 21'
-    url: https://archive.org/download/fp41905_202501/bn21p.pdf
 - slug: fqh-alsyra
   kind: book
   title: فقه السيرة

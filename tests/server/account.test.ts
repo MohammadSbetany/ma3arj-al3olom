@@ -1,34 +1,68 @@
-import { describe, expect, it } from "vitest";
-import { deleteAccount, saveName, signInEmail, signInGoogle, signInLocal, signOut } from "@/app/actions";
-import { getUser, LOCAL_COOKIE } from "@/lib/auth";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { deleteAccount, saveName, signOut } from "@/app/actions";
+import { GET as callback } from "@/app/auth/callback/route";
+import { GET as start } from "@/app/auth/google/route";
+import { getUser, localAccount } from "@/lib/auth";
 import { m } from "@/lib/i18n";
 import { request } from "../request";
-import { form, one, signIn, withDatabase } from "./helpers";
+import { form, get, one, signIn, withDatabase } from "./helpers";
 
+vi.mock("@/lib/env", async (load) => ({
+  ...(await load<object>()), canLogin: true,
+  google: { id: "my-app", secret: "s", authUrl: "https://accounts.google.com/auth", tokenUrl: "https://google.test/token" },
+}));
 withDatabase();
-const enter = (name: string, next = "") => signInLocal(form({ name, next }));
+afterEach(() => vi.unstubAllGlobals());
 
-describe("signing in on this computer", () => {
-  it("remembers the learner and goes where they were going", async () => {
-    await expect(enter("طالب علم", "/account")).rejects.toThrow("REDIRECT /account");
-    expect(request.cookies.get(LOCAL_COOKIE)).toMatch(/^[0-9a-f-]{36}$/);
-    expect(await getUser()).toMatchObject({ name: "طالب علم" });
+const claims = { iss: "https://accounts.google.com", aud: "my-app", exp: 4e9, email: "Talib@gmail.com", email_verified: true };
+const token = (c: object) => Response.json({ id_token: `a.${Buffer.from(JSON.stringify(c)).toString("base64url")}.b` });
+const place = (r: Response) => r.headers.get("location")!;
+type Login = { next?: string; answer?: () => Response | Promise<Response>; state?: string; code?: string };
+/** Presses the button, and returns with what Google answers. */
+async function login({ next = "", answer = () => token(claims), state, code = "c0de" }: Login = {}) {
+  const asked = new URL(place(await start(get(`/auth/google?next=${encodeURIComponent(next)}`))));
+  const sent = vi.fn<(url: string, init: { body: URLSearchParams }) => Promise<Response>>(async () => answer());
+  vi.stubGlobal("fetch", sent);
+  const back = place(await callback(get(`/auth/callback?code=${code}&state=${state ?? asked.searchParams.get("state")}`)));
+  return { asked, sent, back };
+}
+
+describe("logging in with Google on this computer", () => {
+  it("makes the account at the first login, waits for a name, and finds it again", async () => {
+    const { asked, sent, back } = await login({ next: "/account" });
+    expect(asked.origin).toBe("https://accounts.google.com");
+    expect(Object.fromEntries(asked.searchParams)).toMatchObject({ client_id: "my-app", redirect_uri: "http://app.test/auth/callback", scope: "openid email", code_challenge_method: "S256" });
+    expect(Object.fromEntries(sent.mock.calls[0][1].body)).toMatchObject({ code: "c0de", client_secret: "s", redirect_uri: "http://app.test/auth/callback" });
+    expect(back).toBe("http://app.test/account");
+    expect(request.cookies.has("maarij_google")).toBe(false);
+    const user = await getUser();
+    expect(user).toEqual({ id: expect.stringMatching(/^[0-9a-f-]{36}$/), name: null });
+    await saveName(form({ name: " طالب علم " }));
+    request.cookies.clear();
+    await login();
+    expect(await getUser()).toEqual({ id: user!.id, name: "طالب علم" });
   });
   it("never leaves the site", async () => {
-    for (const next of ["//evil.example", "/\\evil.example", "https://evil.example", ""]) await expect(enter("طالب علم", next)).rejects.toThrow(/^REDIRECT \/$/);
+    for (const next of ["//evil.example", "/\\evil.example", "https://evil.example", ""]) expect((await login({ next })).back).toBe("http://app.test/");
   });
-  it("the same name is the same account, and a changed name is kept", async () => {
-    const id = await signIn("زائر");
+  it("refuses an answer that is not for this browser, this app or a confirmed address", async () => {
+    const no = "http://app.test/login?failed=1";
+    expect((await login({ state: "other" })).back).toBe(no);
+    expect((await login({ code: "" })).back).toBe(no);
+    for (const wrong of [{ aud: "another-app" }, { iss: "https://evil.example" }, { exp: 1 }, { email_verified: false }, { email: "x" }])
+      expect((await login({ answer: () => token({ ...claims, ...wrong }) })).back, JSON.stringify(wrong)).toBe(no);
+    expect((await login({ answer: () => new Response("", { status: 400 }) })).back).toBe(no);
+    expect((await login({ answer: () => Promise.reject(new Error("offline")) })).back).toBe(no);
+    request.cookies.clear();
+    expect(place(await callback(get("/auth/callback?code=1&state=1")))).toBe(no);
+    expect(await getUser()).toBeNull();
+  });
+  it("one address is one account, and a name is never emptied", async () => {
+    expect(await localAccount("A@gmail.com")).toBe(await localAccount("a@gmail.com"));
+    await signIn("زائر");
     await saveName(form({ name: "اسم جديد" }));
-    expect(await signIn("زائر")).toBe(id);
+    for (const name of [" ", "ا"]) await saveName(form({ name }));
     expect((await getUser())?.name).toBe("اسم جديد");
-    await saveName(form({ name: " " }));
-    expect((await getUser())?.name).toBeNull();
-  });
-  it("refuses a name that is too short, and email or Google without Supabase", async () => {
-    await expect(enter("ا")).rejects.toThrow("/login?failed=1");
-    await expect(signInEmail(form({}))).rejects.toThrow("/login?failed=1");
-    await expect(signInGoogle(form({}))).rejects.toThrow("/login?failed=1");
   });
 });
 
@@ -37,7 +71,13 @@ describe("leaving", () => {
     await signIn("خارج");
     await expect(signOut()).rejects.toThrow(/^REDIRECT \/$/);
     expect(await getUser()).toBeNull();
-    await saveName(form({ name: "x" }));
+    await saveName(form({ name: "اسم" }));
+  });
+  it("treats a forged cookie as a guest", async () => {
+    for (const v of ["x", "00000000-0000-4000-8000-000000000000"]) {
+      request.cookies.set("maarij_local_user", v);
+      expect(await getUser()).toBeNull();
+    }
   });
   it("deletes the account only after the word is typed", async () => {
     await expect(deleteAccount(form({}))).rejects.toThrow("REDIRECT /login");

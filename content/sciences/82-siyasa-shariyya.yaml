@@ -192,8 +192,6 @@ resources:
   links:
   - label: 'الكتاب'
     url: https://archive.org/download/waq97060/97060.pdf
-  - label: 'المقدمة'
-    url: https://archive.org/download/waq97060/97060p.pdf
 - slug: alahkam-alsltanya
   kind: book
   title: الأحكام السلطانية
@@ -203,8 +201,6 @@ resources:
   links:
   - label: 'الكتاب'
     url: https://archive.org/download/WAQ8580/8580.pdf
-  - label: 'مقدمة'
-    url: https://archive.org/download/WAQ8580/8580p.pdf
 - slug: ghyath-alamm-fy-altyath-alzlm
   kind: book
   title: غياث الأمم في التياث الظلم

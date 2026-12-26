@@ -1,5 +1,4 @@
 import { describe, expect, it, vi } from "vitest";
-import { GET as exportData } from "@/app/api/account/export/route";
 import { GET as pages } from "@/app/api/books/[slug]/pages/route";
 import { GET as pdf } from "@/app/api/books/[slug]/pdf/route";
 import { GET as searchBook } from "@/app/api/books/[slug]/search/route";
@@ -7,7 +6,6 @@ import { GET as transcript } from "@/app/api/lessons/[id]/transcript/route";
 import { POST as progress } from "@/app/api/progress/route";
 import { POST as report } from "@/app/api/reports/route";
 import { loadProgress } from "@/lib/user-progress";
-import { request } from "../request";
 import { BOOK, get, hostBook, LINKED, one, params, post, signIn, transcribedLesson, withDatabase } from "./helpers";
 
 withDatabase();
@@ -157,28 +155,5 @@ describe("reports", () => {
     expect((await send({ kind: "rights", resourceId: hidden.id })).status).toBe(404);
     for (let i = 0; i < 10; i++) await send({ kind: "nope" });
     expect((await send({ kind: "rights" })).status).toBe(429);
-  });
-});
-
-describe("downloading my data", () => {
-  it("needs an account and holds only its own rows", async () => {
-    expect((await exportData()).status).toBe(401);
-    const { id } = await lesson();
-    const other = await signIn("غيري");
-    await progress(post("/api/progress", { entries: [{ type: "enroll", id: 5 }] }));
-    const me = await signIn("أنا");
-    await progress(post("/api/progress", { entries: [{ type: "lesson", id, position: 7, watched: [], done: false, at: Date.now() }] }));
-    const r = await exportData();
-    expect(r.headers.get("content-disposition")).toContain("attachment");
-    const text = await r.text();
-    expect(JSON.parse(text).lesson_progress).toHaveLength(1);
-    expect(text).toContain(me);
-    expect(text).not.toContain(other);
-  });
-  it("treats a forged cookie as a guest", async () => {
-    for (const v of ["x", "00000000-0000-4000-8000-000000000000"]) {
-      request.cookies.set("maarij_local_user", v);
-      expect((await exportData()).status).toBe(401);
-    }
   });
 });

@@ -56,17 +56,15 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'المقدمة'
-    url: https://archive.org/download/fp8383_202503/01_8383p.pdf
-  - label: 'الجزء الأول: الفاتحة - آل عمران'
+  - label: 'الجزء 1: الفاتحة - آل عمران'
     url: https://archive.org/download/fp8383_202503/01_8383.pdf
-  - label: 'الجزء الثاني: النساء - التوبة'
+  - label: 'الجزء 2: النساء - التوبة'
     url: https://archive.org/download/fp8383_202503/02_8384.pdf
-  - label: 'الجزء الثالث: يونس - الحج'
+  - label: 'الجزء 3: يونس - الحج'
     url: https://archive.org/download/fp8383_202503/03_8385.pdf
-  - label: 'الجزء الرابع: المؤمنون - الأحقاف'
+  - label: 'الجزء 4: المؤمنون - الأحقاف'
     url: https://archive.org/download/fp8383_202503/04_8386.pdf
-  - label: 'الجزء الخامس: محمد - الناس'
+  - label: 'الجزء 5: محمد - الناس'
     url: https://archive.org/download/fp8383_202503/005_8387.pdf
 - slug: alqamws-alwjyz-lmaany-klmat-alqran-alkrym
   kind: book

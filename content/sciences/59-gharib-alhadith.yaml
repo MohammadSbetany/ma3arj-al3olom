@@ -78,8 +78,6 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'المقدمة'
-    url: https://archive.org/download/waq72577/01_72577p.pdf
   - label: 'مجلد 1'
     url: https://archive.org/download/waq72577/01_72577.pdf
   - label: 'مجلد 2'
@@ -91,11 +89,11 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول: الألف - الدال'
+  - label: 'الجزء 1: الألف - الدال'
     url: https://archive.org/download/FP15257/01_15257.pdf
-  - label: 'الجزء الثاني: الذال - عط'
+  - label: 'الجزء 2: الذال - عط'
     url: https://archive.org/download/FP15257/02_15258.pdf
-  - label: 'الجزء الثالث: عظ - نظ'
+  - label: 'الجزء 3: عظ - نظ'
     url: https://archive.org/download/FP15257/03_15259.pdf
-  - label: 'الجزء الرابع: نع - الياء'
+  - label: 'الجزء 4: نع - الياء'
     url: https://archive.org/download/FP15257/04_15260.pdf

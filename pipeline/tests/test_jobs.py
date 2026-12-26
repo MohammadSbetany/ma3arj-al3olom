@@ -165,6 +165,19 @@ def test_every_book_opens_as_a_file_unless_it_is_listed_for_review():
     assert pages == listed
 
 
+def test_each_volume_has_its_own_number():
+    for d in common.load_sciences():
+        for r in d["resources"]:
+            links = r.get("links") or []
+            if r["kind"] != "book" or len(links) < 2:
+                continue
+            names = [x["label"].split(":")[0].strip() for x in links]
+            numbered = [n for n in names if re.fullmatch(r"(ج|مجلد|المجلد|الجزء) ?\d+", n)]
+            if r["slug"] != "mjmwa-alftawa":  # its volumes are printed in several parts
+                assert len(numbered) == len(set(numbered)), (r["slug"], names)
+            assert "غلاف" not in " ".join(names), r["slug"]
+
+
 # ---------- YouTube ----------
 
 def test_youtube_keeps_order_and_marks_what_is_gone(monkeypatch, tmp_path):

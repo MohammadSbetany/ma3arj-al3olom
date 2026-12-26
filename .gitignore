@@ -51,3 +51,6 @@ __pycache__/
 !.env.example
 /evals/results/
 .coverage
+
+# private notes
+/notes.txt

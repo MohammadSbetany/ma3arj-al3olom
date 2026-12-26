@@ -150,8 +150,6 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'مقدمة'
-    url: https://archive.org/download/fp78578_202507/01_78578p.pdf
   - label: 'مجلد 1'
     url: https://archive.org/download/fp78578_202507/01_78578.pdf
   - label: 'مجلد 2'

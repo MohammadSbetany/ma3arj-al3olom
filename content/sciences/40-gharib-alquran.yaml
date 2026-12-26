@@ -130,13 +130,13 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول: الألف - الخاء'
+  - label: 'الجزء 1: الألف - الخاء'
     url: https://archive.org/download/fp34835_202503/01_34835.pdf
-  - label: 'الجزء الثاني: الدال - الطاء'
+  - label: 'الجزء 2: الدال - الطاء'
     url: https://archive.org/download/fp34835_202503/02_34836.pdf
-  - label: 'الجزء الثالث: الظاء - الكاف'
+  - label: 'الجزء 3: الظاء - الكاف'
     url: https://archive.org/download/fp34835_202503/03_34837.pdf
-  - label: 'الجزء الرابع: اللام - الياء'
+  - label: 'الجزء 4: اللام - الياء'
     url: https://archive.org/download/fp34835_202503/04_34838.pdf
 - slug: almajm-alashtqaqy-almwsl-lalfaz-alqran-alkrym
   kind: book

@@ -2,11 +2,11 @@ import "server-only";
 import { cookies } from "next/headers";
 import { cache } from "react";
 import { asService, asVisitor } from "./db";
-import { hasSupabase, isLocalMode } from "./env";
+import { hasSupabase, isLocalMode, LOCAL_COOKIE } from "./env";
 import { supabaseServer } from "./supabase";
 
+/** A new account has no name until the learner writes one. */
 export type User = { id: string; name: string | null };
-export const LOCAL_COOKIE = "maarij_local_user";
 
 async function userId(): Promise<string | null> {
   if (hasSupabase) {
@@ -27,16 +27,10 @@ export const getUser = cache(async (): Promise<User | null> => {
   return p ? { id, name: p.display_name } : null;
 });
 
-/** Local mode only: a named user without a password, on the owner's own computer. */
-export async function localSignIn(name: string): Promise<string> {
+/** Local mode only: the account of an address that Google has confirmed, made at the first login. */
+export async function localAccount(email: string): Promise<string> {
   if (!isLocalMode) throw new Error("local sign-in is disabled");
-  return asService(async (q) => {
-    const key = name.trim().toLowerCase().replace(/[@\s]+/g, "-").slice(0, 60);
-    const email = `${key}@local`;
-    const [u] = await q<{ id: string }>(
-      "insert into auth.users (email) values ($1) on conflict (email) do update set email = excluded.email returning id", [email]);
-    // a new profile is named after the email; keep a name the learner chose later
-    await q("update profiles set display_name = $2 where user_id = $1 and coalesce(display_name, '') in ('', $3)", [u.id, name.trim().slice(0, 60), key]);
-    return u.id;
-  });
+  const [u] = await asService((q) => q<{ id: string }>(
+    "insert into auth.users (email) values ($1) on conflict (email) do update set email = excluded.email returning id", [email.toLowerCase()]));
+  return u.id;
 }

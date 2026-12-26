@@ -1,12 +1,11 @@
 // @vitest-environment jsdom
-import { act, fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { act, cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { describe, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import ErrorPage from "@/app/error";
 import { Answer } from "@/components/answer";
 import { AskSheet } from "@/components/ask-sheet";
 import { AssistantPanel } from "@/components/assistant-panel";
-import { BackButton } from "@/components/back-button";
 import { Providers } from "@/components/providers";
 import { ReportDialog } from "@/components/report-dialog";
 import { SiteHeader } from "@/components/site-header";
@@ -20,32 +19,72 @@ withPage();
 const button = (name: string | RegExp) => screen.getByRole("button", { name });
 
 describe("the return button", () => {
-  const history = (canGoBack: boolean) => vi.stubGlobal("navigation", Object.assign(new EventTarget(), { canGoBack }));
-  it("goes to the previous page, or home when there is none", () => {
-    router.pathname = "/science/nahw";
-    history(true);
-    const { unmount } = render(<BackButton />);
+  /** Opens a tab at the given pages, one after the other. */
+  async function open(...paths: string[]) {
+    vi.resetModules();
+    const { BackButton } = await import("@/components/back-button");
+    const { canGoBack } = await import("@/lib/client/trail");
+    router.pathname = paths[0];
+    const view = render(<BackButton />);
+    const go = (to: string, pop = false) => {
+      window.history.replaceState(null, "", to);
+      if (pop) window.dispatchEvent(new PopStateEvent("popstate"));
+      router.pathname = to;
+      view.rerender(<BackButton />);
+    };
+    paths.slice(1).forEach((p) => go(p));
+    return { ...view, go, canGoBack };
+  }
+  beforeEach(() => sessionStorage.clear());
+  afterEach(() => vi.restoreAllMocks());
+
+  it("goes to the previous page of the app, in every browser", async () => {
+    await open("/", "/science/nahw", "/learn/lesson/1");
     fireEvent.click(button(m.nav.back));
-    unmount();
-    history(false);
-    render(<BackButton />);
-    fireEvent.click(button(m.nav.back));
-    expect(router.calls).toEqual(["back", "push /"]);
+    expect(router.calls).toEqual(["back"]);
   });
-  it("is on the home page only when there is somewhere to return to", () => {
-    history(false);
-    const { container, unmount } = render(<BackButton />);
-    expect(container.innerHTML).toBe("");
-    unmount();
-    history(true);
-    render(<BackButton />);
-    expect(button(m.nav.back)).toBeTruthy();
-  });
-  it("works in a browser without the navigation interface", () => {
-    router.pathname = "/about";
-    render(<BackButton />);
+  it("leads from a page opened directly to its section, or home", async () => {
+    await open("/learn/lesson/1");
+    const link = document.createElement("a");
+    link.setAttribute("href", "/science/nahw?stage=2");
+    link.dataset.up = "";
+    document.body.append(link);
     fireEvent.click(button(m.nav.back));
-    expect(router.calls).toEqual(["push /"]);
+    link.remove();
+    fireEvent.click(button(m.nav.back));
+    expect(router.calls).toEqual(["push /science/nahw?stage=2", "push /"]);
+  });
+  it("is hidden on the home page once everything was walked back", async () => {
+    const { container, go, canGoBack } = await open("/", "/about");
+    go("/", true);
+    expect([canGoBack(), container.innerHTML]).toEqual([false, ""]);
+    go("/about", true);
+    go("/");
+    // a link inside the page is not a step back
+    go("/", true);
+    go("/about");
+    expect(JSON.parse(sessionStorage.getItem("maarij.trail")!)).toEqual(["/", "/about", "/", "/about"]);
+  });
+  it("remembers across a reload, but starts anew when coming from another site", async () => {
+    const back = async (type: string, referrer: string, kept = '["/","/science/nahw"]') => {
+      sessionStorage.setItem("maarij.trail", kept);
+      Object.defineProperty(performance, "getEntriesByType", { configurable: true, value: () => [{ type }] });
+      vi.spyOn(document, "referrer", "get").mockReturnValue(referrer);
+      const { unmount, canGoBack } = await open("/learn/lesson/1");
+      unmount();
+      return canGoBack();
+    };
+    expect(await back("reload", "")).toBe(true);
+    sessionStorage.setItem("maarij.trail", '["/","/learn/lesson/1"]');
+    await open("/learn/lesson/1");
+    fireEvent.click(button(m.nav.back));
+    expect(router.calls).toEqual(["back"]);
+    cleanup();
+    expect(await back("navigate", `${location.origin}/science/nahw`)).toBe(true);
+    expect(await back("navigate", "https://www.google.com/")).toBe(false);
+    expect(await back("navigate", "")).toBe(false);
+    expect(await back("reload", "", "{")).toBe(false);
+    expect(await back("reload", "", "5")).toBe(false);
   });
 });
 

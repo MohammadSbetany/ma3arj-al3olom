@@ -12,13 +12,10 @@ export default async function Account() {
     <div className="wrap max-w-xl py-8">
       <h1 className="text-2xl font-bold">{m.account.title}</h1>
       <form action={saveName} className="mt-5 flex items-end gap-2">
-        <label className="grid flex-1 gap-1">{m.account.name}<input name="name" defaultValue={user.name ?? ""} maxLength={60} className="field" /></label>
+        <label className="grid flex-1 gap-1">{m.account.name}<input name="name" defaultValue={user.name ?? ""} required minLength={2} maxLength={60} className="field" /></label>
         <button className="btn-line">{m.account.save}</button>
       </form>
-      <div className="mt-5 flex flex-wrap gap-2">
-        <a href="/api/account/export" className="btn-line">{m.account.export}</a>
-        <form action={signOut}><button className="btn-line">{m.nav.logout}</button></form>
-      </div>
+      <form action={signOut} className="mt-5"><button className="btn-line">{m.nav.logout}</button></form>
       <form action={deleteAccount} className="mt-10 grid gap-3 border-t border-line pt-5">
         <h2 className="text-lg">{m.account.delete}</h2>
         <p className="text-soft">{m.account.deleteNote}</p>

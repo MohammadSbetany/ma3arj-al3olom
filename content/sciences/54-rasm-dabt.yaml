@@ -213,8 +213,6 @@ resources:
   links:
   - label: 'مجلد 1'
     url: https://archive.org/download/waq62816/01_62816.pdf
-  - label: 'التقديم'
-    url: https://archive.org/download/waq62816/01_62816p.pdf
   - label: 'المجلدات من 2 إلى 5'
     url: https://archive.org/download/waq62816/02_62817.pdf
 - slug: alnsayj-alhsan-fy-ad-ay-alqran

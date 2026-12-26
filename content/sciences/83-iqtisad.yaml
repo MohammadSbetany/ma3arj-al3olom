@@ -482,8 +482,6 @@ resources:
   links:
   - label: 'الكتاب'
     url: https://archive.org/download/waq28238/28238.pdf
-  - label: 'مقدمة التحقيق'
-    url: https://archive.org/download/waq28238/28238p.pdf
 - slug: almnfaa-fy-alqrd
   kind: book
   title: المنفعة في القرض

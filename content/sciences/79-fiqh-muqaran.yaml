@@ -204,13 +204,13 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول: الطهارة - الصلاة'
+  - label: 'الجزء 1: الطهارة - الصلاة'
     url: https://archive.org/download/fp130577_20250520/01_130577.pdf
-  - label: 'الجزء الثاني: الزكاة - الصوم - الحج'
+  - label: 'الجزء 2: الزكاة - الصوم - الحج'
     url: https://archive.org/download/fp130577_20250520/02_130578.pdf
-  - label: 'الجزء الثالث: البيوع - الضمان'
+  - label: 'الجزء 3: البيوع - الضمان'
     url: https://archive.org/download/fp130577_20250520/03_159413.pdf
-  - label: 'الجزء الرابع: الوكالة - مسائل من قسمة الغنائم والصدقات'
+  - label: 'الجزء 4: الوكالة - مسائل من قسمة الغنائم والصدقات'
     url: https://archive.org/download/fp130577_20250520/04_159414.pdf
 - slug: alnkt-fy-almsayl-almkhtlf-fyha-byn-alshafay-waby
   kind: book
@@ -233,21 +233,21 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'المجلد الأول: الطهارة * المسألة (1-50) * 1-1039'
+  - label: 'المجلد 1: الطهارة * المسألة (1-50) * 1-1039'
     url: https://archive.org/download/fp159794_202503/01_159794.pdf
-  - label: 'المجلد الثاني: الصلاة * المسألة (51-85) * 1040-1987'
+  - label: 'المجلد 2: الصلاة * المسألة (51-85) * 1040-1987'
     url: https://archive.org/download/fp159794_202503/02_159795.pdf
-  - label: 'المجلد الثالث: تابع الصلاة * المسألة (86-157) * 1988-2734'
+  - label: 'المجلد 3: تابع الصلاة * المسألة (86-157) * 1988-2734'
     url: https://archive.org/download/fp159794_202503/03_159796.pdf
-  - label: 'المجلد الرابع: الجمعة-الزكاة * مسألة (158-235) * 2735-3462'
+  - label: 'المجلد 4: الجمعة-الزكاة * مسألة (158-235) * 2735-3462'
     url: https://archive.org/download/fp159794_202503/04_159797.pdf
-  - label: 'المجلد الخامس: الصوم-قسم الصدقات * المسألة (236-425) * 3463-3953'
+  - label: 'المجلد 5: الصوم-قسم الصدقات * المسألة (236-425) * 3463-3953'
     url: https://archive.org/download/fp159794_202503/05_159798.pdf
-  - label: 'المجلد السادس: النكاح-الجراح * المسألة (426 -508) * 3954-4853'
+  - label: 'المجلد 6: النكاح-الجراح * المسألة (426 -508) * 3954-4853'
     url: https://archive.org/download/fp159794_202503/06_159799.pdf
-  - label: 'المجلد السابع: الديات-العتق والولاء والمدبر والكتابة * المسألة (509-615) * 4854-5695'
+  - label: 'المجلد 7: الديات-العتق والولاء والمدبر والكتابة * المسألة (509-615) * 4854-5695'
     url: https://archive.org/download/fp159794_202503/07_159800.pdf
-  - label: 'المجلد الثامن: الفهارس العلمية'
+  - label: 'المجلد 8: الفهارس العلمية'
     url: https://archive.org/download/fp159794_202503/08_159801.pdf
 - slug: thsyn-almakhdh
   kind: book
@@ -285,9 +285,9 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'المجلد الأول'
+  - label: 'المجلد 1'
     url: https://archive.org/download/FPraumekam/raumekam_01.pdf
-  - label: 'المجلد الثاني'
+  - label: 'المجلد 2'
     url: https://archive.org/download/FPraumekam/raumekam_02.pdf
 - slug: alfqh-almysr
   kind: book
@@ -373,25 +373,25 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول: الطهارة - الصلاة'
+  - label: 'الجزء 1: الطهارة - الصلاة'
     url: https://archive.org/download/waq75041/01_75041.pdf
-  - label: 'الجزء الثاني: تابع الصلاة - الصوم'
+  - label: 'الجزء 2: تابع الصلاة - الصوم'
     url: https://archive.org/download/waq75041/02_75042.pdf
-  - label: 'الجزء الثالث: الاعتكاف - النكاح'
+  - label: 'الجزء 3: الاعتكاف - النكاح'
     url: https://archive.org/download/waq75041/03_75043.pdf
-  - label: 'الجزء الرابع: الأيمان - الطلاق'
+  - label: 'الجزء 4: الأيمان - الطلاق'
     url: https://archive.org/download/waq75041/04_75044.pdf
-  - label: 'الجزء الخامس: الظهار - الإجارة'
+  - label: 'الجزء 5: الظهار - الإجارة'
     url: https://archive.org/download/waq75041/05_75045.pdf
-  - label: 'الجزء السادس: تابع الإجارة - البيوع'
+  - label: 'الجزء 6: تابع الإجارة - البيوع'
     url: https://archive.org/download/waq75041/06_75046.pdf
-  - label: 'الجزء السابع: تابع البيوع - الشركة'
+  - label: 'الجزء 7: تابع البيوع - الشركة'
     url: https://archive.org/download/waq75041/07_75047.pdf
-  - label: 'الجزء الثامن: المضاربة - الدعوى'
+  - label: 'الجزء 8: المضاربة - الدعوى'
     url: https://archive.org/download/waq75041/08_75048.pdf
-  - label: 'الجزء التاسع: الشهادة - السير'
+  - label: 'الجزء 9: الشهادة - السير'
     url: https://archive.org/download/waq75041/09_75049.pdf
-  - label: 'الجزء العاشر: الغصب - القرض'
+  - label: 'الجزء 10: الغصب - القرض'
     url: https://archive.org/download/waq75041/10_75050.pdf
 - slug: almjmwa-shrh-almhdhb
   kind: book
@@ -401,51 +401,51 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول: المقدمة - الطهارة'
+  - label: 'الجزء 1: المقدمة - الطهارة'
     url: https://archive.org/download/fp3865_202503/magm01.pdf
-  - label: 'الجزء الثاني: الطهارة 2 - الحيض'
+  - label: 'الجزء 2: الطهارة 2 - الحيض'
     url: https://archive.org/download/fp3865_202503/magm02.pdf
-  - label: 'الجزء الثالث: الصلاة 1'
+  - label: 'الجزء 3: الصلاة 1'
     url: https://archive.org/download/fp3865_202503/magm03.pdf
-  - label: 'الجزء الرابع: الصلاة 2'
+  - label: 'الجزء 4: الصلاة 2'
     url: https://archive.org/download/fp3865_202503/magm04.pdf
-  - label: 'الجزء الخامس: الصلاة 3 - الزكاة 1'
+  - label: 'الجزء 5: الصلاة 3 - الزكاة 1'
     url: https://archive.org/download/fp3865_202503/magm05.pdf
-  - label: 'الجزء السادس: الزكاة 2 - الإعتكاف'
+  - label: 'الجزء 6: الزكاة 2 - الإعتكاف'
     url: https://archive.org/download/fp3865_202503/magm06.pdf
-  - label: 'الجزء السابع: الحج 1'
+  - label: 'الجزء 7: الحج 1'
     url: https://archive.org/download/fp3865_202503/magm07.pdf
-  - label: 'الجزء الثامن: الحج 2'
+  - label: 'الجزء 8: الحج 2'
     url: https://archive.org/download/fp3865_202503/magm08.pdf
-  - label: 'الجزء التاسع: الأطعمة - البيوع 1'
+  - label: 'الجزء 9: الأطعمة - البيوع 1'
     url: https://archive.org/download/fp3865_202503/magm09.pdf
-  - label: 'تكملة تقي الدين السبكي: الجزء العاشر: البيوع 2'
+  - label: 'الجزء 10: تكملة تقي الدين السبكي: البيوع 2'
     url: https://archive.org/download/fp3865_202503/magm10.pdf
-  - label: 'الجزء الحادي عشر: البيوع 3'
+  - label: 'الجزء 11: البيوع 3'
     url: https://archive.org/download/fp3865_202503/magm11.pdf
-  - label: 'تكملة المطيعي: الجزء الثاني عشر: البيوع 3 - الرهن 1'
+  - label: 'الجزء 12: تكملة المطيعي: البيوع 3 - الرهن 1'
     url: https://archive.org/download/fp3865_202503/magm12.pdf
-  - label: 'الجزء الثالث عشر: الرهن 2 - الضمان'
+  - label: 'الجزء 13: الرهن 2 - الضمان'
     url: https://archive.org/download/fp3865_202503/magm13.pdf
-  - label: 'الجزء الرابع عشر: الشركة - الغصب'
+  - label: 'الجزء 14: الشركة - الغصب'
     url: https://archive.org/download/fp3865_202503/magm14.pdf
-  - label: 'الجزء الخامس عشر: الوديعة - الإجارة'
+  - label: 'الجزء 15: الوديعة - الإجارة'
     url: https://archive.org/download/fp3865_202503/magm15.pdf
-  - label: 'الجزء السادس عشر: الجعالة - العتق'
+  - label: 'الجزء 16: الجعالة - العتق'
     url: https://archive.org/download/fp3865_202503/magm16.pdf
-  - label: 'الجزء السابع عشر: المكاتب - النكاح'
+  - label: 'الجزء 17: المكاتب - النكاح'
     url: https://archive.org/download/fp3865_202503/magm17.pdf
-  - label: 'الجزء الثامن عشر: الصداق - الطلاق'
+  - label: 'الجزء 18: الصداق - الطلاق'
     url: https://archive.org/download/fp3865_202503/magm18.pdf
-  - label: 'الجزء التاسع عشر: الإيلاء - العدد 1'
+  - label: 'الجزء 19: الإيلاء - العدد 1'
     url: https://archive.org/download/fp3865_202503/magm19.pdf
-  - label: 'الجزء العشرون: العدد 2 - الديات 1'
+  - label: 'الجزء 20: العدد 2 - الديات 1'
     url: https://archive.org/download/fp3865_202503/magm20.pdf
-  - label: 'الجزء الحادي والعشرون: الديات 2 - الجهاد والسير'
+  - label: 'الجزء 21: الديات 2 - الجهاد والسير'
     url: https://archive.org/download/fp3865_202503/magm21.pdf
-  - label: 'الجزء الثاني والعشرون: الحدود - الأقضية'
+  - label: 'الجزء 22: الحدود - الأقضية'
     url: https://archive.org/download/fp3865_202503/magm22.pdf
-  - label: 'الجزء الثالث والعشرون: الشهادات - الإقرار'
+  - label: 'الجزء 23: الشهادات - الإقرار'
     url: https://archive.org/download/fp3865_202503/magm23.pdf
 - slug: almghny
   kind: book
@@ -456,35 +456,35 @@ resources:
   links:
   - label: 'مقدمة التحقيق'
     url: https://archive.org/download/WAQmogni/mogni01p.pdf
-  - label: 'الجزء الأول: المقدمة - الحيض'
+  - label: 'الجزء 1: المقدمة - الحيض'
     url: https://archive.org/download/WAQmogni/mogni01.pdf
-  - label: 'الجزء الثاني: المواقيت - الساعات التي نهى عن الصلاة فيها'
+  - label: 'الجزء 2: المواقيت - الساعات التي نهى عن الصلاة فيها'
     url: https://archive.org/download/WAQmogni/mogni02.pdf
-  - label: 'الجزء الثالث: الإمامة - الجنائز'
+  - label: 'الجزء 3: الإمامة - الجنائز'
     url: https://archive.org/download/WAQmogni/mogni03.pdf
-  - label: 'الجزء الرابع: الزكاة - الاعتكاف'
+  - label: 'الجزء 4: الزكاة - الاعتكاف'
     url: https://archive.org/download/WAQmogni/mogni04.pdf
-  - label: 'الجزء الخامس: الحج'
+  - label: 'الجزء 5: الحج'
     url: https://archive.org/download/WAQmogni/mogni05.pdf
-  - label: 'الجزء السادس: البيوع - الحج'
+  - label: 'الجزء 6: البيوع - الحج'
     url: https://archive.org/download/WAQmogni/mogni06.pdf
-  - label: 'الجزء السابع: الصلح - المساقاة'
+  - label: 'الجزء 7: الصلح - المساقاة'
     url: https://archive.org/download/WAQmogni/mogni07.pdf
-  - label: 'الجزء الثامن: الإجارات - الوصايا'
+  - label: 'الجزء 8: الإجارات - الوصايا'
     url: https://archive.org/download/WAQmogni/mogni08.pdf
-  - label: 'الجزء التاسع: الفرائض - النكاح'
+  - label: 'الجزء 9: الفرائض - النكاح'
     url: https://archive.org/download/WAQmogni/mogni09.pdf
-  - label: 'الجزء العاشر: تابع النكاح - الرجعة'
+  - label: 'الجزء 10: تابع النكاح - الرجعة'
     url: https://archive.org/download/WAQmogni/mogni10.pdf
-  - label: 'الجزء الحادي عشر: الإيلاء - الجراح'
+  - label: 'الجزء 11: الإيلاء - الجراح'
     url: https://archive.org/download/WAQmogni/mogni11.pdf
-  - label: 'الجزء الثاني عشر: الديات - الأشربة'
+  - label: 'الجزء 12: الديات - الأشربة'
     url: https://archive.org/download/WAQmogni/mogni12.pdf
-  - label: 'الجزء الثالث عشر: الجهاد - النذور'
+  - label: 'الجزء 13: الجهاد - النذور'
     url: https://archive.org/download/WAQmogni/mogni13.pdf
-  - label: 'الجزء الرابع عشر: القضاء - عتق أمهات الأولاد'
+  - label: 'الجزء 14: القضاء - عتق أمهات الأولاد'
     url: https://archive.org/download/WAQmogni/mogni14.pdf
-  - label: 'الجزء الخامس عشر: الفهارس'
+  - label: 'الجزء 15: الفهارس'
     url: https://archive.org/download/WAQmogni/mogni15.pdf
 - slug: almhla-balathar
   kind: book
@@ -493,29 +493,29 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول: التوحيد - الطهارة * 1 - 274'
+  - label: 'الجزء 1: التوحيد - الطهارة * 1 - 274'
     url: https://archive.org/download/FP74771/01_74771.pdf
-  - label: 'الجزء الثاني: الصلاة * 275 - 441'
+  - label: 'الجزء 2: الصلاة * 275 - 441'
     url: https://archive.org/download/FP74771/02_74772.pdf
-  - label: 'الجزء الثالث: تابع الصلاة - الاعتكاف * 442 - 636'
+  - label: 'الجزء 3: تابع الصلاة - الاعتكاف * 442 - 636'
     url: https://archive.org/download/FP74771/03_74773.pdf
-  - label: 'الجزء الرابع: الزكاة - الصيام * 637 - 810'
+  - label: 'الجزء 4: الزكاة - الصيام * 637 - 810'
     url: https://archive.org/download/FP74771/04_74774.pdf
-  - label: 'الجزء الخامس: الحج - الجهاد * 811 - 972'
+  - label: 'الجزء 5: الحج - الجهاد * 811 - 972'
     url: https://archive.org/download/FP74771/05_74775.pdf
-  - label: 'الجزء السادس: الأضاحي - المداينات والتفليس * 973 - 1284'
+  - label: 'الجزء 6: الأضاحي - المداينات والتفليس * 973 - 1284'
     url: https://archive.org/download/FP74771/06_74776.pdf
-  - label: 'الجزء السابع: الإجارات والأجراء - البيوع * 1285 - 1594'
+  - label: 'الجزء 7: الإجارات والأجراء - البيوع * 1285 - 1594'
     url: https://archive.org/download/FP74771/07_74777.pdf
-  - label: 'الجزء الثامن: الشفعة - الشهادات * 1595 - 1818'
+  - label: 'الجزء 8: الشفعة - الشهادات * 1595 - 1818'
     url: https://archive.org/download/FP74771/08_74778.pdf
-  - label: 'الجزء التاسع: النكاح - الخلع * 1819 - 1979'
+  - label: 'الجزء 9: النكاح - الخلع * 1819 - 1979'
     url: https://archive.org/download/FP74771/09_74779.pdf
-  - label: 'الجزء العاشر: المتعة - الدماء والقصاص والديات * 1980 - 2028'
+  - label: 'الجزء 10: المتعة - الدماء والقصاص والديات * 1980 - 2028'
     url: https://archive.org/download/FP74771/10_74780.pdf
-  - label: 'الإيصال في المحلى بالآثار: الجزء الحادي عشر: تابع الدماء والقصاص والديات - العواقل والقسامة وقتل أهل البغي * 2143 - 2166'
+  - label: 'الجزء 11: الإيصال في المحلى بالآثار: تابع الدماء والقصاص والديات - العواقل والقسامة وقتل أهل البغي * 2143 - 2166'
     url: https://archive.org/download/FP74771/11_74781.pdf
-  - label: 'الجزء الثاني عشر: الحدود - مسائل التعزير وما لا حد فيه * 2167 - 2312'
+  - label: 'الجزء 12: الحدود - مسائل التعزير وما لا حد فيه * 2167 - 2312'
     url: https://archive.org/download/FP74771/12_74782.pdf
 - slug: alhawy-alkbyr
   kind: book
@@ -525,43 +525,43 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول: الطهارة'
+  - label: 'الجزء 1: الطهارة'
     url: https://archive.org/download/fp56035_202503/hakb01.pdf
   - label: 'مجلد المقدمة'
     url: https://archive.org/download/fp56035_202503/hakb01p.pdf
-  - label: 'الجزء الثاني: الصلاة - الجمعة'
+  - label: 'الجزء 2: الصلاة - الجمعة'
     url: https://archive.org/download/fp56035_202503/hakb02.pdf
-  - label: 'الجزء الثالث: الجنائز - الاعتكاف'
+  - label: 'الجزء 3: الجنائز - الاعتكاف'
     url: https://archive.org/download/fp56035_202503/hakb03.pdf
-  - label: 'الجزء الرابع: الحج'
+  - label: 'الجزء 4: الحج'
     url: https://archive.org/download/fp56035_202503/hakb04.pdf
-  - label: 'الجزء الخامس: البيوع'
+  - label: 'الجزء 5: البيوع'
     url: https://archive.org/download/fp56035_202503/hakb05.pdf
-  - label: 'الجزء السادس: الرهن - الوكالة'
+  - label: 'الجزء 6: الرهن - الوكالة'
     url: https://archive.org/download/fp56035_202503/hakb06.pdf
-  - label: 'الجزء السابع: الإقرار - العطايا والحبس'
+  - label: 'الجزء 7: الإقرار - العطايا والحبس'
     url: https://archive.org/download/fp56035_202503/hakb07.pdf
-  - label: 'الجزء الثامن: اللقطة - مختصر الصدقات'
+  - label: 'الجزء 8: اللقطة - مختصر الصدقات'
     url: https://archive.org/download/fp56035_202503/hakb08.pdf
-  - label: 'الجزء التاسع: مختصر في النكاح - مختصر في القسم والنشوز'
+  - label: 'الجزء 9: مختصر في النكاح - مختصر في القسم والنشوز'
     url: https://archive.org/download/fp56035_202503/hakb09.pdf
-  - label: 'الجزء العاشر: الخلع - الظهار'
+  - label: 'الجزء 10: الخلع - الظهار'
     url: https://archive.org/download/fp56035_202503/hakb10.pdf
-  - label: 'الجزء الحادي عشر: اللعان - النفقات'
+  - label: 'الجزء 11: اللعان - النفقات'
     url: https://archive.org/download/fp56035_202503/hakb11.pdf
-  - label: 'الجزء الثاني عشر: القتل - الديات'
+  - label: 'الجزء 12: القتل - الديات'
     url: https://archive.org/download/fp56035_202503/hakb12.pdf
-  - label: 'الجزء الثالث عشر: القسامة - صول الفحل'
+  - label: 'الجزء 13: القسامة - صول الفحل'
     url: https://archive.org/download/fp56035_202503/hakb13.pdf
-  - label: 'الجزء الرابع عشر: السير - الجزية'
+  - label: 'الجزء 14: السير - الجزية'
     url: https://archive.org/download/fp56035_202503/hakb14.pdf
-  - label: 'الجزء الخامس عشر: الصيد والذبائح - النذور'
+  - label: 'الجزء 15: الصيد والذبائح - النذور'
     url: https://archive.org/download/fp56035_202503/hakb15.pdf
-  - label: 'الجزء السادس عشر: أدب القاضي'
+  - label: 'الجزء 16: أدب القاضي'
     url: https://archive.org/download/fp56035_202503/hakb16.pdf
-  - label: 'الجزء السابع عشر: الشهادات في البيوع - مختصر من جامع الدعوى والبينات'
+  - label: 'الجزء 17: الشهادات في البيوع - مختصر من جامع الدعوى والبينات'
     url: https://archive.org/download/fp56035_202503/hakb17.pdf
-  - label: 'الجزء الثامن عشر: العتق - عتق أمهات الأولاد'
+  - label: 'الجزء 18: العتق - عتق أمهات الأولاد'
     url: https://archive.org/download/fp56035_202503/hakb18.pdf
 - slug: altjryd
   kind: book
@@ -579,93 +579,95 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول : أئمة - إجزاء'
+  - label: 'الجزء 1: أئمة - إجزاء'
     url: https://archive.org/download/FP1864/mfk01.pdf
-  - label: 'الجزء الثاني : أجل - إذن'
+  - label: 'الجزء 2: أجل - إذن'
     url: https://archive.org/download/FP1864/mfk02.pdf
-  - label: 'الجزء الثالث : إرادة - استظهار'
+  - label: 'الجزء 3: إرادة - استظهار'
     url: https://archive.org/download/FP1864/mfk03.pdf
-  - label: 'الجزء الرابع : استعاذة - اشتهاء'
+  - label: 'الجزء 4: استعاذة - اشتهاء'
     url: https://archive.org/download/FP1864/mfk04.pdf
-  - label: 'الجزء الخامس : إشراف - إقالة'
+  - label: 'الجزء 5: إشراف - إقالة'
     url: https://archive.org/download/FP1864/mfk05.pdf
-  - label: 'الجزء السادس : إقامة - إنسحاب'
+  - label: 'الجزء 6: إقامة - إنسحاب'
     url: https://archive.org/download/FP1864/mfk06.pdf
-  - label: 'الجزء السابع : إنشاء - أيم'
+  - label: 'الجزء 7: إنشاء - أيم'
     url: https://archive.org/download/FP1864/mfk07.pdf
-  - label: 'الجزء الثامن : بئر - بيطرة'
+  - label: 'الجزء 8: بئر - بيطرة'
     url: https://archive.org/download/FP1864/mfk08.pdf
-  - label: 'الجزء التاسع : بيع - بينة'
+  - label: 'الجزء 9: بيع - بينة'
     url: https://archive.org/download/FP1864/mfk09.pdf
-  - label: 'الجزء العاشر : تأبد - تحيات'
+  - label: 'الجزء 10: تأبد - تحيات'
     url: https://archive.org/download/FP1864/mfk10.pdf
-  - label: 'الجزء الحادي عشر : تخارج - تسوية'
+  - label: 'الجزء 11: تخارج - تسوية'
     url: https://archive.org/download/FP1864/mfk11.pdf
-  - label: 'الجزء الثاني عشر : تشبه - تعليل'
+  - label: 'الجزء 12: تشبه - تعليل'
     url: https://archive.org/download/FP1864/mfk12.pdf
-  - label: 'الجزء الثالث عشر : تعلم وتعليم - تلوم'
+  - label: 'الجزء 13: تعلم وتعليم - تلوم'
     url: https://archive.org/download/FP1864/mfk13.pdf
-  - label: 'الجزء الرابع عشر : تماثل - تيمن'
+  - label: 'الجزء 14: تماثل - تيمن'
     url: https://archive.org/download/FP1864/mfk14.pdf
-  - label: 'الجزء السادس عشر : جنائز - حتم'
+  - label: 'الجزء 15'
+    url: https://archive.org/download/FP1864/mfk15.pdf
+  - label: 'الجزء 16: جنائز - حتم'
     url: https://archive.org/download/FP1864/mfk16.pdf
-  - label: 'الجزء السابع عشر : حجاب - حفيد'
+  - label: 'الجزء 17: حجاب - حفيد'
     url: https://archive.org/download/FP1864/mfk17.pdf
-  - label: 'الجزء الثامن عشر : حقد - حيوان'
+  - label: 'الجزء 18: حقد - حيوان'
     url: https://archive.org/download/FP1864/mfk18.pdf
-  - label: 'الجزء التاسع عشر : خاتم - خليطان'
+  - label: 'الجزء 19: خاتم - خليطان'
     url: https://archive.org/download/FP1864/mfk19.pdf
-  - label: 'الجزء العشرون : خمار - دعوة'
+  - label: 'الجزء 20: خمار - دعوة'
     url: https://archive.org/download/FP1864/mfk20.pdf
-  - label: 'الجزء الحادي والعشرون : دفع - ذيل'
+  - label: 'الجزء 21: دفع - ذيل'
     url: https://archive.org/download/FP1864/mfk21.pdf
-  - label: 'الجزء الثاني والعشرون : رأس - رفقة'
+  - label: 'الجزء 22: رأس - رفقة'
     url: https://archive.org/download/FP1864/mfk22.pdf
-  - label: 'الجزء الثالث والعشرون : رقى - زكاة الفطر'
+  - label: 'الجزء 23: رقى - زكاة الفطر'
     url: https://archive.org/download/FP1864/mfk23.pdf
-  - label: 'الجزء الرابع والعشرون : زلزلة - سرية'
+  - label: 'الجزء 24: زلزلة - سرية'
     url: https://archive.org/download/FP1864/mfk24.pdf
-  - label: 'الجزء الخامس والعشرون : سعاية - شرب'
+  - label: 'الجزء 25: سعاية - شرب'
     url: https://archive.org/download/FP1864/mfk25.pdf
-  - label: 'الجزء السادس والعشرون : شرط - صرف'
+  - label: 'الجزء 26: شرط - صرف'
     url: https://archive.org/download/FP1864/mfk26.pdf
-  - label: 'الجزء السابع والعشرون : صرورة - صناعة'
+  - label: 'الجزء 27: صرورة - صناعة'
     url: https://archive.org/download/FP1864/mfk27.pdf
-  - label: 'الجزء الثامن والعشرون : صنجة - طلاء'
+  - label: 'الجزء 28: صنجة - طلاء'
     url: https://archive.org/download/FP1864/mfk28.pdf
-  - label: 'الجزء التاسع والعشرون : طلاق - عدديات'
+  - label: 'الجزء 29: طلاق - عدديات'
     url: https://archive.org/download/FP1864/mfk29.pdf
-  - label: 'الجزء الثلاثون : عدل - عمة'
+  - label: 'الجزء 30: عدل - عمة'
     url: https://archive.org/download/FP1864/mfk30.pdf
-  - label: 'الجزء الحادي والثلاثون : عموم - غيلة'
+  - label: 'الجزء 31: عموم - غيلة'
     url: https://archive.org/download/FP1864/mfk31.pdf
-  - label: 'الجزء الثاني والثلاثون : فأر - قدوة'
+  - label: 'الجزء 32: فأر - قدوة'
     url: https://archive.org/download/FP1864/mfk32.pdf
-  - label: 'الجزء الثالث والثلاثون : قذف - قضاء'
+  - label: 'الجزء 33: قذف - قضاء'
     url: https://archive.org/download/FP1864/mfk33.pdf
-  - label: 'الجزء الرابع والثلاثون : قضاء الحاجة - كفالة'
+  - label: 'الجزء 34: قضاء الحاجة - كفالة'
     url: https://archive.org/download/FP1864/mfk34.pdf
-  - label: 'الجزء الخامس والثلاثون : كفاية - ليلة القدر'
+  - label: 'الجزء 35: كفاية - ليلة القدر'
     url: https://archive.org/download/FP1864/mfk35.pdf
-  - label: 'الجزء السادس والثلاثون : مأتم - مرض'
+  - label: 'الجزء 36: مأتم - مرض'
     url: https://archive.org/download/FP1864/mfk36.pdf
-  - label: 'الجزء السابع والثلاثون : مرض الموت - مصاهرة'
+  - label: 'الجزء 37: مرض الموت - مصاهرة'
     url: https://archive.org/download/FP1864/mfk37.pdf
-  - label: 'الجزء الثامن والثلاثون : مصحف - مكوس'
+  - label: 'الجزء 38: مصحف - مكوس'
     url: https://archive.org/download/FP1864/mfk38.pdf
-  - label: 'الجزء التاسع والثلاثون : ملائكة - ميت'
+  - label: 'الجزء 39: ملائكة - ميت'
     url: https://archive.org/download/FP1864/mfk39.pdf
-  - label: 'الجزء الأربعون : نائحة - نفاذ'
+  - label: 'الجزء 40: نائحة - نفاذ'
     url: https://archive.org/download/FP1864/mfk40.pdf
-  - label: 'الجزء الحادي والأربعون : نفاس - نهي عن منكر'
+  - label: 'الجزء 41: نفاس - نهي عن منكر'
     url: https://archive.org/download/FP1864/mfk41.pdf
-  - label: 'الجزء الثاني والأربعون : نوائب - ودي'
+  - label: 'الجزء 42: نوائب - ودي'
     url: https://archive.org/download/FP1864/mfk42.pdf
-  - label: 'الجزء الثالث والأربعون : وديعة - وضوء'
+  - label: 'الجزء 43: وديعة - وضوء'
     url: https://archive.org/download/FP1864/mfk43.pdf
-  - label: 'الجزء الرابع والأربعون : وضيعة - وقف'
+  - label: 'الجزء 44: وضيعة - وقف'
     url: https://archive.org/download/FP1864/mfk44.pdf
-  - label: 'الجزء الخامس والأربعون : وكالة - يوم النحر'
+  - label: 'الجزء 45: وكالة - يوم النحر'
     url: https://archive.org/download/FP1864/mfk45.pdf
 - slug: alfqh-alislamy-wadlth
   kind: book
