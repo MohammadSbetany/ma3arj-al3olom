@@ -11,8 +11,15 @@ Version 4.0, 18 December 2026. Owner: Mohammad.
 
 **Changed from version 1:**
 - All the owner's sciences are built in from the start, not one science first.
-- Shafi'i-school content is stored but hidden for now. One switch turns it on later.
+- Shafi'i-school content was stored hidden at first. The owner turned it on in December 2026.
 - Outside الفقه, the assistant accepts questions only about the topic being studied, and may answer from approved, reliable Islamic references as well as the app's own sources.
+
+**Changed by the owner after this guide was written (December 2026).** Where the guide says otherwise, this list wins:
+- The Shafi'i content is shown (migration `0005`).
+- Login is with Google only. The first login asks for a name. Browsing and studying work as a guest.
+- Removed: dashboard, notes and bookmarks, past conversations, admin pages, data export, and the sources, privacy and terms pages. Owner tasks are done with the SQL in `SETUP.md`.
+- A book we may not host opens its file directly in a new tab, or downloads it, with one button per volume.
+- `STATUS.md` says what is built, tested and still waiting.
 
 **How to use this file.** Put it in an empty folder as `BUILD_GUIDE.md`, add the inputs listed in section 2, open Claude Code there, and say:
 
@@ -42,11 +49,11 @@ An Arabic, right-to-left web app where a student picks an Islamic science, sees 
 1. Home shows the sciences, grouped as in the source (علوم الآلة, علوم الغاية).
 2. The student opens a science and sees its stages as an ascending path, with each stage's goal, required items, alternatives, optional items and prerequisites.
 3. The student presses «ابدأ التعلم». The app opens the next unfinished lesson or page.
-4. While studying: lesson video with synced transcript, notes and bookmarks; or the book page with contents, search and notes.
+4. While studying: lesson video with synced transcript; or the book page with contents and search.
 5. The student asks «المعلّم المساعد» about the topic being studied. The answer carries numbered sources. Pressing one opens the book page, the second in the video, or the outside reference.
 6. On return, «تابع من حيث توقفت» resumes at the exact place.
 
-**Scope of version 1:** every science in the owner's files, all its stages, videos and books, except Shafi'i-school content (D16).
+**Scope of version 1:** every science in the owner's files, all its stages, videos and books. Shafi'i-school content was left out at first and is now included (D16).
 
 **Not in version 1:** native mobile apps, payments, social features, live classes, user-uploaded sources, AI-generated voices or images of scholars.
 
@@ -104,10 +111,10 @@ Accounts and keys (`.env.local`, never committed): Supabase, Anthropic API, Goog
 | D13 | Small AI tasks | `claude-haiku-5-5`: classify question, rewrite query, rerank, check support | About 20 times cheaper than Sonnet | Sonnet for everything |
 | D14 | Assistant's role | Called «المعلّم المساعد». A study helper, limited to the current topic. No fatwas in any section. In الفقه it only explains the open book or video. It never claims to be a sheikh and uses no real scholar's name, voice or face | A student must never mistake generated text for a scholar's ruling | A "sheikh" persona |
 | D15 | Interface language | Arabic only in v1, all strings in one messages file | Ready for English later | Hard-coded strings |
-| D16 | Schools of law | Content tied to the Shafi'i school is imported, tagged `shafii` and hidden. Turning it on later: `update madhhabs set enabled = true where slug = 'shafii'` | The owner will add it later; no rework needed | Deleting it |
+| D16 | Schools of law | Content tied to the Shafi'i school is imported and tagged `shafii`. It was hidden at first and is shown since migration `0005`. To hide it: `update madhhabs set enabled = false where slug = 'shafii'` | One switch, no rework | Deleting it |
 | D17 | Reliable references | A list approved by people, per topic, with exact hosts. None for الفقه | "Reliable" is a scholarly judgement, not something an AI should decide | Open web search |
 
-**What counts as Shafi'i content:** a text or course that teaches fiqh or usul according to that school. An author simply being Shafi'i does not count: for example, a hadith or tafsir book by a Shafi'i scholar stays visible. In the source book, الفقه and أصول الفقه follow this school, so expect most of both to be hidden at first. If a topic has nothing visible, show it as «قريبًا», with no stages and no assistant. Any fiqh resource not tied to the school appears normally.
+**What counts as Shafi'i content:** a text or course that teaches fiqh or usul according to that school. An author simply being Shafi'i does not count: for example, a hadith or tafsir book by a Shafi'i scholar stays visible. In the source book, الفقه and أصول الفقه follow this school, so most of both disappears if the school is switched off. If a topic has nothing visible, show it as «قريبًا», with no stages and no assistant. Any fiqh resource not tied to the school appears normally.
 
 **Rejected on purpose:** fine-tuning a model on the books. It makes answers sound right without making them traceable. Retrieval with citations is the correct tool here.
 
@@ -117,14 +124,14 @@ Accounts and keys (`.env.local`, never committed): Supabase, Anthropic API, Goog
 
 ```
 /app                    Next.js routes
-  (public)/             home, sciences, science page, about, sources & rights
+  (public)/             home, science page, search, about, login
   (learn)/learn/lesson/[id]   video + transcript
   (learn)/learn/book/[slug]   reader
   (learn)/account, learn (lesson, book, series)
   api/ask, api/progress, api/lessons/[id]/transcript, api/books/[slug]/pages
 /components  /lib        ui, db, ai, youtube, progress
 /messages/ar.json
-/supabase/migrations/0001_init.sql      exactly section 5
+/supabase/migrations/0001_init.sql      exactly section 5; later changes are in 0002 and up
 /pipeline               Python jobs: validate, import, youtube, faqieh, books, ocr, chunk, embed, eval
 /content/source          owner's files (git-ignored)
 /content/sciences/*.yaml the reviewed curriculum, in git
@@ -730,10 +737,10 @@ A dataset being downloadable does not make a book free to republish. The classic
 |---|---|
 | `public_domain`, `licensed`, `permission_granted` | Full reader in the app, searchable, used by the assistant |
 | `embed_only` | Video: official player, and its transcript may be used if the transcript source allows it. Book: the host's official embed only |
-| `link_only` | Title card and a button to the original site, opened in a new tab, plus «وضع علامة مقروء». No stored text |
+| `link_only` | Title card and a button to the original site, opened in a new tab. No stored text |
 | `unknown` | Treated as `link_only` until the owner decides |
 
-Only the owner sets this field. Public page `/sources` lists every source with its credit and a removal-request contact.
+Only the owner sets this field. The public `/sources` page was removed at the owner's request; sources still need credit before a public launch (`STATUS.md`).
 
 ### 7.5 Chunks and embeddings
 
@@ -748,7 +755,7 @@ Size estimate: about 2,000 lecture hours plus 150 books is roughly 60 million to
 
 ## 8. Screens
 
-> The dashboard, notes, past-conversations and admin pages were removed at the owner's request in December 2026. Mentions of them elsewhere in this guide are history. Owner tasks are done with the SQL in SETUP.md.
+> The dashboard, notes, past-conversations, admin, data export, sources, privacy and terms pages were removed at the owner's request in December 2026. Mentions of them elsewhere in this guide are history. Owner tasks are done with the SQL in SETUP.md.
 
 ### 8.1 Design
 
@@ -1046,7 +1053,7 @@ So 1,000 questions cost about $30 to $140. This is why the app's own sources com
 
 ## 11. Extra features, in priority order
 
-**In version 1:** notes pinned to a second or page; resume anywhere; search inside all texts; report a mistake; admin list of unanswered questions, which shows which sources are missing; admin page for approved references.
+**In version 1:** resume anywhere; search inside all texts; report a mistake. (Notes and the admin pages were removed.)
 
 **After launch:**
 
@@ -1064,11 +1071,11 @@ So 1,000 questions cost about $30 to $140. This is why the app's own sources com
 
 All sciences are included from Phase 1. Inside a data phase, run the pipeline on one science first to catch mistakes cheaply, then on everything.
 
-**Phase 0. Foundation.** Repo, CLAUDE.md, Next.js, Tailwind with the section 8 tokens, fonts, Supabase local, migration, login (Google and email), CI (typecheck, lint, tests), error tracking.
+**Phase 0. Foundation.** Repo, CLAUDE.md, Next.js, Tailwind with the section 8 tokens, fonts, Supabase local, migration, login (Google only), CI (typecheck, lint, tests), error tracking.
 *Done when:* migration runs on an empty database; a signed-in user cannot read another user's notes (automated test); an RTL sample page passes an axe accessibility check; CI is green.
 
 **Phase 1. Curriculum.** Convert all sciences to YAML; tag schools of law; validate; import; YouTube metadata; REVIEW.md.
-*Done when:* the number of sciences, stages and items matches the owner's files for **every** science, shown in a table (found, published, draft, hidden); running import twice changes nothing; every doubt is in REVIEW.md; nothing unresolved is published; an automated test proves no `shafii` entry is reachable by page, API, search or assistant, and that the switch makes them appear.
+*Done when:* the number of sciences, stages and items matches the owner's files for **every** science, shown in a table (found, published, draft, hidden); running import twice changes nothing; every doubt is in REVIEW.md; nothing unresolved is published; an automated test proves the school switch works both ways: off, no `shafii` entry is reachable by page, API, search or assistant; on, they appear.
 
 **Phase 2. Browse.** Home, science page, stage path, resource cards, search by title, sources page.
 *Done when:* Playwright goes from home to a stage at 360px and 1440px; alternatives and optional items display correctly; Lighthouse accessibility ≥ 95 and mobile performance ≥ 85.
@@ -1088,7 +1095,7 @@ All sciences are included from Phase 1. Inside a data phase, run the pipeline on
 **Phase 7. Admin and launch.** Review screens, reports, corrections, unanswered questions, usage and budget page, privacy policy, terms, account and data deletion, backups, rate limits, load test.
 *Done when:* restoring a backup has been tested; deleting an account removes all its rows; the owner has recorded permissions for the source book, Faqieh transcripts and every hosted book.
 
-**Later: the Shafi'i content.** Review the tagged entries, complete their links and text, add evaluation questions for الفقه and أصول الفقه, enable the switch on a staging copy, rerun the tests, then enable it in production.
+**The Shafi'i content** was turned on by the owner on 26 December 2026. Still open: check the 18 uncertain tags, complete the missing links, and add evaluation questions for الفقه and أصول الفقه before the assistant opens to the public.
 
 ---
 
@@ -1140,6 +1147,6 @@ uv run pipeline validate|import|youtube|faqieh|books|chunk|embed|eval
 1. Permission from the author or publisher of معارج العلوم to turn the roadmap into an app and use the name. The app is built directly on that book, so this comes first.
 2. Permission from Faqieh to store and display their transcripts.
 3. Approve the reference list in 10.4 with a qualified person, per topic. Until then the assistant uses the app's sources only.
-4. Confirm the Shafi'i rule in section 3. It hides most of الفقه and أصول الفقه, so students will see them as «قريبًا» unless other fiqh resources are added.
+4. Done: the owner chose to show the Shafi'i content. The 18 uncertain tags in `madhhab_review.csv` can still be checked.
 5. Request access to the الدرر السنية API and explain the assistant in the application.
 6. Who will check the evaluation questions and sample answers for religious accuracy.

@@ -16,7 +16,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { asService } from "@/lib/db";
 import { m } from "@/lib/i18n";
 import { saveLesson } from "@/lib/user-progress";
-import { get, BOOK, FIQH, hostBook, LINKED, one, params, signIn, transcribedLesson, withDatabase } from "./helpers";
+import { get, BOOK, FIQH, hostBook, LINKED, one, params, school, signIn, transcribedLesson, withDatabase } from "./helpers";
 
 withDatabase();
 let lesson: { id: number; resource_id: number };
@@ -45,7 +45,10 @@ describe("home", () => {
   it("lists the sciences, and marks what is coming soon", async () => {
     const h = await html(Home());
     expect(h).toContain('href="/science/nahw"');
-    expect(h).toContain(m.home.soon);
+    expect(h).not.toContain(m.home.soon);
+    await school(false);
+    expect(await html(Home())).toContain(m.home.soon);
+    await school(true);
     expect(h).not.toContain(m.home.continue);
   });
   it("shows a learner where they stopped and how far they are", async () => {
@@ -67,7 +70,11 @@ describe("a science", () => {
     expect(await scienceMeta({ ...params({ slug: "nahw" }), ...query() })).toEqual({ title: "النحو" });
   });
   it("is not found when unknown or hidden, and a field goes back home", async () => {
-    for (const slug of ["none", "fiqh-madhhabi", "masail-alusul"]) await expect(science(slug)).rejects.toThrow("NOT_FOUND");
+    for (const slug of ["none"]) await expect(science(slug)).rejects.toThrow("NOT_FOUND");
+    await school(false);
+    for (const slug of ["fiqh-madhhabi", "masail-alusul"]) await expect(science(slug)).rejects.toThrow("NOT_FOUND");
+    await school(true);
+    for (const slug of ["fiqh-madhhabi", "masail-alusul"]) expect(await science(slug)).toContain("<h2");
     expect(await scienceMeta({ ...params({ slug: "none" }), ...query() })).toEqual({});
     await expect(science("fiqh")).rejects.toThrow("REDIRECT /#fiqh");
   });
@@ -106,7 +113,10 @@ describe("a book", () => {
   it("opens hosted text at a page, and is not found when hidden", async () => {
     expect((await Book({ ...params({ slug: BOOK }), ...query({ p: "3" }) })).props).toMatchObject({ openAt: 3, book: { access: "text", pages: 12 } });
     expect((await Book({ ...params({ slug: BOOK }), ...query({ p: "-1" }) })).props.openAt).toBeNull();
+    expect(await book("mnhaj-altalbyn")).toContain("منهاج الطالبين");
+    await school(false);
     await expect(book("mnhaj-altalbyn")).rejects.toThrow("NOT_FOUND");
+    await school(true);
     expect(await bookMeta({ ...params({ slug: "none" }), ...query() })).toEqual({});
   });
   it("in الفقه opens the strict helper", async () => {
@@ -154,7 +164,10 @@ describe("search", () => {
     expect(await search("قققق")).toContain("لا نتائج");
     expect(await search("ا")).not.toContain("لا نتائج");
     expect(await search()).toContain('role="search"');
+    expect(await search("منهاج الطالبين")).toContain("mnhaj-altalbyn");
+    await school(false);
     expect(await search("منهاج الطالبين")).not.toContain("mnhaj-altalbyn");
+    await school(true);
   });
 });
 

@@ -39,31 +39,30 @@ describe("curriculum", () => {
   });
 });
 
-describe("the hidden school", () => {
+describe("the Shafi'i school", () => {
   const visible = () => as(db, anon, async (q) => ({
     resources: await n(q("select count(*)::int n from resources where madhhab = 'shafii'")),
     sciences: await n(q("select count(*)::int n from sciences where madhhab = 'shafii'")),
     stages: await n(q("select count(*)::int n from stages s where not exists (select 1 from sciences c where c.id = s.science_id)")),
     items: await n(q("select count(*)::int n from items i where not exists (select 1 from resources r where r.id = i.resource_id)")),
   }));
-  it("is unreachable, then appears with one switch", async () => {
-    expect(await visible()).toEqual({ resources: 0, sciences: 0, stages: 0, items: 0 });
-    await service(db, (q) => q("update madhhabs set enabled = true where slug = 'shafii'"));
+  it("is shown, and one switch makes it unreachable", async () => {
     const on = await visible();
     expect(on.resources).toBeGreaterThan(80);
     expect(on.sciences).toBe(4);
     await service(db, (q) => q("update madhhabs set enabled = false where slug = 'shafii'"));
-    expect((await visible()).resources).toBe(0);
+    expect(await visible()).toEqual({ resources: 0, sciences: 0, stages: 0, items: 0 });
+    await service(db, (q) => q("update madhhabs set enabled = true where slug = 'shafii'"));
   });
-  it("is also left out of search, even for the server", async () => {
+  it("is left out of search when off, even for the server", async () => {
     await service(db, async (q) => {
       const [r] = await q<{ id: number }>("select id from resources where madhhab = 'shafii' and status = 'published' limit 1");
       await q("update resources set rights = 'public_domain' where id = $1", [r.id]);
       await q("insert into chunks (resource_id, seq_from, content, content_hash) values ($1, 1, 'نص تجريبي فريد زعفران', 'h1')", [r.id]);
-      expect(await q("select * from search_text('زعفران')")).toHaveLength(0);
-      await q("update madhhabs set enabled = true where slug = 'shafii'");
       expect(await q("select * from search_text('زعفران')")).toHaveLength(1);
       await q("update madhhabs set enabled = false where slug = 'shafii'");
+      expect(await q("select * from search_text('زعفران')")).toHaveLength(0);
+      await q("update madhhabs set enabled = true where slug = 'shafii'");
       await q("delete from chunks");
       await q("update resources set rights = 'unknown' where id = $1", [r.id]);
     });

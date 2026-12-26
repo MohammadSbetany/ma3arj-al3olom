@@ -10,6 +10,8 @@ gh auth login
 gh repo create ma3arj-al3olom --private --source . --push
 ```
 
+This is already done for this project: `git push` is enough.
+
 Without the `gh` tool: create an empty **private** repository on github.com, then run the two commands it shows under "push an existing repository". CI starts by itself.
 
 ## 2. Google login, then Supabase
@@ -90,7 +92,8 @@ Without `GEMINI_API_KEY` the assistant still works, searching by words only.
 ## Everyday work
 
 - **Change a science:** edit its file in `content/sciences/`, then `pnpm seed`. Locally, the change appears at the next start. Online, run `pipeline import`.
-- **Show or hide the Shafi'i content:** see Owner tasks.
+- **Update an online copy after new migrations** (such as `0005`, which shows the Shafi'i content): `npx supabase db push`, then `cd pipeline && uv run pipeline import`.
+- **Hide the Shafi'i content again:** see Owner tasks.
 - **Start the local database from zero:** `pnpm db:reset`.
 
 ## Owner tasks
@@ -109,8 +112,8 @@ update resources set rights = 'permission_granted', rights_note = 'REASON' where
 -- Hide a book or series. An import will not publish it again.
 update resources set status = 'reviewed' where slug = 'SLUG';
 
--- Show or hide the Shafi'i content. Review content/madhhab_review.csv first.
-update madhhabs set enabled = true where slug = 'shafii';
+-- The Shafi'i content is shown. To hide it again:
+update madhhabs set enabled = false where slug = 'shafii';
 
 -- Approve an outside reference, then choose its topics (never fiqh: the database refuses it).
 update trusted_sources set enabled = true, approved_by = 'NAME', approved_at = now() where host = 'HOST';
