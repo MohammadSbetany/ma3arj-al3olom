@@ -354,8 +354,6 @@ resources:
   links:
   - label: 'الكتاب'
     url: https://archive.org/download/tskttskt/tskt.pdf
-  - label: 'مقدمة'
-    url: https://archive.org/download/tskttskt/tsktp.pdf
 - slug: shrh-alaqyda-alwastya
   kind: book
   title: شرح العقيدة الواسطية
@@ -658,9 +656,9 @@ resources:
   links:
   - label: 'مقدمة التحقيق'
     url: https://archive.org/download/FP174616/01_174616p.pdf
-  - label: 'المجلد الأول'
+  - label: 'المجلد 1'
     url: https://archive.org/download/FP174616/01_174616.pdf
-  - label: 'المجلد الثاني'
+  - label: 'المجلد 2'
     url: https://archive.org/download/FP174616/02_174617.pdf
 - slug: alrwh
   kind: book

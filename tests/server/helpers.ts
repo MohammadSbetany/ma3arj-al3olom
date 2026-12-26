@@ -1,7 +1,8 @@
 import { afterAll, beforeAll, beforeEach } from "vitest";
-import { LOCAL_COOKIE, localSignIn } from "@/lib/auth";
+import { localAccount } from "@/lib/auth";
 import { asService, type Query } from "@/lib/db";
 import { openLocal } from "@/lib/db/local";
+import { LOCAL_COOKIE } from "@/lib/env";
 import { request } from "../request";
 
 /** The real curriculum in an in-memory database, used by everything that asks for one. */
@@ -24,7 +25,8 @@ export function withDatabase() {
 }
 
 export async function signIn(name: string): Promise<string> {
-  const id = await localSignIn(name);
+  const id = await localAccount(`${name}@gmail.com`);
+  await asService((q) => q("update profiles set display_name = $2 where user_id = $1", [id, name]));
   request.cookies.set(LOCAL_COOKIE, id);
   return id;
 }

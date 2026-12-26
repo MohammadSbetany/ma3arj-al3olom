@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { apply, supersede, type Entry } from "@/lib/client/progress-store";
-import { isFile, openLinks } from "@/lib/hrefs";
+import { isFile, openLinks, volume } from "@/lib/hrefs";
 import { emptyProgress } from "@/lib/progress/rules";
 
 const finish: Entry = { type: "lesson", id: 1, position: 95, watched: [[0, 95]], done: true, at: 1 };
@@ -38,5 +38,11 @@ describe("book links", () => {
   it("keeps volumes and other addresses", () => {
     expect(openLinks([link("https://archive.org/download/a/1.pdf", "ج1"), link("https://archive.org/download/a/2.pdf", "ج2")]))
       .toEqual([{ url: "https://archive.org/download/a/1.pdf", part: "ج1" }, { url: "https://archive.org/download/a/2.pdf", part: "ج2" }]);
+  });
+  it("names a volume by its number, with what it covers", () => {
+    expect(["ج1", "ج 5 : 101 - 120", "مجلد 12", "المجلد 3: البيوع: 2", "مقدمة التحقيق", "جامع فهارس الثقات"].map(volume)).toEqual([
+      { name: "الجزء ١", about: null }, { name: "الجزء ٥", about: "١٠١ - ١٢٠" }, { name: "المجلد ١٢", about: null },
+      { name: "المجلد ٣", about: "البيوع: ٢" }, { name: "مقدمة التحقيق", about: null }, { name: "جامع فهارس الثقات", about: null },
+    ]);
   });
 });

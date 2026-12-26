@@ -262,8 +262,6 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'مقدمة'
-    url: https://archive.org/download/WAQkhad/khad01p.pdf
   - label: 'مجلد 1'
     url: https://archive.org/download/WAQkhad/khad01.pdf
   - label: 'مجلد 2'

@@ -233,8 +233,6 @@ resources:
   links:
   - label: 'الكتاب'
     url: https://archive.org/download/fp37806_202506/37806.pdf
-  - label: 'المقدمة'
-    url: https://archive.org/download/fp37806_202506/37806p.pdf
 - slug: maalm-alsna-alnbwya
   kind: book
   title: معالم السنة النبوية
@@ -242,11 +240,11 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول: العقيدة، العلم ومصادره، العبادات * 1 - 1316'
+  - label: 'الجزء 1: العقيدة، العلم ومصادره، العبادات * 1 - 1316'
     url: https://archive.org/download/fp152530_202503/01_152530.pdf
-  - label: 'الجزء الثاني: تابع المقصد الثالث العبادات - أحكام الأسرة - الحاجات الضرورية * 1317 - 2847'
+  - label: 'الجزء 2: تابع المقصد الثالث العبادات - أحكام الأسرة - الحاجات الضرورية * 1317 - 2847'
     url: https://archive.org/download/fp152530_202503/02_152531.pdf
-  - label: 'الجزء الثالث: تابع المقصد الخامس الحاجات الضرورية - المقصد التاسع الفتن * 2848 - 3921'
+  - label: 'الجزء 3: تابع المقصد الخامس الحاجات الضرورية - المقصد التاسع الفتن * 2848 - 3921'
     url: https://archive.org/download/fp152530_202503/03_152532.pdf
 - slug: alsraj-almnyr-fy-trtyb-ahadyth-shyh-aljama-alsgh
   kind: book
@@ -290,10 +288,6 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'مقدمة المجلد 3'
-    url: https://archive.org/download/waq47652/sahiha03p.pdf
-  - label: 'مقدمة المجلد 4'
-    url: https://archive.org/download/waq47652/sahiha04p.pdf
   - label: 'مجلد 1 (1-500)'
     url: https://archive.org/download/waq47652/sahiha01.pdf
   - label: 'مجلد 2 (501-1000)'
@@ -357,17 +351,17 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'المجلد الأول: الطهارة - الصلاة * 1 - 616'
+  - label: 'المجلد 1: الطهارة - الصلاة * 1 - 616'
     url: https://archive.org/download/FP36293/gkt1.pdf
-  - label: 'المجلد الثاني: الزكاة - البيوع * 617 - 1321'
+  - label: 'المجلد 2: الزكاة - البيوع * 617 - 1321'
     url: https://archive.org/download/FP36293/gkt2.pdf
-  - label: 'المجلد الثالث: الأحكام - الوصايا * 1322 - 2124'
+  - label: 'المجلد 3: الأحكام - الوصايا * 1322 - 2124'
     url: https://archive.org/download/FP36293/gkt3.pdf
-  - label: 'المجلد الرابع: الولاء والهبة - الأمثال * 2125 - 2874'
+  - label: 'المجلد 4: الولاء والهبة - الأمثال * 2125 - 2874'
     url: https://archive.org/download/FP36293/gkt4.pdf
-  - label: 'المجلد الخامس: فضائل القرآن - الدعوات * 2875 - 3604'
+  - label: 'المجلد 5: فضائل القرآن - الدعوات * 2875 - 3604'
     url: https://archive.org/download/FP36293/gkt5.pdf
-  - label: 'المجلد السادس: المناقب - الفهارس * 3605 - 3956'
+  - label: 'المجلد 6: المناقب - الفهارس * 3605 - 3956'
     url: https://archive.org/download/FP36293/gkt6.pdf
 - slug: snn-alnsayy
   kind: book
@@ -378,8 +372,6 @@ resources:
   links:
   - label: 'الكتاب'
     url: https://archive.org/download/FP98571/98571.pdf
-  - label: 'المقدمة'
-    url: https://archive.org/download/FP98571/98571p.pdf
 - slug: snn-abn-majh
   kind: book
   title: سنن ابن ماجه
@@ -389,8 +381,6 @@ resources:
   links:
   - label: 'الكتاب'
     url: https://archive.org/download/fp98579_202502/98579.pdf
-  - label: 'المقدمة'
-    url: https://archive.org/download/fp98579_202502/98579p.pdf
 - slug: mwta-malk
   kind: book
   title: موطأ مالك
@@ -400,8 +390,6 @@ resources:
   links:
   - label: 'الكتاب'
     url: https://archive.org/download/waq5776_906/5776.pdf
-  - label: 'المقدمة'
-    url: https://archive.org/download/waq5776_906/5776p.pdf
 - slug: snn-aldarmy
   kind: book
   title: سنن الدارمي
@@ -409,9 +397,9 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول: المقدمة - الزكاة'
+  - label: 'الجزء 1: المقدمة - الزكاة'
     url: https://archive.org/download/2604081743FP/01_sundar.pdf
-  - label: 'الجزء الثاني: الصوم - فضائل القرآن'
+  - label: 'الجزء 2: الصوم - فضائل القرآن'
     url: https://archive.org/download/2604081743FP/02_sundar.pdf
 - slug: shyh-abn-khzyma
   kind: book
@@ -429,21 +417,21 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'المجلد الأول: الأوامر 1 * 1 - 840'
+  - label: 'المجلد 1: الأوامر 1 * 1 - 840'
     url: https://archive.org/download/FP125031/01_125031.pdf
-  - label: 'المجلد الثاني: الأوامر 2 * 841 - 1827'
+  - label: 'المجلد 2: الأوامر 2 * 841 - 1827'
     url: https://archive.org/download/FP125031/02_125032.pdf
-  - label: 'المجلد الثالث: النواهي * 1828 - 2967'
+  - label: 'المجلد 3: النواهي * 1828 - 2967'
     url: https://archive.org/download/FP125031/03_125033.pdf
-  - label: 'المجلد الرابع: الأخبار 1 * 2968 - - 3851'
+  - label: 'المجلد 4: الأخبار 1 * 2968 - - 3851'
     url: https://archive.org/download/FP125031/04_125034.pdf
-  - label: 'المجلد الخامس: الأخبار 2 * 3852 - 4783'
+  - label: 'المجلد 5: الأخبار 2 * 3852 - 4783'
     url: https://archive.org/download/FP125031/05_125035.pdf
-  - label: 'المجلد السادس: الأخبار 3 - الإباحات * 4784 - 6014'
+  - label: 'المجلد 6: الأخبار 3 - الإباحات * 4784 - 6014'
     url: https://archive.org/download/FP125031/06_125036.pdf
-  - label: 'المجلد السابع: الأفعال * 6015 - 7447'
+  - label: 'المجلد 7: الأفعال * 6015 - 7447'
     url: https://archive.org/download/FP125031/07_125037.pdf
-  - label: 'المجلد الثامن: الفهارس'
+  - label: 'المجلد 8: الفهارس'
     url: https://archive.org/download/FP125031/08_125038.pdf
 - slug: alsnn-alkbra
   kind: book
@@ -452,29 +440,27 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'المقدمة'
-    url: https://archive.org/download/snnkb/skb01p.pdf
-  - label: 'الجزء الأول: الطهارة - الصلاة * 1 - 2188'
+  - label: 'الجزء 1: الطهارة - الصلاة * 1 - 2188'
     url: https://archive.org/download/snnkb/skb01.pdf
-  - label: 'الجزء الثاني: تابع كتاب الصلاة * 2189 - 4651'
+  - label: 'الجزء 2: تابع كتاب الصلاة * 2189 - 4651'
     url: https://archive.org/download/snnkb/skb02.pdf
-  - label: 'الجزء الثالث: تابع الصلاة - الجنائز * 4652 - 6755'
+  - label: 'الجزء 3: تابع الصلاة - الجنائز * 4652 - 6755'
     url: https://archive.org/download/snnkb/skb03.pdf
-  - label: 'الجزء الرابع: تابع الجنائز - الحج * 4656 - 8799'
+  - label: 'الجزء 4: تابع الجنائز - الحج * 4656 - 8799'
     url: https://archive.org/download/snnkb/skb04.pdf
-  - label: 'الجزء الخامس: تابع الحج - البيوع * 8800 - 10980'
+  - label: 'الجزء 5: تابع الحج - البيوع * 8800 - 10980'
     url: https://archive.org/download/snnkb/skb05.pdf
-  - label: 'الجزء السادس: تابع البيوع - قسم الفيء والغنيمة * 10981 - 13111'
+  - label: 'الجزء 6: تابع البيوع - قسم الفيء والغنيمة * 10981 - 13111'
     url: https://archive.org/download/snnkb/skb06.pdf
-  - label: 'الجزء السابع: قسم الصدقات - النفقات * 13112 - 15754'
+  - label: 'الجزء 7: قسم الصدقات - النفقات * 13112 - 15754'
     url: https://archive.org/download/snnkb/skb07.pdf
-  - label: 'الجزء الثامن: تتمة النفقات - الأشربة * 15755 - 17700'
+  - label: 'الجزء 8: تتمة النفقات - الأشربة * 15755 - 17700'
     url: https://archive.org/download/snnkb/skb08.pdf
-  - label: 'الجزء التاسع: تتمة السير - الضحايا * 17701 - 19660'
+  - label: 'الجزء 9: تتمة السير - الضحايا * 17701 - 19660'
     url: https://archive.org/download/snnkb/skb09.pdf
-  - label: 'الجزء العاشر: تابع الضحايا - عتق أمهات الأولاد * 19661 - 21812'
+  - label: 'الجزء 10: تابع الضحايا - عتق أمهات الأولاد * 19661 - 21812'
     url: https://archive.org/download/snnkb/skb10.pdf
-  - label: 'الجزء الحادي عشر: الفهارس'
+  - label: 'الجزء 11: الفهارس'
     url: https://archive.org/download/snnkb/skb11.pdf
 - slug: marfa-alsnn-walathar
   kind: book
@@ -484,35 +470,35 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'المجلد الأول: 1الطهارة * 1 - 1526'
+  - label: 'المجلد 1: 1الطهارة * 1 - 1526'
     url: https://archive.org/download/FP15881/msa01.pdf
-  - label: 'المجلد الثاني: تابع 1الطهارة - 3الصلاة * 1527 - 3446'
+  - label: 'المجلد 2: تابع 1الطهارة - 3الصلاة * 1527 - 3446'
     url: https://archive.org/download/FP15881/msa02.pdf
-  - label: 'المجلد الثالث: تابع 3الصلاة * 3447 - 5281'
+  - label: 'المجلد 3: تابع 3الصلاة * 3447 - 5281'
     url: https://archive.org/download/FP15881/msa03.pdf
-  - label: 'المجلد الرابع: تابع3الصلاة - 4الجمعة * 5282 - 6696'
+  - label: 'المجلد 4: تابع3الصلاة - 4الجمعة * 5282 - 6696'
     url: https://archive.org/download/FP15881/msa04.pdf
-  - label: 'المجلد الخامس: 5صلاة الخوف - 9الجنائز * 6697 - 7825'
+  - label: 'المجلد 5: 5صلاة الخوف - 9الجنائز * 6697 - 7825'
     url: https://archive.org/download/FP15881/msa05.pdf
-  - label: 'المجلد السادس: 10الزكاة - 11الصيام * 7826 - 9122'
+  - label: 'المجلد 6: 10الزكاة - 11الصيام * 7826 - 9122'
     url: https://archive.org/download/FP15881/msa06.pdf
-  - label: 'المجلد السابع: 12المناسك * 9123 - 10948'
+  - label: 'المجلد 7: 12المناسك * 9123 - 10948'
     url: https://archive.org/download/FP15881/msa07.pdf
-  - label: 'المجلد الثامن: 13البيوع - 17الصلح * 10949 - 12167'
+  - label: 'المجلد 8: 13البيوع - 17الصلح * 10949 - 12167'
     url: https://archive.org/download/FP15881/msa08.pdf
-  - label: 'المجلد التاسع: 18إحياء الموات - 22الصدقات * 12168 - 13400'
+  - label: 'المجلد 9: 18إحياء الموات - 22الصدقات * 12168 - 13400'
     url: https://archive.org/download/FP15881/msa09.pdf
-  - label: 'المجلد العاشر: 23النكاح * 13401 - 14572'
+  - label: 'المجلد 10: 23النكاح * 13401 - 14572'
     url: https://archive.org/download/FP15881/msa10.pdf
-  - label: 'المجلد الحادي عشر: 24الخلع والطلاق - 27النفقات * 14573 - 15635'
+  - label: 'المجلد 11: 24الخلع والطلاق - 27النفقات * 14573 - 15635'
     url: https://archive.org/download/FP15881/msa11.pdf
-  - label: 'المجلد الثاني عشر: 28الجراح - 33السرقة * 15636 - 17287'
+  - label: 'المجلد 12: 28الجراح - 33السرقة * 15636 - 17287'
     url: https://archive.org/download/FP15881/msa12.pdf
-  - label: 'المجلد الثالث عشر: 34الأشربة - 37الصيد * 17288 - 18861'
+  - label: 'المجلد 13: 34الأشربة - 37الصيد * 17288 - 18861'
     url: https://archive.org/download/FP15881/msa13.pdf
-  - label: 'المجلد الرابع عشر: 38الضحايا - 46المكاتب * 18862 - 20879'
+  - label: 'المجلد 14: 38الضحايا - 46المكاتب * 18862 - 20879'
     url: https://archive.org/download/FP15881/msa14.pdf
-  - label: 'المجلد الخامس عشر: الفهارس'
+  - label: 'المجلد 15: الفهارس'
     url: https://archive.org/download/FP15881/msa15.pdf
 - slug: msnd-alimam-ahmd
   kind: book
@@ -521,103 +507,105 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول : أبو بكر - عثمان * 1 - 561'
+  - label: 'الجزء 1: أبو بكر - عثمان * 1 - 561'
     url: https://archive.org/download/FP47507/msnda01.pdf
-  - label: 'الجزء الثاني : علي بن أبي طالب * 562 - 1380'
+  - label: 'الجزء 2: علي بن أبي طالب * 562 - 1380'
     url: https://archive.org/download/FP47507/msnda02.pdf
-  - label: 'الجزء الثالث : طلحة بن عبيد الله - عبد الله بن عباس * 1381 - 2089'
+  - label: 'الجزء 3: طلحة بن عبيد الله - عبد الله بن عباس * 1381 - 2089'
     url: https://archive.org/download/FP47507/msnda03.pdf
-  - label: 'الجزء الرابع : تتمة عبد الله بن عباس * 2090 - 2782'
+  - label: 'الجزء 4: تتمة عبد الله بن عباس * 2090 - 2782'
     url: https://archive.org/download/FP47507/msnda04.pdf
-  - label: 'الجزء الخامس : تتمة عبد الله بن عباس * 2783 - 3547'
+  - label: 'الجزء 5: تتمة عبد الله بن عباس * 2783 - 3547'
     url: https://archive.org/download/FP47507/msnda05.pdf
-  - label: 'الجزء السادس : ابن مسعود * 3548 -3889'
+  - label: 'الجزء 6: ابن مسعود * 3548 -3889'
     url: https://archive.org/download/FP47507/msnda06.pdf
-  - label: 'الجزء السابع : تتمة عبد الله بن مسعود * 3890 - 4447'
+  - label: 'الجزء 7: تتمة عبد الله بن مسعود * 3890 - 4447'
     url: https://archive.org/download/FP47507/msnda07.pdf
-  - label: 'الجزء الثامن : عبد الله بن عمر * 4448 - 4934'
+  - label: 'الجزء 8: عبد الله بن عمر * 4448 - 4934'
     url: https://archive.org/download/FP47507/msnda08.pdf
-  - label: 'الجزء التاسع : تتمة عبد الله بن عمر * 4935 - 5713'
+  - label: 'الجزء 9: تتمة عبد الله بن عمر * 4935 - 5713'
     url: https://archive.org/download/FP47507/msnda09.pdf
-  - label: 'الجزء العاشر : تتمة عبد الله بن عمر * 5714 - 6476'
+  - label: 'الجزء 10: تتمة عبد الله بن عمر * 5714 - 6476'
     url: https://archive.org/download/FP47507/msnda10.pdf
-  - label: 'الجزء الثاني عشر : أبو هريرة * 7119 - 7561'
+  - label: 'الجزء 11'
+    url: https://archive.org/download/FP47507/msnda11.pdf
+  - label: 'الجزء 12: أبو هريرة * 7119 - 7561'
     url: https://archive.org/download/FP47507/msnda12.pdf
-  - label: 'الجزء الثالث عشر : تتمة أبي هريرة * 7562 - 8252'
+  - label: 'الجزء 13: تتمة أبي هريرة * 7562 - 8252'
     url: https://archive.org/download/FP47507/msnda13.pdf
-  - label: 'الجزء الرابع عشر : تتمة أبي هريرة * 8253 - 9018'
+  - label: 'الجزء 14: تتمة أبي هريرة * 8253 - 9018'
     url: https://archive.org/download/FP47507/msnda14.pdf
-  - label: 'الجزء الخامس عشر : تتمة أبي هريرة * 9019 - 9897'
+  - label: 'الجزء 15: تتمة أبي هريرة * 9019 - 9897'
     url: https://archive.org/download/FP47507/msnda15.pdf
-  - label: 'الجزء السادس عشر : تتمة أبي هريرة * 9898 - 10984'
+  - label: 'الجزء 16: تتمة أبي هريرة * 9898 - 10984'
     url: https://archive.org/download/FP47507/msnda16.pdf
-  - label: 'الجزء السابع عشر : أبو سعيد الخدري * 10985 - 11404'
+  - label: 'الجزء 17: أبو سعيد الخدري * 10985 - 11404'
     url: https://archive.org/download/FP47507/msnda17.pdf
-  - label: 'الجزء الثامن عشر : تتمة أبي سعيد الخدري * 11405 : 11939'
+  - label: 'الجزء 18: تتمة أبي سعيد الخدري * 11405 : 11939'
     url: https://archive.org/download/FP47507/msnda18.pdf
-  - label: 'الجزء التاسع عشر : أنس بن مالك * 11941 - 12524'
+  - label: 'الجزء 19: أنس بن مالك * 11941 - 12524'
     url: https://archive.org/download/FP47507/msnda19.pdf
-  - label: 'الجزء العشرون : تتمة مسند أنس بن مالك * 12525 - 13271'
+  - label: 'الجزء 20: تتمة مسند أنس بن مالك * 12525 - 13271'
     url: https://archive.org/download/FP47507/msnda20.pdf
-  - label: 'الجزء الواحد والعشرون : تتمة مسند أنس بن مالك * 13272 - 14111'
+  - label: 'الجزء 21: تتمة مسند أنس بن مالك * 13272 - 14111'
     url: https://archive.org/download/FP47507/msnda21.pdf
-  - label: 'الجزء الثاني والعشرون : مسند جابر بن عبد الله * 14112 - 14634'
+  - label: 'الجزء 22: مسند جابر بن عبد الله * 14112 - 14634'
     url: https://archive.org/download/FP47507/msnda22.pdf
-  - label: 'الجزء الثالث والعشرون : تتمة مسند جابر بن عبد الله * 14653 - 15299'
+  - label: 'الجزء 23: تتمة مسند جابر بن عبد الله * 14653 - 15299'
     url: https://archive.org/download/FP47507/msnda23.pdf
-  - label: 'الجزء الرابع والعشرون : صفوان بن أمية - أبو سعيد الزرقي * 15300 - 15732'
+  - label: 'الجزء 24: صفوان بن أمية - أبو سعيد الزرقي * 15300 - 15732'
     url: https://archive.org/download/FP47507/msnda24.pdf
-  - label: 'الجزء الخامس والعشرون : حجاج الأسلمي - جارية بن قدامة * 15733 - 16089'
+  - label: 'الجزء 25: حجاج الأسلمي - جارية بن قدامة * 15733 - 16089'
     url: https://archive.org/download/FP47507/msnda25.pdf
-  - label: 'الجزء السادس والعشرون : بقية حديث سهل بن أبي حثمة - عبد الله بن زيد 16090 - 16478'
+  - label: 'الجزء 26: بقية حديث سهل بن أبي حثمة - عبد الله بن زيد 16090 - 16478'
     url: https://archive.org/download/FP47507/msnda26.pdf
-  - label: 'الجزء السابع والعشرون : عتبان بن مالك - عبد الرحمن بن الأزهر * 16479 - 16811'
+  - label: 'الجزء 27: عتبان بن مالك - عبد الرحمن بن الأزهر * 16479 - 16811'
     url: https://archive.org/download/FP47507/msnda27.pdf
-  - label: 'الجزء الثامن والعشرون : خالد بن الوليد - عقبة بن عامر * 16812 - 17461'
+  - label: 'الجزء 28: خالد بن الوليد - عقبة بن عامر * 16812 - 17461'
     url: https://archive.org/download/FP47507/msnda28.pdf
-  - label: 'الجزء التاسع والعشرون : حبيب بن مسلمة الفهري - تمام حديث عمرو بن خارجة * 17462 - 18088'
+  - label: 'الجزء 29: حبيب بن مسلمة الفهري - تمام حديث عمرو بن خارجة * 17462 - 18088'
     url: https://archive.org/download/FP47507/msnda29.pdf
-  - label: 'الجزء الثلاثون : صفوان بن عسال المرادي - البراء بن عازب * 18089 - 18712'
+  - label: 'الجزء 30: صفوان بن عسال المرادي - البراء بن عازب * 18089 - 18712'
     url: https://archive.org/download/FP47507/msnda30.pdf
-  - label: 'الجزء الواحد والثلاثون : أبو السنابل بن بعبكك - جرير بن عبد الله * 18713 - 19262'
+  - label: 'الجزء 31: أبو السنابل بن بعبكك - جرير بن عبد الله * 18713 - 19262'
     url: https://archive.org/download/FP47507/msnda31.pdf
-  - label: 'الجزء الثاني والثلاثون : زيد بن أرقم - أبو موسى الأشعري * 19263 - 19762'
+  - label: 'الجزء 32: زيد بن أرقم - أبو موسى الأشعري * 19263 - 19762'
     url: https://archive.org/download/FP47507/msnda32.pdf
-  - label: 'الجزء الثالث والثلاثون : أبو برزة الأسلمي - مرة البهزي * 19763 - 20327'
+  - label: 'الجزء 33: أبو برزة الأسلمي - مرة البهزي * 19763 - 20327'
     url: https://archive.org/download/FP47507/msnda33.pdf
-  - label: 'الجزء الرابع والثلاثون : أبو بكرة نفيع بن الحارث - عمرو بن يثربي * 20373 - 21083'
+  - label: 'الجزء 34: أبو بكرة نفيع بن الحارث - عمرو بن يثربي * 20373 - 21083'
     url: https://archive.org/download/FP47507/msnda34.pdf
-  - label: 'الجزء الخامس والثلاثون : أبو المنذر أبي بن كعب - زيد بن ثابت * 21084 - 21672'
+  - label: 'الجزء 35: أبو المنذر أبي بن كعب - زيد بن ثابت * 21084 - 21672'
     url: https://archive.org/download/FP47507/msnda35.pdf
-  - label: 'الجزء السادس والثلاثون : زيد بن خالد الجهني - أبو أمامة الباهلي * 21673 - 22321'
+  - label: 'الجزء 36: زيد بن خالد الجهني - أبو أمامة الباهلي * 21673 - 22321'
     url: https://archive.org/download/FP47507/msnda36.pdf
-  - label: 'الجزء السابع والثلاثون : أبو هند الداري - أبو مالك الأشعري * 22322 - 23918'
+  - label: 'الجزء 37: أبو هند الداري - أبو مالك الأشعري * 22322 - 23918'
     url: https://archive.org/download/FP47507/msnda37.pdf
-  - label: 'الجزء الثامن والثلاثون : عبد الله بن مالك بن بجينة - أبو أيوب الأنصاري * 22919 - 23597'
+  - label: 'الجزء 38: عبد الله بن مالك بن بجينة - أبو أيوب الأنصاري * 22919 - 23597'
     url: https://archive.org/download/FP47507/msnda38.pdf
-  - label: 'الجزء التاسع والثلاثون : أبو حميد الساعدي - عوف بن مالك * 23598 - 24009'
+  - label: 'الجزء 39: أبو حميد الساعدي - عوف بن مالك * 23598 - 24009'
     url: https://archive.org/download/FP47507/msnda39.pdf
-  - label: 'الجزء الأربعون : عائشة * 40010 - 24458'
+  - label: 'الجزء 40: عائشة * 40010 - 24458'
     url: https://archive.org/download/FP47507/msnda40.pdf
-  - label: 'الجزء الواحد والأربعون : تتمة عائشة * 24459 - 25081'
+  - label: 'الجزء 41: تتمة عائشة * 24459 - 25081'
     url: https://archive.org/download/FP47507/msnda41.pdf
-  - label: 'الجزء الثاني والأربعون : تتمة عائشة * 25082 - 25797'
+  - label: 'الجزء 42: تتمة عائشة * 25082 - 25797'
     url: https://archive.org/download/FP47507/msnda42.pdf
-  - label: 'الجزء الثالث والأربعون : تتمة عائشة * 25798 - 26412'
+  - label: 'الجزء 43: تتمة عائشة * 25798 - 26412'
     url: https://archive.org/download/FP47507/msnda43.pdf
-  - label: 'الجزء الرابع والأربعون : مسند فاطمة بنت رسول الله صلى الله عليه وسلم - حديث امرأة * 26413 - 27074'
+  - label: 'الجزء 44: مسند فاطمة بنت رسول الله صلى الله عليه وسلم - حديث امرأة * 26413 - 27074'
     url: https://archive.org/download/FP47507/msnda44.pdf
-  - label: 'الجزء الخامس والأربعون : الصماء بنت بسر - شداد بن الهاد * 27045 - 27647'
+  - label: 'الجزء 45: الصماء بنت بسر - شداد بن الهاد * 27045 - 27647'
     url: https://archive.org/download/FP47507/msnda45.pdf
-  - label: 'الجزء السادس والأربعون : فهرس الآيات - فهرس الأطراف (أ - إن)'
+  - label: 'الجزء 46: فهرس الآيات - فهرس الأطراف (أ - إن)'
     url: https://archive.org/download/FP47507/msnda46.pdf
-  - label: 'الجزء السابع والأربعون : تابع فهرس الأطراف (أنا - س)'
+  - label: 'الجزء 47: تابع فهرس الأطراف (أنا - س)'
     url: https://archive.org/download/FP47507/msnda47.pdf
-  - label: 'الجزء الثامن والأربعون : تابع فهرس الأطراف (ش - ل)'
+  - label: 'الجزء 48: تابع فهرس الأطراف (ش - ل)'
     url: https://archive.org/download/FP47507/msnda48.pdf
-  - label: 'الجزء التاسع والأربعون : تابع فهرس الأطراف (م - ي) - الأشعار'
+  - label: 'الجزء 49: تابع فهرس الأطراف (م - ي) - الأشعار'
     url: https://archive.org/download/FP47507/msnda49.pdf
-  - label: 'الجزء الخمسون : الصحابة-شيوخ أحمد-شيوخ عبد الله-الرواة -الأعلام-الأماكن والبلدان-القبائل والجماعات-الغزوات والأيام'
+  - label: 'الجزء 50: الصحابة-شيوخ أحمد-شيوخ عبد الله-الرواة -الأعلام-الأماكن والبلدان-القبائل والجماعات-الغزوات والأيام'
     url: https://archive.org/download/FP47507/msnda50.pdf
 - slug: almajm-alsghyr
   kind: book
@@ -627,9 +615,9 @@ resources:
   status: published
   link_note: ضمن «الروض الداني إلى المعجم الصغير»
   links:
-  - label: 'الجزء الأول: الألف - العين * 1 - 669'
+  - label: 'الجزء 1: الألف - العين * 1 - 669'
     url: https://archive.org/download/2604062139FP/rwddany1.pdf
-  - label: 'الجزء الثاني: الغين - النساء * 670 - 1198'
+  - label: 'الجزء 2: الغين - النساء * 670 - 1198'
     url: https://archive.org/download/2604062139FP/rwddany2.pdf
 - slug: almajm-alawst
   kind: book
@@ -640,25 +628,25 @@ resources:
   links:
   - label: 'مقدمة الجزء الأول (مقدمة التحقيق)'
     url: https://archive.org/download/WAQmat/mat01p.pdf
-  - label: 'الجزء الأول: أحمد * 1 - 1037'
+  - label: 'الجزء 1: أحمد * 1 - 1037'
     url: https://archive.org/download/WAQmat/mat01.pdf
-  - label: 'الجزء الثاني: تابع أحمد * 1038 - 2293'
+  - label: 'الجزء 2: تابع أحمد * 1038 - 2293'
     url: https://archive.org/download/WAQmat/mat02.pdf
-  - label: 'الجزء الثالث: إبراهيم - الحسن * 2294 - 3464'
+  - label: 'الجزء 3: إبراهيم - الحسن * 2294 - 3464'
     url: https://archive.org/download/WAQmat/mat03.pdf
-  - label: 'الجزء الرابع: الحسين - عبد الله * 3463 - 4511'
+  - label: 'الجزء 4: الحسين - عبد الله * 3463 - 4511'
     url: https://archive.org/download/WAQmat/mat04.pdf
-  - label: 'الجزء الخامس: عبدان - محمد * 4512 - 5627'
+  - label: 'الجزء 5: عبدان - محمد * 4512 - 5627'
     url: https://archive.org/download/WAQmat/mat05.pdf
-  - label: 'الجزء السادس: تابع محمد * 5628 - 6683'
+  - label: 'الجزء 6: تابع محمد * 5628 - 6683'
     url: https://archive.org/download/WAQmat/mat06.pdf
-  - label: 'الجزء السابع: تابع محمد * 6684 - 7780'
+  - label: 'الجزء 7: تابع محمد * 6684 - 7780'
     url: https://archive.org/download/WAQmat/mat07.pdf
-  - label: 'الجزء الثامن: محمود - مقدام *7781 - 8946'
+  - label: 'الجزء 8: محمود - مقدام *7781 - 8946'
     url: https://archive.org/download/WAQmat/mat08.pdf
-  - label: 'الجزء التاسع: مسلمة - يعقوب * 8947 - 9489'
+  - label: 'الجزء 9: مسلمة - يعقوب * 8947 - 9489'
     url: https://archive.org/download/WAQmat/mat09.pdf
-  - label: 'الجزء العاشر: فهرس الأطراف'
+  - label: 'الجزء 10: فهرس الأطراف'
     url: https://archive.org/download/WAQmat/mat10.pdf
 - slug: almajm-alkbyr
   kind: book
@@ -667,51 +655,45 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'مقدمة مجلد 3'
-    url: https://archive.org/download/WAQ15954/mtk03p.pdf
-  - label: 'مقدمة مجلد 9'
-    url: https://archive.org/download/WAQ15954/mtk09p.pdf
-  - label: 'مقدمة مجلد 19'
-    url: https://archive.org/download/WAQ15954/mtk19p.pdf
-  - label: 'الجزء الأول: أبو بكر - بلال بن الحارث'
+  - label: 'الجزء 1: أبو بكر - بلال بن الحارث'
     url: https://archive.org/download/WAQ15954/mtk01.pdf
-  - label: 'الجزء الثاني: بريدة بن الحصيب - جرير'
+  - label: 'الجزء 2: بريدة بن الحصيب - جرير'
     url: https://archive.org/download/WAQ15954/mtk02.pdf
-  - label: 'الجزء الثالث: جندرة - حريث بن زيد'
+  - label: 'الجزء 3: جندرة - حريث بن زيد'
     url: https://archive.org/download/WAQ15954/mtk03.pdf
-  - label: 'الجزء الرابع: حرملة - رافع بن خديج'
+  - label: 'الجزء 4: حرملة - رافع بن خديج'
     url: https://archive.org/download/WAQ15954/mtk04.pdf
-  - label: 'الجزء الخامس: رافع بن مكيث - زبرقان'
+  - label: 'الجزء 5: رافع بن مكيث - زبرقان'
     url: https://archive.org/download/WAQ15954/mtk05.pdf
-  - label: 'الجزء السادس: سعد - سلمان بن خالد'
+  - label: 'الجزء 6: سعد - سلمان بن خالد'
     url: https://archive.org/download/WAQ15954/mtk06.pdf
-  - label: 'الجزء السابع: سلمة - الشريد'
+  - label: 'الجزء 7: سلمة - الشريد'
     url: https://archive.org/download/WAQ15954/mtk07.pdf
-  - label: 'الجزء الثامن: صخر - ظالم'
+  - label: 'الجزء 8: صخر - ظالم'
     url: https://archive.org/download/WAQ15954/mtk08.pdf
-  - label: 'الجزء التاسع: عمر - عبد الله بن مسعود'
+  - label: 'الجزء 9: عمر - عبد الله بن مسعود'
     url: https://archive.org/download/WAQ15954/mtk09.pdf
-  - label: 'الجزء العاشر: تابع عبد الله بن مسعود - عبد الله بن عباس'
+  - label: 'الجزء 10: تابع عبد الله بن مسعود - عبد الله بن عباس'
     url: https://archive.org/download/WAQ15954/mtk10.pdf
-  - label: 'الجزء الحادي عشر: تابع عبد الله بن عباس'
+  - label: 'الجزء 11: تابع عبد الله بن عباس'
     url: https://archive.org/download/WAQ15954/mtk11.pdf
-  - label: 'الجزء الثاني عشر: تابع عبد الله بن عباس - عبد الله بن عمر'
+  - label: 'الجزء 12: تابع عبد الله بن عباس - عبد الله بن عمر'
     url: https://archive.org/download/WAQ15954/mtk12.pdf
-  - label: 'الجزء السابع عشر: عمرو الأنصاري - عكرمة'
+  - label: 'الجزء 17: عمرو الأنصاري - عكرمة'
     url: https://archive.org/download/WAQ15954/mtk17.pdf
-  - label: 'الجزء الثامن عشر: علقمة - قبيصة'
+  - label: 'الجزء 18: علقمة - قبيصة'
     url: https://archive.org/download/WAQ15954/mtk18.pdf
-  - label: 'الجزء التاسع عشر: قتادة - مجمع'
+  - label: 'الجزء 19: قتادة - مجمع'
     url: https://archive.org/download/WAQ15954/mtk19.pdf
-  - label: 'الجزء العشرون: مخرمة - معمر بن عبد الله'
+  - label: 'الجزء 20: مخرمة - معمر بن عبد الله'
     url: https://archive.org/download/WAQ15954/mtk20.pdf
-  - label: 'الجزء الثاني والعشرون: وائل - الياء - الكنى - النساء'
+  - label: 'الجزء 22: وائل - الياء - الكنى - النساء'
     url: https://archive.org/download/WAQ15954/mtk22.pdf
-  - label: 'الجزء الثالث والعشرون: تابع مسند النساء'
+  - label: 'الجزء 23: تابع مسند النساء'
     url: https://archive.org/download/WAQ15954/mtk23.pdf
-  - label: 'الجزء الرابع والعشرون: تابع مسند النساء'
+  - label: 'الجزء 24: تابع مسند النساء'
     url: https://archive.org/download/WAQ15954/mtk24.pdf
-  - label: 'الجزء الخامس والعشرون: تابع مسند النساء - الأحاديث الطوال - جزء فيه ذكر أبي القاسم الطبراني'
+  - label: 'الجزء 25: تابع مسند النساء - الأحاديث الطوال - جزء فيه ذكر أبي القاسم الطبراني'
     url: https://archive.org/download/WAQ15954/mtk25.pdf
 - slug: msnd-albzar-albhr-alzkhar
   kind: book
@@ -720,45 +702,45 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'المجلد الأول: مسند أبي بكر - مسند عمر * 1 - 342'
+  - label: 'المجلد 1: مسند أبي بكر - مسند عمر * 1 - 342'
     url: https://archive.org/download/FP76632/01_bzmb.pdf
-  - label: 'المجلد الثاني: مسند عثمان بن عفان - مسند علي بن أبي طالب * 343 - 756'
+  - label: 'المجلد 2: مسند عثمان بن عفان - مسند علي بن أبي طالب * 343 - 756'
     url: https://archive.org/download/FP76632/02_bzmb.pdf
-  - label: 'المجلد الثالث: تابع مسند علي بن أبي طالب - مسند سعد بن أبي وقاص * 757 - 1170'
+  - label: 'المجلد 3: تابع مسند علي بن أبي طالب - مسند سعد بن أبي وقاص * 757 - 1170'
     url: https://archive.org/download/FP76632/03_bzmb.pdf
-  - label: 'المجلد الرابع: تابع مسند سعد بن أبي وقاص - مسند عبد الله بن مسعود * 1171 - 1558'
+  - label: 'المجلد 4: تابع مسند سعد بن أبي وقاص - مسند عبد الله بن مسعود * 1171 - 1558'
     url: https://archive.org/download/FP76632/04_bzmb.pdf
-  - label: 'المجلد الخامس: تابع مسند عبد الله بن مسعود * 1559 - 2082'
+  - label: 'المجلد 5: تابع مسند عبد الله بن مسعود * 1559 - 2082'
     url: https://archive.org/download/FP76632/05_bzmb.pdf
-  - label: 'المجلد السادس: مسند صهيب بن سنان - مسند سلمان * 2083 - 2546'
+  - label: 'المجلد 6: مسند صهيب بن سنان - مسند سلمان * 2083 - 2546'
     url: https://archive.org/download/FP76632/06_bzmb.pdf
-  - label: 'المجلد السابع: مسند أسامة بن زيد - مسند حذيفة * 2547 - 2975'
+  - label: 'المجلد 7: مسند أسامة بن زيد - مسند حذيفة * 2547 - 2975'
     url: https://archive.org/download/FP76632/07_bzmb.pdf
-  - label: 'المجلد الثامن: مسند أبي موسى الأشعري - مسند عبد الله بن بسر * 2976 - 3508'
+  - label: 'المجلد 8: مسند أبي موسى الأشعري - مسند عبد الله بن بسر * 2976 - 3508'
     url: https://archive.org/download/FP76632/08_bzmb.pdf
-  - label: 'المجلد التاسع: مسند عمران بن حصين - مسند أبي ذر * 3509 - 4078'
+  - label: 'المجلد 9: مسند عمران بن حصين - مسند أبي ذر * 3509 - 4078'
     url: https://archive.org/download/FP76632/09_bzmb.pdf
-  - label: 'المجلد العاشر: مسند أبي الدرداء - مسند سمرة بن جندب * 4079 - 4681'
+  - label: 'المجلد 10: مسند أبي الدرداء - مسند سمرة بن جندب * 4079 - 4681'
     url: https://archive.org/download/FP76632/10_bzmb.pdf
-  - label: 'المجلد الحادي عشر: مسند ابن عباس * 4682 - 5364'
+  - label: 'المجلد 11: مسند ابن عباس * 4682 - 5364'
     url: https://archive.org/download/FP76632/11_bzmb.pdf
-  - label: 'المجلد الثاني عشر: مسند ابن عمر - مسند أنس بن مالك * 5365 - 6291'
+  - label: 'المجلد 12: مسند ابن عمر - مسند أنس بن مالك * 5365 - 6291'
     url: https://archive.org/download/FP76632/12_bzmb.pdf
-  - label: 'المجلد الثالث عشر: تابع مسند أنس بن مالك * 6292 - 7382'
+  - label: 'المجلد 13: تابع مسند أنس بن مالك * 6292 - 7382'
     url: https://archive.org/download/FP76632/13_bzmb.pdf
-  - label: 'المجلد الرابع عشر: تابع مسند أنس بن مالك - مسند أبي هريرة * 7382 - 8162'
+  - label: 'المجلد 14: تابع مسند أنس بن مالك - مسند أبي هريرة * 7382 - 8162'
     url: https://archive.org/download/FP76632/14_76632.pdf
-  - label: 'المجلد الخامس عشر: تابع مسند أبي هريرة * 8163 - 9018'
+  - label: 'المجلد 15: تابع مسند أبي هريرة * 8163 - 9018'
     url: https://archive.org/download/FP76632/15_76633.pdf
-  - label: 'المجلد السادس عشر: تابع مسند أبي هريرة * 9019 - 9517'
+  - label: 'المجلد 16: تابع مسند أبي هريرة * 9019 - 9517'
     url: https://archive.org/download/FP76632/16_98463.pdf
-  - label: 'المجلد السابع عشر: تابع مسند أبي هريرة * 9518 - 10082'
+  - label: 'المجلد 17: تابع مسند أبي هريرة * 9518 - 10082'
     url: https://archive.org/download/FP76632/17_98464.pdf
-  - label: 'المجلد الثامن عشر: قطعة من مسندي أبي سعيد الخدري وعائشة أم المؤمنين'
+  - label: 'المجلد 18: قطعة من مسندي أبي سعيد الخدري وعائشة أم المؤمنين'
     url: https://archive.org/download/FP76632/18_98465.pdf
-  - label: 'المجلد التاسع عشر: فهارس 1'
+  - label: 'المجلد 19: فهارس 1'
     url: https://archive.org/download/FP76632/19_147818.pdf
-  - label: 'المجلد العشرون: فهارس 2'
+  - label: 'المجلد 20: فهارس 2'
     url: https://archive.org/download/FP76632/20_147819.pdf
 - slug: snn-aldarqtny
   kind: book
@@ -767,11 +749,11 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول: 1الطهارة - 3الصلاة * 1 - 1304'
+  - label: 'الجزء 1: 1الطهارة - 3الصلاة * 1 - 1304'
     url: https://archive.org/download/FP52305/01_52305.pdf
-  - label: 'الجزء الثاني: تابع 3الصلاة - 12البيوع * 1305 - 3053'
+  - label: 'الجزء 2: تابع 3الصلاة - 12البيوع * 1305 - 3053'
     url: https://archive.org/download/FP52305/02_52306.pdf
-  - label: 'الجزء الثالث: 13الحدود والديات وغيره - 28السبق بين الخيل * 3054 - 4750'
+  - label: 'الجزء 3: 13الحدود والديات وغيره - 28السبق بين الخيل * 3054 - 4750'
     url: https://archive.org/download/FP52305/03_52307.pdf
 - slug: msnf-abn-aby-shyba
   kind: book
@@ -780,57 +762,57 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'المجلد الأول: 1الطهارة * 1 - 1040'
+  - label: 'المجلد 1: 1الطهارة * 1 - 1040'
     url: https://archive.org/download/FP74131/musnfsha01.pdf
-  - label: 'المجلد الثاني: تابع 1الطهارة - 3الصلاة * 1041 - 2998'
+  - label: 'المجلد 2: تابع 1الطهارة - 3الصلاة * 1041 - 2998'
     url: https://archive.org/download/FP74131/musnfsha02.pdf
-  - label: 'المجلد الثالث: تابع 3الصلاة * 2999 - 5025'
+  - label: 'المجلد 3: تابع 3الصلاة * 2999 - 5025'
     url: https://archive.org/download/FP74131/musnfsha03.pdf
-  - label: 'المجلد الرابع: تابع 3الصلاة * 5026 - 7033'
+  - label: 'المجلد 4: تابع 3الصلاة * 5026 - 7033'
     url: https://archive.org/download/FP74131/musnfsha04.pdf
-  - label: 'المجلد الخامس: تابع 3الصلاة * 7034 - 8750'
+  - label: 'المجلد 5: تابع 3الصلاة * 7034 - 8750'
     url: https://archive.org/download/FP74131/musnfsha05.pdf
-  - label: 'المجلد السادس: تابع 3الصلاة - 5الزكاة * 8751 - 10757'
+  - label: 'المجلد 6: تابع 3الصلاة - 5الزكاة * 8751 - 10757'
     url: https://archive.org/download/FP74131/musnfsha06.pdf
-  - label: 'المجلد السابع: تابع 5الزكاة - 7الأيمان والنذور * 107858 - 12779'
+  - label: 'المجلد 7: تابع 5الزكاة - 7الأيمان والنذور * 107858 - 12779'
     url: https://archive.org/download/FP74131/musnfsha07.pdf
-  - label: 'المجلد الثامن: 8المناسك * 12780 - 16151'
+  - label: 'المجلد 8: 8المناسك * 12780 - 16151'
     url: https://archive.org/download/FP74131/musnfsha08.pdf
-  - label: 'المجلد التاسع: 9النكاح - 10الطلاق * 16152-18708'
+  - label: 'المجلد 9: 9النكاح - 10الطلاق * 16152-18708'
     url: https://archive.org/download/FP74131/musnfsha09.pdf
-  - label: 'المجلد العاشر: تابع10الطلاق - 13البيوع والأقضية * 18709 - 21223'
+  - label: 'المجلد 10: تابع10الطلاق - 13البيوع والأقضية * 18709 - 21223'
     url: https://archive.org/download/FP74131/musnfsha10.pdf
-  - label: 'المجلد الحادي عشر: تابع 13البيوع والأقضية * 21224 - 23879'
+  - label: 'المجلد 11: تابع 13البيوع والأقضية * 21224 - 23879'
     url: https://archive.org/download/FP74131/musnfsha11.pdf
-  - label: 'المجلد الثاني عشر: 14الطب - 18اللباس * 23880 - 25811'
+  - label: 'المجلد 12: 14الطب - 18اللباس * 23880 - 25811'
     url: https://archive.org/download/FP74131/musnfsha12.pdf
-  - label: 'المجلد الثالث عشر: 19الأدب * 25812 - 27260'
+  - label: 'المجلد 13: 19الأدب * 25812 - 27260'
     url: https://archive.org/download/FP74131/musnfsha13.pdf
-  - label: 'المجلد الرابع عشر: 20الديات - 21الحدود * 27261 - 29649'
+  - label: 'المجلد 14: 20الديات - 21الحدود * 27261 - 29649'
     url: https://archive.org/download/FP74131/musnfsha14.pdf
-  - label: 'المجلد الخامس عشر: 22أقضية رسول الله صلى الله عليه وسلم - 25الإيمان والرؤيا * 29650 - 31088'
+  - label: 'المجلد 15: 22أقضية رسول الله صلى الله عليه وسلم - 25الإيمان والرؤيا * 29650 - 31088'
     url: https://archive.org/download/FP74131/musnfsha15.pdf
-  - label: 'المجلد السادس عشر: 26الرؤيا - 30الفضائل * 31089 - 32585'
+  - label: 'المجلد 16: 26الرؤيا - 30الفضائل * 31089 - 32585'
     url: https://archive.org/download/FP74131/musnfsha16.pdf
-  - label: 'المجلد السابع عشر: تابع 30الفضائل - 31السير * 32586 - 33840'
+  - label: 'المجلد 17: تابع 30الفضائل - 31السير * 32586 - 33840'
     url: https://archive.org/download/FP74131/musnfsha17.pdf
-  - label: 'المجلد الثامن عشر: تابع 31السير - 35ذكر رحمة الله تعالى * 33841 - 35366'
+  - label: 'المجلد 18: تابع 31السير - 35ذكر رحمة الله تعالى * 33841 - 35366'
     url: https://archive.org/download/FP74131/musnfsha18.pdf
-  - label: 'المجلد التاسع عشر: 36الزهد - 37الأوائل * 35367 - 37201'
+  - label: 'المجلد 19: 36الزهد - 37الأوائل * 35367 - 37201'
     url: https://archive.org/download/FP74131/musnfsha19.pdf
-  - label: 'المجلد العشرون: 38الرد على أبي حنيفة - 39المغازي * 37202 - 38263'
+  - label: 'المجلد 20: 38الرد على أبي حنيفة - 39المغازي * 37202 - 38263'
     url: https://archive.org/download/FP74131/musnfsha20.pdf
-  - label: 'المجلد الحادي والعشرون: 40الفتن - 41الجمل * 38264 - 39098'
+  - label: 'المجلد 21: 40الفتن - 41الجمل * 38264 - 39098'
     url: https://archive.org/download/FP74131/musnfsha21.pdf
-  - label: 'الفهارس: المجلد الثاني والعشرون: 1فهارس الآيات القرآنية - 2أطراف الأحاديث والآثار أ - ز'
+  - label: 'المجلد 22: الفهارس: 1فهارس الآيات القرآنية - 2أطراف الأحاديث والآثار أ - ز'
     url: https://archive.org/download/FP74131/musnfsha22.pdf
-  - label: 'المجلد الثالث والعشرون: تابع 2فهارس أطراف الأحاديث والآثار س - ي'
+  - label: 'المجلد 23: تابع 2فهارس أطراف الأحاديث والآثار س - ي'
     url: https://archive.org/download/FP74131/musnfsha23.pdf
-  - label: 'المجلد الرابع والعشرون: 3فهرس المسانيد أبان - عبيد الله'
+  - label: 'المجلد 24: 3فهرس المسانيد أبان - عبيد الله'
     url: https://archive.org/download/FP74131/musnfsha24.pdf
-  - label: 'المجلد الخامس والعشرون: تابع 3فهرس المسانيد عبيد - المبهمات من النسآء'
+  - label: 'المجلد 25: تابع 3فهرس المسانيد عبيد - المبهمات من النسآء'
     url: https://archive.org/download/FP74131/musnfsha25.pdf
-  - label: 'المجلد السادس والعشرون: 4فهارس الكنى والوفيات-5الأشعار-6المصادر والمراجع-7الكتب-8الكتب والأبواب'
+  - label: 'المجلد 26: 4فهارس الكنى والوفيات-5الأشعار-6المصادر والمراجع-7الكتب-8الكتب والأبواب'
     url: https://archive.org/download/FP74131/musnfsha26.pdf
 - slug: msnf-abd-alrzaq
   kind: book
@@ -839,25 +821,25 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'المجلد الأول: 1الطهارة - 3الأول من كتاب الصلاة * 1 - 1766'
+  - label: 'المجلد 1: 1الطهارة - 3الأول من كتاب الصلاة * 1 - 1766'
     url: https://archive.org/download/fp152501_202503/01_152501.pdf
-  - label: 'المجلد الثاني: تابع 3الأول من كتاب الصلاة * 1767 - 4728'
+  - label: 'المجلد 2: تابع 3الأول من كتاب الصلاة * 1767 - 4728'
     url: https://archive.org/download/fp152501_202503/02_152502.pdf
-  - label: 'المجلد الثالث: تابع 3الأول من كتاب الصلاة - 8الزكاة * 4729 - 7417'
+  - label: 'المجلد 3: تابع 3الأول من كتاب الصلاة - 8الزكاة * 4729 - 7417'
     url: https://archive.org/download/fp152501_202503/03_152503.pdf
-  - label: 'المجلد الرابع: 9الصيام - 13الجهاد * 7418 - 10445'
+  - label: 'المجلد 4: 9الصيام - 13الجهاد * 7418 - 10445'
     url: https://archive.org/download/fp152501_202503/04_152504.pdf
-  - label: 'المجلد الخامس: 14المغازي - 17الطلاق * 10446 - 12811'
+  - label: 'المجلد 5: 14المغازي - 17الطلاق * 10446 - 12811'
     url: https://archive.org/download/fp152501_202503/05_152505.pdf
-  - label: 'المجلد السادس: تابع 17الطلاق - 18البيوع * 12812 - 15702'
+  - label: 'المجلد 6: تابع 17الطلاق - 18البيوع * 12812 - 15702'
     url: https://archive.org/download/fp152501_202503/06_152506.pdf
-  - label: 'المجلد السابع: تابع 18البيوع - 29العقول * 15703 - 18412'
+  - label: 'المجلد 7: تابع 18البيوع - 29العقول * 15703 - 18412'
     url: https://archive.org/download/fp152501_202503/07_152507.pdf
-  - label: 'المجلد الثامن: تابع 29العقول - 32الجامع * 18413 - 20952'
+  - label: 'المجلد 8: تابع 29العقول - 32الجامع * 18413 - 20952'
     url: https://archive.org/download/fp152501_202503/08_152508.pdf
-  - label: 'المجلد التاسع: تابع 32الجامع * 20953 - 21958 - الفهارس 1'
+  - label: 'المجلد 9: تابع 32الجامع * 20953 - 21958 - الفهارس 1'
     url: https://archive.org/download/fp152501_202503/09_152509.pdf
-  - label: 'المجلد العاشر: الفهارس 2'
+  - label: 'المجلد 10: الفهارس 2'
     url: https://archive.org/download/fp152501_202503/10_152510.pdf
 - slug: brnamj-hfz-alsna-aljma-byn-alshyhyn-walzwayd
   kind: article

@@ -3,21 +3,20 @@ import { beforeAll, describe, expect, it } from "vitest";
 import About from "@/app/(public)/about/page";
 import Login from "@/app/(public)/login/page";
 import Home from "@/app/(public)/page";
-import Privacy from "@/app/(public)/privacy/page";
 import Science, { generateMetadata as scienceMeta } from "@/app/(public)/science/[slug]/page";
 import Search from "@/app/(public)/search/page";
-import Sources from "@/app/(public)/sources/page";
-import Terms from "@/app/(public)/terms/page";
 import Account from "@/app/(learn)/account/page";
 import Book, { generateMetadata as bookMeta } from "@/app/(learn)/learn/book/[slug]/page";
 import Lesson, { generateMetadata as lessonMeta } from "@/app/(learn)/learn/lesson/[id]/page";
 import Series from "@/app/(learn)/learn/series/[slug]/page";
+import { GET as googleLogin } from "@/app/auth/google/route";
 import Layout from "@/app/layout";
 import NotFound from "@/app/not-found";
+import { SiteFooter } from "@/components/site-footer";
 import { asService } from "@/lib/db";
 import { m } from "@/lib/i18n";
 import { saveLesson } from "@/lib/user-progress";
-import { BOOK, FIQH, hostBook, LINKED, one, params, signIn, transcribedLesson, withDatabase } from "./helpers";
+import { get, BOOK, FIQH, hostBook, LINKED, one, params, signIn, transcribedLesson, withDatabase } from "./helpers";
 
 withDatabase();
 let lesson: { id: number; resource_id: number };
@@ -94,7 +93,7 @@ describe("a book", () => {
   it("lists its volumes", async () => {
     const h = await book("shrh-mshkl-alathar");
     expect((h.match(/target="_blank"/g) ?? []).length).toBeGreaterThan(5);
-    expect(h).toContain("مجلد 1");
+    expect(h).toContain("المجلد ١");
   });
   it("marks the place it was opened from", async () => {
     const twice = await one<{ slug: string; items: number[] }>(
@@ -160,14 +159,23 @@ describe("search", () => {
 });
 
 describe("login and account", () => {
-  it("shows the local form, its failure, and sends a signed-in learner home", async () => {
-    const h = await html(Login(query({ failed: "1", next: "/account" })));
-    expect(h).toContain(m.login.localTitle);
-    expect(h).toContain(m.login.failed);
-    expect(h).toContain('value="/account"');
-    expect(await html(Login(query({ sent: "1" })))).toContain(m.login.sent);
+  it("says what is missing until Google's keys are set, and sends a signed-in learner on", async () => {
+    const h = await html(Login(query({ failed: "1" })));
+    for (const x of [m.login.off, m.login.failed, m.login.guest]) expect(h).toContain(x);
+    expect(h).not.toContain("/auth/google");
+    expect((await googleLogin(get("/auth/google"))).headers.get("location")).toBe("http://app.test/login?failed=1");
     await signIn("داخل");
-    await expect(html(Login(query()))).rejects.toThrow("REDIRECT /");
+    await expect(html(Login(query()))).rejects.toThrow(/^REDIRECT \/$/);
+    await expect(html(Login(query({ next: "/account" })))).rejects.toThrow("REDIRECT /account");
+  });
+  it("asks a new learner for a name before anything else", async () => {
+    const id = await signIn("جديد");
+    const page = () => html(Layout({ children: "محتوى الصفحة" }));
+    expect(await page()).toContain("محتوى الصفحة");
+    await asService((q) => q("update profiles set display_name = null where user_id = $1", [id]));
+    const h = await page();
+    expect(h).toContain(m.login.askName);
+    expect(h).not.toContain("محتوى الصفحة");
   });
   it("the account page needs an account", async () => {
     await expect(html(Account())).rejects.toThrow("REDIRECT /login?next=/account");
@@ -176,13 +184,11 @@ describe("login and account", () => {
   });
 });
 
-it("the information pages show all their text", async () => {
-  const pages = { about: About(), privacy: Privacy(), terms: Terms(), sources: Sources() };
-  for (const [k, p] of Object.entries(pages)) {
-    const h = await html(p);
-    for (const line of m.pages[k as keyof typeof pages].body) expect(h).toContain(line);
-  }
-  expect(await html(Sources())).toContain("archive.org");
+it("the information page shows its text, and the footer leads only to it", async () => {
+  const h = await html(About());
+  for (const line of m.pages.about.body) expect(h).toContain(line);
+  expect(h).not.toContain("الشافعي");
+  expect((await html(<SiteFooter />)).match(/href="[^"]+"/g)).toEqual(['href="/about"']);
   expect(await html(<NotFound />)).toContain(m.common.notFound);
 });
 it("an empty database says so", async () => {

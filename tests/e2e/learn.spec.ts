@@ -4,11 +4,19 @@ import { fakeYouTube, time, yt } from "./youtube";
 const BOOK = process.env.E2E_BOOK!;
 const FIQH = process.env.E2E_FIQH!;
 
-async function login(page: Page, name: string) {
+/** Through the Google button. A name is asked for at the first login only; later the account has the one it kept. */
+async function login(page: Page, name: string, kept?: string) {
   await page.goto("/login");
-  await page.getByLabel("الاسم").fill(name);
-  await page.locator("main").getByRole("button", { name: "دخول" }).click();
-  await page.waitForURL((u) => u.pathname === "/");
+  await page.getByRole("link", { name: "الدخول بحساب Google" }).click();
+  await page.getByLabel("email").fill(`${Buffer.from(name).toString("hex")}@gmail.com`);
+  await page.getByRole("button", { name: "choose" }).click();
+  await page.waitForURL((u) => u.pathname === "/" && u.port !== process.env.FAKE_PORT);
+  if (!kept) {
+    await page.getByLabel("الاسم").fill(name);
+    await page.getByRole("button", { name: "متابعة" }).click();
+  }
+  await expect(page.getByRole("heading", { name: "مرحبًا بك" })).toHaveCount(0);
+  await expect(page.locator("header").getByText(kept ?? name)).toBeVisible();
 }
 async function firstLesson(page: Page) {
   await page.goto("/science/tarikh-alnahw");
@@ -124,7 +132,7 @@ test("the removed pages are gone, and nothing links to them", async ({ page }) =
   await page.goto("/science/nahw");
   await page.locator("header").getByRole("link", { name: "معارج العلوم" }).click();
   await page.waitForURL((u) => u.pathname === "/");
-  for (const p of ["/dashboard", "/notes", "/assistant", "/admin", "/admin/content", "/api/notes", "/api/conversations", "/api/feedback"])
+  for (const p of ["/dashboard", "/notes", "/assistant", "/admin", "/admin/content", "/api/notes", "/api/conversations", "/api/feedback", "/api/account/export", "/privacy", "/terms", "/sources"])
     expect((await page.request.get(p)).status(), p).toBe(404);
 });
 
@@ -134,9 +142,10 @@ test("the account page changes the name, signs out and deletes the account", asy
   await page.getByLabel("الاسم الظاهر").fill("اسم جديد");
   await page.getByRole("button", { name: "حفظ" }).click();
   await expect(page.locator("header").getByText("اسم جديد")).toBeVisible();
+  await expect(page.getByText("تنزيل بياناتي")).toHaveCount(0);
   await page.getByRole("button", { name: "خروج" }).click();
   await expect(page.locator("header").getByRole("link", { name: "دخول" })).toBeVisible();
-  await login(page, "صاحب حساب");
+  await login(page, "صاحب حساب", "اسم جديد");
   await page.goto("/account");
   await page.getByLabel("اكتب «حذف» للتأكيد").fill("حذف");
   await page.getByRole("button", { name: "حذف الحساب وكل بياناته" }).click();
@@ -190,4 +199,64 @@ test("the back button goes home from a page opened directly", async ({ page }) =
   await page.goto("/science/tarikh-alnahw");
   await page.getByRole("button", { name: "رجوع" }).click();
   await page.waitForURL((u) => u.pathname === "/");
+});
+
+test("the back button returns to the section a video was opened from", async ({ page }) => {
+  // Safari and Firefox lacked the navigation interface, and were sent to the home page
+  await page.addInitScript(() => Object.defineProperty(window, "navigation", { value: undefined }));
+  await fakeYouTube(page);
+  await page.goto("/");
+  await page.locator('a[href="/science/tarikh-alnahw"]').first().click();
+  await page.waitForURL("**/science/tarikh-alnahw");
+  await page.locator('main section a[href^="/learn/lesson/"]').first().click();
+  await page.waitForURL("**/learn/lesson/*");
+  await page.reload();
+  await page.getByRole("button", { name: "رجوع" }).click();
+  await page.waitForURL("**/science/tarikh-alnahw");
+  await page.getByRole("button", { name: "رجوع" }).click();
+  await page.waitForURL((u) => u.pathname === "/");
+  await expect(page.getByRole("button", { name: "رجوع" })).toHaveCount(0);
+});
+
+test("a video opened directly leads back to its section", async ({ page, context }) => {
+  await fakeYouTube(page);
+  await firstLesson(page);
+  const other = await context.newPage();
+  await fakeYouTube(other);
+  await other.goto(page.url());
+  await other.getByRole("button", { name: "رجوع" }).click();
+  await other.waitForURL("**/science/tarikh-alnahw?stage=*");
+});
+
+test("a series has one button for each volume, with its number", async ({ page }) => {
+  await page.goto("/learn/book/khzana-aladb");
+  const list = page.getByRole("region", { name: "فتح الكتب" }).getByRole("link");
+  await expect(list).toHaveCount(13);
+  await expect(list.nth(2)).toContainText("المجلد ٣");
+  await expect(list.nth(2)).toHaveAttribute("href", /khad03\.pdf$/);
+  await expect(page.getByText("مقدمة")).toHaveCount(0);
+});
+
+test("a first login must give a name, and the device then stays logged in", async ({ page, context }) => {
+  await page.goto("/login?next=/about");
+  await page.getByRole("link", { name: "الدخول بحساب Google" }).click();
+  await page.getByLabel("email").fill("new@gmail.com");
+  await page.getByRole("button", { name: "choose" }).click();
+  await page.waitForURL("**/about");
+  await page.goto("/science/nahw");
+  await expect(page.getByRole("heading", { name: "مرحبًا بك" })).toBeVisible();
+  await page.getByLabel("الاسم").fill("وافد");
+  await page.getByRole("button", { name: "متابعة" }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "النحو" })).toBeVisible();
+  const session = (await context.cookies()).find((c) => c.name === "maarij_local_user")!;
+  expect(session.expires).toBeGreaterThan(Date.now() / 1000 + 390 * 86400);
+});
+
+test("the login page lets a visitor continue as a guest", async ({ page }) => {
+  await fakeYouTube(page);
+  await page.goto("/login");
+  await page.getByRole("link", { name: "المتابعة ضيفًا بلا حساب" }).click();
+  await page.waitForURL((u) => u.pathname === "/");
+  await expect(page.locator("header").getByRole("link", { name: "دخول" })).toBeVisible();
+  await firstLesson(page);
 });

@@ -36,15 +36,13 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'مقدمة التحقيق'
-    url: https://archive.org/download/fp125027_202502/01_125027p.pdf
-  - label: 'المجلد الأول'
+  - label: 'المجلد 1'
     url: https://archive.org/download/fp125027_202502/01_125027.pdf
-  - label: 'المجلد الثاني'
+  - label: 'المجلد 2'
     url: https://archive.org/download/fp125027_202502/02_125028.pdf
-  - label: 'المجلد الثالث'
+  - label: 'المجلد 3'
     url: https://archive.org/download/fp125027_202502/03_125029.pdf
-  - label: 'المجلد الرابع'
+  - label: 'المجلد 4'
     url: https://archive.org/download/fp125027_202502/04_125030.pdf
 - slug: altfsyr-walbyan-lahkam-alqran
   kind: book

@@ -139,8 +139,6 @@ resources:
   links:
   - label: 'الكتاب'
     url: https://archive.org/download/FP15279/15279.pdf
-  - label: 'المقدمة'
-    url: https://archive.org/download/FP15279/15279p.pdf
 - slug: drasat-fy-aljrh-waltadyl
   kind: book
   title: دراسات في الجرح والتعديل

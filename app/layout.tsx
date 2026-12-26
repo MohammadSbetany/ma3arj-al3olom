@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { headers } from "next/headers";
+import { FirstName } from "@/components/first-name";
 import { Providers } from "@/components/providers";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
@@ -28,7 +29,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <a href="#main" className="btn-main fixed start-4 top-2 z-50 -translate-y-20 focus:translate-y-0">{m.nav.skip}</a>
         <Providers signedIn={Boolean(user)}>
           <SiteHeader user={user} />
-          <main id="main" className="flex-1">{children}</main>
+          <main id="main" className="flex-1">{user && !user.name ? <FirstName /> : children}</main>
           <SiteFooter />
         </Providers>
       </body>

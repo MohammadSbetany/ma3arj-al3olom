@@ -111,8 +111,6 @@ resources:
   links:
   - label: 'الكتاب'
     url: https://archive.org/download/FP14334/14334.pdf
-  - label: 'كلمة الطبع وكلمة المشرف'
-    url: https://archive.org/download/FP14334/14334p.pdf
 - slug: shrh-nzm-mthlth-qtrb
   kind: book
   title: شرح نظم مثلث قطرب
@@ -152,8 +150,6 @@ resources:
   links:
   - label: 'الكتاب'
     url: https://archive.org/download/waq8477/8477.pdf
-  - label: 'المقدمة'
-    url: https://archive.org/download/waq8477/8477p.pdf
 - slug: majm-almstlhat-alislamya-fy-almsbah-almnyr
   kind: book
   title: معجم المصطلحات الإسلامية في المصباح المنير
@@ -179,19 +175,17 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'مقدمة التحقيق'
-    url: https://archive.org/download/fp10288_202502/01_10288p.pdf
-  - label: 'الجزء الأول: الهمزة - الجيم'
+  - label: 'الجزء 1: الهمزة - الجيم'
     url: https://archive.org/download/fp10288_202502/01_10288.pdf
-  - label: 'الجزء الثاني: الحاء - الراء'
+  - label: 'الجزء 2: الحاء - الراء'
     url: https://archive.org/download/fp10288_202502/02_10289.pdf
-  - label: 'الجزء الثالث: الزاي - الظاء'
+  - label: 'الجزء 3: الزاي - الظاء'
     url: https://archive.org/download/fp10288_202502/03_10290.pdf
-  - label: 'الجزء الرابع: العين - الفاء'
+  - label: 'الجزء 4: العين - الفاء'
     url: https://archive.org/download/fp10288_202502/04_10573.pdf
-  - label: 'الجزء الخامس: القاف - النون'
+  - label: 'الجزء 5: القاف - النون'
     url: https://archive.org/download/fp10288_202502/05_10574.pdf
-  - label: 'الجزء السادس: الهاء - الياء'
+  - label: 'الجزء 6: الهاء - الياء'
     url: https://archive.org/download/fp10288_202502/06_10575.pdf
 - slug: majm-alakhta-alshayaa
   kind: book
@@ -235,21 +229,21 @@ resources:
     url: https://archive.org/download/TahthibLugha/TahthibLugha08.pdf
   - label: ج9
     url: https://archive.org/download/TahthibLugha/TahthibLugha09.pdf
-  - label: ج10
+  - label: 'المستدرك على الأجزاء السابع والثامن والتاسع'
     url: https://archive.org/download/TahthibLugha/TahthibLugha09_2.pdf
-  - label: ج11
+  - label: ج10
     url: https://archive.org/download/TahthibLugha/TahthibLugha10.pdf
-  - label: ج12
+  - label: ج11
     url: https://archive.org/download/TahthibLugha/TahthibLugha11.pdf
-  - label: ج13
+  - label: ج12
     url: https://archive.org/download/TahthibLugha/TahthibLugha12.pdf
-  - label: ج14
+  - label: ج13
     url: https://archive.org/download/TahthibLugha/TahthibLugha13.pdf
-  - label: ج15
+  - label: ج14
     url: https://archive.org/download/TahthibLugha/TahthibLugha14.pdf
-  - label: ج16
+  - label: ج15
     url: https://archive.org/download/TahthibLugha/TahthibLugha15.pdf
-  - label: ج17
+  - label: ج16
     url: https://archive.org/download/TahthibLugha/TahthibLugha16.pdf
 - slug: ma-afdl-almaajm
   kind: article

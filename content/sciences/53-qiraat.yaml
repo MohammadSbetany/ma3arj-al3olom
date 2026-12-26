@@ -348,9 +348,9 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'المجلد الأول'
+  - label: 'المجلد 1'
     url: https://archive.org/download/2504131201FP/01_fawashqa.pdf
-  - label: 'المجلد الثاني'
+  - label: 'المجلد 2'
     url: https://archive.org/download/2504131201FP/02_fawashqa.pdf
 - slug: aldra-alfryda-fy-shrh-alqsyda
   kind: book
@@ -398,25 +398,25 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'المجلدان الأول والثاني: الفاتحة - الأنعام'
+  - label: 'المجلدان 1 و2: الفاتحة - الأنعام'
     url: https://archive.org/download/fp38375_202503/01-02_38375.pdf
-  - label: 'المجلد الثالث: الأعراف - التوبة'
+  - label: 'المجلد 3: الأعراف - التوبة'
     url: https://archive.org/download/fp38375_202503/03_142941.pdf
-  - label: 'المجلد الرابع: يونس - يوسف'
+  - label: 'المجلد 4: يونس - يوسف'
     url: https://archive.org/download/fp38375_202503/04_142942.pdf
-  - label: 'المجلد الخامس: الرعد - الإسراء'
+  - label: 'المجلد 5: الرعد - الإسراء'
     url: https://archive.org/download/fp38375_202503/05_142943.pdf
-  - label: 'المجلد السادس: الكهف - الأنبياء'
+  - label: 'المجلد 6: الكهف - الأنبياء'
     url: https://archive.org/download/fp38375_202503/06_142944.pdf
-  - label: 'المجلد السابع: الحج - الشعراء'
+  - label: 'المجلد 7: الحج - الشعراء'
     url: https://archive.org/download/fp38375_202503/07_142945.pdf
-  - label: 'المجلد الثامن: النمل - الأحزاب'
+  - label: 'المجلد 8: النمل - الأحزاب'
     url: https://archive.org/download/fp38375_202503/08_142946.pdf
-  - label: 'المجلد التاسع: سبأ - فصلت'
+  - label: 'المجلد 9: سبأ - فصلت'
     url: https://archive.org/download/fp38375_202503/09_142947.pdf
-  - label: 'المجلد العاشر: الشورى - الحديد'
+  - label: 'المجلد 10: الشورى - الحديد'
     url: https://archive.org/download/fp38375_202503/10_142948.pdf
-  - label: 'المجلد الحادي عشر: المجادلة - الناس'
+  - label: 'المجلد 11: المجادلة - الناس'
     url: https://archive.org/download/fp38375_202503/11_142949.pdf
 - slug: althfa-almrdya-mn-tryq-alshatbya
   kind: book
@@ -487,11 +487,9 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'المقدمة'
-    url: https://archive.org/download/35149waq/35149p.pdf
-  - label: 'الجزء الأول'
+  - label: 'الجزء 1'
     url: https://archive.org/download/35149waq/35149.pdf
-  - label: 'الجزء الثاني'
+  - label: 'الجزء 2'
     url: https://archive.org/download/35149waq/35099.pdf
 - slug: albshra-fy-tysyr-alqra-at-alashr-alkbra
   kind: book
@@ -567,9 +565,9 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول: أ - ع'
+  - label: 'الجزء 1: أ - ع'
     url: https://archive.org/download/waq88395/01_88395.pdf
-  - label: 'الجزء الثاني: غ - ي'
+  - label: 'الجزء 2: غ - ي'
     url: https://archive.org/download/waq88395/02_88396.pdf
 - slug: alwqf-walabtda-wslthma-balmana-fy-alqran-alkrym
   kind: book

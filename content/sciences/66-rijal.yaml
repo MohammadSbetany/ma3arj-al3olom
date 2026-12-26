@@ -190,9 +190,9 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول: أحمد - عثام'
+  - label: 'الجزء 1: أحمد - عثام'
     url: https://archive.org/download/fp21655_202502/01_21655.pdf
-  - label: 'الجزء الثاني: عثمان - آخر الكتاب'
+  - label: 'الجزء 2: عثمان - آخر الكتاب'
     url: https://archive.org/download/fp21655_202502/02_21656.pdf
 - slug: tqryb-althdhyb
   kind: book
@@ -210,29 +210,29 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول: أحمد - توبة'
+  - label: 'الجزء 1: أحمد - توبة'
     url: https://archive.org/download/FP1510/01_1510.pdf
-  - label: 'الجزء الثاني: ثابت - حكيم'
+  - label: 'الجزء 2: ثابت - حكيم'
     url: https://archive.org/download/FP1510/02_1511.pdf
-  - label: 'الجزء الثالث: حماد - سعوة'
+  - label: 'الجزء 3: حماد - سعوة'
     url: https://archive.org/download/FP1510/03_1512.pdf
-  - label: 'الجزء الرابع: سعيد - ضميرة'
+  - label: 'الجزء 4: سعيد - ضميرة'
     url: https://archive.org/download/FP1510/04_1513.pdf
-  - label: 'الجزء الخامس: طارق - عبد الله بن أبي المحل'
+  - label: 'الجزء 5: طارق - عبد الله بن أبي المحل'
     url: https://archive.org/download/FP1510/05_1514.pdf
-  - label: 'الجزء السادس: عبد الله بن محمد - عبدة'
+  - label: 'الجزء 6: عبد الله بن محمد - عبدة'
     url: https://archive.org/download/FP1510/06_1515.pdf
-  - label: 'الجزء السابع: عبيد الله - عمر'
+  - label: 'الجزء 7: عبيد الله - عمر'
     url: https://archive.org/download/FP1510/07_1516.pdf
-  - label: 'الجزء الثامن: عمرو - ليث'
+  - label: 'الجزء 8: عمرو - ليث'
     url: https://archive.org/download/FP1510/08_1517.pdf
-  - label: 'الجزء التاسع: محمد'
+  - label: 'الجزء 9: محمد'
     url: https://archive.org/download/FP1510/09_1518.pdf
-  - label: 'الجزء العاشر: ماضي - نيار'
+  - label: 'الجزء 10: ماضي - نيار'
     url: https://archive.org/download/FP1510/10_1519.pdf
-  - label: 'الجزء الحادي عشر: هارون - يونس'
+  - label: 'الجزء 11: هارون - يونس'
     url: https://archive.org/download/FP1510/11_1520.pdf
-  - label: 'الجزء الثاني عشر: الكنى'
+  - label: 'الجزء 12: الكنى'
     url: https://archive.org/download/FP1510/12_1521.pdf
 - slug: thdhyb-alkmal-fy-asma-alrjal
   kind: book
@@ -241,75 +241,75 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'المجلد الأول: أحمد * 1 - 133'
+  - label: 'المجلد 1: أحمد * 1 - 133'
     url: https://archive.org/download/fp15392_20250306/tkar01.pdf
-  - label: 'المجلد الثاني: أبان - أسماء * 134 - 410'
+  - label: 'المجلد 2: أبان - أسماء * 134 - 410'
     url: https://archive.org/download/fp15392_20250306/tkar02.pdf
-  - label: 'المجلد الثالث: إسماعيل - أيوب * 411 - 634'
+  - label: 'المجلد 3: إسماعيل - أيوب * 411 - 634'
     url: https://archive.org/download/fp15392_20250306/tkar03.pdf
-  - label: 'المجلد الرابع: باب - جعدة * 635 - 931'
+  - label: 'المجلد 4: باب - جعدة * 635 - 931'
     url: https://archive.org/download/fp15392_20250306/tkar04.pdf
-  - label: 'المجلد الخامس: جعفر - حزن * 932 - 1183'
+  - label: 'المجلد 5: جعفر - حزن * 932 - 1183'
     url: https://archive.org/download/fp15392_20250306/tkar05.pdf
-  - label: 'المجلد السادس : حسام - حطان * 1184 - 1384'
+  - label: 'المجلد 6: حسام - حطان * 1184 - 1384'
     url: https://archive.org/download/fp15392_20250306/tkar06.pdf
-  - label: 'المجلد السابع: حفص - حيّ * 1385 - 1586'
+  - label: 'المجلد 7: حفص - حيّ * 1385 - 1586'
     url: https://archive.org/download/fp15392_20250306/tkar07.pdf
-  - label: 'المجلد الثامن: خارجة - ذيال * 1587 - 1823'
+  - label: 'المجلد 8: خارجة - ذيال * 1587 - 1823'
     url: https://archive.org/download/fp15392_20250306/tkar08.pdf
-  - label: 'المجلد التاسع: راشد - زيادة * 1824 - 2083'
+  - label: 'المجلد 9: راشد - زيادة * 1824 - 2083'
     url: https://archive.org/download/fp15392_20250306/tkar09.pdf
-  - label: 'المجلد العاشر: زيد - سعيد بن عبيد * 2085 - 2325'
+  - label: 'المجلد 10: زيد - سعيد بن عبيد * 2085 - 2325'
     url: https://archive.org/download/fp15392_20250306/tkar10.pdf
-  - label: 'المجلد الحادي عشر: سعيد بن عثمان - سليمان بن سرد * 2326 - 2531'
+  - label: 'المجلد 11: سعيد بن عثمان - سليمان بن سرد * 2326 - 2531'
     url: https://archive.org/download/fp15392_20250306/tkar11.pdf
-  - label: 'المجلد الثاني عشر: سليمان بن طرخان - شييم * 2531 - 2792'
+  - label: 'المجلد 12: سليمان بن طرخان - شييم * 2531 - 2792'
     url: https://archive.org/download/fp15392_20250306/tkar12.pdf
-  - label: 'المجلد الثالث عشر: صاعد - عاصم * 2793 - 3032'
+  - label: 'المجلد 13: صاعد - عاصم * 2793 - 3032'
     url: https://archive.org/download/fp15392_20250306/tkar13.pdf
-  - label: 'المجلد الرابع عشر: عافية - عبد الله بن السائب * 3033 - 3289'
+  - label: 'المجلد 14: عافية - عبد الله بن السائب * 3033 - 3289'
     url: https://archive.org/download/fp15392_20250306/tkar14.pdf
-  - label: 'المجلد الخامس عشر: عبد الله بن سبع - عبد الله بن مالك * 3290 - 3519'
+  - label: 'المجلد 15: عبد الله بن سبع - عبد الله بن مالك * 3290 - 3519'
     url: https://archive.org/download/fp15392_20250306/tkar15.pdf
-  - label: 'المجلد السادس عشر: عبد الله بن المبارك - عبد الرحمن بن أبي بكر * 3520 - 3770'
+  - label: 'المجلد 16: عبد الله بن المبارك - عبد الرحمن بن أبي بكر * 3520 - 3770'
     url: https://archive.org/download/fp15392_20250306/tkar16.pdf
-  - label: 'المجلد السابع عشر: عبد الرحمن بن أبي بكرة - عبد الرحمن بن يزيد بن تميم * 3771 - 3991'
+  - label: 'المجلد 17: عبد الرحمن بن أبي بكرة - عبد الرحمن بن يزيد بن تميم * 3771 - 3991'
     url: https://archive.org/download/fp15392_20250306/tkar17.pdf
-  - label: 'المجلد الثامن عشر: عبد الرحمن بن يزيد بن جابر - عبدة * 3992 - 3618'
+  - label: 'المجلد 18: عبد الرحمن بن يزيد بن جابر - عبدة * 3992 - 3618'
     url: https://archive.org/download/fp15392_20250306/tkar18.pdf
-  - label: 'المجلد التاسع عشر: عبيد الله - عرفجة * 3619 - 3901'
+  - label: 'المجلد 19: عبيد الله - عرفجة * 3619 - 3901'
     url: https://archive.org/download/fp15392_20250306/tkar19.pdf
-  - label: 'المجلد العشرون: عروة - علي بن عبد الله بن إبراهيم * 3902 - 4095'
+  - label: 'المجلد 20: عروة - علي بن عبد الله بن إبراهيم * 3902 - 4095'
     url: https://archive.org/download/fp15392_20250306/tkar20.pdf
-  - label: 'المجلد الحادي والعشرون: علي بن عبد الله بن جعفر - عمرو بن خزيمة * 4096 - 4359'
+  - label: 'المجلد 21: علي بن عبد الله بن جعفر - عمرو بن خزيمة * 4096 - 4359'
     url: https://archive.org/download/fp15392_20250306/tkar21.pdf
-  - label: 'المجلد الثاني والعشرون: عمرو بن دينار - عيسى بن أبي عزة * 4360 - 4642'
+  - label: 'المجلد 22: عمرو بن دينار - عيسى بن أبي عزة * 4360 - 4642'
     url: https://archive.org/download/fp15392_20250306/tkar22.pdf
-  - label: 'المجلد الثالث والعشرون: عيس بن علي - قهيد * 4643 - 4891'
+  - label: 'المجلد 23: عيس بن علي - قهيد * 4643 - 4891'
     url: https://archive.org/download/fp15392_20250306/tkar23.pdf
-  - label: 'المجلد الرابع والعشرون: قيس - محمد بن جعفر بن أبي مواتية * 4892 - 5119'
+  - label: 'المجلد 24: قيس - محمد بن جعفر بن أبي مواتية * 4892 - 5119'
     url: https://archive.org/download/fp15392_20250306/tkar24.pdf
-  - label: 'المجلد الخامس والعشرون: محمد بن جعفر الهذلي - محمد بن عبد الرحمن * 5120 - 5416'
+  - label: 'المجلد 25: محمد بن جعفر الهذلي - محمد بن عبد الرحمن * 5120 - 5416'
     url: https://archive.org/download/fp15392_20250306/tkar25.pdf
-  - label: 'المجلد السادس والعشرون: محمد بن عبد الرحيم - محمد بن يحي بن فياض * 5417 - 5692'
+  - label: 'المجلد 26: محمد بن عبد الرحيم - محمد بن يحي بن فياض * 5417 - 5692'
     url: https://archive.org/download/fp15392_20250306/tkar26.pdf
-  - label: 'المجلد السابع والعشرون: محمد بن يحي بن قيس - المسيب * 5693 - 5972'
+  - label: 'المجلد 27: محمد بن يحي بن قيس - المسيب * 5693 - 5972'
     url: https://archive.org/download/fp15392_20250306/tkar27.pdf
-  - label: 'المجلد الثامن والعشرون: مشاش - مهران * 5973 - 6226'
+  - label: 'المجلد 28: مشاش - مهران * 5973 - 6226'
     url: https://archive.org/download/fp15392_20250306/tkar28.pdf
-  - label: 'المجلد التاسع والعشرون: مهلب - نعيم * 6227 - 6464'
+  - label: 'المجلد 29: مهلب - نعيم * 6227 - 6464'
     url: https://archive.org/download/fp15392_20250306/tkar29.pdf
-  - label: 'المجلد الثلاثون: نفيع - وكيع * 6465 - 6697'
+  - label: 'المجلد 30: نفيع - وكيع * 6465 - 6697'
     url: https://archive.org/download/fp15392_20250306/tkar30.pdf
-  - label: 'المجلد الحادي والثلاثون: الوليد - يحي بن المقدام * 6698 - 6928'
+  - label: 'المجلد 31: الوليد - يحي بن المقدام * 6698 - 6928'
     url: https://archive.org/download/fp15392_20250306/tkar31.pdf
-  - label: 'المجلد الثاني والثلاثون: يحي بن المهلب - يونس * 6929 - 7190'
+  - label: 'المجلد 32: يحي بن المهلب - يونس * 6929 - 7190'
     url: https://archive.org/download/fp15392_20250306/tkar32.pdf
-  - label: 'المجلد الثالث والثلاثون: أبو إبراهيم - أبو ظبية * 7191 - 7457'
+  - label: 'المجلد 33: أبو إبراهيم - أبو ظبية * 7191 - 7457'
     url: https://archive.org/download/fp15392_20250306/tkar33.pdf
-  - label: 'المجلد الرابع والثلاثون: أبو عاتكة - ابن أم الحكم * 7458 - 7768'
+  - label: 'المجلد 34: أبو عاتكة - ابن أم الحكم * 7458 - 7768'
     url: https://archive.org/download/fp15392_20250306/tkar34.pdf
-  - label: 'المجلد الخامس والثلاثون: فيمن اشتهر بالنسبة إلى قبيلة.. - أم سلمة * 7769 - 8045'
+  - label: 'المجلد 35: فيمن اشتهر بالنسبة إلى قبيلة.. - أم سلمة * 7769 - 8045'
     url: https://archive.org/download/fp15392_20250306/tkar35.pdf
 - slug: althqat
   kind: book
@@ -318,23 +318,23 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول: 1 هـ - 6 هـ'
+  - label: 'الجزء 1: 1 هـ - 6 هـ'
     url: https://archive.org/download/waq3910/01_3910.pdf
-  - label: 'الجزء الثاني: 7 هـ - الصحابة: العشرة المبشرون بالجنة'
+  - label: 'الجزء 2: 7 هـ - الصحابة: العشرة المبشرون بالجنة'
     url: https://archive.org/download/waq3910/02_3911.pdf
-  - label: 'الجزء الثالث: تابع الصحابة: الألف - الكنى'
+  - label: 'الجزء 3: تابع الصحابة: الألف - الكنى'
     url: https://archive.org/download/waq3910/03_3912.pdf
-  - label: 'الجزء الرابع: التابعين: الألف - الظاء'
+  - label: 'الجزء 4: التابعين: الألف - الظاء'
     url: https://archive.org/download/waq3910/04_3913.pdf
-  - label: 'الجزء الخامس: تابع التابعين: العين - الكنى'
+  - label: 'الجزء 5: تابع التابعين: العين - الكنى'
     url: https://archive.org/download/waq3910/05_3914.pdf
-  - label: 'الجزء السادس: أتابع التابعين: الألف - الظاء'
+  - label: 'الجزء 6: أتابع التابعين: الألف - الظاء'
     url: https://archive.org/download/waq3910/06_3915.pdf
-  - label: 'الجزء السابع: تابع أتباع التابعين: العين - الكنى'
+  - label: 'الجزء 7: تابع أتباع التابعين: العين - الكنى'
     url: https://archive.org/download/waq3910/07_3916.pdf
-  - label: 'الجزء الثامن: تبع الأتباع: الألف - العين'
+  - label: 'الجزء 8: تبع الأتباع: الألف - العين'
     url: https://archive.org/download/waq3910/08_3917.pdf
-  - label: 'الجزء التاسع: : تابع تبع الأتباع: الغين - الكنى'
+  - label: 'الجزء 9: : تابع تبع الأتباع: الغين - الكنى'
     url: https://archive.org/download/waq3910/09_3918.pdf
   - label: 'جامع فهارس الثقات'
     url: https://archive.org/download/waq3910/10_3919.pdf
@@ -345,9 +345,9 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول: الألف - الظاء'
+  - label: 'الجزء 1: الألف - الظاء'
     url: https://archive.org/download/FP4166/02_4167.pdf
-  - label: 'الجزء الثاني: العين - النساء'
+  - label: 'الجزء 2: العين - النساء'
     url: https://archive.org/download/FP4166/01_4166.pdf
 - slug: tarykh-asma-althqat
   kind: book
@@ -380,23 +380,23 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول: أحمد - إسحاق * 1 - 178'
+  - label: 'الجزء 1: أحمد - إسحاق * 1 - 178'
     url: https://archive.org/download/fp52600_202503/kdra1.pdf
-  - label: 'الجزء الثاني: أيوب - حجاج * 179 - 412'
+  - label: 'الجزء 2: أيوب - حجاج * 179 - 412'
     url: https://archive.org/download/fp52600_202503/kdra2.pdf
-  - label: 'الجزء الثالث: حماد - دجين * 413 - 642'
+  - label: 'الجزء 3: حماد - دجين * 413 - 642'
     url: https://archive.org/download/fp52600_202503/kdra3.pdf
-  - label: 'الجزء الرابع: دهثم - سابق * 643 - 880'
+  - label: 'الجزء 4: دهثم - سابق * 643 - 880'
     url: https://archive.org/download/fp52600_202503/kdra4.pdf
-  - label: 'الجزء الخامس: الشين - عبادة * 881 - 1182'
+  - label: 'الجزء 5: الشين - عبادة * 881 - 1182'
     url: https://archive.org/download/fp52600_202503/kdra5.pdf
-  - label: 'الجزء السادس: عباس - عبد الأعلى * 1183 - 1465'
+  - label: 'الجزء 6: عباس - عبد الأعلى * 1183 - 1465'
     url: https://archive.org/download/fp52600_202503/kdra6.pdf
-  - label: 'الجزء السابع: عبد الحميد - محمد * 1466 - 1795'
+  - label: 'الجزء 7: عبد الحميد - محمد * 1466 - 1795'
     url: https://archive.org/download/fp52600_202503/kdra7.pdf
-  - label: 'الجزء الثامن: مسلم - ياسين * 1796 - 2095'
+  - label: 'الجزء 8: مسلم - ياسين * 1796 - 2095'
     url: https://archive.org/download/fp52600_202503/kdra8.pdf
-  - label: 'الجزء التاسع: يحي - من نسب إلى قبيلة أو مولى * 2096 - 2206'
+  - label: 'الجزء 9: يحي - من نسب إلى قبيلة أو مولى * 2096 - 2206'
     url: https://archive.org/download/fp52600_202503/kdra9.pdf
 - slug: almjrwhyn-mn-almhdthyn
   kind: book
@@ -544,7 +544,7 @@ resources:
     url: https://archive.org/download/fp3938_202502/tiz51.pdf
   - label: 'ج 52 : 691 - 700'
     url: https://archive.org/download/fp3938_202502/tiz52.pdf
-  - label: 'ذيل تاريخ الإسلام: ج 53 : 701 - 750'
+  - label: 'ج 53: ذيل تاريخ الإسلام: 701 - 750'
     url: https://archive.org/download/fp3938_202502/tiz53.pdf
 - slug: altarykh-alkbyr
   kind: book
@@ -578,163 +578,163 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول: ما ورد في دمشق والشام 1'
+  - label: 'الجزء 1: ما ورد في دمشق والشام 1'
     url: https://archive.org/download/fp24037_202501/01.pdf
   - label: 'مقدمة التحقيق'
     url: https://archive.org/download/fp24037_202501/01p.pdf
-  - label: 'الجزء الثاني: ما ورد في دمشق والشام 2'
+  - label: 'الجزء 2: ما ورد في دمشق والشام 2'
     url: https://archive.org/download/fp24037_202501/02.pdf
-  - label: 'الجزء الثالث: السيرة النبوية 1'
+  - label: 'الجزء 3: السيرة النبوية 1'
     url: https://archive.org/download/fp24037_202501/03.pdf
-  - label: 'الجزء الرابع: السيرة النبوية 2'
+  - label: 'الجزء 4: السيرة النبوية 2'
     url: https://archive.org/download/fp24037_202501/04.pdf
-  - label: 'الجزء الخامس: 1أحمد بن عتبة - 258أحمد بن محبوب'
+  - label: 'الجزء 5: 1أحمد بن عتبة - 258أحمد بن محبوب'
     url: https://archive.org/download/fp24037_202501/05.pdf
-  - label: 'الجزء السادس: 259أحمد بن محمود - 424إبراهيم بن العباس'
+  - label: 'الجزء 6: 259أحمد بن محمود - 424إبراهيم بن العباس'
     url: https://archive.org/download/fp24037_202501/06.pdf
-  - label: 'الجزء السابع: 425إبراهيم بن عبد الله - 581أرتاش بن تتش'
+  - label: 'الجزء 7: 425إبراهيم بن عبد الله - 581أرتاش بن تتش'
     url: https://archive.org/download/fp24037_202501/07.pdf
-  - label: 'الجزء الثامن: 583أرضأة بن زخر - 742إسماعيل بن عبيد الله'
+  - label: 'الجزء 8: 583أرضأة بن زخر - 742إسماعيل بن عبيد الله'
     url: https://archive.org/download/fp24037_202501/08.pdf
-  - label: 'الجزء التاسع: 743إسماعيل بن عبد الله - 840أويس بن عامر'
+  - label: 'الجزء 9: 743إسماعيل بن عبد الله - 840أويس بن عامر'
     url: https://archive.org/download/fp24037_202501/09.pdf
-  - label: 'الجزء العاشر: 841إياس بن زيد - 983بيهس بن صهيب'
+  - label: 'الجزء 10: 841إياس بن زيد - 983بيهس بن صهيب'
     url: https://archive.org/download/fp24037_202501/10.pdf
-  - label: 'الجزء الحادي عشر: 984تبع بن حسان - 1168الحارث بن يمجد'
+  - label: 'الجزء 11: 984تبع بن حسان - 1168الحارث بن يمجد'
     url: https://archive.org/download/fp24037_202501/11.pdf
-  - label: 'الجزء الثاني عشر: 1169حازم بن حسين - 1274حسام بن ضرار'
+  - label: 'الجزء 12: 1169حازم بن حسين - 1274حسام بن ضرار'
     url: https://archive.org/download/fp24037_202501/12.pdf
-  - label: 'الجزء الثالث عشر: 1275الحسن بن أحمد - 1478الحسن بن هلال'
+  - label: 'الجزء 13: 1275الحسن بن أحمد - 1478الحسن بن هلال'
     url: https://archive.org/download/fp24037_202501/13.pdf
-  - label: 'الجزء الرابع عشر: 1479الحسن بن يحي - 1682حفص الأموي'
+  - label: 'الجزء 14: 1479الحسن بن يحي - 1682حفص الأموي'
     url: https://archive.org/download/fp24037_202501/14.pdf
-  - label: 'الجزء الخامس عشر: 1683الحكم بن أيوب - 1856خارجة بن مصعب'
+  - label: 'الجزء 15: 1683الحكم بن أيوب - 1856خارجة بن مصعب'
     url: https://archive.org/download/fp24037_202501/15.pdf
-  - label: 'الجزء السادس عشر: 1857خالد بن أسيد - 1996خفيف بن عبد الله'
+  - label: 'الجزء 16: 1857خالد بن أسيد - 1996خفيف بن عبد الله'
     url: https://archive.org/download/fp24037_202501/16.pdf
-  - label: 'الجزء السابع عشر: 1997خلف بن إسماعيل - 2123راشد أبو عبد الجبار'
+  - label: 'الجزء 17: 1997خلف بن إسماعيل - 2123راشد أبو عبد الجبار'
     url: https://archive.org/download/fp24037_202501/17.pdf
-  - label: 'الجزء الثامن عشر: 2124رافع بن سالم - 2245زرارة بن حرب'
+  - label: 'الجزء 18: 2124رافع بن سالم - 2245زرارة بن حرب'
     url: https://archive.org/download/fp24037_202501/18.pdf
-  - label: 'الجزء التاسع عشر:2246زرعة بن إبراهيم - 2357زيرك بن عبد الله'
+  - label: 'الجزء 19: 2246زرعة بن إبراهيم - 2357زيرك بن عبد الله'
     url: https://archive.org/download/fp24037_202501/19.pdf
-  - label: 'الجزء العشرون: 2358سابق بن عبد الله - 2437سعر بن سوادة'
+  - label: 'الجزء 20: 2358سابق بن عبد الله - 2437سعر بن سوادة'
     url: https://archive.org/download/fp24037_202501/20.pdf
-  - label: 'الجزء الحادي والعشرون: 2438سعيد بن أحمد - 2606سلمان بن ندى'
+  - label: 'الجزء 21: 2438سعيد بن أحمد - 2606سلمان بن ندى'
     url: https://archive.org/download/fp24037_202501/21.pdf
-  - label: 'الجزء الثاني والعشرون: 2607سلمة بن أسلم - 2731شرحبيل مذيلفة الكلبي'
+  - label: 'الجزء 22: 2607سلمة بن أسلم - 2731شرحبيل مذيلفة الكلبي'
     url: https://archive.org/download/fp24037_202501/22.pdf
-  - label: 'الجزء الثالث والعشرون: 2732شريح بن أوفى - 2852صخر بن نصر'
+  - label: 'الجزء 23: 2732شريح بن أوفى - 2852صخر بن نصر'
     url: https://archive.org/download/fp24037_202501/23.pdf
-  - label: 'الجزء الرابع والعشرون: 2853صخير بن أبي الجهم - 2967طرملت بن بكار'
+  - label: 'الجزء 24: 2853صخير بن أبي الجهم - 2967طرملت بن بكار'
     url: https://archive.org/download/fp24037_202501/24.pdf
-  - label: 'الجزء الخامس والعشرون: 2968طغتكين منصور - 3051عامر بن عبد الله بن الجراح'
+  - label: 'الجزء 25: 2968طغتكين منصور - 3051عامر بن عبد الله بن الجراح'
     url: https://archive.org/download/fp24037_202501/25.pdf
-  - label: 'الجزء السادس والعشرون: 3052عامر بن عبد الله - 3137العباس بن زيد'
+  - label: 'الجزء 26: 3052عامر بن عبد الله - 3137العباس بن زيد'
     url: https://archive.org/download/fp24037_202501/26.pdf
-  - label: 'الجزء السابع والعشرون: 3138عبد الله بن أحمد - 3271عبد الله بن حوالة'
+  - label: 'الجزء 27: 3138عبد الله بن أحمد - 3271عبد الله بن حوالة'
     url: https://archive.org/download/fp24037_202501/27.pdf
-  - label: 'الجزء الثامن والعشرون: 3272عبد الله بن خارجة - 3304عبد الله بن زيد'
+  - label: 'الجزء 28: 3272عبد الله بن خارجة - 3304عبد الله بن زيد'
     url: https://archive.org/download/fp24037_202501/28.pdf
-  - label: 'الجزء التاسع والعشرون: 3305عبد الله بن سالم - 3397عبد الله بن عثمان'
+  - label: 'الجزء 29: 3305عبد الله بن سالم - 3397عبد الله بن عثمان'
     url: https://archive.org/download/fp24037_202501/29.pdf
-  - label: 'الجزء الثلاثون: 3398أبو بكر الصديق'
+  - label: 'الجزء 30: 3398أبو بكر الصديق'
     url: https://archive.org/download/fp24037_202501/30.pdf
-  - label: 'الجزء الواحد والثلاثون: 3399عبد الله بن عثمان - 3457عبد الله بن فيروز'
+  - label: 'الجزء 31: 3399عبد الله بن عثمان - 3457عبد الله بن فيروز'
     url: https://archive.org/download/fp24037_202501/31.pdf
-  - label: 'الجزء الثاني والثلاثون: 3458عبد الله بن القاسم - 3555عبد الله بن المبارك بن واضح'
+  - label: 'الجزء 32: 3458عبد الله بن القاسم - 3555عبد الله بن المبارك بن واضح'
     url: https://archive.org/download/fp24037_202501/32.pdf
-  - label: 'الجزء الثالث والثلاثون: 3556عبد الله بن المبارك النميري - 3661عبد الأعلى بن هلال'
+  - label: 'الجزء 33: 3556عبد الله بن المبارك النميري - 3661عبد الأعلى بن هلال'
     url: https://archive.org/download/fp24037_202501/33.pdf
-  - label: 'الجزء الرابع والثلاثون: 3662عبد الباقي بن أحمد - 3844عبد الرحمن بن قحطان'
+  - label: 'الجزء 34: 3662عبد الباقي بن أحمد - 3844عبد الرحمن بن قحطان'
     url: https://archive.org/download/fp24037_202501/34.pdf
-  - label: 'الجزء الخامس والثلاثون: 3845عبد الرحمن بن عبد الله - 3972عبد الرحمن بن ميمون'
+  - label: 'الجزء 35: 3845عبد الرحمن بن عبد الله - 3972عبد الرحمن بن ميمون'
     url: https://archive.org/download/fp24037_202501/35.pdf
-  - label: 'الجزء السادس والثلاثون: 3973عبد الرحمن بن نافع - 4210عبد المحسن بن محمد'
+  - label: 'الجزء 36: 3973عبد الرحمن بن نافع - 4210عبد المحسن بن محمد'
     url: https://archive.org/download/fp24037_202501/36.pdf
-  - label: 'الجزء السابع والثلاثون: 4211عبد الملك بن أحمد - 4456عبيد الله بن العباس بن عبد المطلب'
+  - label: 'الجزء 37: 4211عبد الملك بن أحمد - 4456عبيد الله بن العباس بن عبد المطلب'
     url: https://archive.org/download/fp24037_202501/37.pdf
-  - label: 'الجزء الثامن والثلاثون: 4457عبيد الله بن العباس أبو محمد البغدادي - 4618عثمان بن عطاء بن ميسرة'
+  - label: 'الجزء 38: 4457عبيد الله بن العباس أبو محمد البغدادي - 4618عثمان بن عطاء بن ميسرة'
     url: https://archive.org/download/fp24037_202501/38.pdf
-  - label: 'الجزء التاسع والثلاثون: 4619عثمان بن عفان'
+  - label: 'الجزء 39: 4619عثمان بن عفان'
     url: https://archive.org/download/fp24037_202501/39.pdf
-  - label: 'الجزء الأربعون: 4620عثمان بن علي بن عبد الله - 4733عقيبة بن هبيرة'
+  - label: 'الجزء 40: 4620عثمان بن علي بن عبد الله - 4733عقيبة بن هبيرة'
     url: https://archive.org/download/fp24037_202501/40.pdf
-  - label: 'الجزء الواحد والأربعون: 4734عقيل بن أحمد الوراق - 4932علي بن صالح'
+  - label: 'الجزء 41: 4734عقيل بن أحمد الوراق - 4932علي بن صالح'
     url: https://archive.org/download/fp24037_202501/41.pdf
-  - label: 'الجزء الثاني والأربعون: 4933علي بن أبي طالب'
+  - label: 'الجزء 42: 4933علي بن أبي طالب'
     url: https://archive.org/download/fp24037_202501/42.pdf
-  - label: 'الجزء الثالث والأربعون: 4934علي بن أبي طالب بن صبيح - 5205عمر بن الخضر بن محمد'
+  - label: 'الجزء 43: 4934علي بن أبي طالب بن صبيح - 5205عمر بن الخضر بن محمد'
     url: https://archive.org/download/fp24037_202501/43.pdf
-  - label: 'الجزء الرابع والأربعون: 5206عمر بن الخطاب'
+  - label: 'الجزء 44: 5206عمر بن الخطاب'
     url: https://archive.org/download/fp24037_202501/44.pdf
-  - label: 'الجزء الخامس والأربعون: 5207عمر بن خيران الخدامي - 5331عمرو بن الحمق'
+  - label: 'الجزء 45: 5207عمر بن خيران الخدامي - 5331عمرو بن الحمق'
     url: https://archive.org/download/fp24037_202501/45.pdf
-  - label: 'الجزء السادس والأربعون: 5332عمرو بن حوي - 5436عمير بن يوسف'
+  - label: 'الجزء 46: 5332عمرو بن حوي - 5436عمير بن يوسف'
     url: https://archive.org/download/fp24037_202501/46.pdf
-  - label: 'الجزء السابع والأربعون: 5437عنبسة - 5519عيسى بن مريم'
+  - label: 'الجزء 47: 5437عنبسة - 5519عيسى بن مريم'
     url: https://archive.org/download/fp24037_202501/47.pdf
-  - label: 'الجزء الثامن والأربعون: 5520عيسى بن المساور - 5641فياض'
+  - label: 'الجزء 48: 5520عيسى بن المساور - 5641فياض'
     url: https://archive.org/download/fp24037_202501/48.pdf
-  - label: 'الجزء التاسع والأربعون: 5642فيروز - 5774قيظي'
+  - label: 'الجزء 49: 5642فيروز - 5774قيظي'
     url: https://archive.org/download/fp24037_202501/49.pdf
-  - label: 'الجزء الخمسون: 5775كابس بن ربيعة - 5867ليث الليثي'
+  - label: 'الجزء 50: 5775كابس بن ربيعة - 5867ليث الليثي'
     url: https://archive.org/download/fp24037_202501/50.pdf
-  - label: 'الجزء الواحد والخمسون: 5868محمد بن أحمد - 6071محمد بن إدريس'
+  - label: 'الجزء 51: 5868محمد بن أحمد - 6071محمد بن إدريس'
     url: https://archive.org/download/fp24037_202501/51.pdf
-  - label: 'الجزء الثاني والخمسون: 6072محمد بن إدريس بن المنذر - 6338 محمد بن دينار العرقي'
+  - label: 'الجزء 52: 6072محمد بن إدريس بن المنذر - 6338 محمد بن دينار العرقي'
     url: https://archive.org/download/fp24037_202501/52.pdf
-  - label: 'الجزء الثالث والخمسون: 6339محمد بن ذكوان - 6556محمد بن عبد الله بن محمد'
+  - label: 'الجزء 53: 6339محمد بن ذكوان - 6556محمد بن عبد الله بن محمد'
     url: https://archive.org/download/fp24037_202501/53.pdf
-  - label: 'الجزء الرابع والخمسون: 6557محمد بن عبد الله - 6855محمد بن عمر'
+  - label: 'الجزء 54: 6557محمد بن عبد الله - 6855محمد بن عمر'
     url: https://archive.org/download/fp24037_202501/54.pdf
-  - label: 'الجزء الخامس والخمسون: 6856محمد بن عمير - 7007محمد بن مطرف'
+  - label: 'الجزء 55: 6856محمد بن عمير - 7007محمد بن مطرف'
     url: https://archive.org/download/fp24037_202501/55.pdf
-  - label: 'الجزء السادس والخمسون: 7008محمد بن مظفر - 7194مالك الفزاري'
+  - label: 'الجزء 56: 7008محمد بن مظفر - 7194مالك الفزاري'
     url: https://archive.org/download/fp24037_202501/56.pdf
-  - label: 'الجزء السابع والخمسون: 7195مأمون - 7374مسعدة'
+  - label: 'الجزء 57: 7195مأمون - 7374مسعدة'
     url: https://archive.org/download/fp24037_202501/57.pdf
-  - label: 'الجزء الثامن والخمسون: 7375مسعود - 7489معافى'
+  - label: 'الجزء 58: 7375مسعود - 7489معافى'
     url: https://archive.org/download/fp24037_202501/58.pdf
-  - label: 'الجزء التاسع والخمسون: 7490معالي - 7588مغيث'
+  - label: 'الجزء 59: 7490معالي - 7588مغيث'
     url: https://archive.org/download/fp24037_202501/59.pdf
-  - label: 'الجزء الستون: 7589مغيرة - 8837موسى'
+  - label: 'الجزء 60: 7589مغيرة - 8837موسى'
     url: https://archive.org/download/fp24037_202501/60.pdf
-  - label: 'الجزء الحادي والستون: 7739موسى - 7841نجم'
+  - label: 'الجزء 61: 7739موسى - 7841نجم'
     url: https://archive.org/download/fp24037_202501/61.pdf
-  - label: 'الجزء الثاني والستون: 7842نجيب - 7970ورد'
+  - label: 'الجزء 62: 7842نجيب - 7970ورد'
     url: https://archive.org/download/fp24037_202501/62.pdf
-  - label: 'الجزء الثالث والستون: 7971ورقة - 8078وهيب'
+  - label: 'الجزء 63: 7971ورقة - 8078وهيب'
     url: https://archive.org/download/fp24037_202501/63.pdf
-  - label: 'الجزء الرابع والستون: 8079هابيل - 8213يحي بن معاوية'
+  - label: 'الجزء 64: 8079هابيل - 8213يحي بن معاوية'
     url: https://archive.org/download/fp24037_202501/64.pdf
-  - label: 'الجزء الخامس والستون: 8214يحي بن معين - 8349يزيد بن معاوية'
+  - label: 'الجزء 65: 8214يحي بن معين - 8349يزيد بن معاوية'
     url: https://archive.org/download/fp24037_202501/65.pdf
-  - label: '--- الكنى --- الجزء السادس والستون: 8350أبو أحمد - 8625أبو ظبية'
+  - label: 'الجزء 66: الكنى: 8350أبو أحمد - 8625أبو ظبية'
     url: https://archive.org/download/fp24037_202501/66.pdf
-  - label: 'الجزء السابع والستون: 8626أبو عاصم - 8895أبو هريرة الدوسي'
+  - label: 'الجزء 67: 8626أبو عاصم - 8895أبو هريرة الدوسي'
     url: https://archive.org/download/fp24037_202501/67.pdf
-  - label: 'الجزء الثامن والستون: 8896أبو هريرة - 9293المجد الشاعر'
+  - label: 'الجزء 68: 8896أبو هريرة - 9293المجد الشاعر'
     url: https://archive.org/download/fp24037_202501/68.pdf
-  - label: '--- النساء --- الجزء التاسع والستون: 9294أسماء - 9392عمرة'
+  - label: 'الجزء 69: النساء: 9294أسماء - 9392عمرة'
     url: https://archive.org/download/fp24037_202501/69.pdf
-  - label: 'الجزء السبعون: 9393غدر - 9519امرأة عنسية'
+  - label: 'الجزء 70: 9393غدر - 9519امرأة عنسية'
     url: https://archive.org/download/fp24037_202501/70.pdf
-  - label: '--- المستدركات --- الجزء الواحد والسبعون: المستدرك من حرفي الألف والباء 9520أحمد بن أحمد - 9755بريدة الكلبي'
+  - label: 'الجزء 71: المستدركات: المستدرك من حرفي الألف والباء 9520أحمد بن أحمد - 9755بريدة الكلبي'
     url: https://archive.org/download/fp24037_202501/71.pdf
-  - label: 'الجزء الثاني والسبعون: 9756جابر بن عمرو - 9890 سويد بن منجوف'
+  - label: 'الجزء 72: 9756جابر بن عمرو - 9890 سويد بن منجوف'
     url: https://archive.org/download/fp24037_202501/72.pdf
-  - label: 'الجزء الثالث والسبعون: 9891سهل بن إسماعيل - 10049هشام بن إسماعيل'
+  - label: 'الجزء 73: 9891سهل بن إسماعيل - 10049هشام بن إسماعيل'
     url: https://archive.org/download/fp24037_202501/73.pdf
-  - label: 'الجزء الرابع والسبعون: 10050هشام بن إسماعيل - 10226يونس المديني'
+  - label: 'الجزء 74: 10050هشام بن إسماعيل - 10226يونس المديني'
     url: https://archive.org/download/fp24037_202501/74.pdf
-  - label: '--- الفهارس --- الجزء الخامس والسبعون: الأعلام المترجم لهم 1'
+  - label: 'الجزء 75: الفهارس: الأعلام المترجم لهم 1'
+    url: https://archive.org/download/fp24037_202501/75.pdf
+  - label: 'الجزء 76'
     url: https://archive.org/download/fp24037_202501/76.pdf
-  - label: 'الجزءان السابع والسبعون والثامن والسبعون: الشعر'
+  - label: 'الجزءان 77 و78: الشعر'
     url: https://archive.org/download/fp24037_202501/77-78.pdf
-  - label: 'مقدمة تحقيق مجلد 77 - 78'
-    url: https://archive.org/download/fp24037_202501/77p.pdf
-  - label: 'الجزءان التاسع والسبعون والثمانون: أطراف الحديث والآثار'
+  - label: 'الجزءان 79 و80: أطراف الحديث والآثار'
     url: https://archive.org/download/fp24037_202501/79-80.pdf
 - slug: lsan-almyzan
   kind: book
@@ -779,8 +779,6 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'مقدمة مجلد 1'
-    url: https://archive.org/download/waq1547/01_1547p.pdf
   - label: 'مجلد 1'
     url: https://archive.org/download/waq1547/01_1547.pdf
   - label: 'مجلد 2'
@@ -806,9 +804,9 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'المجلد الأول'
+  - label: 'المجلد 1'
     url: https://archive.org/download/so2alat-23FP/so2alat-23-1.pdf
-  - label: 'المجلد الثاني'
+  - label: 'المجلد 2'
     url: https://archive.org/download/so2alat-23FP/so2alat-23-2.pdf
 - slug: qra-alayn-fy-tlkhys-trajm-rjal-alshyhyn
   kind: book

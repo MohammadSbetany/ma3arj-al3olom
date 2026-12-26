@@ -1,6 +1,6 @@
 """Loads the Quran text used to check quotations. Download "Simple Clean" (text with aya numbers) from
 tanzil.net/download and save it as content/source/quran-simple-clean.txt. Tanzil's terms require leaving
-the text unchanged and linking to tanzil.net; the app does this on /sources."""
+the text unchanged and linking to tanzil.net; the app has no page for this now, so add the credit before a public launch."""
 from __future__ import annotations
 
 from .common import CONTENT, connect

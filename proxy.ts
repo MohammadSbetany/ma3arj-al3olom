@@ -1,5 +1,6 @@
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
+import { LOCAL_COOKIE, localCookie } from "@/lib/env";
 
 const dev = process.env.NODE_ENV === "development";
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
@@ -42,6 +43,10 @@ export async function proxy(req: NextRequest) {
       },
     });
     await sb.auth.getUser();
+  } else {
+    const session = req.cookies.get(LOCAL_COOKIE)?.value;
+    // only when a page is opened, so that nothing in the background undoes a logout
+    if (session && req.headers.get("sec-fetch-dest") === "document" && req.method === "GET") res.cookies.set(LOCAL_COOKIE, session, localCookie);
   }
   res.headers.set("content-security-policy", csp);
   return res;

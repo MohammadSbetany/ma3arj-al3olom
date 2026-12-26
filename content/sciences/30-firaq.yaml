@@ -230,8 +230,6 @@ resources:
   links:
   - label: 'الكتاب'
     url: https://archive.org/download/waq16216/16216.pdf
-  - label: 'المقدمة'
-    url: https://archive.org/download/waq16216/16216p.pdf
 - slug: alkhwarj-nshathm-frqhm-sfathm
   kind: book
   title: الخوارج نشأتهم فرقهم صفاتهم

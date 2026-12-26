@@ -4,7 +4,7 @@ import { Circle, CircleCheck, ExternalLink } from "lucide-react";
 import { useEffect } from "react";
 import type { BookPage } from "@/lib/catalog";
 import { setLast, useProgress } from "@/lib/client/progress-store";
-import { isFile, openLinks } from "@/lib/hrefs";
+import { isFile, openLinks, volume } from "@/lib/hrefs";
 import { fmt, m, num } from "@/lib/i18n";
 import type { Progress } from "@/lib/progress/rules";
 import { PdfReader } from "./pdf-reader";
@@ -22,7 +22,7 @@ export function BookView({ book, signedIn, initial, openAt, aiReady }: { book: B
   const done = book.itemId ? Boolean(progress.items[book.itemId]) : false;
   const head = (
     <header>
-      {context && <Link href={`/science/${context.scienceSlug}?stage=${context.stage}`} className="inline-flex min-h-8 items-center text-sm text-soft hover:text-blue">{context.scienceTitle}{context.stageTitle !== context.scienceTitle && `، ${context.stageTitle}`}</Link>}
+      {context && <Link data-up href={`/science/${context.scienceSlug}?stage=${context.stage}`} className="inline-flex min-h-8 items-center text-sm text-soft hover:text-blue">{context.scienceTitle}{context.stageTitle !== context.scienceTitle && `، ${context.stageTitle}`}</Link>}
       <h1 className="text-2xl font-bold"><bdi>{book.title}</bdi></h1>
       {book.person && <p className="text-lg text-soft">{book.person}</p>}
       {(book.edition || book.publisher) && <p className="text-soft">{fmt(m.book.edition, { t: [book.publisher, book.edition].filter(Boolean).join("، ") })}</p>}
@@ -63,13 +63,23 @@ function Links({ book }: { book: BookPage }) {
   const to = (url: string) => ({ href: url, target: "_blank", rel: "noopener" });
   const outside = <span className="sr-only">({m.item.external})</span>;
   if (links.length === 1) return <a {...to(links[0].url)} className="btn-main"><ExternalLink className="size-4" />{open}{outside}</a>;
+  const parts = links.map((l, n) => ({ url: l.url, page: book.kind !== "article" && open === m.item.openBook && !isFile(l.url), ...(l.part ? volume(l.part) : { name: num(n + 1), about: null }) }));
+  const short = parts.every((p) => !p.about && !p.page && p.name.length < 20);
   return (
     <section aria-labelledby="open">
       <h2 id="open" className="text-lg">{open}</h2>
-      <ul className="mt-2 grid gap-2 sm:grid-cols-2">
-        {links.map((l, n) => (
-          <li key={l.url}>
-            <a {...to(l.url)} className="btn-line h-full w-full justify-start"><ExternalLink className="size-4 shrink-0" /><bdi className="min-w-0">{l.part ?? num(n + 1)}</bdi>{book.kind !== "article" && open === m.item.openBook && !isFile(l.url) && <span className="text-sm text-soft">({m.item.bookPage})</span>}{outside}</a>
+      <ul className={`mt-2 grid gap-2 ${short ? "grid-cols-[repeat(auto-fill,minmax(8.5rem,1fr))]" : "sm:grid-cols-2"}`}>
+        {parts.map((p) => (
+          <li key={p.url}>
+            <a {...to(p.url)} className={`btn-line h-full w-full ${short ? "" : "justify-start py-2 text-start"}`}>
+              <ExternalLink className="size-4 shrink-0" />
+              <span className="min-w-0">
+                <bdi className="block">{p.name}</bdi>
+                {p.about && <bdi className="block text-sm font-normal text-soft">{p.about}</bdi>}
+                {p.page && <span className="block text-sm font-normal text-soft">({m.item.bookPage})</span>}
+              </span>
+              {outside}
+            </a>
           </li>
         ))}
       </ul>

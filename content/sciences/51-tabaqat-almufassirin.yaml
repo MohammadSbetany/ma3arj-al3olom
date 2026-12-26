@@ -52,8 +52,6 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'مقدمة'
-    url: https://archive.org/download/waq4131waq/01_4131p.pdf
   - label: 'مجلد 1'
     url: https://archive.org/download/waq4131waq/01_4131.pdf
   - label: 'مجلد 2'
@@ -67,8 +65,6 @@ resources:
   links:
   - label: 'الكتاب'
     url: https://archive.org/download/2508290734FP/tamf.pdf
-  - label: 'المقدمة'
-    url: https://archive.org/download/2508290734FP/tamfp.pdf
 - slug: majm-almfsryn-mn-sdr-alislam-whta-alasr-alhadr
   kind: book
   title: معجم المفسرين من صدر الإسلام وحتى العصر الحاضر
@@ -76,7 +72,5 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: مقدمة
-    url: https://s2.ketabonline.com/uploads/2020/04/3284441992210551375.pdf
   - label: ج1
     url: https://s2.ketabonline.com/uploads/2020/04/2138062136173972410.pdf

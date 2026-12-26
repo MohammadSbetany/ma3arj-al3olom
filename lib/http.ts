@@ -17,6 +17,16 @@ export function sameOrigin(req: Request): boolean {
   }
 }
 
+/** Only addresses inside this site, so a link to the login page cannot send anyone elsewhere. */
+export const safeNext = (s: string | null) => (s?.startsWith("/") && !s.startsWith("//") && !s.startsWith("/\\") ? s : "/");
+
+/** The address the visitor sees, also behind a proxy. */
+export function siteOrigin(req: Request): string {
+  const u = new URL(req.url);
+  const h = (k: string) => req.headers.get(k);
+  return `${h("x-forwarded-proto") ?? u.protocol.slice(0, -1)}://${h("x-forwarded-host") ?? h("host") ?? u.host}`;
+}
+
 export async function readJson<T>(req: Request, schema: ZodType<T>, maxBytes = 200_000): Promise<T | null> {
   const text = await req.text();
   if (text.length > maxBytes) return null;

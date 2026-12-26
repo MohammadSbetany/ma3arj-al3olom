@@ -522,8 +522,6 @@ resources:
   links:
   - label: 'الكتاب'
     url: https://archive.org/download/waq40081/fwaef.pdf
-  - label: 'المقدمة'
-    url: https://archive.org/download/waq40081/fwaefp.pdf
 - slug: thdhyb-mdarj-alsalkyn
   kind: book
   title: تهذيب مدارج السالكين
@@ -625,7 +623,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'الجزء الأول: العبادات - العادات'
+  - label: 'الجزء 1: العبادات - العادات'
     url: https://archive.org/download/FP9886/01_9886.pdf
-  - label: 'الجزء الثاني: المهلكات - المنجيات'
+  - label: 'الجزء 2: المهلكات - المنجيات'
     url: https://archive.org/download/FP9886/02_9887.pdf

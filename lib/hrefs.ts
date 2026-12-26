@@ -1,4 +1,5 @@
 import type { ItemView, LinkInfo } from "./catalog";
+import { digits } from "./i18n";
 import { nextLesson, type Progress } from "./progress/rules";
 
 /** Where pressing an item goes: the next unfinished lesson, or the book page. */
@@ -28,4 +29,10 @@ export function openLinks(links: LinkInfo[]): { url: string; part: string | null
     if (!out.has(key) || (id && type === "pdf")) out.set(key, { url, part: l.label && !l.label.startsWith("تحميل") ? l.label : null });
   }
   return [...out.values()];
+}
+
+/** A volume's button: its number ("ج 3" is "الجزء ٣"), and what it covers when the source says so. */
+export function volume(label: string): { name: string; about: string | null } {
+  const [, name, about] = /^(.+?)\s*:\s*(.+)$/.exec(label) ?? [null, label, null];
+  return { name: digits(name.replace(/^ج(?=\s*\d)\s*/, "الجزء ").replace(/^مجلد(?=\s*\d)\s*/, "المجلد ")), about: about && digits(about) };
 }

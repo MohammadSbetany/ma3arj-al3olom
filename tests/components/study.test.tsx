@@ -105,9 +105,10 @@ describe("a book's page", () => {
   });
   it("lists parts by name, or by number when they have none", () => {
     const l = (n: number, label: string | null) => ({ label, host: "a.org", url: `https://a.org/${n}.pdf` });
-    view(book({ links: [l(1, "ج1"), l(2, null)] }));
+    view(book({ links: [l(1, "ج1"), l(2, null), l(3, "المجلد 3: الطهارة")] }));
     const list = within(screen.getByRole("region", { name: "فتح الكتب" }));
-    expect(list.getAllByRole("link").map((a) => a.querySelector("bdi")!.textContent)).toEqual(["ج1", "٢"]);
+    expect(list.getAllByRole("link").map((a) => a.querySelector("bdi")!.textContent)).toEqual(["الجزء ١", "٢", "المجلد ٣"]);
+    expect(list.getAllByRole("link")[2].textContent).toContain("الطهارة");
   });
   it("says so when only a page about the book is known, not the book itself", () => {
     const page = { label: "ج2", host: "www.noor-book.com", url: "https://www.noor-book.com/a-pdf" };
