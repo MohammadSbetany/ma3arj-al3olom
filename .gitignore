@@ -54,3 +54,6 @@ __pycache__/
 
 # private notes
 /notes.txt
+
+# Excel lock files
+~$*
