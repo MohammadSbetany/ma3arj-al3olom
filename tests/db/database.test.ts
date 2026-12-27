@@ -30,9 +30,45 @@ describe("curriculum", () => {
     expect(await n(service(db, (q) => q("select count(*)::int n from resources where status = 'reviewed' and rights = 'link_only'")))).toBe(1);
     await service(db, (q) => q("update resources set status = 'published', rights = 'unknown' where status = 'reviewed'"));
   });
-  it("nothing without a link is published", async () => {
-    expect(await n(as(db, anon, (q) => q(`select count(*)::int n from resources r
-      where not exists (select 1 from resource_links where resource_id = r.id) and not exists (select 1 from lessons where resource_id = r.id)`)))).toBe(0);
+  it("a series can change its lessons again and again, and keeps those that left for the learner's history", async () => {
+    const list = await service(db, async (q) => {
+      const put = (...ids: string[]) => q("select import_resource($1::jsonb)", [JSON.stringify({ slug: "x-series", kind: "video_series", title: "سلسلة", rights: "unknown", status: "draft", lessons: ids.map((id) => ({ id, title: id })) })]);
+      for (const ids of [["a", "b"], ["c", "b"], ["d"], ["e", "c"], ["a"]]) await put(...ids);
+      const rows = await q<{ youtube_id: string; number: number; available: boolean }>("select l.youtube_id, l.number, l.available from lessons l join resources r on r.id = l.resource_id where r.slug = 'x-series' order by l.youtube_id");
+      await q("delete from resources where slug = 'x-series'");
+      return rows;
+    });
+    expect(list.map((l) => [l.youtube_id, l.number > 0, l.available])).toEqual([["a", true, true], ["b", false, false], ["c", false, false], ["d", false, false], ["e", false, false]]);
+  });
+  it("nothing the book mentions is hidden, with or without a link", async () => {
+    expect(await n(service(db, (q) => q("select count(*)::int n from resources r where status <> 'published' and exists (select 1 from items where resource_id = r.id)")))).toBe(0);
+    expect(await as(db, anon, (q) => q("select * from pending_items((select id from sciences where slug = 'sarf'))"))).toHaveLength(0);
+  });
+  it("every stage has the author's own text, readable by everyone", async () => {
+    expect(await n(as(db, anon, (q) => q("select count(*)::int n from stages where coalesce(btrim(author_note), '') = ''")))).toBe(0);
+  });
+  it("a step is either optional or required, never both", async () => {
+    expect(await as(db, anon, (q) => q("select group_id from items group by group_id having count(distinct role in ('optional','reference')) > 1"))).toHaveLength(0);
+  });
+  it("keeps the owner's order in grammar and morphology", async () => {
+    const steps = async (science: string, stage: number) => (await as(db, anon, (q) => q<{ s: string }>(
+      `select string_agg(r.slug, ' ' order by i.option_no, i.sort) || case when bool_and(i.role in ('optional','reference')) then ' (optional)' else '' end s
+       from items i join step_groups g on g.id = i.group_id join stages t on t.id = g.stage_id join sciences c on c.id = t.science_id join resources r on r.id = i.resource_id
+       where c.slug = $1 and t.number = $2 group by g.id, g.sort order by g.sort`, [science, stage]))).map((x) => x.s);
+    const history = await steps("tarikh-alnahw", 1);
+    expect(history.slice(2, 4)).toEqual(["mhadra-tlkhys-mhmat-ktab-nshaa-alnhw (optional)", "nshaa-alnhw-wtarykh-ashhr-alnhaa"]);
+    const one = await steps("nahw", 1);
+    expect(one.slice(1, 4)).toEqual(["althfa-alsnya-shrh-almqdma-alajrwmya", "shrh-alajrwmya", "shrh-mtn-alajrwmya"]);
+    expect(one.at(-1)).toBe("shrh-almqdma-alajrwmya (optional)");
+    expect((await steps("nahw", 3)).filter((x) => !x.includes("optional")).at(-1)).toBe("awdh-almsalk-ila-alfya-abn-malk");
+    expect((await steps("nahw", 4)).slice(3, 5)).toEqual(["alkwakb-aldrya-shrh-mtmma-alajrwmya alfwakh-aljnya-shrh-mtmma-alajrwmya shrh-alfwakh-aljnya", "shrh-alashmwny-ala-alfya-abn-malk"]);
+    expect((await steps("sarf", 1))[2]).toBe("mhnk-alatfal-mn-lban-maany-lamya-alafaal shrh-lamya-alafaal fth-aqfal-lamya-alafaal shrh-lamya-alafaal");
+    expect(await steps("irab-alquran", 1)).toHaveLength(1);
+    expect((await steps("gharib-alhadith", 1)).filter((x) => !x.includes("optional"))).toEqual(["alnhaya-fy-ghryb-alhdyth-walathr"]);
+    const notes = await as(db, anon, (q) => q<{ note: string }>("select note from step_groups where note is not null"));
+    expect(notes).toHaveLength(3);
+    for (const { note } of notes) expect(note).toContain("يكفي");
+    expect(await as(db, anon, (q) => q("select 1 from items i join resources r on r.id = i.resource_id where r.slug = 'khzana-aladb'"))).toHaveLength(0);
   });
   it("sentences of the source book are not readable by the public", async () => {
     await expect(as(db, anon, (q) => q("select source_text from items limit 1"))).rejects.toThrow(/permission denied/);
@@ -78,24 +114,23 @@ describe("privacy", () => {
     await expect(as(db, { role: "user", id: b }, (q) => q("insert into notes (user_id, lesson_id) values ($1, $2)", [a, l.id]))).rejects.toThrow(/row-level security/);
     await expect(as(db, anon, (q) => q("select * from notes"))).rejects.toThrow(/permission denied/);
   });
-  it("stored texts, reports and approved sources are closed to the browser roles", async () => {
-    for (const t of ["transcript_segments", "book_pages", "chunks", "reports", "trusted_sources"])
+  it("stored texts and reports are closed to the browser roles", async () => {
+    for (const t of ["transcript_segments", "book_pages", "chunks", "reports"])
       await expect(as(db, { role: "user", id: a }, (q) => q(`select * from ${t} limit 1`)), t).rejects.toThrow(/permission denied/);
   });
-  it("a learner cannot make themselves an admin or spend questions for free", async () => {
+  it("a learner cannot make themselves an admin", async () => {
     await expect(as(db, { role: "user", id: a }, (q) => q("update profiles set is_admin = true"))).rejects.toThrow(/permission denied/);
-    await expect(as(db, { role: "user", id: a }, (q) => q("select take_question($1, 99)", [a]))).rejects.toThrow(/permission denied/);
   });
   it("deleting an account removes every row it owned", async () => {
     const c = await newUser(db, "c@test");
     const left = await service(db, async (q) => {
-      const [s] = await q<{ id: number }>("select id from sciences where is_topic limit 1");
-      const [v] = await q<{ id: string }>("insert into conversations (user_id, topic_id) values ($1, $2) returning id", [c, s.id]);
-      await q("insert into messages (conversation_id, user_id, role, blocks) values ($1, $2, 'user', '[]')", [v.id, c]);
-      await q("select take_question($1, 5)", [c]);
+      const [l] = await q<{ id: number }>("select id from lessons limit 1");
+      await q("select save_lesson_progress($1, $2, 5, '{[0,5)}', false, now())", [c, l.id]);
+      await q("insert into enrollments (user_id, science_id) select $1, id from sciences limit 1", [c]);
+      await q("insert into item_completions (user_id, item_id) select $1, id from items limit 1", [c]);
+      await q("insert into notes (user_id, lesson_id, body) values ($1, $2, 'نص')", [c, l.id]);
       await q("delete from auth.users where id = $1", [c]);
-      return n(q(`select ((select count(*) from conversations where user_id = $1) + (select count(*) from messages where user_id = $1)
-        + (select count(*) from daily_usage where user_id = $1) + (select count(*) from profiles where user_id = $1))::int n`, [c]));
+      return n(q(`select (${["lesson_progress", "enrollments", "item_completions", "notes", "profiles"].map((t) => `(select count(*) from ${t} where user_id = $1)`).join(" + ")})::int n`, [c]));
     });
     expect(left).toBe(0);
   });
@@ -105,7 +140,7 @@ describe("owner tasks", () => {
   it("every statement in SETUP.md runs", async () => {
     const sql = readFileSync("SETUP.md", "utf8").split("## Owner tasks")[1].match(/```sql\n([\s\S]*?)```/)![1];
     const statements = sql.replace(/^--.*$/gm, "").split(";").map((s) => s.trim()).filter(Boolean);
-    expect(statements.length).toBeGreaterThanOrEqual(9);
+    expect(statements.length).toBeGreaterThanOrEqual(5);
     await expect(service(db, async (q) => {
       for (const s of statements) await q(s);
       throw new Error("all ran");
@@ -128,43 +163,31 @@ describe("progress", () => {
   });
 });
 
-describe("assistant data", () => {
-  it("stops at the daily limit", async () => {
-    const got = await service(db, async (q) => {
-      const out = [];
-      for (let i = 0; i < 3; i++) out.push((await q<{ ok: boolean }>("select take_question($1, 2) ok", [b]))[0].ok);
-      return out;
+describe("the removed assistant", () => {
+  it("left no table, column or function behind", async () => {
+    await service(db, async (q) => {
+      expect(await q(`select table_name from information_schema.tables where table_schema = 'public'
+        and table_name in ('conversations','messages','daily_usage','trusted_sources','trusted_source_topics','quran_ayat')`)).toEqual([]);
+      expect(await q("select column_name from information_schema.columns where table_schema = 'public' and column_name in ('assistant_mode','is_topic','embedding','embedding_model','message_id')")).toEqual([]);
+      expect(await q("select proname from pg_proc where proname in ('take_question','return_question','quran_has','search_chunks','guard_explain_only')")).toEqual([]);
+      expect(await q("select extname from pg_extension where extname = 'vector'")).toEqual([]);
     });
-    expect(got).toEqual([true, true, false]);
   });
-  it("refuses an outside reference for fiqh, and an approval without a name", async () => {
-    await expect(service(db, (q) => q("insert into trusted_source_topics select t.id, s.id from trusted_sources t, sciences s where s.slug = 'fiqh' limit 1"))).rejects.toThrow(/explain_only/);
-    await expect(service(db, (q) => q("update trusted_sources set enabled = true"))).rejects.toThrow(/check constraint/);
-    expect(await n(service(db, (q) => q("select count(*)::int n from trusted_sources where enabled")))).toBe(0);
-  });
-  it("marks everything under fiqh as explain_only", async () => {
-    expect(await n(service(db, (q) => q("select count(*)::int n from sciences c join sciences p on p.id = c.parent_id where p.slug = 'fiqh' and c.assistant_mode <> 'explain_only'")))).toBe(0);
-  });
-  it("combines vector and word search, ignoring unpublished and link-only books", async () => {
+});
+
+describe("text search", () => {
+  it("finds a word whatever its spelling, ignoring unpublished and link-only books", async () => {
     await service(db, async (q) => {
       const [x, y] = await q<{ id: number }>("select id from resources where status = 'published' and madhhab is null and kind = 'book' order by id limit 2");
       await q("update resources set rights = 'public_domain' where id = $1", [x.id]);
-      const v = `[${Array.from({ length: 1536 }, (_, i) => (i === 0 ? 1 : 0)).join(",")}]`;
-      for (const r of [x, y]) await q("insert into chunks (resource_id, seq_from, content, content_hash, embedding) values ($1, 1, 'المَدْرَسَةُ التجريبيّة', 'z', $2::halfvec)", [r.id, v]);
-      const hit = await q<{ chunk_id: number }>("select * from search_chunks('مدرسه تجريبيه', $1::halfvec)", [v]);
-      expect(hit).toHaveLength(1);
+      for (const r of [x, y]) await q("insert into chunks (resource_id, seq_from, content, content_hash) values ($1, 1, 'المَدْرَسَةُ التجريبيّة', 'z')", [r.id]);
+      expect(await q("select * from search_text('مدرسه')")).toHaveLength(1);
       await q("delete from chunks");
       await q("update resources set rights = 'unknown' where id = $1", [x.id]);
     });
   });
-  it("recognises a real quotation across two ayat and rejects an altered one", async () => {
-    const r = await service(db, async (q) => {
-      await q("insert into quran_ayat (sura, aya, content) values (900, 1, 'نص تجريبي أول'), (900, 2, 'ثم نص ثان')");
-      const t = async (s: string) => (await q<{ ok: boolean }>("select quran_has($1) ok", [s]))[0].ok;
-      const out = [await t("تجريبيٌّ أوّل ۝ ثم نص"), await t("تجريبي ثان"), await t("جريبي")];
-      await q("delete from quran_ayat");
-      return out;
-    });
-    expect(r).toEqual([true, false, false]);
+  it("keeps the levelled spelling of every name beside it", async () => {
+    for (const [t, c] of [["sciences", "title"], ["resources", "title"], ["lessons", "title"], ["people", "name"]])
+      expect(await n(service(db, (q) => q(`select count(*)::int n from ${t} where ${c}_norm is distinct from ar_norm(${c})`))), t).toBe(0);
   });
 });

@@ -2,7 +2,6 @@ slug: ishtiqaq
 parent: arabiyya
 title: الاشتقاق
 sort: 7
-assistant_mode: topic
 source_pages:
 - 457
 - 457
@@ -10,6 +9,11 @@ stages:
 - number: 1
   title: الاشتقاق
   source_page: 457
+  author_note: '١- الاشتقاق لعبد الله أمين.
+
+    ٢- مقاييس اللغة لابن فارس.
+
+    ٣- المعجم الاشتقاقي المؤصَّل لمحمد حسن جبَل.'
   groups:
   - rule: all
     items:
@@ -35,7 +39,7 @@ resources:
   title: الاشتقاق
   author: عبد الله أمين
   rights: unknown
-  status: draft
+  status: published
   links: []
 - slug: almajm-alashtqaqy-almwsl
   kind: book

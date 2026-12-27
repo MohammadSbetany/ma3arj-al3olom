@@ -2,7 +2,6 @@ slug: fadail-alquran
 parent: tafsir
 title: فضائل القرآن وآداب حملته
 sort: 30
-assistant_mode: topic
 source_pages:
 - 506
 - 506
@@ -10,6 +9,13 @@ stages:
 - number: 1
   title: فضائل القرآن وآداب حملته
   source_page: 506
+  author_note: '١- مختصر أخلاق حملة القرآن للإمام الآجري للشيخ خالد السبت.
+
+    ٢- التبيان في آداب حملة القرآن للإمام النووي.
+
+    ٣- فضائل القرآن لأبي عبيد. ط. المغربية.
+
+    ٤- شرح كتاب فضائل القرآن من صحيح البخاري، ويمكن الاطلاع على كتاب فضائل القرآن لابن كثير.'
   groups:
   - rule: all
     items:
@@ -35,7 +41,9 @@ stages:
       resource: shrh-ktab-fdayl-alqran-mn-shyh-albkhary
       role: core
       source_text: '- شرح كتاب فضائل القرآن من صحيح البخاري، ويمكن الاطلاع على کتاب فضائل القرآن لابن كثير .'
-    - option: 2
+  - rule: all
+    items:
+    - option: 1
       resource: fdayl-alqran-2
       role: optional
       source_text: '- شرح كتاب فضائل القرآن من صحيح البخاري، ويمكن الاطلاع على کتاب فضائل القرآن لابن كثير .'
@@ -72,7 +80,7 @@ resources:
   kind: book
   title: شرح كتاب فضائل القرآن من صحيح البخاري
   rights: unknown
-  status: draft
+  status: published
   links: []
 - slug: fdayl-alqran-2
   kind: book

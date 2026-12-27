@@ -3,9 +3,6 @@ import { act, cleanup, fireEvent, render, screen, waitFor } from "@testing-libra
 import userEvent from "@testing-library/user-event";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import ErrorPage from "@/app/error";
-import { Answer } from "@/components/answer";
-import { AskSheet } from "@/components/ask-sheet";
-import { AssistantPanel } from "@/components/assistant-panel";
 import { Providers } from "@/components/providers";
 import { ReportDialog } from "@/components/report-dialog";
 import { SiteHeader } from "@/components/site-header";
@@ -91,8 +88,10 @@ describe("the return button", () => {
 describe("the header", () => {
   it("has the logo, search and login, and no bar of sections", () => {
     render(<SiteHeader user={null} />);
-    expect(new Set(screen.getAllByRole("link").map((x) => x.getAttribute("href")))).toEqual(new Set(["/", "/search", "/login"]));
-    expect(screen.queryByRole("navigation")).toBeNull();
+    expect(new Set(screen.getAllByRole("link").map((x) => x.getAttribute("href")))).toEqual(new Set(["/", "/kitab", "/search", "/login"]));
+    expect(screen.getAllByRole("link", { name: m.pages.kitab.nav }).length).toBeGreaterThan(0);
+    // the only bar is the phone row, and it holds one link: the source book
+    expect([...document.querySelectorAll("nav a")].map((a) => a.getAttribute("href"))).toEqual(["/kitab"]);
   });
   it("leads a learner to the account", () => {
     render(<SiteHeader user={{ id: "1", name: null }} />);
@@ -195,94 +194,5 @@ describe("the transcript", () => {
     serve(() => Response.json({}, { status: 404 }));
     view();
     expect(await screen.findByText(m.common.error)).toBeTruthy();
-  });
-});
-
-describe("the assistant's panel", () => {
-  const app = { n: 1, kind: "app" as const, chunkId: 1, title: "كتاب تجريبي", quote: "نص", place: "ص ٥", href: "/learn/book/b?p=5" };
-  const web = { n: 2, kind: "web" as const, url: "https://www.alukah.net/a", title: "مقال", quote: "نقل", href: "https://www.alukah.net/a" };
-  const done = (o: object = {}) => ({ done: true, conversationId: "c1", outcome: "answered", blocks: [{ text: "جواب **مهم**", citations: [app, web] }], nearby: [], science: null, generated: true, ...o });
-  const lines = (...o: object[]) => new Response(o.map((x) => JSON.stringify(x)).join("\n") + "\n");
-  const panel = (o: Partial<React.ComponentProps<typeof AssistantPanel>> = {}) => render(<AssistantPanel signedIn ready mode="topic" topic="اللغة العربية" place={{ kind: "book", id: 1, title: "كتاب" }} position={() => 5} {...o} />);
-  const ask = async (q = "ما هذا؟") => {
-    fireEvent.change(screen.getByLabelText(m.assistant.placeholder), { target: { value: q } });
-    await act(async () => fireEvent.click(button(m.assistant.send)));
-  };
-
-  it("shows a cited answer, copies it and continues the conversation", async () => {
-    serve(() => lines({ stage: "searching" }, { stage: "checking" }, done()));
-    const copy = vi.fn<(text: string) => Promise<void>>(async () => {});
-    Object.defineProperty(navigator, "clipboard", { value: { writeText: copy }, configurable: true });
-    panel();
-    await ask();
-    expect((await screen.findByText("مهم")).tagName).toBe("STRONG");
-    await act(async () => fireEvent.click(button(m.assistant.copy)));
-    expect(copy.mock.calls[0][0]).toContain("[1] كتاب تجريبي، ص ٥\n[2] مقال https://www.alukah.net/a");
-    await ask("وماذا بعد؟");
-    expect(calls.map((c) => c.body)).toEqual([
-      { question: "ما هذا؟", wider: false, conversationId: null, place: { kind: "book", id: 1, position: 5 } },
-      { question: "وماذا بعد؟", wider: false, conversationId: "c1", place: { kind: "book", id: 1, position: 5 } },
-    ]);
-  });
-  it("can search wider, but never in الفقه", async () => {
-    serve(() => lines(done({ outcome: "no_reliable_source", generated: false, blocks: [{ text: "لم أجد", citations: [] }], nearby: [{ title: "قريب", place: "ص ١", href: "/x" }] })));
-    const { unmount } = panel();
-    await ask();
-    await act(async () => fireEvent.click(await screen.findByRole("button", { name: m.assistant.wider })));
-    expect((calls.at(-1)!.body as { wider: boolean }).wider).toBe(true);
-    unmount();
-    panel({ mode: "explain_only", place: { kind: "lesson", id: 1, title: "درس" } });
-    expect(screen.getByRole("heading").textContent).toBe(m.assistant.nameLesson);
-    await ask();
-    expect(await screen.findByText("لم أجد")).toBeTruthy();
-    expect(screen.queryByRole("button", { name: m.assistant.wider })).toBeNull();
-  });
-  it("points to another science, and sends with Enter", async () => {
-    serve(() => lines(done({ outcome: "off_topic", generated: false, science: { slug: "sarf", title: "الصرف" }, blocks: [] })));
-    panel();
-    const box = screen.getByLabelText(m.assistant.placeholder);
-    fireEvent.change(box, { target: { value: "سؤال" } });
-    fireEvent.keyDown(box, { key: "Enter", shiftKey: true });
-    expect(calls).toHaveLength(0);
-    await act(async () => fireEvent.keyDown(box, { key: "Enter" }));
-    expect((await screen.findByRole("link", { name: "فتح الصرف" })).getAttribute("href")).toBe("/science/sarf");
-  });
-  it.each([
-    ["limit", 429, "بلغت حد أسئلة اليوم"], ["budget", 503, m.assistant.budget], ["invalid", 400, m.assistant.tooLong], ["other", 500, m.assistant.error],
-  ])("explains the refusal %s", async (error, status, text) => {
-    serve(() => Response.json({ error }, { status }));
-    panel();
-    await ask();
-    expect((await screen.findByRole("alert")).textContent).toContain(text);
-  });
-  it("explains a lost connection and a failed answer", async () => {
-    serve(() => Promise.reject(new Error("offline")));
-    panel();
-    await ask();
-    serve(() => lines(done({ outcome: "error" })));
-    await ask();
-    expect(screen.getAllByRole("alert").map((x) => x.textContent)).toEqual([m.assistant.error, m.assistant.error]);
-  });
-  it("asks a guest to sign in, and says when it is not ready", () => {
-    panel({ signedIn: false, ready: false });
-    expect(screen.getByText(m.assistant.notReady)).toBeTruthy();
-    expect(screen.getByRole("link", { name: m.nav.login })).toBeTruthy();
-  });
-  it("opens from a science's page", async () => {
-    render(<AskSheet signedIn ready topic="ع" science={{ id: 1, title: "علم" }} />);
-    await userEvent.setup().click(button(m.science.ask));
-    expect(screen.getByRole("dialog", { name: m.assistant.name })).toBeTruthy();
-  });
-  it("opens each source, and never treats text as HTML", async () => {
-    const user = userEvent.setup();
-    const { container } = render(<Answer generated blocks={[{ text: "# عنوان <img src=x> ﴿نص تجريبي﴾", citations: [app, web] }]} />);
-    expect(container.querySelector("img")).toBeNull();
-    expect(container.querySelector(".font-book")!.textContent).toBe("﴿نص تجريبي﴾");
-    await user.click(button(/من مصادر التطبيق ١/));
-    expect(screen.getByRole("link", { name: m.assistant.openPlace }).getAttribute("href")).toBe(app.href);
-    await user.keyboard("{Escape}");
-    await user.click(button(/مرجع خارجي ٢/));
-    expect(screen.getByText("www.alukah.net")).toBeTruthy();
-    expect(screen.getByRole("link", { name: m.assistant.openPlace }).getAttribute("target")).toBe("_blank");
   });
 });

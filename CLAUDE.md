@@ -1,5 +1,5 @@
 # Ma3arj Al-3olom
-Arabic RTL learning app: sciences → stages → videos and books, with a cited study assistant that never gives fatwas.
+Arabic RTL learning app: sciences → stages → videos and books.
 Full spec: BUILD_GUIDE.md. Read the relevant section before starting a task.
 
 ## Never
@@ -7,17 +7,14 @@ Full spec: BUILD_GUIDE.md. Read the relevant section before starting a task.
 - Publish anything with open review lines, or serve text whose rights are link_only or unknown.
 - Download audio or video from YouTube, cover its player, or play it in the background.
 - Edit an applied migration. Add a new one.
-- Show an assistant answer that has not passed the checks in section 10.6.
-- State a ruling in الفقه unless the open text states it for exactly the same issue, with a citation.
-- Give a fatwa in any section, or use anything but the open book or lesson (and its pair) to answer in الفقه.
-- Let the assistant use a site that is not enabled in trusted_sources for that topic, or answer from model memory.
+- Bring back the study assistant (removed by the owner, migration 0006), or mention it in the app.
+- Write a ruling or a fatwa anywhere in the app.
 - Show content of a school whose madhhabs.enabled is false.
-- Rephrase or shorten text from the الدرر السنية API.
 
 ## Always
 - Logical CSS properties, strings in messages/ar.json, tested at 360px.
 - Arabic normalisation through SQL ar_norm() only.
-- AI keys and service-role key on the server only.
+- Service-role key on the server only.
 - Work one phase at a time; run its acceptance checks and report real output.
 
 ## How it is put together
@@ -25,13 +22,21 @@ Full spec: BUILD_GUIDE.md. Read the relevant section before starting a task.
 - Local mode (no env vars): PGlite in .data/db runs the same migrations and supabase/seed.sql. Cloud mode: Supabase + DATABASE_URL.
 - content/*.yaml and content/youtube.json are the source of truth. `pipeline seed` turns them into supabase/seed.sql. Commit both.
 - The Shafi'i school is enabled (migration 0005). Which schools show is kept in two places: madhhabs.enabled and SHOWN in pipeline/pipeline/curriculum.py. Change both.
-- content/book-list.xlsx is a snapshot of the content for the owner. Nothing reads it, and it does not update by itself.
+- content/lists.xlsx is a snapshot of the content for the owner. Nothing reads it, and it does not update by itself.
+- Exception to the review-line rule, by the owner's decision (2026-12-27): an entry whose only open point is a missing link is published and shown as a title, and listed in content/REVIEW.md. Never leave out something the book mentions.
+- author_note holds the author's words for each stage, science and field, copied from the PDF (book pages 446-583). Never edit it to match the items.
+- One group in the YAML is one numbered step, in book order. Things done بالتوازي share a group. Optional and reference items go in their own group and get no number; `pipeline validate` rejects a mixed group.
+- /kitab is the page about the book itself (link in the header). The PDF is the first edition, the one the content comes from, in the owner's Google Drive (the id is in the page); never put it in the repository.
+- A `note` on a group is the owner's own remark on the step (such as «one is enough»), shown above its items.
+- Browser tests use port 3210; set E2E_PORT to run several sets at once.
 - Login is Google only; browsing works as a guest. There are no dashboard, notes, past-conversations, admin, export, sources, privacy or terms pages. Do not bring them back unless the owner asks.
 - Imports never override what the owner set in the database (rights, hidden entries).
-- The assistant: lib/ai/flow.ts holds the rules and talks to a `Brain` (lib/ai/claude.ts) and a `Store` (lib/ai/store.ts). Test rules with fakes in tests/unit/assistant.test.ts.
+- Published content is read as a guest and kept in memory for a minute (lib/cache.ts, CONTENT_CACHE_SECONDS; 0 in tests). Never put anything there that belongs to one learner.
+- Import Link from components/link, never from next/link: it does not load pages ahead, which would multiply the requests.
+- The author's texts on a science's page (introductions and stage) are open and close when pressed; those on the home page start closed (components/author-text.tsx). Decided by the owner on 2026-12-27.
+- Migration 0001 still creates the vector extension on the way to 0006, so @electric-sql/pglite-pgvector must stay.
 - What is done and what waits for the owner: STATUS.md.
 
 ## Commands
 pnpm dev | pnpm typecheck | pnpm lint | pnpm test | pnpm test:coverage | pnpm build && pnpm e2e | pnpm db:reset
-pnpm ai:citations <host> | pnpm ai:eval [--drafts]
-cd pipeline && uv run pipeline validate|seed|import|youtube|faqieh|asr|books|quran|chunk|embed|eval
+cd pipeline && uv run pipeline validate|seed|import|youtube|faqieh|asr|books|chunk

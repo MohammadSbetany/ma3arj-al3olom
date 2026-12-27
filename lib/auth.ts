@@ -10,8 +10,9 @@ export type User = { id: string; name: string | null };
 
 async function userId(): Promise<string | null> {
   if (hasSupabase) {
-    const { data } = await (await supabaseServer()).auth.getUser();
-    return data.user?.id ?? null;
+    // checks the signature here instead of asking the login server at every page; a deleted account has no profile row
+    const { data } = await (await supabaseServer()).auth.getClaims();
+    return data?.claims.sub ?? null;
   }
   if (!isLocalMode) return null;
   const v = (await cookies()).get(LOCAL_COOKIE)?.value ?? "";

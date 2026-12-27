@@ -2,7 +2,6 @@ slug: fiqh-allugha
 parent: arabiyya
 title: فقه اللغة
 sort: 5
-assistant_mode: topic
 source_pages:
 - 455
 - 455
@@ -10,6 +9,13 @@ stages:
 - number: 1
   title: المرحلة الأولى
   source_page: 455
+  author_note: '١- دراسات في فقه اللغة لصبحي صالح.
+
+    ٢- فقه اللغة العربية لإبراهيم نجا، وهو من جزأين صغيرين، ويمكن الاكتفاء بالأول.
+
+    ٣- فصولٌ في فقه اللغة لرمضان عبد التواب.
+
+    ٤- فقه اللغة لعلي عبد الواحد وافي.'
   groups:
   - rule: all
     items:
@@ -38,6 +44,13 @@ stages:
 - number: 2
   title: المرحلة الثانية
   source_page: 455
+  author_note: '١- الصاحبي في فقه اللغة لابن فارس.
+
+    ٢- في فقه اللغة العربية للدكتور محمد بن يعقوب التركستاني، صدر عن دار الميمنة، وهو كتابٌ فذ.
+
+    ٣- الميسر في فقه اللغة المطور لمحمد محمد يونس علي.
+
+    ٤- اللغة العربية معناها ومبناها لتمام حسان.'
   groups:
   - rule: all
     items:
@@ -66,6 +79,9 @@ stages:
 - number: 3
   title: المرحلة الثالثة
   source_page: 455
+  author_note: '١- المزهر في علوم اللغة وأنواعها للإمام السيوطي.
+
+    ٢- الخصائص لأبي الفتح ابن جني.'
   groups:
   - rule: all
     items:
@@ -93,7 +109,7 @@ resources:
   title: فقه اللغة العربية
   author: إبراهيم نجا
   rights: unknown
-  status: draft
+  status: published
   links: []
 - slug: fswl-fy-fqh-allgha
   kind: book
@@ -126,14 +142,14 @@ resources:
   title: في فقه اللغة العربية
   author: محمد بن يعقوب التركستاني
   rights: unknown
-  status: draft
+  status: published
   links: []
 - slug: almysr-fy-fqh-allgha-almtwr
   kind: book
   title: الميسر في فقه اللغة المطور
   author: محمد محمد يونس علي
   rights: unknown
-  status: draft
+  status: published
   links: []
 - slug: allgha-alarbya-manaha-wmbnaha
   kind: book

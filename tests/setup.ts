@@ -1,5 +1,8 @@
 import { vi } from "vitest";
 
+// each test sees its own changes at once; tests/unit/cache.test.ts switches the shared copy on
+process.env.CONTENT_CACHE_SECONDS = "0";
+
 // Next.js supplies these only inside a running server or page
 vi.mock("next/headers", async () => {
   const { request } = await import("./request");

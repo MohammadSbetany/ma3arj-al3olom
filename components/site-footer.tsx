@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "./link";
 import { m } from "@/lib/i18n";
 
 export function SiteFooter() {

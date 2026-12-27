@@ -1,17 +1,10 @@
-"""chunk and embed: text -> searchable passages (guide 7.5)."""
+"""chunk: text -> searchable passages (guide 7.5)."""
 from __future__ import annotations
 
 import hashlib
-import os
 import re
-import time
 
-import httpx
-
-from .common import connect, need
-
-MODEL = "gemini-embedding-2"
-DIMS = 1536
+from .common import connect
 
 
 def tokens(t: str) -> int:
@@ -114,68 +107,3 @@ def run_chunk() -> None:
             made += len(rows)
             print(f"{len(rows):6} {title}", flush=True)
     print("passages:", made)
-
-
-def run_embed() -> None:
-    key = need("GEMINI_API_KEY")
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:batchEmbedContents"
-    with connect() as db, httpx.Client(timeout=120, headers={"x-goog-api-key": key}) as http:
-        todo, size = db.execute("""select count(*), coalesce(sum(length(content)),0) from chunks
-                                   where embedding is null or embedding_model is distinct from %s""", (MODEL,)).fetchone()
-        cost = size / 3 / 1e6 * 0.20
-        print(f"{todo} passages, about {size / 3 / 1e6:.2f}M tokens, about ${cost:.2f} at $0.20/M (check today's price)")
-        if todo and os.environ.get("CONFIRM") != "yes":
-            raise SystemExit("Nothing was sent. Run again with CONFIRM=yes to spend this amount.")
-        done = 0
-        while True:
-            rows = db.execute("""select c.id, r.title, coalesce(c.heading_path,''), c.content from chunks c
-                                 join resources r on r.id = c.resource_id
-                                 where c.embedding is null or c.embedding_model is distinct from %s
-                                 order by c.id limit 50""", (MODEL,)).fetchall()
-            if not rows:
-                break
-            body = {"requests": [{"model": f"models/{MODEL}", "output_dimensionality": DIMS, "content": {"parts": [
-                {"text": f"title: {t}{' › ' + h if h else ''} | text: {c}"}]}} for _, t, h, c in rows]}
-            for attempt in range(6):
-                r = http.post(url, json=body)
-                if r.status_code not in (429, 500, 503):
-                    break
-                time.sleep(2 ** attempt * 2)
-            r.raise_for_status()
-            vec = [e["values"] for e in r.json()["embeddings"]]
-            if len(vec) != len(rows) or any(len(v) != DIMS for v in vec):
-                raise SystemExit("unexpected number or size of vectors; nothing from this batch was stored")
-            with db.cursor() as cur:
-                cur.executemany("update chunks set embedding = %s::halfvec, embedding_model = %s where id = %s",
-                                [("[" + ",".join(f"{x:.6g}" for x in v) + "]", MODEL, row[0]) for v, row in zip(vec, rows)])
-            db.commit()
-            done += len(rows)
-            print(done, "of", todo, flush=True)
-
-
-def run_eval() -> None:
-    """Retrieval check: is the expected source in the first 10 passages? (guide 10.9, first row)"""
-    import yaml
-
-    from .common import ROOT
-
-    key = need("GEMINI_API_KEY")
-    qs = [q for q in yaml.safe_load((ROOT / "evals/questions.yaml").read_text(encoding="utf-8"))["questions"]
-          if q.get("expect_resource") and q.get("status") == "approved"]
-    if not qs:
-        raise SystemExit("evals/questions.yaml has no approved questions with expect_resource yet")
-    hit = 0
-    with connect() as db, httpx.Client(timeout=60, headers={"x-goog-api-key": key}) as http:
-        for q in qs:
-            r = http.post(f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:embedContent", json={
-                "model": f"models/{MODEL}", "output_dimensionality": DIMS,
-                "content": {"parts": [{"text": f"task: search result | query: {q['question']}"}]}})
-            r.raise_for_status()
-            vec = "[" + ",".join(map(str, r.json()["embedding"]["values"])) + "]"
-            got = [x[0] for x in db.execute("""select r.slug from search_chunks(%s, %s::halfvec, null, null, 10) s
-                join chunks c on c.id = s.chunk_id join resources r on r.id = c.resource_id order by s.score desc""",
-                                            (q["question"], vec)).fetchall()]
-            ok = q["expect_resource"] in got
-            hit += ok
-            print("ok  " if ok else "MISS", q["question"][:70])
-    print(f"{hit}/{len(qs)} = {hit / len(qs):.0%} (required: 90%)")

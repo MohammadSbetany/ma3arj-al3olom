@@ -5,6 +5,7 @@ import { GET as searchBook } from "@/app/api/books/[slug]/search/route";
 import { GET as transcript } from "@/app/api/lessons/[id]/transcript/route";
 import { POST as progress } from "@/app/api/progress/route";
 import { POST as report } from "@/app/api/reports/route";
+import { asService } from "@/lib/db";
 import { loadProgress } from "@/lib/user-progress";
 import { BOOK, get, hostBook, LINKED, one, params, post, school, signIn, transcribedLesson, withDatabase } from "./helpers";
 
@@ -73,6 +74,19 @@ describe("saving progress", () => {
     const all = await Promise.all(Array.from({ length: 241 }, () => save()));
     expect(all.at(-1)!.status).toBe(429);
   });
+  it("saves a guest's whole history in one go, but not again and again", async () => {
+    const user = await signIn("صاحب تاريخ");
+    const ids = await asService((q) => q<{ id: number }>("select id from items order by id limit 1500"));
+    const all = Array.from({ length: 3000 }, (_, i) => ({ type: "item", id: ids[i % ids.length].id, done: true }));
+    expect(await (await save(...all)).json()).toEqual({ saved: 3000 });
+    expect(Object.keys((await loadProgress(user)).items)).toHaveLength(ids.length);
+    const next = await Promise.all(Array.from({ length: 4 }, () => save(...all)));
+    expect(next.map((r) => r.status)).toEqual([200, 200, 200, 429]);
+  });
+  it("refuses a body that is far too long", async () => {
+    await signIn("مطوّل");
+    expect((await progress(post("/api/progress", `{"entries":[],"x":"${"a".repeat(2_000_001)}"}`))).status).toBe(400);
+  });
 });
 
 describe("book text", () => {
@@ -113,9 +127,9 @@ describe("book text", () => {
       for (let i = 0; i < n; i++) last = (await route(get("/x"), params({ slug: "none" }))).status;
       return last;
     };
-    expect(await many(pages, 121)).toBe(429);
-    expect(await many(searchBook, 61)).toBe(429);
-    expect(await many(pdf, 301)).toBe(429);
+    expect(await many(pages, 601)).toBe(429);
+    expect(await many(searchBook, 301)).toBe(429);
+    expect(await many(pdf, 1501)).toBe(429);
   });
 });
 
@@ -130,7 +144,7 @@ describe("transcripts", () => {
     expect(await (await at(`?q=${encodeURIComponent("سطر تجريبي رقم 3")}`)).json()).toEqual({ hits: [3] });
     expect((await at("", "abc")).status).toBe(404);
     expect((await at("", "99999999")).status).toBe(404);
-    for (let i = 0; i < 120; i++) await at("", "99999999");
+    for (let i = 0; i < 600; i++) await at("", "99999999");
     expect((await at()).status).toBe(429);
   });
 });

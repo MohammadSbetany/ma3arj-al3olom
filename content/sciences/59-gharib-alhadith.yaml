@@ -2,7 +2,6 @@ slug: gharib-alhadith
 parent: sunna
 title: غريب الحديث
 sort: 51
-assistant_mode: topic
 source_pages:
 - 542
 - 542
@@ -10,30 +9,36 @@ stages:
 - number: 1
   title: غريب الحديث
   source_page: 542
+  author_note: '١- غريب الحديث للإمام الخطابي.
+
+    ٢- غريب الحديث لأبي عبيد القاسم بن سلام.
+
+    ٣- النهاية في غريب الحديث لابن الأثير، تحقيق أحمد الخراط، ط. وزارة الأوقاف القطرية، وهذا الكتاب يكفي طالب العلم في هذا العلم، فلا يقرأ سواه، وإذا أراد التوسع فيجعله أصلًا ويأخذ حاجته من غيره؛ كالكتابين المذكورين قبله ومثلهما كتاب غريب الحديث للإمام ابن الجوزي، والفائق في غريب الحديث والأثر للإمام الزمخشري وغير ذلك.'
   groups:
   - rule: all
     items:
     - option: 1
       resource: ghryb-alhdyth
-      role: core
+      role: optional
       source_text: ١- غريب الحديث للإمام الخطابي.
-  - rule: all
-    items:
-    - option: 1
+    - option: 2
       resource: ghryb-alhdyth-2
-      role: core
+      role: optional
       source_text: ٢- غريب الحديث لأبي عبيد القاسم بن سلام.
   - rule: all
+    note: هذا الكتاب يكفي وحده.
     items:
     - option: 1
       resource: alnhaya-fy-ghryb-alhdyth-walathr
       role: core
       source_text: ٣ - النهاية في غريب الحديث لابن الأثير، تحقيق أحمد الخراط، ط. وزارة الأوقاف القطرية، وهذا الكتاب يكفي طالب العلم في هذا العلم، فلا يقرأ سواه، وإذا أراد التوسع فيجعله أصلا ويأخذ حاجته من غيره؛ كالكتابين المذكورين قبله ومثلهما كتاب غريب الحديث للإمام ابن الجوزي والفائق في غريب الحديث والأثر للإمام الزمخشري وغير ذلك.
-    - option: 2
+  - rule: all
+    items:
+    - option: 1
       resource: ghryb-alhdyth-3
       role: optional
       source_text: ٣ - النهاية في غريب الحديث لابن الأثير، تحقيق أحمد الخراط، ط. وزارة الأوقاف القطرية، وهذا الكتاب يكفي طالب العلم في هذا العلم، فلا يقرأ سواه، وإذا أراد التوسع فيجعله أصلا ويأخذ حاجته من غيره؛ كالكتابين المذكورين قبله ومثلهما كتاب غريب الحديث للإمام ابن الجوزي والفائق في غريب الحديث والأثر للإمام الزمخشري وغير ذلك.
-    - option: 3
+    - option: 2
       resource: alfayq-fy-ghryb-alhdyth-walathr
       role: optional
       source_text: ٣ - النهاية في غريب الحديث لابن الأثير، تحقيق أحمد الخراط، ط. وزارة الأوقاف القطرية، وهذا الكتاب يكفي طالب العلم في هذا العلم، فلا يقرأ سواه، وإذا أراد التوسع فيجعله أصلا ويأخذ حاجته من غيره؛ كالكتابين المذكورين قبله ومثلهما كتاب غريب الحديث للإمام ابن الجوزي والفائق في غريب الحديث والأثر للإمام الزمخشري وغير ذلك.
@@ -45,11 +50,11 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'مجلد 1'
+  - label: مجلد 1
     url: https://archive.org/download/waq1243waq/01_1243.pdf
-  - label: 'مجلد 2'
+  - label: مجلد 2
     url: https://archive.org/download/waq1243waq/02_1244.pdf
-  - label: 'مجلد 3'
+  - label: مجلد 3
     url: https://archive.org/download/waq1243waq/03_1245.pdf
 - slug: ghryb-alhdyth-2
   kind: book
@@ -58,9 +63,9 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'مجلد 1'
+  - label: مجلد 1
     url: https://archive.org/download/waq70655/01_70655.pdf
-  - label: 'مجلد 2'
+  - label: مجلد 2
     url: https://archive.org/download/waq70655/02_70656.pdf
 - slug: alnhaya-fy-ghryb-alhdyth-walathr
   kind: book
@@ -78,9 +83,9 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: 'مجلد 1'
+  - label: مجلد 1
     url: https://archive.org/download/waq72577/01_72577.pdf
-  - label: 'مجلد 2'
+  - label: مجلد 2
     url: https://archive.org/download/waq72577/02_72578.pdf
 - slug: alfayq-fy-ghryb-alhdyth-walathr
   kind: book

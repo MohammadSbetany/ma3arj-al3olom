@@ -2,7 +2,6 @@ slug: tabaqat-almufassirin
 parent: tafsir
 title: طبقات المفسرين
 sort: 44
-assistant_mode: topic
 source_pages:
 - 524
 - 524
@@ -10,6 +9,13 @@ stages:
 - number: 1
   title: طبقات المفسرين
   source_page: 524
+  author_note: '١- طبقات المفسرين للإمام السيوطي.
+
+    ٢- طبقات المفسرين للإمام الداوودي.
+
+    ٣- طبقات المفسرين للإمام الأدنوي.
+
+    ٤- معجم المفسرين من صدر الإسلام وحتى العصر الحاضر لعادل نويهض.'
   groups:
   - rule: all
     items:

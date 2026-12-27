@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import Link from "./link";
 import { Tabs } from "radix-ui";
 import { ArrowLeft, ArrowRight, Check, Circle, CircleCheck, ExternalLink } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
@@ -8,13 +8,13 @@ import { beacon, setLast, useProgress, type Entry } from "@/lib/client/progress-
 import { clock, fmt, m, num } from "@/lib/i18n";
 import { union } from "@/lib/progress/ranges";
 import { lessonDone, type Progress } from "@/lib/progress/rules";
-import { AssistantPanel } from "./assistant-panel";
 import { Player, type PlayerHandle, type Sample } from "./player";
 import { ReportDialog } from "./report-dialog";
 import { Transcript } from "./transcript";
 
-export function LessonView({ data, signedIn, initial, startAt, aiReady }: { data: LessonPage; signedIn: boolean; initial: Progress; startAt: number | null; aiReady: boolean }) {
-  const { lesson, resource, lessons, context } = data;
+export function LessonView({ data, signedIn, initial, startAt }: { data: LessonPage; signedIn: boolean; initial: Progress; startAt: number | null }) {
+  const { lesson, resource, lessons, context, transcript } = data;
+  const tabs = [...(transcript ? ["transcript"] as const : []), ...(lessons.length > 1 ? ["lessons"] as const : [])];
   const { progress, record } = useProgress(signedIn, initial);
   const saved = progress.lessons[lesson.id];
   const [time, setTime] = useState(0);
@@ -68,7 +68,7 @@ export function LessonView({ data, signedIn, initial, startAt, aiReady }: { data
 
   const seek = useCallback((s: number) => player.current?.seek(s), []);
   return (
-    <div className="mx-auto grid w-full max-w-[90rem] gap-6 px-0 sm:px-6 sm:py-5 lg:grid-cols-[minmax(0,1fr)_26rem]">
+    <div className={`mx-auto grid w-full gap-6 px-0 sm:px-6 sm:py-5 ${tabs.length ? "max-w-[90rem] lg:grid-cols-[minmax(0,1fr)_26rem]" : "max-w-5xl"}`}>
       <div className="min-w-0">
         <div className="sticky top-16 z-20 bg-bg sm:static">
           {error ? (
@@ -98,18 +98,15 @@ export function LessonView({ data, signedIn, initial, startAt, aiReady }: { data
         </div>
       </div>
 
-      <Tabs.Root defaultValue={lessons.length > 1 ? "lessons" : "transcript"} className="flex min-w-0 flex-col px-4 sm:px-0 lg:sticky lg:top-20 lg:h-[calc(100dvh-6rem)]">
+      {tabs.length > 0 && <Tabs.Root defaultValue={tabs.at(-1)} className="flex min-w-0 flex-col px-4 sm:px-0 lg:sticky lg:top-20 lg:h-[calc(100dvh-6rem)]">
         <Tabs.List aria-label={lesson.title} className="flex gap-1 overflow-x-auto border-b border-line">
-          {(["transcript", "lessons", "ask"] as const).filter((t) => t !== "lessons" || lessons.length > 1).map((t) => (
+          {tabs.map((t) => (
             <Tabs.Trigger key={t} value={t} className="min-h-12 shrink-0 border-b-2 border-transparent px-3 text-[0.95rem] text-soft hover:text-ink data-[state=active]:border-blue data-[state=active]:font-medium data-[state=active]:text-ink">{m.lesson[t]}</Tabs.Trigger>
           ))}
         </Tabs.List>
         <Tabs.Content value="transcript" className="min-h-0 flex-1"><Transcript lessonId={lesson.id} time={time} onSeek={seek} /></Tabs.Content>
         <Tabs.Content value="lessons" className="min-h-0 flex-1 overflow-y-auto"><LessonList lessons={lessons} current={lesson.id} progress={progress} /></Tabs.Content>
-        <Tabs.Content value="ask" forceMount className="min-h-0 flex-1 data-[state=inactive]:hidden">
-          {context ? <AssistantPanel signedIn={signedIn} ready={aiReady} mode={context.mode} topic={context.topicTitle} place={{ kind: "lesson", id: lesson.id, title: lesson.title }} position={() => Math.floor(player.current?.time() ?? 0)} /> : null}
-        </Tabs.Content>
-      </Tabs.Root>
+      </Tabs.Root>}
     </div>
   );
 }

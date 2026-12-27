@@ -1,4 +1,5 @@
 import "server-only";
+import { cached } from "./cache";
 import { asVisitor, type Query } from "./db";
 import type { Group, Item, Kind, LessonInfo, Role } from "./progress/rules";
 
@@ -10,8 +11,8 @@ export type ItemView = Item & {
   note: string | null;
   linkNote: string | null;
   links: LinkInfo[];
-  /** text: read in the app; embed: the host's official reader; link: opens the original site */
-  access: "video" | "text" | "pdf" | "embed" | "link";
+  /** text: read in the app; embed: the host's official reader; link: opens the original site; none: a title without a link yet */
+  access: "video" | "text" | "pdf" | "embed" | "link" | "none";
   lessonCount: number;
 };
 export type GroupView = Omit<Group, "items"> & { title: string | null; note: string | null; items: ItemView[] };
@@ -22,18 +23,19 @@ export type StageView = {
 };
 export type ScienceView = {
   id: number; slug: string; title: string; summary: string | null; authorNote: string | null;
-  mode: "topic" | "explain_only"; field: { slug: string; title: string } | null; stages: StageView[];
+  field: { slug: string; title: string; authorNote: string | null } | null; stages: StageView[];
 };
 export type HomeScience = { id: number; slug: string; title: string; stages: number; refs: number };
 export type HomeField = { slug: string; title: string; sciences: HomeScience[]; soon: boolean };
-export type HomeRoot = { slug: string; title: string; fields: HomeField[] };
+export type HomeRoot = { slug: string; title: string; authorNote: string | null; fields: HomeField[] };
 
 export const HOSTABLE = ["public_domain", "licensed", "permission_granted"];
 
-export async function getHome(user: string | null): Promise<HomeRoot[]> {
-  return asVisitor(user, async (q) => {
-    const rows = await q<{ id: number; slug: string; title: string; parent_id: number | null; stages: number; refs: number }>(`
-      select s.id, s.slug, s.title, s.parent_id,
+/** Published content is the same for everyone, so it is read as a guest and shared between visitors (lib/cache.ts). */
+export const getHome = (): Promise<HomeRoot[]> =>
+  cached("home", () => asVisitor(null, async (q) => {
+    const rows = await q<{ id: number; slug: string; title: string; parent_id: number | null; author_note: string | null; stages: number; refs: number }>(`
+      select s.id, s.slug, s.title, s.parent_id, case when s.parent_id is null then s.author_note end author_note,
         -- side chapters («التوسع: …») are listed beside the stages, not counted among them
         (select coalesce(nullif(count(*) filter (where t.title like 'المرحلة%'), 0), count(*))::int from stages t where t.science_id = s.id) stages,
         (select count(distinct i.resource_id)::int from stages t join step_groups g on g.stage_id = t.id
@@ -41,14 +43,13 @@ export async function getHome(user: string | null): Promise<HomeRoot[]> {
       from sciences s order by s.sort`);
     const kids = (id: number | null) => rows.filter((r) => r.parent_id === id);
     return kids(null).map((root) => ({
-      slug: root.slug, title: root.title,
+      slug: root.slug, title: root.title, authorNote: root.author_note,
       fields: kids(root.id).map((f) => {
         const sciences = kids(f.id).map(({ id, slug, title, stages, refs }) => ({ id, slug, title, stages, refs }));
         return { slug: f.slug, title: f.title, sciences, soon: !sciences.some((s) => s.refs > 0) };
       }),
     }));
-  });
-}
+  }));
 
 type ItemRow = {
   id: number; group_id: number; stage_id: number; option_no: number; role: Role; range_from: number | null; range_to: number | null;
@@ -56,21 +57,21 @@ type ItemRow = {
   rights: string; text_from: string; page_count: number | null; has_pdf: boolean; archive_org_id: string | null;
 };
 
-export async function getScience(slug: string, user: string | null): Promise<ScienceView | null> {
-  return asVisitor(user, async (q) => {
-    const [s] = await q<{ id: number; slug: string; title: string; summary: string | null; author_note: string | null; assistant_mode: "topic" | "explain_only"; fslug: string | null; ftitle: string | null }>(
-      `select s.id, s.slug, s.title, s.summary, s.author_note, s.assistant_mode, f.slug fslug, f.title ftitle
-       from sciences s left join sciences f on f.id = s.parent_id where s.slug = $1`, [slug]);
+export const getScience = (slug: string): Promise<ScienceView | null> =>
+  cached(`science:${slug}`, async () => {
+    const [s] = await asVisitor(null, (q) => q<{ id: number; slug: string; title: string; summary: string | null; author_note: string | null; fslug: string | null; ftitle: string | null; fnote: string | null }>(
+      `select s.id, s.slug, s.title, s.summary, s.author_note, f.slug fslug, f.title ftitle, f.author_note fnote
+       from sciences s left join sciences f on f.id = s.parent_id where s.slug = $1`, [slug]));
     if (!s) return null;
-    const stages = await loadStages(q, s.id);
     return {
-      id: s.id, slug: s.slug, title: s.title, summary: s.summary, authorNote: s.author_note, mode: s.assistant_mode,
-      field: s.fslug && s.ftitle ? { slug: s.fslug, title: s.ftitle } : null, stages,
+      id: s.id, slug: s.slug, title: s.title, summary: s.summary, authorNote: s.author_note,
+      field: s.fslug && s.ftitle ? { slug: s.fslug, title: s.ftitle, authorNote: s.fnote } : null, stages: await getStages(s.id),
     };
   });
-}
 
-export async function loadStages(q: Query, scienceId: number): Promise<StageView[]> {
+export const getStages = (scienceId: number) => cached(`stages:${scienceId}`, () => asVisitor(null, (q) => loadStages(q, scienceId)));
+
+async function loadStages(q: Query, scienceId: number): Promise<StageView[]> {
   const stages = await q<{ id: number; number: number; title: string; goal: string | null; author_note: string | null; source_page: number | null }>(
     "select id, number, title, goal, author_note, source_page from stages where science_id = $1 order by number", [scienceId]);
   if (!stages.length) return [];
@@ -95,7 +96,7 @@ export async function loadStages(q: Query, scienceId: number): Promise<StageView
   const linksBy = groupBy(links, (l) => l.resource_id);
   const view = (i: ItemRow): ItemView => {
     const ls = lessons.get(i.resource_id) ?? [];
-    const access = accessOf(i, ls.length > 0);
+    const access = accessOf(i, ls.length > 0, linksBy.has(i.resource_id));
     return {
       id: i.id, option: i.option_no, role: i.role, kind: i.kind, resourceId: i.resource_id, rangeFrom: i.range_from, rangeTo: i.range_to,
       pages: access === "text" || access === "pdf" ? i.page_count : null, lessons: ls, slug: i.slug, title: i.title, person: i.person,
@@ -113,12 +114,13 @@ export async function loadStages(q: Query, scienceId: number): Promise<StageView
   }));
 }
 
-export function accessOf(r: { kind: Kind; rights: string; text_from: string; has_pdf: boolean; archive_org_id: string | null }, hasLessons: boolean): ItemView["access"] {
-  if (r.kind === "video" || r.kind === "video_series") return hasLessons ? "video" : "link";
+export function accessOf(r: { kind: Kind; rights: string; text_from: string; has_pdf: boolean; archive_org_id: string | null }, hasLessons: boolean, hasLinks: boolean): ItemView["access"] {
+  const outside = hasLinks ? "link" : "none";
+  if (r.kind === "video" || r.kind === "video_series") return hasLessons ? "video" : outside;
   if (HOSTABLE.includes(r.rights) && r.text_from !== "none") return "text";
   if (HOSTABLE.includes(r.rights) && r.has_pdf) return "pdf";
   if (r.rights === "embed_only" && r.archive_org_id) return "embed";
-  return "link";
+  return outside;
 }
 
 async function lessonsOf(q: Query, ids: number[]): Promise<Map<number, LessonInfo[]>> {
@@ -141,45 +143,35 @@ function groupBy<T, K>(xs: T[], key: (x: T) => K): Map<K, T[]> {
 
 /* ---------- one lesson, one book ---------- */
 
-export type Context = { scienceId: number; scienceSlug: string; scienceTitle: string; stage: number; stageTitle: string; topicId: number; topicTitle: string; mode: "topic" | "explain_only" };
+export type Context = { scienceId: number; scienceSlug: string; scienceTitle: string; stage: number; stageTitle: string };
 
-/**
- * Where a resource sits in the roadmap, and which assistant rules apply. Computed on the server from all its places,
- * so one place under الفقه is enough to make it explain_only.
- */
-export async function contextsOf(q: Query, resourceId: number): Promise<Context[]> {
-  return q<Context>(
-    `with recursive up as (
-       select s.id origin, s.id, s.parent_id, s.is_topic, s.title, 0 d from sciences s
-       union all select up.origin, p.id, p.parent_id, p.is_topic, p.title, up.d + 1 from up join sciences p on p.id = up.parent_id
-       where not up.is_topic)
-     select distinct on (c.id, t.number) c.id "scienceId", c.slug "scienceSlug", c.title "scienceTitle", t.number stage, t.title "stageTitle",
-       up.id "topicId", up.title "topicTitle", c.assistant_mode mode
-     from items i join step_groups g on g.id = i.group_id join stages t on t.id = g.stage_id join sciences c on c.id = t.science_id
-     join up on up.origin = c.id and up.is_topic
-     where i.resource_id = $1 order by c.id, t.number`, [resourceId]);
-}
+/** Every place of a resource in the roadmap. */
+const contextsOf = (q: Query, resourceId: number) => q<Context>(
+  `select distinct on (c.id, t.number) c.id "scienceId", c.slug "scienceSlug", c.title "scienceTitle", t.number stage, t.title "stageTitle"
+   from items i join step_groups g on g.id = i.group_id join stages t on t.id = g.stage_id join sciences c on c.id = t.science_id
+   where i.resource_id = $1 order by c.id, t.number`, [resourceId]);
 
 export type LessonRow = { id: number; number: number; youtubeId: string; title: string; durationS: number | null; available: boolean; embeddable: boolean };
 export type LessonPage = {
   lesson: LessonRow; resource: { id: number; slug: string; title: string; kind: Kind; person: string | null; linkNote: string | null };
-  lessons: LessonRow[]; context: Context | null;
+  /** whether there is a transcript that may be shown */
+  transcript: boolean; lessons: LessonRow[]; context: Context | null;
 };
 
 const LESSON_COLS = `id, number, youtube_id "youtubeId", title, duration_s "durationS", available, embeddable`;
 
-export async function getLesson(id: number, user: string | null): Promise<LessonPage | null> {
-  return asVisitor(user, async (q) => {
-    const [l] = await q<LessonRow & { resource_id: number }>(`select ${LESSON_COLS}, resource_id from lessons where id = $1`, [id]);
+export const getLesson = (id: number): Promise<LessonPage | null> =>
+  cached(`lesson:${id}`, () => asVisitor(null, async (q) => {
+    const [l] = await q<LessonRow & { resource_id: number; text_from: string }>(`select ${LESSON_COLS}, resource_id, text_from from lessons where id = $1`, [id]);
     if (!l) return null;
-    const [resource] = await q<LessonPage["resource"]>(
-      `select r.id, r.slug, r.title, r.kind, coalesce(p.name, a.name) person, r.link_note "linkNote" from resources r
-       left join people p on p.id = r.speaker_id left join people a on a.id = r.author_id where r.id = $1`, [l.resource_id]);
-    const lessons = await q<LessonRow>(`select ${LESSON_COLS} from lessons where resource_id = $1 and number >= 0 order by number`, [l.resource_id]);
-    const ctx = await contextsOf(q, l.resource_id);
-    return { lesson: l, resource, lessons, context: ctx[0] ?? null };
-  });
-}
+    const { resource_id, text_from, ...lesson } = l;
+    const [{ rights, ...resource }] = await q<LessonPage["resource"] & { rights: string }>(
+      `select r.id, r.slug, r.title, r.kind, coalesce(p.name, a.name) person, r.link_note "linkNote", r.rights from resources r
+       left join people p on p.id = r.speaker_id left join people a on a.id = r.author_id where r.id = $1`, [resource_id]);
+    const lessons = await q<LessonRow>(`select ${LESSON_COLS} from lessons where resource_id = $1 and number >= 0 order by number`, [resource_id]);
+    const [context = null] = await contextsOf(q, resource_id);
+    return { lesson, resource, lessons, context, transcript: text_from !== "none" && [...HOSTABLE, "embed_only"].includes(rights) };
+  }));
 
 export type BookPage = {
   id: number; slug: string; title: string; person: string | null; kind: Kind; edition: string | null; publisher: string | null; linkNote: string | null;
@@ -188,24 +180,30 @@ export type BookPage = {
 };
 
 /** `item` is the place in the roadmap the book was opened from. */
-export async function getBook(slug: string, user: string | null, item: number | null = null): Promise<BookPage | null> {
-  return asVisitor(user, async (q) => {
-    const [r] = await q<ItemRow & { edition: string | null; publisher: string | null }>(
-      `select r.id, r.slug, r.title, r.kind, coalesce(a.name, p.name) person, r.edition, r.publisher, r.link_note, r.page_count, r.rights,
-         r.text_from, r.pdf_path is not null has_pdf, r.archive_org_id
-       from resources r left join people a on a.id = r.author_id left join people p on p.id = r.speaker_id where r.slug = $1`, [slug]);
-    if (!r || r.kind === "video" || r.kind === "video_series") return null;
-    const links = await q<LinkInfo>("select label, host, url from resource_links where resource_id = $1 order by sort", [r.id]);
-    const sections = await q<BookPage["sections"][number]>(
-      `select id, parent_id "parentId", title, seq from book_sections where resource_id = $1 order by sort`, [r.id]);
-    const [it] = await q<{ id: number; science: number; stage: number }>(
-      `select i.id, t.science_id science, t.number stage from items i join step_groups g on g.id = i.group_id join stages t on t.id = g.stage_id
-       where i.resource_id = $1 order by (i.id = $2::bigint) desc nulls last, i.id limit 1`, [r.id, item]);
-    const ctx = await contextsOf(q, r.id);
-    return {
-      id: r.id, slug: r.slug, title: r.title, person: r.person, kind: r.kind, edition: r.edition, publisher: r.publisher, linkNote: r.link_note,
-      pages: r.page_count, archiveId: r.archive_org_id, access: accessOf(r, false), links, sections,
-      context: ctx.find((c) => c.scienceId === it?.science && c.stage === it.stage) ?? ctx[0] ?? null, itemId: it?.id ?? null,
-    };
-  });
+export async function getBook(slug: string, item: number | null = null): Promise<BookPage | null> {
+  const b = await cached(`book:${slug}`, () => loadBook(slug));
+  if (!b) return null;
+  const at = b.places.find((p) => p.id === item) ?? b.places[0];
+  return { ...b.book, itemId: at?.id ?? null, context: b.contexts.find((c) => c.scienceId === at?.science && c.stage === at.stage) ?? null };
 }
+
+const loadBook = (slug: string) => asVisitor(null, async (q) => {
+  const [r] = await q<ItemRow & { edition: string | null; publisher: string | null }>(
+    `select r.id, r.slug, r.title, r.kind, coalesce(a.name, p.name) person, r.edition, r.publisher, r.link_note, r.page_count, r.rights,
+       r.text_from, r.pdf_path is not null has_pdf, r.archive_org_id
+     from resources r left join people a on a.id = r.author_id left join people p on p.id = r.speaker_id where r.slug = $1`, [slug]);
+  if (!r || r.kind === "video" || r.kind === "video_series") return null;
+  const links = await q<LinkInfo>("select label, host, url from resource_links where resource_id = $1 order by sort", [r.id]);
+  const sections = await q<BookPage["sections"][number]>(
+    `select id, parent_id "parentId", title, seq from book_sections where resource_id = $1 order by sort`, [r.id]);
+  const places = await q<{ id: number; science: number; stage: number }>(
+    `select i.id, t.science_id science, t.number stage from items i join step_groups g on g.id = i.group_id join stages t on t.id = g.stage_id
+     where i.resource_id = $1 order by i.id`, [r.id]);
+  return {
+    places, contexts: await contextsOf(q, r.id),
+    book: {
+      id: r.id, slug: r.slug, title: r.title, person: r.person, kind: r.kind, edition: r.edition, publisher: r.publisher, linkNote: r.link_note,
+      pages: r.page_count, archiveId: r.archive_org_id, access: accessOf(r, false, links.length > 0), links, sections,
+    },
+  };
+});

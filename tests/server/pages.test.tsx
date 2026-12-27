@@ -1,7 +1,8 @@
 import { renderToStaticMarkup } from "react-dom/server";
-import { beforeAll, describe, expect, it } from "vitest";
+import { beforeAll, describe, expect, it, vi } from "vitest";
 import About from "@/app/(public)/about/page";
 import Login from "@/app/(public)/login/page";
+import Kitab from "@/app/(public)/kitab/page";
 import Home from "@/app/(public)/page";
 import Science, { generateMetadata as scienceMeta } from "@/app/(public)/science/[slug]/page";
 import Search from "@/app/(public)/search/page";
@@ -15,8 +16,8 @@ import NotFound from "@/app/not-found";
 import { SiteFooter } from "@/components/site-footer";
 import { asService } from "@/lib/db";
 import { m } from "@/lib/i18n";
-import { saveLesson } from "@/lib/user-progress";
-import { get, BOOK, FIQH, hostBook, LINKED, one, params, school, signIn, transcribedLesson, withDatabase } from "./helpers";
+import { saveEntries } from "@/lib/user-progress";
+import { get, BOOK, hostBook, LINKED, one, params, school, signIn, transcribedLesson, withDatabase } from "./helpers";
 
 withDatabase();
 let lesson: { id: number; resource_id: number };
@@ -41,6 +42,16 @@ describe("frame of every page", () => {
   });
 });
 
+describe("the source book's page", () => {
+  it("names the book and its author, and opens the full file in a new tab or saves it", async () => {
+    const h = await html(Kitab());
+    const t = m.pages.kitab;
+    for (const x of [t.title, t.subtitle, t.author, ...t.body, ...t.chapters]) expect(h).toContain(x);
+    expect(h).toMatch(/<a href="https:\/\/drive\.google\.com\/file\/d\/[\w-]+\/view" target="_blank" rel="noopener"/);
+    expect(h).toMatch(/<a href="https:\/\/drive\.google\.com\/uc\?export=download&amp;id=[\w-]+"/);
+  });
+});
+
 describe("home", () => {
   it("lists the sciences, and marks what is coming soon", async () => {
     const h = await html(Home());
@@ -55,7 +66,7 @@ describe("home", () => {
     const user = await signIn("عائد");
     const { id } = await one<{ id: number }>("select s.science_id id from items i join step_groups g on g.id = i.group_id join stages s on s.id = g.stage_id where i.resource_id = $1 limit 1", [lesson.resource_id]);
     await asService((q) => q("insert into enrollments (user_id, science_id) values ($1, $2)", [user, id]));
-    await saveLesson(user, lesson.id, { position: 300, watched: [[0, 300]], done: true, at: Date.now() });
+    await saveEntries(user, [{ type: "lesson", id: lesson.id, position: 300, watched: [[0, 300]], done: true, at: Date.now() }]);
     const h = await html(Home());
     expect(h).toContain(m.home.continue);
     expect(h).toContain(`/learn/lesson/${lesson.id}`);
@@ -78,9 +89,11 @@ describe("a science", () => {
     expect(await scienceMeta({ ...params({ slug: "none" }), ...query() })).toEqual({});
     await expect(science("fiqh")).rejects.toThrow("REDIRECT /#fiqh");
   });
-  it("offers the assistant everywhere except الفقه", async () => {
-    expect(await science("nahw")).toContain(m.science.ask);
-    expect(await science("ayat-alahkam")).not.toContain(m.science.ask);
+  it("shows the introductions and the stage's text open, and those of the home page closed", async () => {
+    const h = await science("nahw");
+    expect(h).toContain(m.science.authorNote);
+    expect(h.match(/<details[^>]* open/g)).toHaveLength(3);
+    expect(await html(Home())).not.toMatch(/<details[^>]* open/);
   });
   it("lists books without a mark or an outside link", async () => {
     const h = await science("nahw", { stage: "1" });
@@ -119,10 +132,6 @@ describe("a book", () => {
     await school(true);
     expect(await bookMeta({ ...params({ slug: "none" }), ...query() })).toEqual({});
   });
-  it("in الفقه opens the strict helper", async () => {
-    await hostBook(FIQH, "القرنفل");
-    expect(await book(FIQH)).toContain(m.assistant.nameBook);
-  });
 });
 
 describe("a lesson and its series", () => {
@@ -143,7 +152,7 @@ describe("a lesson and its series", () => {
     const { slug } = await one<{ slug: string }>("select slug from resources where id = $1", [lesson.resource_id]);
     await expect(Series(params({ slug }))).rejects.toThrow(`REDIRECT /learn/lesson/${lesson.id}`);
     const user = await signIn("متابع");
-    await saveLesson(user, lesson.id, { position: 1, watched: [], done: true, at: Date.now() });
+    await saveEntries(user, [{ type: "lesson", id: lesson.id, position: 1, watched: [], done: true, at: Date.now() }]);
     await expect(Series(params({ slug }))).rejects.toThrow(/REDIRECT \/learn\/lesson\/(?!undefined)/);
     await expect(Series(params({ slug: "none" }))).rejects.toThrow("NOT_FOUND");
   });
@@ -203,6 +212,25 @@ it("the information page shows its text, and the footer leads only to it", async
   expect(h).not.toContain("الشافعي");
   expect((await html(<SiteFooter />)).match(/href="[^"]+"/g)).toEqual(['href="/about"']);
   expect(await html(<NotFound />)).toContain(m.common.notFound);
+});
+it("no page mentions the removed assistant", async () => {
+  await signIn("باحث");
+  const pages = [Home(), Login(query()).catch(() => null), About(), Account(), Lesson({ ...params({ id: String(lesson.id) }), ...query() }), Layout({ children: "" })];
+  for (const h of [await science("nahw"), await science("ayat-alahkam"), await book(BOOK), await book(LINKED), ...(await Promise.all(pages.map(html)))])
+    expect(h).not.toMatch(/المساعد|اسأل المعل|لا يقدّم فتاوى/);
+});
+it("a learner's page never shows another learner's progress, also with content kept in memory", async () => {
+  vi.stubEnv("CONTENT_CACHE_SECONDS", "60");
+  const { id } = await one<{ id: number }>("select id from sciences where slug = 'nahw'");
+  const first = await signIn("الأول");
+  await asService((q) => q("insert into item_completions (user_id, item_id) select $1, i.id from items i join step_groups g on g.id = i.group_id join stages s on s.id = g.stage_id where s.science_id = $2", [first, id]));
+  await asService((q) => q("insert into enrollments (user_id, science_id) values ($1, $2)", [first, id]));
+  const [mineHome, mine] = [await html(Home()), await science("nahw")];
+  expect(mineHome).toMatch(/أُنجز [٠-٩]+٪/);
+  await signIn("الثاني");
+  expect(await html(Home())).not.toMatch(/أُنجز [٠-٩]+٪/);
+  expect(await science("nahw")).not.toBe(mine);
+  (globalThis as unknown as { __maarijCache: Map<string, unknown> }).__maarijCache.clear();
 });
 it("an empty database says so", async () => {
   await asService(async (q) => {

@@ -27,11 +27,17 @@ export function siteOrigin(req: Request): string {
   return `${h("x-forwarded-proto") ?? u.protocol.slice(0, -1)}://${h("x-forwarded-host") ?? h("host") ?? u.host}`;
 }
 
+/** Stops reading as soon as the body is too long, so a huge one never fills the server's memory. */
 export async function readJson<T>(req: Request, schema: ZodType<T>, maxBytes = 200_000): Promise<T | null> {
-  const text = await req.text();
-  if (text.length > maxBytes) return null;
+  if (!req.body || Number(req.headers.get("content-length")) > maxBytes) return null;
   try {
-    const r = schema.safeParse(JSON.parse(text));
+    const parts: Uint8Array[] = [];
+    let size = 0;
+    for await (const part of req.body as unknown as AsyncIterable<Uint8Array>) {
+      if ((size += part.length) > maxBytes) return null;
+      parts.push(part);
+    }
+    const r = schema.safeParse(JSON.parse(Buffer.concat(parts).toString("utf8")));
     return r.success ? r.data : null;
   } catch {
     return null;
@@ -40,16 +46,16 @@ export async function readJson<T>(req: Request, schema: ZodType<T>, maxBytes = 2
 
 const buckets = new Map<string, { n: number; until: number }>();
 
-/** Fixed window per key, kept in this server's memory. The assistant also has a quota in the database. */
-export function allow(key: string, limit: number, windowMs = 60_000): boolean {
+/** Fixed window per key, kept in this server's memory. Limits per address are high because a whole mosque or university can share one. */
+export function allow(key: string, limit: number, cost = 1, windowMs = 60_000): boolean {
   const now = Date.now();
   if (buckets.size > 10_000) for (const [k, b] of buckets) if (b.until < now) buckets.delete(k);
   const b = buckets.get(key);
   if (!b || b.until < now) {
-    buckets.set(key, { n: 1, until: now + windowMs });
-    return true;
+    buckets.set(key, { n: cost, until: now + windowMs });
+    return cost <= limit;
   }
-  return ++b.n <= limit;
+  return (b.n += cost) <= limit;
 }
 
 export async function clientIp(): Promise<string> {

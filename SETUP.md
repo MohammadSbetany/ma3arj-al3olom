@@ -45,7 +45,17 @@ That is all you need on your computer. The rest of this section is for going onl
 
 Import the GitHub repository at vercel.com, add every variable from `.env.local` under Environment Variables, and deploy. The built-in local database is switched off there, so step 2 comes first.
 
-Answers with outside references can take up to 40 seconds. Check that your Vercel plan allows functions that long (the route asks for 120 seconds).
+### For 1,000 learners at the same time
+
+The app is ready for it (measurements in `STATUS.md`). These choices are made outside the code:
+
+1. **Same region.** Under Vercel **Settings > Functions**, pick the region next to your Supabase project. Every page asks the database, so distance is felt on each click.
+2. **Transaction pooler.** `DATABASE_URL` must be the pooler address (port 6543), not the direct one. Each server keeps up to `DATABASE_POOL` connections (5 unless you change it); the pooler shares them out.
+3. **Signing keys.** In Supabase **Authentication > JWT Keys**, use asymmetric keys (new projects have them). The app then checks a learner's session by itself. With the old shared secret it must ask the login server at every page.
+4. **Plans.** Free plans are for trying out: they pause, and they limit traffic and database size. Compare the current limits on both pricing pages before the launch. The book's PDF is in Google Drive and uses none of this traffic; Drive may pause a file for a while when very many people download it at once.
+5. **Certificate (recommended).** Download it from Supabase **Database > Settings > SSL Configuration** and put its text in `DATABASE_CA_CERT`. The connection is encrypted without it; with it, the app also proves that it is talking to your database.
+
+After changing content online, visitors see it within a minute (`CONTENT_CACHE_SECONDS`).
 
 ## 4. Series lengths and missing lessons (YouTube key)
 
@@ -57,42 +67,25 @@ cd pipeline && uv run pipeline youtube && uv run pipeline import
 
 This adds lesson durations, completes the five series longer than 200 lessons, and marks removed videos. YouTube's policy asks for a refresh at least every 30 days.
 
-## 5. Text for search and the assistant
-
-The assistant can only quote text that is in the database.
+## 5. Text for search
 
 | Text | Command | Before you run it |
 |---|---|---|
 | Lesson transcripts from Faqieh | `uv run pipeline faqieh` | Takes hours. It can resume. Ask Faqieh for permission before the public launch |
 | Transcripts you made with `tafrigh` | put the files in `content/source/transcripts/`, then `uv run pipeline asr` | Only for audio you may use |
-| A book | `uv run pipeline books ...` (run it alone to see the options) | Set the book's rights first, with the reason (see Owner tasks) |
-| The Quran text used to check quotations | `uv run pipeline quran` | Download it from tanzil.net first. Until then, any answer containing an aya is rejected |
+| A book | `uv run pipeline books ...` (run it alone to see the options) | Set the book's rights first, with the reason (see Owner tasks). Reading a scan needs `GEMINI_API_KEY` |
 
-Then build the index. The second command prints the cost and spends nothing until you add `CONFIRM=yes`:
+Then build the index for the search page: `uv run pipeline chunk`.
 
-```sh
-uv run pipeline chunk
-CONFIRM=yes uv run pipeline embed      # needs GEMINI_API_KEY
-```
+## 6. Optional
 
-Without `GEMINI_API_KEY` the assistant still works, searching by words only.
-
-## 6. The assistant
-
-1. Set `ANTHROPIC_API_KEY`, `DAILY_QUESTION_LIMIT` and `MONTHLY_AI_BUDGET_USD`. The assistant stops at the monthly budget; the rest of the app keeps working. Also set a spending limit in the Claude Console.
-2. Test that the three kinds of citation work together: `pnpm ai:citations www.alukah.net` (web search must be enabled in the Console).
-3. Outside references stay off until you approve each one, by name and per topic, with the SQL in Owner tasks.
-4. Have a qualified person review and extend `evals/questions.yaml`, then run `pnpm ai:eval`. Open the assistant to the public only when every row passes.
-
-## 7. Optional
-
-- `SENTRY_DSN`: error reports. Questions, cookies and request bodies are never sent.
+- `SENTRY_DSN`: error reports. Cookies, request bodies and search words are never sent.
 - `R2_*`: private storage for PDFs you may host. Upload the file, then set `pdf_path` and `page_count` on the book.
 
 ## Everyday work
 
 - **Change a science:** edit its file in `content/sciences/`, then `pnpm seed`. Locally, the change appears at the next start. Online, run `pipeline import`.
-- **Update an online copy after new migrations** (such as `0005`, which shows the Shafi'i content): `npx supabase db push`, then `cd pipeline && uv run pipeline import`.
+- **Update an online copy after new migrations** (such as `0006`, which removes the assistant's tables): `npx supabase db push`, then `cd pipeline && uv run pipeline import`.
 - **Hide the Shafi'i content again:** see Owner tasks.
 - **Start the local database from zero:** `pnpm db:reset`.
 
@@ -115,15 +108,6 @@ update resources set status = 'reviewed' where slug = 'SLUG';
 -- The Shafi'i content is shown. To hide it again:
 update madhhabs set enabled = false where slug = 'shafii';
 
--- Approve an outside reference, then choose its topics (never fiqh: the database refuses it).
-update trusted_sources set enabled = true, approved_by = 'NAME', approved_at = now() where host = 'HOST';
-insert into trusted_source_topics (source_id, science_id)
-select t.id, s.id from trusted_sources t, sciences s where t.host = 'HOST' and s.slug = 'TOPIC-SLUG';
-
 -- Correct a transcript line. A re-import keeps it.
 update transcript_segments set content = 'TEXT', corrected = true where lesson_id = 1 and idx = 1;
-
--- What the assistant cost this month.
-select count(*) questions, sum(cost_usd) usd from messages
-where role = 'assistant' and created_at >= date_trunc('month', now());
 ```

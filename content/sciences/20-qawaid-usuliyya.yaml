@@ -2,7 +2,6 @@ slug: qawaid-usuliyya
 parent: usul-alfiqh
 title: القواعد الأصولية
 sort: 16
-assistant_mode: topic
 madhhab: shafii
 source_pages:
 - 475
@@ -11,6 +10,15 @@ stages:
 - number: 1
   title: القواعد الأصولية
   source_page: 475
+  author_note: '١- القواعد الأصولية في كتاب الرسالة لمحسن خلف سليمان.
+
+    ٢- القواعد التأصيلية دليل المتفقهين إلى ضبط المعارف الفقهية لأحمد العتيبي.
+
+    ٣- المدخل إلى أصول الإمام الشافعي أو تخريج القواعد الأصولية من تحفة المحتاج بشرح المنهاج للدكتور مرتضى الداغستاني.
+
+    ٤- القواعد الأصولية عند الشافعية في مباحث الإجماع لمحمد المسعودي.
+
+    ٥- قواطع الأدلة في الأصول للإمام السمعاني، فله عنايةٌ حسنةٌ بالقواعد الأصولية، وهو كتاب فذ في الجملة، ولم يرهق القارئ بالخوض في مسائل الكلام.'
   groups:
   - rule: all
     items:
@@ -49,7 +57,7 @@ resources:
   author: محسن خلف سليمان
   madhhab: shafii
   rights: unknown
-  status: draft
+  status: published
   links: []
 - slug: alqwaad-altasylya-dlyl-almtfqhyn-ila-dbt-almaarf
   kind: book
@@ -66,7 +74,7 @@ resources:
   author: مرتضى الداغستاني
   madhhab: shafii
   rights: unknown
-  status: draft
+  status: published
   links: []
 - slug: alqwaad-alaswlya-and-alshafaya-fy-mbahth-alijmaa
   kind: book

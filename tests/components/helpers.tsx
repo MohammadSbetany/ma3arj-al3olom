@@ -38,9 +38,9 @@ export const stage = (number: number, groups: GroupView[], o: Partial<StageView>
   id: number, number, title: `المرحلة ${number}`, goal: null, authorNote: null, page: null, pending: 0, prerequisites: [], groups, ...o,
 });
 export const science = (stages: StageView[], o: Partial<ScienceView> = {}): ScienceView => ({
-  id: 7, slug: "ilm", title: "علم تجريبي", summary: null, authorNote: null, mode: "topic", field: { slug: "majal", title: "مجال تجريبي" }, stages, ...o,
+  id: 7, slug: "ilm", title: "علم تجريبي", summary: null, authorNote: null, field: { slug: "majal", title: "مجال تجريبي", authorNote: null }, stages, ...o,
 });
-const context = { scienceId: 7, scienceSlug: "ilm", scienceTitle: "علم تجريبي", stage: 1, stageTitle: "المرحلة 1", topicId: 3, topicTitle: "مجال تجريبي", mode: "topic" as const };
+const context = { scienceId: 7, scienceSlug: "ilm", scienceTitle: "علم تجريبي", stage: 1, stageTitle: "المرحلة 1" };
 export const book = (o: Partial<BookPage> = {}): BookPage => ({
   id: 11, slug: "kitab", title: "كتاب تجريبي", person: "مؤلف تجريبي", kind: "book", edition: null, publisher: null, linkNote: null, pages: null, archiveId: null,
   access: "link", links: [{ label: null, host: "archive.org", url: "https://archive.org/download/a/1.pdf" }], context, itemId: 1, sections: [], ...o,
@@ -48,6 +48,6 @@ export const book = (o: Partial<BookPage> = {}): BookPage => ({
 const row = (id: number, o = {}) => ({ id, number: id - 20, youtubeId: `yt${id}`, title: `درس ${id}`, durationS: 100 as number | null, available: true, embeddable: true, ...o });
 export const lesson = (o: Partial<LessonPage> = {}): LessonPage => ({
   lesson: row(22), resource: { id: 12, slug: "silsila", title: "سلسلة تجريبية", kind: "video_series", person: "ملق تجريبي", linkNote: null },
-  lessons: [row(21), row(22), row(23, { available: false, durationS: null }), row(24, { durationS: null })], context, ...o,
+  lessons: [row(21), row(22), row(23, { available: false, durationS: null }), row(24, { durationS: null })], context, transcript: true, ...o,
 });
 export { row };

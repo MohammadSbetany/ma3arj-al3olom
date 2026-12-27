@@ -1,12 +1,11 @@
 import { defineConfig, devices } from "@playwright/test";
 
-const PORT = 3210;
-const FAKE = 3211;
+// another run on the same computer needs its own ports and database
+const PORT = Number(process.env.E2E_PORT ?? 3210);
+const FAKE = PORT + 1;
 const env = {
-  LOCAL_DB_DIR: ".data/e2e", E2E_BOOK: "althfa-alsnya-shrh-almqdma-alajrwmya", E2E_FIQH: "altfsyr-walbyan-lahkam-alqran", PORT: String(PORT), FAKE_PORT: String(FAKE),
-  ANTHROPIC_API_KEY: "test", ANTHROPIC_BASE_URL: `http://127.0.0.1:${FAKE}`, GEMINI_API_KEY: "",
+  LOCAL_DB_DIR: PORT === 3210 ? ".data/e2e" : `.data/e2e-${PORT}`, E2E_BOOK: "althfa-alsnya-shrh-almqdma-alajrwmya", PORT: String(PORT), FAKE_PORT: String(FAKE),
   GOOGLE_CLIENT_ID: "test", GOOGLE_CLIENT_SECRET: "test", GOOGLE_AUTH_URL: `http://127.0.0.1:${FAKE}/google/auth`, GOOGLE_TOKEN_URL: `http://127.0.0.1:${FAKE}/google/token`,
-  DAILY_QUESTION_LIMIT: "5",
   NEXT_PUBLIC_SUPABASE_URL: "", NEXT_PUBLIC_SUPABASE_ANON_KEY: "", DATABASE_URL: "",
 };
 Object.assign(process.env, env);

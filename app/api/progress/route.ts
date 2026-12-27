@@ -1,9 +1,8 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { getUser } from "@/lib/auth";
-import { asVisitor } from "@/lib/db";
 import { allow, bad, readJson, sameOrigin } from "@/lib/http";
-import { saveBook, saveLesson, setChoice, setItem, undoLesson } from "@/lib/user-progress";
+import { saveEntries } from "@/lib/user-progress";
 
 const id = z.number().int().positive();
 const ranges = z.array(z.tuple([z.number().int().min(0).max(1e6), z.number().int().min(0).max(1e6)])).max(5000);
@@ -25,20 +24,6 @@ export async function POST(req: Request) {
   if (!allow(`progress:${user.id}`, 240)) return bad(429, "slow_down");
   const body = await readJson(req, z.object({ entries: z.array(Entry).min(1).max(3000) }), 2_000_000);
   if (!body) return bad(400, "invalid");
-  let saved = 0;
-  for (const e of body.entries) {
-    if (e.type === "lesson") saved += Number(await saveLesson(user.id, e.id, e));
-    else if (e.type === "undo") saved += Number(await undoLesson(user.id, e.id, e));
-    else if (e.type === "book") saved += Number(await saveBook(user.id, e.id, e));
-    else
-      saved += await asVisitor(user.id, async (q) => {
-        if (e.type === "item") await setItem(q, user.id, e.id, e.done);
-        else if (e.type === "choice") await setChoice(q, user.id, e.id, e.options);
-        else
-          await q(`insert into enrollments (user_id, science_id) select $1, id from sciences where id = $2
-                   on conflict (user_id, science_id) do update set last_opened_at = now()`, [user.id, e.id]);
-        return 1;
-      });
-  }
-  return NextResponse.json({ saved });
+  if (!allow(`entries:${user.id}`, 12_000, body.entries.length)) return bad(429, "slow_down");
+  return NextResponse.json({ saved: await saveEntries(user.id, body.entries) });
 }

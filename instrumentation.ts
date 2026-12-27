@@ -1,6 +1,6 @@
 import type { Instrumentation } from "next";
 
-/** Error tracking, only when SENTRY_DSN is set. Request bodies, cookies and query strings are never sent: questions are private. */
+/** Error tracking, only when SENTRY_DSN is set. Request bodies, cookies and query strings are never sent. */
 export async function register() {
   if (!process.env.SENTRY_DSN || process.env.NEXT_RUNTIME !== "nodejs") return;
   const Sentry = await import("@sentry/nextjs");

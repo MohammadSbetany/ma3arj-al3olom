@@ -42,7 +42,8 @@ export async function proxy(req: NextRequest) {
         },
       },
     });
-    await sb.auth.getUser();
+    // renews an expired session; a valid one is checked here without a call to the login server
+    await sb.auth.getClaims();
   } else {
     const session = req.cookies.get(LOCAL_COOKIE)?.value;
     // only when a page is opened, so that nothing in the background undoes a logout
@@ -52,4 +53,4 @@ export async function proxy(req: NextRequest) {
   return res;
 }
 
-export const config = { matcher: ["/((?!_next/static|_next/image|favicon.ico|icon.svg).*)"] };
+export const config = { matcher: ["/((?!_next/static|_next/image|favicon.ico|icon.svg|kitab.webp).*)"] };

@@ -9,6 +9,7 @@ from urllib.parse import urlparse
 from .common import SEED, connect, load_sciences, load_youtube
 
 ROLES = {"core", "parallel", "memorize", "optional", "reference"}
+EXTRA = {"optional", "reference"}
 KINDS = {"video_series", "video", "book", "article"}
 RIGHTS = {"public_domain", "licensed", "permission_granted", "embed_only", "link_only", "unknown"}
 STATUS = {"draft", "reviewed", "published"}
@@ -44,14 +45,11 @@ def validate(sciences: list[dict]) -> tuple[list[str], list[str]]:
                 err.append(f"{rs}: unknown school {r.get('madhhab')!r}")
             if not r.get("title"):
                 err.append(f"{rs}: no title")
-            has_link = r.get("links") or r.get("youtube_playlist") or r.get("youtube_videos")
-            if r.get("status") == "published" and not has_link:
-                err.append(f"{rs}: published without a link")
             for link in r.get("links") or []:
                 if urlparse(link["url"]).scheme not in ("http", "https"):
                     err.append(f"{rs}: bad link {link['url']!r}")
 
-    def root_line(s: str) -> list[str]:
+    def check_parents(s: str) -> None:
         line = []
         while s:
             if s in line:
@@ -59,7 +57,6 @@ def validate(sciences: list[dict]) -> tuple[list[str], list[str]]:
                 break
             line.append(s)
             s = by.get(s, {}).get("parent")
-        return line
 
     edges: dict[str, list[str]] = {}
     for d in sciences:
@@ -67,13 +64,9 @@ def validate(sciences: list[dict]) -> tuple[list[str], list[str]]:
         if d.get("parent") and d["parent"] not in by:
             err.append(f"{s}: parent {d['parent']} does not exist")
             continue
-        line = root_line(s)
-        if "fiqh" in line and d.get("assistant_mode") != "explain_only":
-            err.append(f"{s}: everything under الفقه must be explain_only")
+        check_parents(s)
         if d.get("madhhab") not in SCHOOLS:
             err.append(f"{s}: unknown school")
-        if d["stages"] and not any(by[x].get("is_topic") for x in line):
-            err.append(f"{s}: no ancestor is marked is_topic")
         if [x["number"] for x in d["stages"]] != list(range(1, len(d["stages"]) + 1)):
             err.append(f"{s}: stage numbers are not continuous")
         for st in d["stages"]:
@@ -92,13 +85,16 @@ def validate(sciences: list[dict]) -> tuple[list[str], list[str]]:
                 seen = Counter((i["option"], i["resource"]) for i in g["items"])
                 if max(seen.values(), default=0) > 1:
                     err.append(f"{here} group {n}: repeated item")
+                # the app numbers a step or flags it as optional, never both
+                if len({i["role"] in EXTRA for i in g["items"]}) > 1:
+                    err.append(f"{here} group {n}: optional and required items in one group")
                 for i in g["items"]:
                     if i["role"] not in ROLES:
                         err.append(f"{here}: role {i['role']!r}")
                     r = res.get(i["resource"])
                     if r is None:
                         err.append(f"{here}: resource {i['resource']} does not exist")
-                    elif (i["role"] not in ("optional", "reference") and r.get("madhhab") in SHOWN
+                    elif (i["role"] not in EXTRA and r.get("madhhab") in SHOWN
                           and r.get("status") == "published"):
                         visible_core += 1
             if not visible_core and d.get("madhhab") in SHOWN:
@@ -124,6 +120,11 @@ def validate(sciences: list[dict]) -> tuple[list[str], list[str]]:
         if not state.get(x):
             visit(x)
     return err, rep
+
+
+def has_link(r: dict) -> bool:
+    """An entry without one is still shown, as a title only: nothing the book mentions is left out."""
+    return bool(r.get("links") or r.get("youtube_playlist") or r.get("youtube_videos"))
 
 
 def _person_slug(name: str, seen: dict[str, str]) -> str:
@@ -160,8 +161,8 @@ def payload(sciences: list[dict], yt: dict) -> dict:
             ids = set()
             x["lessons"] = [_lesson(v, checked) for v in found if not (v["id"] in ids or ids.add(v["id"]))]
             resources.append(x)
-        sc = {k: d.get(k) for k in ("slug", "parent", "title", "summary", "author_note", "madhhab", "is_topic",
-                                    "assistant_mode", "source_pages", "stages")}
+        sc = {k: d.get(k) for k in ("slug", "parent", "title", "summary", "author_note", "madhhab",
+                                    "source_pages", "stages")}
         sc["sort"] = n
         out.append(sc)
         for st in d["stages"]:
@@ -186,16 +187,17 @@ def seed_sql(p: dict) -> str:
 
 
 def table(sciences: list[dict]) -> str:
-    """Found / published / draft / hidden for every science."""
+    """Found / with a link / title only / hidden for every science."""
     res = {r["slug"]: r for d in sciences for r in d["resources"]}
-    rows = [("العلم", "المراحل", "المراجع", "منشور", "مسودة", "مخفي")]
+    rows = [("العلم", "المراحل", "المراجع", "برابط", "عنوان بلا رابط", "مخفي")]
     tot = [0] * 5
     for d in sciences:
         if not d["stages"]:
             continue
         used = {i["resource"] for s in d["stages"] for g in s["groups"] for i in g["items"]}
-        hid = {u for u in used if d.get("madhhab") not in SHOWN or res[u].get("madhhab") not in SHOWN}
-        pub = {u for u in used - hid if res[u]["status"] == "published"}
+        hid = {u for u in used if d.get("madhhab") not in SHOWN or res[u].get("madhhab") not in SHOWN
+               or res[u]["status"] != "published"}
+        pub = {u for u in used - hid if has_link(res[u])}
         v = [len(d["stages"]), len(used), len(pub), len(used) - len(pub) - len(hid), len(hid)]
         tot = [a + b for a, b in zip(tot, v)]
         rows.append((d["title"], *map(str, v)))

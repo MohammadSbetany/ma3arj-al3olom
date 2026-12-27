@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import Link from "./link";
 import { Play } from "lucide-react";
 import { useLast, type Last } from "@/lib/client/progress-store";
 import { m } from "@/lib/i18n";

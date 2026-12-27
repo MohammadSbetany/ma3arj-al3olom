@@ -1,4 +1,4 @@
-# Status, 26 December 2026
+# Status, 27 December 2026
 
 Version 0.1: built and tested on one computer. **Not ready for the public yet.** The reasons are in the second half.
 
@@ -8,19 +8,25 @@ Version 0.1: built and tested on one computer. **Not ready for the public yet.**
 |---|---|
 | Sciences | 75, in 8 fields |
 | Stages and chapters | 195 |
-| Different references | 1,319 |
-| With a link, shown to students | 1,119 |
-| Without a link | 200, not shown; students see how many are missing from a stage |
+| Different references | 1,323 |
+| With a link | 1,119 |
+| Without a link | 204, shown as a title only |
+| Stages with the author's own text | 195 of 195 |
 | Tagged Shafi'i, shown since 2026-12-26 | 142 references and 4 whole sciences |
 | Lessons with their real titles and order | 4,565 |
 
-Titles come from the links file made earlier from the book's PDF. Steps and alternatives come from the wording of the Word file. Lesson lists come from YouTube's own player and its oEmbed service.
+Titles come from the links file made earlier from the book's PDF. The author's text, the order, the step numbers and the alternatives come from the PDF itself (pages 446 to 583). Lesson lists come from YouTube's own player and its oEmbed service.
 
-The app was checked against the whole roadmap in the book (pages 446 to 583) on 26 December 2026. Seven side mentions were missing and were added, without links. `content/book-list.xlsx` lists everything with its links; `pipeline validate` prints the table for every science.
+The order was checked again, page by page, on 27 December 2026. Nothing the book mentions is left out, except «خزانة الأدب», which the owner removed. `content/lists.xlsx` lists every book, video and article with its links; `pipeline validate` prints the table for every science.
 
 ## How the app behaves now
 
-- **Login:** Google only. The first time, it asks for a name; the device then stays logged in. Everything except the assistant works as a guest.
+- **Author's text:** every stage has what the author wrote for it, open above its books and videos; a press closes it. The introductions at the top of a science work the same way. Those on the home page start closed.
+- **Transcript:** shown beside a video only when the lesson has one. None is loaded yet.
+- **Steps:** each step has one number. Things to read or watch together, and alternatives, share a number. Optional and look-up items have a flag and no number, unless the whole stage is optional. Where the owner said one book is enough, the step has a note.
+- **Titles without a link** are shown and can be marked done.
+- **كتاب معارج العلوم:** a page in the top bar with the book's title, author and description, and links to read it or open its file. The file is the owner's own copy, the first edition (2020), kept in the owner's Google Drive. The app's stages, texts and page numbers come from the same edition. A second edition (2025) exists and has not been compared with it in full; the author permits sharing it.
+- **Login:** Google only. The first time, it asks for a name; the device then stays logged in. Everything works as a guest.
 - **Books:** a button opens the book's file, or downloads it when the browser cannot show it. A book in several volumes has one numbered button per volume. 23 books only have a web page to open.
 - **Videos:** a finished lesson can be marked unfinished again.
 - **Back:** every page has a back button that returns to the page the student came from.
@@ -35,25 +41,46 @@ The app was checked against the whole roadmap in the book (pages 446 to 583) on 
 | 2 Browse | **Passed** at 360 and 1440 px. Lighthouse (mobile): accessibility 100, performance 95 or more on the pages measured |
 | 3 Video and progress | **Passed** with a simulated player: skipping does not complete a lesson, resume, guest merge, unavailable videos. The real YouTube player was tested separately with the same settings and played |
 | 4 Books | **Reader passed with placeholder text. No book text is loaded.** No book has a documented right to be hosted, so every book opens at its source |
-| 5 Text and search | **Code only.** Import, splitting and word search were tested with placeholder text. Faqieh, embeddings and OCR have not been run |
-| 6 Assistant | **Code only, never run against the real models.** 26 rule tests pass with a stand-in. The evaluation table in 10.9 has not been measured |
-| 7 Admin and launch | Reports, budget and account deletion are built. The admin, dashboard, notes, past-conversations, data export, sources, privacy and terms pages were removed at the owner's request; owner tasks are SQL in `SETUP.md`. Not done: load test, backup restore test |
+| 5 Text and search | **Code only.** Import, splitting and word search were tested with placeholder text. Faqieh and OCR have not been run |
+| 6 Assistant | **Removed** at the owner's request on 27 December 2026, with its tables, keys, tests and every mention in the app |
+| 7 Admin and launch | Reports and account deletion are built. The admin, dashboard, notes, past-conversations, data export, sources, privacy and terms pages were removed at the owner's request; owner tasks are SQL in `SETUP.md`. Load test: below. Not done: backup restore test |
+
+## 1,000 learners at the same time
+
+Measured on 27 December 2026 on one Mac: **one** server process, a real Postgres with 1,000 accounts, half of the visitors logged in. Old and new versions were run one after the other.
+
+| | Before | Now |
+|---|---|---|
+| A click every 5 to 30 seconds (normal use) | half within 61 ms, 95% within 102 ms | half within 12 ms, 95% within 44 ms, no errors |
+| A click every 1 to 5 seconds (extreme) | half within 3 to 5 s | half within 0.24 s, 95% within 3.8 s, no errors |
+| 1,000 clicks in the same instant | up to 74 of them failed | all answered, half within 2.7 s |
+| Hidden requests when a page opens | 62 on the home page, 32 on a science | none |
+| Questions to the login server | one or more for each click of a logged-in learner | none |
+
+The first two columns do not count the hidden requests, so the old version was slower in reality. One extreme run right after a heavy build lost 114 connections; repeated runs lost none. What limits a single process now is drawing the pages, and a host such as Vercel adds more processes by itself. **It has not been measured online**: distance to the database and the limits of the chosen plans matter there (`SETUP.md`, section 3).
+
+## Security check, 27 December 2026
+
+- No known vulnerability in any package (`pnpm audit`, `pip-audit`), and no key in the Git history.
+- Tested: a learner cannot read or change another's data, stored text is closed to browsers, other websites cannot send requests in a learner's name, and login never leads to another site.
+- Fixed: a huge request can no longer fill the server's memory; the connection to an online database is always encrypted; pages cannot be placed inside another site's frame; one account cannot flood the database with entries; limits per address no longer stop a whole mosque or university that shares one.
+- Known: limits are counted by each server separately, so a large attack must be stopped by the host's firewall. After logging out everywhere, an old session on another device can stay valid for up to an hour.
+- The unused `notes` table is kept because it holds notes written earlier.
 
 ## Waiting for you
 
-1. `content/REVIEW.md`: 200 references without a link, lesson counts that differ from the book, and 31 places where the author offers alternatives and I grouped them.
+1. `content/REVIEW.md`: 204 references without a link, lesson counts that differ from the book, and the places where the student chooses between alternatives.
 2. `content/madhhab_review.csv`: check the Shafi'i tags (18 are marked uncertain). All of them are shown; a tag only matters if the school is hidden again.
 3. Permissions (guide, section 15): the book's author or publisher, then Faqieh, then every book you want to host.
-4. A qualified person: approves outside references, and reviews and extends the evaluation questions (30 drafts now; the guide asks for at least 25 per topic, plus 150 special ones).
-5. Accounts and keys: see `SETUP.md`.
-6. Before a public launch: a privacy page (Google asks for one when an app leaves testing) and a page that credits sources. tanzil.net must be credited if its Quran text is loaded.
+4. Accounts and keys: see `SETUP.md`.
+5. Before a public launch: a privacy page (Google asks for one when an app leaves testing) and a page that credits sources.
 
 ## Differences from the guide, and why
 
 - **Runs without accounts.** With no keys, the app uses a small Postgres inside itself, with the same migrations and policies. It is switched off on Vercel.
 - **The server reads Postgres directly** and sets the visitor's role, instead of using the Supabase client for data. The same policies apply, and one code path serves both databases.
-- `0001_init.sql` is exactly the guide's. Additions are in later files: `0002` and `0003` (an `article` kind, several links per book, atomic progress saving, import functions, explicit privileges, the cost of each answer), `0004` (asking for the name at first login) and `0005` (showing the Shafi'i content).
+- `0001_init.sql` is exactly the guide's. Additions are in later files: `0002` and `0003` (an `article` kind, several links per book, atomic progress saving, import functions, explicit privileges), `0004` (asking for the name at first login), `0005` (showing the Shafi'i content), `0006` (removing the assistant) and `0007` (a series can replace its lessons more than once).
 - `source_text` is closed to the public at column level, because it holds sentences from the source book.
-- The author's introductions (`author_note`, `goal`) are empty: the Word extraction has errors there, and they need checking against the PDF.
-- **Not built:** the الدرر السنية card (needs their key and documentation) and live search in Faqieh (needs a list of approved speakers). Both are listed but off.
+- `author_note` was copied from the PDF, not from the Word file, which has recognition errors. `goal` is still empty.
+- Entries without a link are published as titles. The guide kept them hidden as drafts; the owner decided otherwise on 27 December 2026.
 - Components use Radix directly, with our own styles, instead of copying in shadcn/ui.

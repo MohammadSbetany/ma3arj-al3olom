@@ -47,7 +47,6 @@ export const params = <T>(p: T) => ({ params: Promise.resolve(p) });
 
 export const BOOK = "althfa-alsnya-shrh-almqdma-alajrwmya";
 export const LINKED = "shrh-alajrwmya";
-export const FIQH = "altfsyr-walbyan-lahkam-alqran";
 
 /** Gives a book clearly fake text, as if the owner had recorded a permission. */
 export async function hostBook(slug: string, word: string): Promise<number> {
