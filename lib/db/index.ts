@@ -35,8 +35,7 @@ async function withActor<T>(actor: Actor, fn: (q: Query) => Promise<T>): Promise
 export async function applyActor(q: Query, actor: Actor) {
   if (actor.role === "service") return;
   const claims = actor.role === "user" ? { sub: actor.id, role: "authenticated" } : { role: "anon" };
-  await q("select set_config('request.jwt.claims', $1, true)", [JSON.stringify(claims)]);
-  await q(actor.role === "user" ? "set local role authenticated" : "set local role anon");
+  await q("select set_config('request.jwt.claims', $1, true), set_config('role', $2, true)", [JSON.stringify(claims), claims.role]);
 }
 
 /** Server-only work that bypasses row policies. Never use it to build a public catalogue page. */

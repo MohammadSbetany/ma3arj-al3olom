@@ -2,6 +2,9 @@ import type { ItemView, LinkInfo } from "./catalog";
 import { digits } from "./i18n";
 import { nextLesson, type Progress } from "./progress/rules";
 
+/** Whether pressing an item leads anywhere: a title without a link is only shown. */
+export const canOpen = (i: Pick<ItemView, "access">) => i.access !== "none";
+
 /** Where pressing an item goes: the next unfinished lesson, or the book page. */
 export function itemHref(i: ItemView, p: Progress): string {
   if (i.access === "video") {

@@ -12,12 +12,9 @@
     "test:coverage": "vitest run --coverage",
     "e2e": "playwright test",
     "seed": "cd pipeline && uv run pipeline seed",
-    "db:reset": "node scripts/reset-local.mjs",
-    "ai:citations": "tsx --conditions=react-server scripts/citation-test.ts",
-    "ai:eval": "tsx --conditions=react-server scripts/eval.ts"
+    "db:reset": "node scripts/reset-local.mjs"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.23.0",
     "@electric-sql/pglite": "^0.6.3",
     "@electric-sql/pglite-pgvector": "^0.1.3",
     "@fontsource/amiri": "^5.3.1",
@@ -33,7 +30,6 @@
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "server-only": "^0.0.1",
-    "yaml": "^2.9.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {

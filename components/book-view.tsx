@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import Link from "./link";
 import { Circle, CircleCheck, ExternalLink } from "lucide-react";
 import { useEffect } from "react";
 import type { BookPage } from "@/lib/catalog";
@@ -11,7 +11,7 @@ import { PdfReader } from "./pdf-reader";
 import { Reader } from "./reader";
 import { ReportDialog } from "./report-dialog";
 
-export function BookView({ book, signedIn, initial, openAt, aiReady }: { book: BookPage; signedIn: boolean; initial: Progress; openAt: number | null; aiReady: boolean }) {
+export function BookView({ book, signedIn, initial, openAt }: { book: BookPage; signedIn: boolean; initial: Progress; openAt: number | null }) {
   const { progress, record } = useProgress(signedIn, initial);
   const { context } = book;
   useEffect(() => {
@@ -35,7 +35,7 @@ export function BookView({ book, signedIn, initial, openAt, aiReady }: { book: B
     </button>
   );
 
-  if (book.access === "text") return <Reader book={book} head={<>{head}{mark && <div className="mt-3">{mark}</div>}</>} signedIn={signedIn} progress={progress} record={record} openAt={openAt} aiReady={aiReady} />;
+  if (book.access === "text") return <Reader book={book} head={<>{head}{mark && <div className="mt-3">{mark}</div>}</>} progress={progress} record={record} openAt={openAt} />;
   if (book.access === "pdf") return <div className="wrap py-6">{head}{mark && <div className="mt-3">{mark}</div>}<PdfReader slug={book.slug} id={book.id} state={progress.books[book.id]} record={record} openAt={openAt} /></div>;
   if (book.access === "embed" && book.archiveId)
     return (
@@ -58,7 +58,7 @@ export function BookView({ book, signedIn, initial, openAt, aiReady }: { book: B
 
 function Links({ book }: { book: BookPage }) {
   const links = openLinks(book.links);
-  if (!links.length) return null;
+  if (!links.length) return <p className="text-soft">{m.item.noLink}</p>;
   const open = book.kind === "article" ? m.item.openArticle : links.some((l) => isFile(l.url)) ? m.item.openBook : m.item.bookPage;
   const to = (url: string) => ({ href: url, target: "_blank", rel: "noopener" });
   const outside = <span className="sr-only">({m.item.external})</span>;

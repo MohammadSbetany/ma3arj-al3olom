@@ -2,7 +2,6 @@ import { expect, test, type Page } from "@playwright/test";
 import { fakeYouTube, time, yt } from "./youtube";
 
 const BOOK = process.env.E2E_BOOK!;
-const FIQH = process.env.E2E_FIQH!;
 
 /** Through the Google button. A name is asked for at the first login only; later the account has the one it kept. */
 async function login(page: Page, name: string, kept?: string) {
@@ -94,45 +93,13 @@ test("text without a hosting right is unreachable", async ({ request }) => {
   expect((await request.post("/api/progress", { data: { entries: [] }, headers: { origin: "https://evil.example" } })).status()).toBe(403);
 });
 
-test("assistant: cited answer, unsourced paragraph removed, citation opens the page", async ({ page }) => {
-  await login(page, "سائل");
-  await page.goto(`/learn/book/${BOOK}?p=3`);
-  const ask = async (q: string) => {
-    await page.getByPlaceholder("اكتب سؤالك…").fill(q);
-    await page.getByRole("button", { name: "إرسال" }).click();
-  };
-  await ask("ما معنى الزعفران في النص؟");
-  await expect(page.getByText("هذا جواب تجريبي طويل")).toBeVisible();
-  await expect(page.getByText("وهذه فقرة تجريبية ثانية")).toHaveCount(0);
-  await expect(page.getByText("جواب مولّد آليًا").first()).toBeVisible();
-  await page.getByRole("button", { name: /من مصادر التطبيق ١/ }).click();
-  await expect(page.getByRole("link", { name: "فتح الموضع" })).toHaveAttribute("href", /\/learn\/book\/.*\?p=\d+/);
-  await page.keyboard.press("Escape");
-  await ask("صليت ونسيت ركعة فماذا أفعل؟");
-  await expect(page.getByText("لا أقدّم فتاوى. أنا هنا لأعينك")).toBeVisible();
-  await ask("كيف الطقس اليوم؟");
-  await expect(page.getByText(/أنت الآن تدرس اللغة العربية/)).toBeVisible();
-});
-
-test("assistant in الفقه: strict title, no wider search, no ruling on a near miss", async ({ page }) => {
-  await login(page, "متفقه");
-  await page.goto("/science/ayat-alahkam");
-  await expect(page.getByRole("button", { name: "اسأل المعلّم" })).toHaveCount(0);
-  await page.goto(`/learn/book/${FIQH}`);
-  await expect(page.getByRole("heading", { name: "مساعد فهم الكتاب" })).toBeVisible();
-  await page.getByPlaceholder("اكتب سؤالك…").fill("ما حكم القرنفل؟");
-  await page.getByRole("button", { name: "إرسال" }).click();
-  await expect(page.getByText("لم أجد هذه المسألة بعينها في هذا الكتاب")).toBeVisible();
-  await expect(page.getByRole("button", { name: "ابحث في مراجع أوسع" })).toHaveCount(0);
-});
-
 test("the removed pages are gone, and nothing links to them", async ({ page }) => {
   await login(page, "متعلم عادي");
   await expect(page.locator("header nav")).toHaveCount(0);
   await page.goto("/science/nahw");
-  await page.locator("header").getByRole("link", { name: "معارج العلوم" }).click();
+  await page.locator("header").getByRole("link", { name: "معارج العلوم", exact: true }).click();
   await page.waitForURL((u) => u.pathname === "/");
-  for (const p of ["/dashboard", "/notes", "/assistant", "/admin", "/admin/content", "/api/notes", "/api/conversations", "/api/feedback", "/api/account/export", "/privacy", "/terms", "/sources"])
+  for (const p of ["/dashboard", "/notes", "/assistant", "/admin", "/admin/content", "/api/notes", "/api/conversations", "/api/ask", "/api/feedback", "/api/account/export", "/privacy", "/terms", "/sources"])
     expect((await page.request.get(p)).status(), p).toBe(404);
 });
 
@@ -229,11 +196,11 @@ test("a video opened directly leads back to its section", async ({ page, context
 });
 
 test("a series has one button for each volume, with its number", async ({ page }) => {
-  await page.goto("/learn/book/khzana-aladb");
+  await page.goto("/learn/book/mjmwa-alftawa");
   const list = page.getByRole("region", { name: "فتح الكتب" }).getByRole("link");
-  await expect(list).toHaveCount(13);
+  await expect(list).toHaveCount(9);
   await expect(list.nth(2)).toContainText("المجلد ٣");
-  await expect(list.nth(2)).toHaveAttribute("href", /khad03\.pdf$/);
+  await expect(list.nth(2)).toHaveAttribute("href", /\/03_151465-1\.pdf$/);
   await expect(page.getByText("مقدمة")).toHaveCount(0);
 });
 
@@ -250,6 +217,20 @@ test("a first login must give a name, and the device then stays logged in", asyn
   await expect(page.getByRole("heading", { level: 1, name: "النحو" })).toBeVisible();
   const session = (await context.cookies()).find((c) => c.name === "maarij_local_user")!;
   expect(session.expires).toBeGreaterThan(Date.now() / 1000 + 390 * 86400);
+});
+
+test("the author's text is open and closes when pressed, and nothing is loaded ahead", async ({ page }) => {
+  const asked: string[] = [];
+  page.on("request", (r) => new URL(r.url()).searchParams.has("_rsc") && asked.push(r.url()));
+  await page.goto("/science/nahw");
+  await page.waitForLoadState("networkidle");
+  const text = page.locator("details", { hasText: "نص المؤلف لهذه المرحلة" });
+  await expect(text.locator("p").first()).toBeVisible();
+  await text.locator("summary").click();
+  await expect(text.locator("p").first()).toBeHidden();
+  await page.goto("/");
+  await page.waitForLoadState("networkidle");
+  expect(asked).toEqual([]);
 });
 
 test("the login page lets a visitor continue as a guest", async ({ page }) => {

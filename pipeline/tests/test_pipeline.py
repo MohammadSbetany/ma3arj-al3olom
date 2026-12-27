@@ -3,13 +3,13 @@ import itertools
 
 import pytest
 
-from pipeline import asr, books, common, curriculum, index, quran, youtube
+from pipeline import asr, books, common, curriculum, index, youtube
 
 T = "نص تجريبي"
 
 
 def science(**o):
-    return {"_file": "x.yaml", "slug": "demo", "title": T, "is_topic": True, "assistant_mode": "topic",
+    return {"_file": "x.yaml", "slug": "demo", "title": T,
             "stages": [{"number": 1, "title": T, "groups": [{"rule": "all", "items": [
                 {"option": 1, "resource": "demo-book", "role": "core"}]}]}],
             "resources": [{"slug": "demo-book", "kind": "book", "title": T, "rights": "unknown", "status": "published",
@@ -29,15 +29,28 @@ def test_valid_demo():
     assert errors(science()) == []
 
 
+def test_a_title_without_a_link_is_allowed():
+    d = science()
+    d["resources"][0].update(links=[])
+    assert errors(d) == []
+    assert "| 0 | 1 | 0 |" in curriculum.table([d])
+
+
+def test_every_stage_has_the_authors_text():
+    for d in common.load_sciences():
+        for s in d["stages"]:
+            assert (s.get("author_note") or "").strip(), f"{d['slug']}/{s['number']}"
+            assert "ىٰ" not in s["author_note"]
+
+
 @pytest.mark.parametrize("change, message", [
     (lambda d: d["stages"][0].update(number=2), "not continuous"),
     (lambda d: d["stages"][0]["groups"][0]["items"][0].update(resource="gone"), "does not exist"),
     (lambda d: d["stages"][0]["groups"][0].update(rule="choose", choose_n=2), "choose_n"),
     (lambda d: d["stages"][0].update(prerequisites=[{"stage": "demo/1", "kind": "required"}]), "cycle"),
     (lambda d: d["stages"][0].update(prerequisites=[{"stage": "demo/9", "kind": "required"}]), "does not exist"),
-    (lambda d: d["resources"][0].update(links=[]), "without a link"),
+    (lambda d: d["stages"][0]["groups"][0]["items"].append({"option": 2, "resource": d["resources"][0]["slug"], "role": "optional"}), "optional and required"),
     (lambda d: d["resources"][0].update(links=[{"url": "javascript:alert(1)"}]), "bad link"),
-    (lambda d: d.update(slug="fiqh"), "explain_only"),
     (lambda d: d["resources"].append(copy.deepcopy(d["resources"][0])), "duplicate"),
 ])
 def test_validation_catches(change, message):
@@ -77,7 +90,6 @@ def test_small_parsers():
     assert youtube.seconds("PT1H2M3S") == 3723 and youtube.seconds("P0D") == 0
     srt = "1\n00:00:01,500 --> 00:00:03,000\nنص\nتجريبي\n"
     assert asr.parse_srt(srt) == [{"start_time": 1.5, "end_time": 3.0, "content": "نص تجريبي"}]
-    assert quran.parse("1|1|نص تجريبي\n# تعليق\n") == [(1, 1, "نص تجريبي")]
     assert books.strip_html("<p>أ</p><b>ب</b>") == "أ\nب"
     d = books.from_rows([{"content": "أ", "page_number": 7, "section_title": "باب"}, {"content": "ب", "page_number": 8}])
     assert [p["page_label"] for p in d["pages"]] == ["7", "8"] and len(d["sections"]) == 1

@@ -7,15 +7,14 @@ import type { useProgress } from "@/lib/client/progress-store";
 import { digits, fmt, latin, m } from "@/lib/i18n";
 import { union } from "@/lib/progress/ranges";
 import { PAGE_READ_MS, type Progress } from "@/lib/progress/rules";
-import { AssistantPanel } from "./assistant-panel";
 import { ReportDialog } from "./report-dialog";
 
 type Page = { seq: number; volume: string | null; label: string | null; body: string; footnotes: string | null; review: boolean };
 type Hit = { seq: number; label: string | null; volume: string | null; snippet: string };
 const SIZES = [16, 18, 20, 22, 24, 28, 32];
 
-export function Reader({ book, head, signedIn, progress, record, openAt, aiReady }: {
-  book: BookPage; head: React.ReactNode; signedIn: boolean; progress: Progress; record: ReturnType<typeof useProgress>["record"]; openAt: number | null; aiReady: boolean;
+export function Reader({ book, head, progress, record, openAt }: {
+  book: BookPage; head: React.ReactNode; progress: Progress; record: ReturnType<typeof useProgress>["record"]; openAt: number | null;
 }) {
   const saved = progress.books[book.id];
   const last = book.pages ?? 1;
@@ -74,35 +73,30 @@ export function Reader({ book, head, signedIn, progress, record, openAt, aiReady
   const place = page && [page.volume && fmt(m.book.volume, { n: digits(page.volume) }), page.label && fmt(m.book.page, { n: digits(page.label) })].filter(Boolean).join("، ");
 
   return (
-    <div className="mx-auto grid w-full max-w-[90rem] gap-8 px-4 py-6 sm:px-6 lg:grid-cols-[minmax(0,1fr)_26rem]">
-      <div className="min-w-0">
-        {head}
-        <div ref={text} className="sticky top-16 z-20 mt-4 flex scroll-mt-16 flex-wrap items-center gap-1 border-b border-line bg-bg py-1">
-          <Drawer book={book} api={api} go={go} />
-          <button type="button" className="icon-btn" aria-label={m.book.fontDown} onClick={() => step(-1)}><AArrowDown className="size-5" /></button>
-          <button type="button" className="icon-btn" aria-label={m.book.fontUp} onClick={() => step(1)}><AArrowUp className="size-5" /></button>
-          <form onSubmit={jump} className="ms-auto flex items-center gap-1">
-            <input name="page" inputMode="numeric" aria-label={m.book.goTo} placeholder={m.book.goTo} className="field w-36" /><button className="btn-quiet">{m.book.go}</button>
-          </form>
-        </div>
-        {msg && <p role="alert" className="mt-2 text-red">{msg}</p>}
-        {failed ? <p className="py-10 text-soft">{m.common.error}</p> : !page ? <p className="py-10 text-soft">{m.common.loading}</p> : (
-          <article aria-label={place || undefined} className="mx-auto max-w-[42rem] py-6">
-            {page.review && <p className="mb-4 rounded-md bg-saffron-wash px-3 py-2 text-saffron-ink">{m.book.review}</p>}
-            <div className="book-text" style={{ fontSize: size }}>{page.body.split("\n").filter(Boolean).map((p, i) => <p key={i} className="mb-3">{p}</p>)}</div>
-            {page.footnotes && <section aria-label={m.book.footnotes} className="book-text mt-6 whitespace-pre-wrap border-t border-line pt-3 text-soft" style={{ fontSize: Math.max(16, size - 4) }}>{page.footnotes}</section>}
-            <p className="mt-6 text-center text-soft">{place}</p>
-          </article>
-        )}
-        <nav className="flex items-center justify-between border-t border-line pt-3">
-          <button type="button" className="btn-line" disabled={seq <= 1} onClick={() => go(seq - 1)}><ArrowRight className="size-4" />{m.book.prev}</button>
-          <ReportDialog target={{ resourceId: book.id }} kinds={["text_error", "rights", "other"]} />
-          <button type="button" className="btn-line" disabled={seq >= last} onClick={() => go(seq + 1)}>{m.book.next}<ArrowLeft className="size-4" /></button>
-        </nav>
+    <div className="wrap max-w-4xl py-6">
+      {head}
+      <div ref={text} className="sticky top-16 z-20 mt-4 flex scroll-mt-16 flex-wrap items-center gap-1 border-b border-line bg-bg py-1">
+        <Drawer book={book} api={api} go={go} />
+        <button type="button" className="icon-btn" aria-label={m.book.fontDown} onClick={() => step(-1)}><AArrowDown className="size-5" /></button>
+        <button type="button" className="icon-btn" aria-label={m.book.fontUp} onClick={() => step(1)}><AArrowUp className="size-5" /></button>
+        <form onSubmit={jump} className="ms-auto flex items-center gap-1">
+          <input name="page" inputMode="numeric" aria-label={m.book.goTo} placeholder={m.book.goTo} className="field w-36" /><button className="btn-quiet">{m.book.go}</button>
+        </form>
       </div>
-      <aside className="min-w-0 lg:sticky lg:top-20 lg:h-[calc(100dvh-6rem)]">
-        {book.context && <AssistantPanel signedIn={signedIn} ready={aiReady} mode={book.context.mode} topic={book.context.topicTitle} place={{ kind: "book", id: book.id, title: book.title }} position={() => seq} />}
-      </aside>
+      {msg && <p role="alert" className="mt-2 text-red">{msg}</p>}
+      {failed ? <p className="py-10 text-soft">{m.common.error}</p> : !page ? <p className="py-10 text-soft">{m.common.loading}</p> : (
+        <article aria-label={place || undefined} className="mx-auto max-w-[42rem] py-6">
+          {page.review && <p className="mb-4 rounded-md bg-saffron-wash px-3 py-2 text-saffron-ink">{m.book.review}</p>}
+          <div className="book-text" style={{ fontSize: size }}>{page.body.split("\n").filter(Boolean).map((p, i) => <p key={i} className="mb-3">{p}</p>)}</div>
+          {page.footnotes && <section aria-label={m.book.footnotes} className="book-text mt-6 whitespace-pre-wrap border-t border-line pt-3 text-soft" style={{ fontSize: Math.max(16, size - 4) }}>{page.footnotes}</section>}
+          <p className="mt-6 text-center text-soft">{place}</p>
+        </article>
+      )}
+      <nav className="flex items-center justify-between border-t border-line pt-3">
+        <button type="button" className="btn-line" disabled={seq <= 1} onClick={() => go(seq - 1)}><ArrowRight className="size-4" />{m.book.prev}</button>
+        <ReportDialog target={{ resourceId: book.id }} kinds={["text_error", "rights", "other"]} />
+        <button type="button" className="btn-line" disabled={seq >= last} onClick={() => go(seq + 1)}>{m.book.next}<ArrowLeft className="size-4" /></button>
+      </nav>
     </div>
   );
 }

@@ -2,7 +2,6 @@ slug: tabaqat-alfuqaha
 parent: fiqh
 title: طبقات الفقهاء
 sort: 75
-assistant_mode: explain_only
 source_pages:
 - 583
 - 583
@@ -10,6 +9,13 @@ stages:
 - number: 1
   title: طبقات الفقهاء
   source_page: 583
+  author_note: '١- طبقات الفقهاء للإمام الشيرازي.
+
+    ٢- طبقات الشافعية لابن هداية الله الحسيني.
+
+    ٣- طبقات الشافعية لعبد الله الشرقاوي.
+
+    ٤- طبقات الشافعية الكبرى لتاج الدين السبكي.'
   groups:
   - rule: all
     items:
@@ -51,7 +57,7 @@ resources:
   author: ابن هداية الله الحسيني
   madhhab: shafii
   rights: unknown
-  status: draft
+  status: published
   links: []
 - slug: tbqat-alshafaya-2
   kind: book

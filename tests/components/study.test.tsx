@@ -18,7 +18,7 @@ const button = (name: string | RegExp) => screen.getByRole("button", { name });
 
 describe("a science's page", () => {
   const board = (s = science([]), o: { selected?: number; signedIn?: boolean; progress?: Progress } = {}) =>
-    render(<ScienceBoard science={s} signedIn={o.signedIn ?? true} aiReady initial={o.progress ?? P()} selected={o.selected ?? null} />);
+    render(<ScienceBoard science={s} signedIn={o.signedIn ?? true} initial={o.progress ?? P()} selected={o.selected ?? null} />);
   const two = () => science([stage(1, [group([item()])], { goal: "هدف", authorNote: "توجيه", pending: 2 }), stage(2, [group([series()], { id: 6 })])], { summary: "ملخص" });
 
   it("starts at the first step and shows the stage's notes", async () => {
@@ -44,6 +44,42 @@ describe("a science's page", () => {
     expect(screen.getByText(new RegExp(m.science.recommended))).toBeTruthy();
     expect(screen.getByRole("link", { name: "باب" }).getAttribute("href")).toBe("?stage=3");
   });
+  it("numbers the steps as the book does, and flags the optional ones instead", () => {
+    const g = (id: number, title: string, o = {}) => group([item({ id, title, ...o })], { id });
+    board(science([stage(1, [g(1, "أول"), g(2, "زيادة", { role: "optional" }), g(3, "مرجع عند اللزوم", { role: "reference" }), g(4, "ثان")])]));
+    const rows = [...document.querySelectorAll("ol > li")].map((x) => x.textContent!);
+    expect(rows.map((x) => /^[١-٩]/.exec(x)?.[0] ?? null)).toEqual(["١", null, null, "٢"]);
+    expect(rows[1]).toContain(m.role.optional);
+    expect(rows[2]).toContain(m.role.reference);
+    expect(rows[0]).not.toContain(m.role.optional);
+  });
+  it("numbers a stage that is optional as a whole", () => {
+    board(science([stage(1, [1, 2].map((id) => group([item({ id, role: "optional" })], { id })))]));
+    expect([...document.querySelectorAll("ol > li")].map((x) => x.textContent![0])).toEqual(["١", "٢"]);
+    expect(screen.queryByText(m.role.optional)).toBeNull();
+  });
+  it("shows a title without a link, lets it be marked, and starts at what can be opened", async () => {
+    const none = item({ id: 4, title: "كتاب بلا رابط", access: "none" });
+    board(science([stage(1, [group([none]), group([item()], { id: 6 })])]));
+    expect(screen.queryByRole("link", { name: none.title })).toBeNull();
+    expect(screen.getByText(m.item.noLink)).toBeTruthy();
+    expect(screen.getByRole("link", { name: m.science.start }).getAttribute("href")).toBe("/learn/book/kitab?item=1");
+    fireEvent.click(button(new RegExp(none.title)));
+    await waitFor(() => expect(saved()).toEqual([{ type: "item", id: 4, done: true }]));
+  });
+  it("gives each part of a short series its own button", () => {
+    board(science([stage(1, [group([series()])])]));
+    const parts = screen.getAllByRole("link", { name: /^الجزء/ });
+    expect(parts.map((x) => x.getAttribute("href"))).toEqual(["/learn/lesson/21", "/learn/lesson/22"]);
+  });
+  it("prints the author's text paragraph by paragraph, before the steps: all of it open", () => {
+    const s = science([stage(1, [group([item()])], { authorNote: "١- فقرة أولى\nفقرة ثانية\n———\n(١) حاشية" })], { authorNote: "مقدمة العلم", field: { slug: "f", title: "المجال", authorNote: "مقدمة المجال" } });
+    board(s);
+    const box = screen.getByText(m.science.authorNote).closest("details")!;
+    expect([...box.querySelectorAll("p")].map((x) => x.textContent)).toEqual(["١- فقرة أولى", "فقرة ثانية", "(١) حاشية"]);
+    expect(box.compareDocumentPosition(document.querySelector("section ol")!) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    expect([...document.querySelectorAll("details")].map((x) => [x.open, x.textContent])).toEqual([[true, expect.stringContaining("مقدمة المجال")], [true, expect.stringContaining("مقدمة العلم")], [true, expect.stringContaining("فقرة أولى")]]);
+  });
   it("explains an extra-only stage, an empty stage and a science with nothing yet", () => {
     const extra = board(science([stage(1, [group([item({ role: "optional" })])])]));
     expect(screen.getByText(m.science.extraOnly)).toBeTruthy();
@@ -53,6 +89,10 @@ describe("a science's page", () => {
     empty.unmount();
     board(science([stage(1, [])]));
     expect(screen.getByText(m.home.soonNote)).toBeTruthy();
+  });
+  it("shows the note of a step", () => {
+    board(science([stage(1, [group([item()], { note: "ملاحظة تجريبية" })])]));
+    expect(screen.getByText("ملاحظة تجريبية")).toBeTruthy();
   });
   it("lets the learner choose, change and drop an alternative", async () => {
     const g = group([item({ id: 1, option: 1 }), item({ id: 2, option: 2, title: "البديل" })], { rule: "choose", chooseN: 1 });
@@ -84,7 +124,7 @@ describe("a science's page", () => {
 });
 
 describe("a book's page", () => {
-  const view = (b = book(), signedIn = true, progress = P()) => render(<BookView book={b} signedIn={signedIn} initial={progress} openAt={null} aiReady />);
+  const view = (b = book(), signedIn = true, progress = P()) => render(<BookView book={b} signedIn={signedIn} initial={progress} openAt={null} />);
   it("opens in a new tab with the agreed title, and is marked and unmarked", async () => {
     view(book({ edition: "الأولى", publisher: "دار", linkNote: "تنبيه" }));
     const open = screen.getByRole("link", { name: /^فتح الكتب/ });
@@ -143,7 +183,7 @@ describe("reading inside the app", () => {
     if (u.searchParams.has("label")) return u.searchParams.get("label") === "105" ? Response.json({ seq: 5 }) : Response.json({}, { status: 404 });
     return Response.json(url.includes("/pages") ? { pages: pages(Number(u.searchParams.get("from"))) } : {});
   }));
-  const open = (openAt: number | null = null, progress = P()) => render(<BookView book={text()} signedIn initial={progress} openAt={openAt} aiReady />);
+  const open = (openAt: number | null = null, progress = P()) => render(<BookView book={text()} signedIn initial={progress} openAt={openAt} />);
 
   it("turns pages, resizes the text and jumps to a printed page", async () => {
     open();
@@ -209,7 +249,7 @@ vi.mock("pdfjs-dist", () => ({
   }),
 }));
 describe("a permitted PDF", () => {
-  const open = () => render(<BookView book={book({ access: "pdf", pages: 2 })} signedIn initial={P()} openAt={null} aiReady />);
+  const open = () => render(<BookView book={book({ access: "pdf", pages: 2 })} signedIn initial={P()} openAt={null} />);
   it("turns pages and counts them", async () => {
     vi.useFakeTimers({ shouldAdvanceTime: true });
     open();
@@ -253,7 +293,7 @@ describe("a lesson's page", () => {
     serve((url) => (url.includes("/transcript") ? Response.json({ source: "faqieh", segments: [{ s: 0, e: 10, t: "سطر أول" }, { s: 10, e: 20, t: "سطر ثان" }] }) : Response.json({})));
   });
   const view = (o: { data?: ReturnType<typeof lesson>; signedIn?: boolean; progress?: Progress; startAt?: number } = {}) =>
-    render(<LessonView data={o.data ?? lesson()} signedIn={o.signedIn ?? true} initial={o.progress ?? P()} startAt={o.startAt ?? null} aiReady />);
+    render(<LessonView data={o.data ?? lesson()} signedIn={o.signedIn ?? true} initial={o.progress ?? P()} startAt={o.startAt ?? null} />);
   const ready = () => waitFor(() => expect(yt.opened).toBeGreaterThanOrEqual(0));
 
   it("is marked as finished and unmarked again", async () => {
@@ -332,9 +372,16 @@ describe("a lesson's page", () => {
     await user.click(screen.getByRole("tab", { name: m.lesson.transcript }));
     await user.click(await screen.findByRole("button", { name: /سطر ثان/ }));
     expect(yt.seeks).toEqual([10]);
-    await user.click(screen.getByRole("tab", { name: m.lesson.ask }));
-    expect(screen.getByRole("region", { name: m.assistant.name })).toBeTruthy();
-    expect(screen.queryByRole("tab", { name: "الملاحظات" })).toBeNull();
+    expect(screen.getAllByRole("tab").map((t) => t.textContent)).toEqual([m.lesson.transcript, m.lesson.lessons]);
+  });
+  it("opens nothing beside the video when there is no transcript and no series", async () => {
+    const one = view({ data: lesson({ transcript: false, lessons: [row(22)] }) });
+    await ready();
+    expect(screen.queryByRole("tablist")).toBeNull();
+    expect(calls.some((c) => c.url.includes("/transcript"))).toBe(false);
+    one.unmount();
+    view({ data: lesson({ transcript: false }) });
+    expect(screen.getAllByRole("tab").map((t) => t.textContent)).toEqual([m.lesson.lessons]);
   });
   it("moves between available lessons and lists them all", async () => {
     view({ progress: P({ lessons: { 21: { watched: [], position: 0, done: true, at: 1 } } }) });
@@ -380,7 +427,7 @@ describe("loading YouTube", () => {
 it("home offers the last place, the account's before this browser's", () => {
   const { container, rerender } = render(<ContinueCard server={null} />);
   expect(container.innerHTML).toBe("");
-  render(<BookView book={book()} signedIn={false} initial={P()} openAt={null} aiReady />).unmount();
+  render(<BookView book={book()} signedIn={false} initial={P()} openAt={null} />).unmount();
   rerender(<ContinueCard server={null} />);
   expect(screen.getByRole("link").getAttribute("href")).toBe("/learn/book/kitab?item=1");
   rerender(<ContinueCard server={{ href: "/learn/lesson/1", title: "درس", sub: "" }} />);

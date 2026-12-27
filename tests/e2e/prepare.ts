@@ -1,4 +1,4 @@
-/** Builds a separate database for browser tests: the real curriculum plus clearly fake text to read and ask about. */
+/** Builds a separate database for browser tests: the real curriculum plus clearly fake text to read. */
 import { rmSync } from "node:fs";
 import { openLocal } from "@/lib/db/local";
 
@@ -17,7 +17,6 @@ async function main() {
     await db.query("insert into book_sections (resource_id, title, seq, sort) values ($1,'الباب التجريبي الأول',1,1), ($1,'الباب التجريبي الثاني',7,2)", [id]);
   };
   await book(process.env.E2E_BOOK!, "الزعفران");
-  await book(process.env.E2E_FIQH!, "القرنفل");
   const l = await one<{ id: number }>("select l.id from lessons l join resources r on r.id = l.resource_id join items i on i.resource_id = r.id order by i.id, l.number limit 1");
   for (let i = 0; i < 30; i++) await db.query("insert into transcript_segments (lesson_id, idx, start_s, end_s, content) values ($1,$2,$3,$4,$5)", [l.id, i, i * 10, i * 10 + 10, `سطر تجريبي رقم ${i}`]);
   await db.query("update lessons set text_from = 'faqieh', duration_s = 300 where id = $1", [l.id]);

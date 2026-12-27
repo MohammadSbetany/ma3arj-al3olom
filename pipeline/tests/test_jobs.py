@@ -8,7 +8,7 @@ import httpx
 import pytest
 
 from pipeline import __main__ as cli
-from pipeline import asr, books, common, curriculum, faqieh, index, quran, youtube
+from pipeline import asr, books, common, curriculum, faqieh, index, youtube
 
 T = "نص تجريبي"
 
@@ -250,22 +250,6 @@ def test_local_transcripts(monkeypatch, tmp_path, use):
     assert asr.parse_json('[{"start_time":1,"end_time":2,"content":"x"}]')[0]["content"] == "x"
 
 
-def test_quran_needs_the_whole_file(monkeypatch, tmp_path, use):
-    monkeypatch.setattr(quran, "CONTENT", tmp_path)
-    db = use(quran, Db())
-    with pytest.raises(SystemExit, match="tanzil"):
-        quran.run()
-    f = tmp_path / "source" / "quran-simple-clean.txt"
-    f.parent.mkdir()
-    f.write_text("1|1|x\n")
-    with pytest.raises(SystemExit, match="found 1"):
-        quran.run()
-    assert not db.log
-    f.write_text("1|1|x\n" * 6236)
-    quran.run()
-    assert len(db.did("insert into quran_ayat")[0]) == 6236
-
-
 # ---------- books ----------
 
 PAGES = {"pages": [{"seq": 1, "body": "أ"}, {"seq": 2, "body": "ب"}],
@@ -371,43 +355,3 @@ def test_chunk_joins_lessons_and_pages(use):
     rows = db.did("insert into chunks")
     assert [(r[1], r[4], r[8]) for r in rows] == [(9, None, "درس"), (None, 1, "باب")]
     assert len(db.did("delete from chunks")[0][1]) == 2
-
-
-REAL_CLIENT = httpx.Client
-
-
-def client(monkeypatch, replies):
-    monkeypatch.setattr(index.httpx, "Client", lambda **kw: REAL_CLIENT(transport=httpx.MockTransport(lambda _: replies.pop(0) if len(replies) > 1 else replies[0])))
-
-
-def test_embed_asks_before_spending(monkeypatch, use):
-    monkeypatch.setenv("GEMINI_API_KEY", "k")
-    monkeypatch.delenv("CONFIRM", raising=False)
-    batches = [[(1, "كتاب", "باب", "نص")]]
-    db = use(index, Db(**{"select count(*)": [(1, 30)], "select c.id": lambda _: batches.pop(0) if batches else []}))
-    with pytest.raises(SystemExit, match="Nothing was sent"):
-        index.run_embed()
-    monkeypatch.setenv("CONFIRM", "yes")
-    good = httpx.Response(200, json={"embeddings": [{"values": [0.0] * index.DIMS}]})
-    client(monkeypatch, [httpx.Response(429), good])
-    index.run_embed()
-    assert db.did("update chunks set embedding")[0][0][1:] == (index.MODEL, 1)
-    batches[:] = [[(1, "كتاب", "", "نص")]]
-    client(monkeypatch, [httpx.Response(200, json={"embeddings": []})])
-    with pytest.raises(SystemExit, match="unexpected number"):
-        index.run_embed()
-
-
-def test_retrieval_check(monkeypatch, tmp_path, use, capsys):
-    monkeypatch.setenv("GEMINI_API_KEY", "k")
-    monkeypatch.setattr(common, "ROOT", tmp_path)
-    (tmp_path / "evals").mkdir()
-    f = tmp_path / "evals/questions.yaml"
-    f.write_text("questions: []")
-    with pytest.raises(SystemExit, match="no approved"):
-        index.run_eval()
-    f.write_text("questions:\n- {question: a, expect_resource: good, status: approved}\n- {question: b, expect_resource: bad, status: approved}\n")
-    client(monkeypatch, [httpx.Response(200, json={"embedding": {"values": [0.1]}})])
-    use(index, Db(**{"search chunks": [("good",)]}))
-    index.run_eval()
-    assert "1/2 = 50%" in capsys.readouterr().out

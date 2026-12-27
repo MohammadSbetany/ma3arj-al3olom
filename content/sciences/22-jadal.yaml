@@ -2,7 +2,6 @@ slug: jadal
 parent: usul-alfiqh
 title: علم الجدل
 sort: 18
-assistant_mode: topic
 source_pages:
 - 478
 - 478
@@ -10,6 +9,21 @@ stages:
 - number: 1
   title: علم الجدل
   source_page: 478
+  author_note: '١- علم الجدل والمناظرة للدكتور سعد الشثري.
+
+    ٢- تاريخ الجدل لمحمد أبو زهرة.
+
+    ٣- المعونة في الجدل للإمام الشيرازي.
+
+    ٤- الملخص في الجدل للإمام الشيرازي.
+
+    ٥- المنهاج في ترتيب الحجاج لأبي الوليد الباجي.
+
+    ٦- الكافية في الجدل للإمام الجويني.
+
+    ٧- عَلَم الجذل في علم الجدل للإمام نجم الدين الطوفي الحنبلي.
+
+    ٨- شرح الفصول في علم الجدل للإمام النسفي الحنفي، تحقيق: شريفة الحوشاني.'
   groups:
   - rule: all
     items:
@@ -35,7 +49,9 @@ stages:
       resource: almlkhs-fy-aljdl
       role: core
       source_text: ٤- الملخص في الجدل للإمام الشيرازي. المنهاج في ترتيب الحجاج لأبي الوليد الباجي.
-    - option: 2
+  - rule: all
+    items:
+    - option: 1
       resource: almnhaj-fy-trtyb-alhjaj
       role: core
       source_text: ٤- الملخص في الجدل للإمام الشيرازي. المنهاج في ترتيب الحجاج لأبي الوليد الباجي.
@@ -63,7 +79,7 @@ resources:
   title: علم الجدل والمناظرة
   author: سعد الشثري
   rights: unknown
-  status: draft
+  status: published
   links: []
 - slug: tarykh-aljdl
   kind: book

@@ -6,7 +6,7 @@ import { allow, bad, clientIp, toId } from "@/lib/http";
 export async function GET(req: Request, { params }: { params: Promise<{ id: string }> }) {
   const id = toId((await params).id);
   if (!id) return bad(404, "not_found");
-  if (!allow(`tr:${await clientIp()}`, 120)) return bad(429, "slow_down");
+  if (!allow(`tr:${await clientIp()}`, 600)) return bad(429, "slow_down");
   const user = await getUser();
   // visible to this visitor, and from a resource whose rights allow showing text
   const [l] = await asVisitor(user?.id ?? null, (q) =>

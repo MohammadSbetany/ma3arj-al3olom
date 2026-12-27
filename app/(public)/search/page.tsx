@@ -1,5 +1,4 @@
-import Link from "next/link";
-import { getUser } from "@/lib/auth";
+import Link from "@/components/link";
 import { fmt, m } from "@/lib/i18n";
 import { searchAll, type Hit } from "@/lib/search";
 
@@ -8,7 +7,7 @@ export const metadata = { title: m.search.title };
 export default async function SearchPage({ searchParams }: { searchParams: Promise<{ q?: string | string[] }> }) {
   const raw = (await searchParams).q;
   const q = (Array.isArray(raw) ? raw[0] : raw)?.trim() ?? "";
-  const r = q.length > 1 ? await searchAll((await getUser())?.id ?? null, q) : null;
+  const r = q.length > 1 ? await searchAll(q) : null;
   const groups = r ? ([["sciences", r.sciences], ["books", r.books], ["lessons", r.lessons], ["texts", r.texts]] as const).filter(([, h]) => h.length) : [];
   return (
     <div className="wrap max-w-3xl py-8">

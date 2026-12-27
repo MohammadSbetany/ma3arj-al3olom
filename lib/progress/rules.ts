@@ -52,7 +52,9 @@ export type Progress = {
 };
 export const emptyProgress = (): Progress => ({ lessons: {}, books: {}, items: {}, choices: {} });
 
-const countable = (i: Item) => i.role !== "optional" && i.role !== "reference";
+/** Optional works and works to consult when needed: shown and flagged, never required. */
+export const isExtra = (i: { role: Role }) => i.role === "optional" || i.role === "reference";
+const countable = (i: Item) => !isExtra(i);
 const avg = (xs: number[]) => xs.reduce((a, b) => a + b, 0) / xs.length;
 
 export function lessonProgress(l: LessonInfo, p: Progress): number {
@@ -117,8 +119,8 @@ export function scienceProgress(stages: Stage[], p: Progress): number | null {
   return v.length ? avg(v) : null;
 }
 
-/** First unfinished required item in stage order, respecting the learner's chosen options. */
-export function nextItem(stages: Stage[], p: Progress): { stage: Stage; group: Group; item: Item } | null {
+/** First unfinished required item in stage order, respecting the learner's chosen options. `can` leaves out items that cannot be opened. */
+export function nextItem(stages: Stage[], p: Progress, can: (i: Item) => boolean = () => true): { stage: Stage; group: Group; item: Item } | null {
   for (const stage of stages) {
     for (const group of stage.groups) {
       const by = options(group);
@@ -130,7 +132,7 @@ export function nextItem(stages: Stage[], p: Progress): { stage: Stage; group: G
         const started = open.filter((o) => value(o) > 0).sort((a, b) => value(b) - value(a));
         open = chosen.length ? chosen : [...started, ...open.filter((o) => !started.includes(o))].slice(0, n);
       }
-      for (const o of open) for (const item of by.get(o)!) if (itemProgress(item, p) < 1) return { stage, group, item };
+      for (const o of open) for (const item of by.get(o)!) if (itemProgress(item, p) < 1 && can(item)) return { stage, group, item };
     }
   }
   return null;

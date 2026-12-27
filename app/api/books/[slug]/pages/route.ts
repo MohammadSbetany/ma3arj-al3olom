@@ -5,7 +5,7 @@ import { asService } from "@/lib/db";
 import { allow, bad, clientIp } from "@/lib/http";
 
 export async function GET(req: Request, { params }: { params: Promise<{ slug: string }> }) {
-  if (!allow(`pages:${await clientIp()}`, 120)) return bad(429, "slow_down");
+  if (!allow(`pages:${await clientIp()}`, 600)) return bad(429, "slow_down");
   const { slug } = await params;
   const u = new URL(req.url).searchParams;
   const book = await hostedBook(decodeURIComponent(slug), (await getUser())?.id ?? null);

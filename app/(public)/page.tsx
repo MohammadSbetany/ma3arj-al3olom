@@ -1,4 +1,5 @@
-import Link from "next/link";
+import Link from "@/components/link";
+import { AuthorIntro } from "@/components/author-text";
 import { ContinueCard } from "@/components/continue-card";
 import { Stairs } from "@/components/stairs";
 import { getUser } from "@/lib/auth";
@@ -10,7 +11,7 @@ import { lastPlace } from "@/lib/last";
 export default async function Home() {
   const user = await getUser();
   const [roots, last, mine] = await Promise.all([
-    getHome(user?.id ?? null),
+    getHome(),
     user ? lastPlace(user.id) : null,
     user ? enrolledProgress(user.id) : new Map<number, ScienceProgress>(),
   ]);
@@ -27,6 +28,7 @@ export default async function Home() {
       {roots.map((root) => (
         <section key={root.slug} aria-labelledby={root.slug} className="pb-10">
           <h2 id={root.slug} className="border-b-2 border-ink pb-2 text-xl font-bold">{root.title}</h2>
+          {root.authorNote && <AuthorIntro title={root.title} text={root.authorNote} open={false} />}
           {root.fields.map((f) => (
             <div key={f.slug} id={f.slug} className="grid gap-x-8 gap-y-3 border-b border-line py-6 lg:grid-cols-[13rem_1fr]">
               <div>

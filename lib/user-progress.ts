@@ -26,39 +26,63 @@ export async function loadProgress(user: string | null, scienceId?: number): Pro
   return p;
 }
 
-const visibleLesson = `select 1 from lessons where id = $1`;
+type Ranges = [number, number][];
+export type Entry =
+  | { type: "lesson"; id: number; position: number; watched: Ranges; done: boolean; at: number }
+  | { type: "undo"; id: number; position: number; watched: Ranges; at: number }
+  | { type: "book"; id: number; last: number; read: Ranges; at: number }
+  | { type: "item"; id: number; done: boolean }
+  | { type: "choice"; id: number; options: number[] }
+  | { type: "enroll"; id: number };
 
-/** Writes through the database functions that merge, after checking the visitor may see the item. */
-export async function saveLesson(user: string, id: number, s: { position: number; watched: [number, number][]; done: boolean; at: number }) {
-  const [ok] = await asVisitor(user, (q) => q(visibleLesson, [id]));
-  if (!ok) return false;
-  await asService((q) => q("select save_lesson_progress($1, $2, $3, $4::int4multirange, $5, $6)",
-    [user, id, Math.floor(s.position), format(s.watched), s.done, when(s.at)]));
-  return true;
+/**
+ * Saves a list in two transactions, however long it is: first as the learner, whose own permissions decide what exists,
+ * then through the database functions that merge. Returns how many entries were accepted.
+ */
+export async function saveEntries(user: string, entries: Entry[]): Promise<number> {
+  const ids = (type: Entry["type"]) => entries.filter((e) => e.type === type).map((e) => e.id);
+  let saved = 0;
+  const seen = await asVisitor(user, async (q) => {
+    const visible = async (sql: string, xs: number[]) => new Set(xs.length ? (await q<{ id: number }>(sql, [xs])).map((r) => r.id) : []);
+    const lessons = await visible("select id from lessons where id = any($1::bigint[])", ids("lesson"));
+    const books = await visible("select id from resources where id = any($1::bigint[]) and page_count > 0", ids("book"));
+    for (const e of entries) {
+      if (e.type === "item") await setItem(q, user, e.id, e.done);
+      else if (e.type === "choice") await setChoice(q, user, e.id, e.options);
+      else if (e.type === "enroll")
+        await q(`insert into enrollments (user_id, science_id) select $1, id from sciences where id = $2
+                 on conflict (user_id, science_id) do update set last_opened_at = now()`, [user, e.id]);
+      else continue;
+      saved++;
+    }
+    return { lessons, books };
+  });
+  const rest = entries.filter((e) => (e.type === "lesson" && seen.lessons.has(e.id)) || (e.type === "book" && seen.books.has(e.id)) || e.type === "undo");
+  if (rest.length)
+    await asService(async (q) => {
+      for (const e of rest) {
+        if (e.type === "lesson")
+          await q("select save_lesson_progress($1, $2, $3, $4::int4multirange, $5, $6)", [user, e.id, Math.floor(e.position), format(e.watched), e.done, when(e.at)]);
+        else if (e.type === "book") await q("select save_book_progress($1, $2, $3, $4::int4multirange, $5)", [user, e.id, e.last, format(e.read), when(e.at)]);
+        // takes back "finished": what stays watched can only shrink here, and saving a lesson can only add to it
+        else if (e.type === "undo") {
+          const rows = await q(`update lesson_progress set completed_at = null, watched = watched * $3::int4multirange, position_s = $4, updated_at = now()
+            where user_id = $1 and lesson_id = $2 returning lesson_id`, [user, e.id, format(e.watched), Math.floor(e.position)]);
+          if (!rows.length) continue;
+        }
+        saved++;
+      }
+    });
+  return saved;
 }
 
-/** Takes back "finished". What stays watched can only shrink here; saving a lesson can only add to it. */
-export async function undoLesson(user: string, id: number, s: { position: number; watched: [number, number][] }) {
-  const rows = await asService((q) => q(
-    `update lesson_progress set completed_at = null, watched = watched * $3::int4multirange, position_s = $4, updated_at = now()
-     where user_id = $1 and lesson_id = $2 returning lesson_id`, [user, id, format(s.watched), Math.floor(s.position)]));
-  return rows.length > 0;
-}
-
-export async function saveBook(user: string, id: number, s: { last: number; read: [number, number][]; at: number }) {
-  const [ok] = await asVisitor(user, (q) => q("select 1 from resources where id = $1", [id]));
-  if (!ok) return false;
-  await asService((q) => q("select save_book_progress($1, $2, $3, $4::int4multirange, $5)", [user, id, s.last, format(s.read), when(s.at)]));
-  return true;
-}
-
-export async function setItem(q: Query, user: string, id: number, done: boolean) {
+async function setItem(q: Query, user: string, id: number, done: boolean) {
   if (done)
     await q("insert into item_completions (user_id, item_id) select $1, id from items where id = $2 on conflict do nothing", [user, id]);
   else await q("delete from item_completions where user_id = $1 and item_id = $2", [user, id]);
 }
 
-export async function setChoice(q: Query, user: string, group: number, options: number[]) {
+async function setChoice(q: Query, user: string, group: number, options: number[]) {
   await q("delete from option_choices where user_id = $1 and group_id = $2", [user, group]);
   for (const o of options.slice(0, 20))
     await q(`insert into option_choices (user_id, group_id, option_no) select $1, $2, $3

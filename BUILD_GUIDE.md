@@ -18,6 +18,8 @@ Version 4.0, 18 December 2026. Owner: Mohammad.
 - The Shafi'i content is shown (migration `0005`).
 - Login is with Google only. The first login asks for a name. Browsing and studying work as a guest.
 - Removed: dashboard, notes and bookmarks, past conversations, admin pages, data export, and the sources, privacy and terms pages. Owner tasks are done with the SQL in `SETUP.md`.
+- The study assistant was removed with everything that belonged to it (migration `0006`). Sections about it, its keys, costs, sources and evaluation no longer apply.
+- The author's texts on a science's page are open and can be closed. A transcript is shown only when a lesson has one.
 - A book we may not host opens its file directly in a new tab, or downloads it, with one button per volume.
 - `STATUS.md` says what is built, tested and still waiting.
 

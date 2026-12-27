@@ -2,7 +2,6 @@ slug: dalala
 parent: arabiyya
 title: الدلالة اللغوية
 sort: 8
-assistant_mode: topic
 source_pages:
 - 457
 - 458
@@ -10,6 +9,19 @@ stages:
 - number: 1
   title: الدلالة اللغوية
   source_page: 457
+  author_note: '١- علم الدلالة لفايز الداية أو لأحمد مختار عمر أو لفريد حيدر، ويمكن حضور بعض المحاضرات أو الدورات عبر اليوتيوب التي تكلمت عن علم الدلالة.
+
+    ٢- مقدمة في علمي الدلالة والتخاطب لمحمد محمد يونس علي.
+
+    ٣- المعنى اللغوي لمحمد حسن جبل.
+
+    ٤- التطور اللغوي لرمضان عبد الوهاب.
+
+    ٥- المعجم العربي.. نشأته وتطوره للدكتور حسين نصار.
+
+    ٦- الظاهرة الدلالية لصلاح الدين زرال.
+
+    ٧- فهم الفهم لعادل مصطفى.'
   groups:
   - rule: choose
     choose_n: 1
@@ -76,14 +88,14 @@ resources:
   title: علم الدلالة
   author: أحمد مختار عمر
   rights: unknown
-  status: draft
+  status: published
   links: []
 - slug: alm-aldlala-2
   kind: book
   title: علم الدلالة
   author: فريد حيدر
   rights: unknown
-  status: draft
+  status: published
   links: []
 - slug: mqdma-fy-almy-aldlala-waltkhatb
   kind: book
@@ -98,26 +110,26 @@ resources:
   title: المعنى اللغوي
   author: محمد حسن جبل
   rights: unknown
-  status: draft
+  status: published
   links: []
 - slug: alttwr-allghwy
   kind: book
   title: التطور اللغوي
   author: رمضان عبد التواب
   rights: unknown
-  status: draft
+  status: published
   links: []
 - slug: alzahra-aldlalya
   kind: book
   title: الظاهرة الدلالية
   author: صلاح الدين زرال
   rights: unknown
-  status: draft
+  status: published
   links: []
 - slug: fhm-alfhm
   kind: book
   title: فهم الفهم
   author: عادل مصطفى
   rights: unknown
-  status: draft
+  status: published
   links: []

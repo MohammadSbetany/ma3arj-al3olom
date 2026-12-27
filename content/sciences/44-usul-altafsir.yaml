@@ -2,7 +2,6 @@ slug: usul-altafsir
 parent: tafsir
 title: أصول التفسير وقواعده
 sort: 37
-assistant_mode: topic
 source_pages:
 - 517
 - 518
@@ -10,16 +9,21 @@ stages:
 - number: 1
   title: المرحلة الأولى
   source_page: 517
+  author_note: '١- شرح مقدمة في أصول التفسير لابن تيمية للدكتور مساعد الطيار، ويمكن أن يقرأ قبلها شرح الشيخ ابن عثيمين.
+
+    ٢- شرح أصول في التفسير لابن عثيمين، وهو شرحٌ لمتنٍ من وضع الشيخ نفسه.'
   groups:
+  - rule: all
+    items:
+    - option: 1
+      resource: shrh-mqdma-altfsyr
+      role: optional
+      source_text: -١- شرح مقدمة في أصول التفسير لابن تيمية للدكتور مساعد الطيار، ويمكن أن يقرأ قبلها شرح الشيخ ابن عثيمين.
   - rule: all
     items:
     - option: 1
       resource: shrh-mqdma-fy-aswl-altfsyr-labn-tymya
       role: core
-      source_text: -١- شرح مقدمة في أصول التفسير لابن تيمية للدكتور مساعد الطيار، ويمكن أن يقرأ قبلها شرح الشيخ ابن عثيمين.
-    - option: 2
-      resource: shrh-mqdma-altfsyr
-      role: optional
       source_text: -١- شرح مقدمة في أصول التفسير لابن تيمية للدكتور مساعد الطيار، ويمكن أن يقرأ قبلها شرح الشيخ ابن عثيمين.
   - rule: all
     items:
@@ -30,6 +34,11 @@ stages:
 - number: 2
   title: المرحلة الثانية
   source_page: 517
+  author_note: '١- التحرير في أصول التفسير للدكتور مساعد الطيار، ويمكن سماع تعليقه الصوتي على كتاب «الفوز الكبير في أصول التفسير» للإمام ولي الله الدهلوي، ويقع في ستة دروس.
+
+    ٢- اختلاف المفسرين.. أسبابه وآثاره للدكتور سعود الفنيسان.
+
+    ٣- شرح القواعد الحسان في تفسير القرآن للسعدي للشيخ ابن عثيمين.'
   groups:
   - rule: all
     items:
@@ -37,9 +46,11 @@ stages:
       resource: althryr-fy-aswl-altfsyr
       role: core
       source_text: ١- التحرير في أصول التفسير للدكتور مساعد الطيار، ويمكن سماع تعليقه الصوتي على كتاب الفوز الكبير في أصول التفسير للإمام ولي الله الدهلوي، ويقع في ستة دروس.
-    - option: 2
+  - rule: all
+    items:
+    - option: 1
       resource: altalyq-ala-alfwz-alkbyr-fy-aswl-altfsyr
-      role: parallel
+      role: optional
       note: 6 دروس
       source_text: ١- التحرير في أصول التفسير للدكتور مساعد الطيار، ويمكن سماع تعليقه الصوتي على كتاب الفوز الكبير في أصول التفسير للإمام ولي الله الدهلوي، ويقع في ستة دروس.
   - rule: all
@@ -57,6 +68,11 @@ stages:
 - number: 3
   title: المرحلة الثالثة
   source_page: 517
+  author_note: '١- قواعد الترجيح بين المفسرين للدكتور حسين الحربي، وقد اختصره اختصارًا لعله يغني عن الأصل. ط. دار ابن الجوزي، وهو كتابٌ نفيس.
+
+    ٢- قواعد التفسير.. جمعًا ودراسة للشيخ خالد السبت. ط. دار البن القيم ودار ابن عفان.
+
+    ٣- أصول التفسير وقواعده للشيخ خالد العك، وللشيخ عنايةٌ بالدلالات الأصولية، وما قبله يغني عنه، ولا يخلو كتابٌ من فائدة.'
   groups:
   - rule: choose
     choose_n: 1
@@ -79,7 +95,7 @@ stages:
     items:
     - option: 1
       resource: aswl-altfsyr-wqwaadh
-      role: core
+      role: optional
       source_text: ٣- أصول التفسير وقواعده للشيخ خالد العك، وللشيخ عناية بالدلالات الأصولية، وما قبله يغني عنه، ولا يخلو كتاب من فائدة.
 resources:
 - slug: shrh-mqdma-fy-aswl-altfsyr-labn-tymya
@@ -121,7 +137,7 @@ resources:
   title: التعليق على الفوز الكبير في أصول التفسير
   speaker: مساعد الطيار
   rights: embed_only
-  status: draft
+  status: published
   youtube_videos: []
 - slug: akhtlaf-almfsryn-asbabh-watharh
   kind: book

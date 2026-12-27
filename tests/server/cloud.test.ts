@@ -9,7 +9,7 @@ import { request } from "../request";
 const ID = "11111111-1111-4111-8111-111111111111";
 type Result = { error: object | null };
 const auth = {
-  getUser: vi.fn(async () => ({ data: { user: { id: ID } as { id: string } | null } })),
+  getClaims: vi.fn(async () => ({ data: { claims: { sub: ID } } as { claims: { sub: string } } | null })),
   signInWithOAuth: vi.fn<(o: object) => Promise<Result & { data: { url: string | null } }>>(async () => ({ data: { url: "https://accounts.google.com/x" }, error: null })),
   exchangeCodeForSession: vi.fn<(code: string) => Promise<Result>>(async () => ({ error: null })), signOut: vi.fn(async () => {}),
   admin: { deleteUser: vi.fn<(id: string) => Promise<Result>>(async () => ({ error: null })) },
@@ -63,8 +63,25 @@ describe("Postgres over the network", () => {
     const { getUser, localAccount } = await import("@/lib/auth");
     expect(await getUser()).toEqual({ id: ID, name: "سحابي" });
     await expect(localAccount("x")).rejects.toThrow("disabled");
-    auth.getUser.mockResolvedValueOnce({ data: { user: null } });
+    auth.getClaims.mockResolvedValueOnce({ data: null });
     expect(await getUser()).toBeNull();
+    // the pass is still valid for a while after an account is deleted, but the account is not there any more
+    auth.getClaims.mockResolvedValueOnce({ data: { claims: { sub: "22222222-2222-4222-8222-222222222222" } } });
+    expect(await getUser()).toBeNull();
+  });
+  it("encrypts the way to another machine, and checks its certificate when given", async () => {
+    const pools: { ssl?: unknown; max: number }[] = [];
+    vi.doMock("pg", () => ({ default: { types: { setTypeParser() {} }, Pool: class { constructor(o: { max: number }) { pools.push(o); } on() {} } } }));
+    const open = async (env: Record<string, string>) => {
+      for (const [k, v] of Object.entries(env)) vi.stubEnv(k, v);
+      vi.resetModules();
+      await (await import("@/lib/db/remote")).openRemote();
+      return pools.at(-1)!;
+    };
+    expect(await open({ DATABASE_URL: "postgres://u:p@db.example:6543/postgres" })).toMatchObject({ max: 5, ssl: { rejectUnauthorized: false } });
+    expect(await open({ DATABASE_CA_CERT: "a\\nb", DATABASE_POOL: "8" })).toMatchObject({ max: 8, ssl: { ca: "a\nb" } });
+    expect((await open({ DATABASE_URL: "postgres://u:p@127.0.0.1:5432/x" })).ssl).toBeUndefined();
+    vi.doUnmock("pg");
   });
 });
 
@@ -88,7 +105,7 @@ describe("signing in with Supabase", () => {
     expect(await to("?code=1")).toBe("https://app.test/login?failed=1");
   });
   it("shows only Google on the login page", async () => {
-    auth.getUser.mockResolvedValueOnce({ data: { user: null } });
+    auth.getClaims.mockResolvedValueOnce({ data: null });
     const { default: Login } = await import("@/app/(public)/login/page");
     const { renderToStaticMarkup } = await import("react-dom/server");
     const h = renderToStaticMarkup(await Login({ searchParams: Promise.resolve({}) }));
@@ -125,9 +142,9 @@ describe("the security policy on every response", () => {
     expect(csp).toContain("frame-ancestors 'none'");
     expect(csp).toMatch(/script-src 'self' 'nonce-[^']+' 'strict-dynamic'/);
     expect(jar.getAll()).toEqual([{ name: "a", value: "1" }]);
-    auth.getUser.mockImplementationOnce(async () => {
+    auth.getClaims.mockImplementationOnce(async () => {
       jar.setAll([{ name: "s", value: "2", options: { path: "/" } }]);
-      return { data: { user: null } };
+      return { data: null };
     });
     expect((await visit()).cookies.get("s")?.value).toBe("2");
   });
