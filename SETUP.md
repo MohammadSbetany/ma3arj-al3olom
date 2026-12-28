@@ -29,12 +29,12 @@ Google is the only way to log in. Create the keys once; they work on your comput
 That is all you need on your computer. The rest of this section is for going online.
 
 1. Create a project at supabase.com, in a region near your students.
-2. From **Project Settings**, copy into `.env.local`: the project URL, the anon (publishable) key, the service role (secret) key, and the connection string in **transaction pooler** mode as `DATABASE_URL`.
-3. Create the tables and load the content:
+   The app does not use Supabase's **Data API**: turn it off.
+2. Copy into a new file `.env.online` (git ignores it): the project URL as `NEXT_PUBLIC_SUPABASE_URL`, the publishable key as `NEXT_PUBLIC_SUPABASE_ANON_KEY`, the secret key as `SUPABASE_SERVICE_ROLE_KEY`, the connection string in **transaction pooler** mode as `DATABASE_URL`, and your address in `ADMIN_EMAILS`. Do not put them in `.env.local`: `pnpm dev` would then work on the online data.
+3. Create the tables and load the content. The first command uses port 5432 of the same address (session mode):
    ```sh
-   npx supabase login
-   npx supabase link
-   npx supabase db push
+   set -a; . ./.env.online; set +a
+   npx supabase@latest db push --remote="${DATABASE_URL/:6543/:5432}"
    cd pipeline && uv sync && uv run pipeline import
    ```
    (`uv` comes from https://docs.astral.sh/uv.)
@@ -43,13 +43,13 @@ That is all you need on your computer. The rest of this section is for going onl
 
 ## 3. Vercel (hosting)
 
-Import the GitHub repository at vercel.com, add every variable from `.env.local` under Environment Variables, and deploy. The built-in local database is switched off there, so step 2 comes first.
+Import the GitHub repository at vercel.com, add every variable from `.env.online` under Environment Variables, and deploy. The built-in local database is switched off there, so step 2 comes first. `vercel.json` says that this is one Next.js app; without it, Vercel takes the `pipeline` folder for a second one.
 
 ### For 1,000 learners at the same time
 
 The app is ready for it (measurements in `STATUS.md`). These choices are made outside the code:
 
-1. **Same region.** Under Vercel **Settings > Functions**, pick the region next to your Supabase project. Every page asks the database, so distance is felt on each click.
+1. **Same region.** `vercel.json` puts the app in Frankfurt (`fra1`), next to the Supabase project. If the database is elsewhere, change it there. Every page asks the database, so distance is felt on each click.
 2. **Transaction pooler.** `DATABASE_URL` must be the pooler address (port 6543), not the direct one. Each server keeps up to `DATABASE_POOL` connections (5 unless you change it); the pooler shares them out.
 3. **Signing keys.** In Supabase **Authentication > JWT Keys**, use asymmetric keys (new projects have them). The app then checks a learner's session by itself. With the old shared secret it must ask the login server at every page.
 4. **Plans.** Free plans are for trying out: they pause, and they limit traffic and database size. Compare the current limits on both pricing pages before the launch. The book's PDF is in Google Drive and uses none of this traffic; Drive may pause a file for a while when very many people download it at once.
@@ -85,13 +85,13 @@ Then build the index for the search page: `uv run pipeline chunk`.
 ## Everyday work
 
 - **Change a science:** edit its file in `content/sciences/`, then `pnpm seed`. Locally, the change appears at the next start. Online, run `pipeline import`.
-- **Update an online copy after new migrations** (such as `0006`, which removes the assistant's tables): `npx supabase db push`, then `cd pipeline && uv run pipeline import`.
+- **Update an online copy after new migrations** (such as `0006`, which removes the assistant's tables): the commands of section 2, step 3.
 - **Hide the Shafi'i content again:** see Owner tasks.
 - **Start the local database from zero:** `pnpm db:reset`.
 
 ## Owner tasks
 
-**Learners' reports:** put your Google address in `ADMIN_EMAILS` (in `.env.local` on your computer, and in the host's settings online), then log in with it. A bar with the open reports appears under the header, for you only. «تم» closes a report.
+**Learners' reports:** put your Google address in `ADMIN_EMAILS` (in `.env.local` on your computer, and in `.env.online` and the host's settings online), then log in with it. A bar with the open reports appears under the header, for you only. «تم» closes a report.
 
 There are no admin pages. For the rest, run these in the Supabase SQL editor, one at a time.
 
