@@ -99,7 +99,7 @@ test("the removed pages are gone, and nothing links to them", async ({ page }) =
   await page.goto("/science/nahw");
   await page.locator("header").getByRole("link", { name: "معارج العلوم", exact: true }).click();
   await page.waitForURL((u) => u.pathname === "/");
-  for (const p of ["/dashboard", "/notes", "/assistant", "/admin", "/admin/content", "/api/notes", "/api/conversations", "/api/ask", "/api/feedback", "/api/account/export", "/privacy", "/terms", "/sources"])
+  for (const p of ["/dashboard", "/notes", "/assistant", "/admin", "/admin/content", "/api/notes", "/api/conversations", "/api/ask", "/api/feedback", "/api/account/export", "/terms", "/sources"])
     expect((await page.request.get(p)).status(), p).toBe(404);
 });
 

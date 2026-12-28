@@ -4,7 +4,7 @@ An Arabic, right-to-left web app for studying the Islamic sciences step by step.
 
 The order, the choice of books and the author's notes come from the book «معارج العلوم من الأمية إلى الإمامة» by محمد بن محمد الأسطل (first edition, 2020).
 
-**Status:** version 0.1, built and tested on one computer, not online yet. `STATUS.md` lists what is left before the public launch.
+**Status:** version 0.1, online at <https://maarijaluloom.vercel.app> since 28 December 2026. `STATUS.md` lists what is left before the public launch.
 
 ## What is in it
 

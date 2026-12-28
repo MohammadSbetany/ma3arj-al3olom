@@ -16,7 +16,9 @@ const open = () => one<{ n: number }>("select count(*)::int n from reports where
 describe("the owner's bar of reports", () => {
   it("shows the open reports to the owner alone, and only the owner can close one", async () => {
     await signIn("malik");
-    expect(await page()).not.toContain(m.reports.show);
+    const quiet = await page();
+    expect(quiet).toContain(m.reports.none);
+    expect(quiet).not.toContain(m.reports.show);
     request.cookies.clear();
     const lesson = await one<{ id: number; title: string }>("select id, title from lessons where available limit 1");
     const book = await one<{ id: number; title: string }>("select id, title from resources where slug = $1", [LINKED]);
@@ -28,8 +30,9 @@ describe("the owner's bar of reports", () => {
       if (who) await signIn(who);
       const h = await page();
       expect(h).not.toContain(m.reports.show);
+      expect(h).not.toContain(m.reports.none);
       expect(h).not.toContain("العنوان&lt;");
-      expect(await openReports()).toEqual([]);
+      expect(await openReports()).toBeNull();
       await closeReport(form({ id: String(id) }));
       expect((await open()).n).toBe(2);
     }
@@ -42,12 +45,12 @@ describe("the owner's bar of reports", () => {
     expect(h).toContain("&lt;b&gt;العنوان&lt;/b&gt; خطأ");
     await closeReport(form({ id: "x" }));
     await closeReport(form({ id: String(id) }));
-    expect((await openReports()).map((r) => r.lesson_id)).toEqual([lesson.id]);
+    expect((await openReports())?.map((r) => r.lesson_id)).toEqual([lesson.id]);
     expect(await one("select resolved_at is not null closed from reports where id = $1", [id])).toEqual({ closed: true });
   });
   it("shows it to nobody when no owner is named", async () => {
     vi.stubEnv("ADMIN_EMAILS", "");
     await signIn("malik");
-    expect(await openReports()).toEqual([]);
+    expect(await openReports()).toBeNull();
   });
 });
