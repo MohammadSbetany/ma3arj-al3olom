@@ -1,3 +1,4 @@
+import { ReportDialog } from "@/components/report-dialog";
 import { m } from "@/lib/i18n";
 
 const t = m.pages.privacy;
@@ -17,9 +18,8 @@ export default function Page() {
       ))}
       <section className="mt-7">
         <h2 className="text-lg font-bold">{t.contact}</h2>
-        <p className="mt-2 text-[1.05rem]">
-          {t.contactNote} <a href={`mailto:${t.email}`} dir="ltr" className="inline-block break-all text-blue hover:underline">{t.email}</a>
-        </p>
+        <p className="mt-2 text-[1.05rem]">{t.contactNote}</p>
+        <ReportDialog target={{}} kinds={["other"]} label={t.report} className="-ms-3 mt-2" />
       </section>
     </div>
   );
