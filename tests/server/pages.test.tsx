@@ -3,6 +3,7 @@ import { beforeAll, describe, expect, it, vi } from "vitest";
 import About from "@/app/(public)/about/page";
 import Login from "@/app/(public)/login/page";
 import Kitab from "@/app/(public)/kitab/page";
+import Privacy from "@/app/(public)/privacy/page";
 import Home from "@/app/(public)/page";
 import Science, { generateMetadata as scienceMeta } from "@/app/(public)/science/[slug]/page";
 import Search from "@/app/(public)/search/page";
@@ -211,12 +212,17 @@ describe("login and account", () => {
   });
 });
 
-it("the information page shows its text, and the footer leads only to it", async () => {
+it("the information and privacy pages show their text, and the footer leads only to them", async () => {
   const h = await html(About());
   for (const line of m.pages.about.body) expect(h).toContain(line);
   expect(h).not.toContain("الشافعي");
   const foot = await html(<SiteFooter />);
-  expect(foot.match(/href="[^"]+"/g)).toEqual(['href="/about"']);
+  expect(foot.match(/href="[^"]+"/g)).toEqual(['href="/about"', 'href="/privacy"']);
+  const p = await html(Privacy());
+  for (const s of m.pages.privacy.sections) for (const line of [s.title, ...s.body]) expect(p).toContain(line);
+  expect(p).toContain(`href="mailto:${m.pages.privacy.email}"`);
+  // the page names these buttons
+  expect(m.pages.privacy.sections.flatMap((s) => s.body).join()).toContain(`«${m.account.title}»، ثم اختر «${m.account.delete}»`);
   expect(foot).toContain(m.footer.mistakes);
   expect(await html(<NotFound />)).toContain(m.common.notFound);
 });

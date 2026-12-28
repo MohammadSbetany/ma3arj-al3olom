@@ -10,6 +10,7 @@ export function SiteFooter() {
           <p>{m.footer.mistakes}</p>
         </div>
         <Link href="/about" className="flex min-h-11 items-center hover:text-blue">{m.footer.about}</Link>
+        <Link href="/privacy" className="flex min-h-11 items-center hover:text-blue">{m.footer.privacy}</Link>
       </div>
     </footer>
   );

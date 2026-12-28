@@ -22,7 +22,7 @@ test("from home to a stage, with alternatives and extras", async ({ page }) => {
   await noOverflow(page);
 });
 
-for (const path of ["/", "/science/nahw", "/science/kutub-altafsir", "/search?q=%D8%A7%D9%84%D9%86%D8%AD%D9%88", "/about", "/kitab", "/science/sarf", "/science/tarikh-alnahw", "/login", "/learn/book/shrh-alajrwmya", "/learn/book/shrh-mshkl-alathar", "/learn/book/sbl-alhda-walrshad-fy-syra-khyr-alabad", "/learn/book/althfa-alsnya-shrh-almqdma-alajrwmya"]) {
+for (const path of ["/", "/science/nahw", "/science/kutub-altafsir", "/search?q=%D8%A7%D9%84%D9%86%D8%AD%D9%88", "/about", "/privacy", "/kitab", "/science/sarf", "/science/tarikh-alnahw", "/login", "/learn/book/shrh-alajrwmya", "/learn/book/shrh-mshkl-alathar", "/learn/book/sbl-alhda-walrshad-fy-syra-khyr-alabad", "/learn/book/althfa-alsnya-shrh-almqdma-alajrwmya"]) {
   for (const theme of ["light", "dark"] as const) {
     test(`accessibility and width ${path} ${theme}`, async ({ page }) => {
       await page.emulateMedia({ colorScheme: theme });

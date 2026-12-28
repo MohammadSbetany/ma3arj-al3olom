@@ -7,9 +7,9 @@ export type Report = {
   lesson_id: number | null; lesson: string | null; slug: string | null; title: string | null; total: number;
 };
 
-/** What learners reported and the owner has not closed yet, newest first. Nobody but the owner gets any. */
-export async function openReports(): Promise<Report[]> {
-  if (!(await isAdmin())) return [];
+/** What learners reported and the owner has not closed yet, newest first. Anybody but the owner gets null. */
+export async function openReports(): Promise<Report[] | null> {
+  if (!(await isAdmin())) return null;
   return asService((q) => q<Report>(
     `select r.id, r.kind, r.body, r.created_at, l.id lesson_id, l.title lesson, b.slug, b.title, count(*) over ()::int total
      from reports r left join lessons l on l.id = r.lesson_id left join resources b on b.id = coalesce(r.resource_id, l.resource_id)

@@ -46,7 +46,7 @@ The order was checked again, page by page, on 27 December 2026. Nothing the book
 | 4 Books | **Reader passed with placeholder text. No book text is loaded.** No book has a documented right to be hosted, so every book opens at its source |
 | 5 Text and search | **Code only.** Import, splitting and word search were tested with placeholder text. Faqieh and OCR have not been run |
 | 6 Assistant | **Removed** at the owner's request on 27 December 2026, with its tables, keys, tests and every mention in the app |
-| 7 Admin and launch | Reports and account deletion are built. The owner sees open reports in a bar under the header (`ADMIN_EMAILS`). The admin, dashboard, notes, past-conversations, data export, sources, privacy and terms pages were removed at the owner's request; owner tasks are SQL in `SETUP.md`. Load test: below. Not done: backup restore test |
+| 7 Admin and launch | Reports and account deletion are built. The owner sees open reports in a bar under the header (`ADMIN_EMAILS`). The admin, dashboard, notes, past-conversations, data export, sources and terms pages were removed at the owner's request; owner tasks are SQL in `SETUP.md`. Load test: below. Not done: backup restore test |
 
 ## 1,000 learners at the same time
 
@@ -60,7 +60,7 @@ Measured on 27 December 2026 on one Mac: **one** server process, a real Postgres
 | Hidden requests when a page opens | 62 on the home page, 32 on a science | none |
 | Questions to the login server | one or more for each click of a logged-in learner | none |
 
-The first two columns do not count the hidden requests, so the old version was slower in reality. One extreme run right after a heavy build lost 114 connections; repeated runs lost none. What limits a single process now is drawing the pages, and a host such as Vercel adds more processes by itself. **It has not been measured online**: distance to the database and the limits of the chosen plans matter there (`SETUP.md`, section 3).
+The first two columns do not count the hidden requests, so the old version was slower in reality. One extreme run right after a heavy build lost 114 connections; repeated runs lost none. What limits a single process now is drawing the pages, and a host such as Vercel adds more processes by itself. **Online** (28 December 2026, Vercel Hobby and Supabase Free, both in Frankfurt): 1,260 page views, up to 100 at once, all answered with 200. With 10 at once half took under 0.4 s; with 100 at once, 3.4 s, but a plain file was no faster, so the computer sending the requests was probably the limit. Vercel then blocked that address for about a minute. **1,000 learners at once have not been proven online.**
 
 ## Security check, 27 December 2026
 
@@ -79,7 +79,7 @@ Files 1 and 2 are on the owner's computer only; they are not on GitHub.
 2. `content/madhhab_review.csv`: check the Shafi'i tags (18 are marked uncertain). All of them are shown; a tag only matters if the school is hidden again.
 3. Permissions (guide, section 15): the book's author or publisher, then Faqieh, then every book you want to host.
 4. Accounts and keys: see `SETUP.md`.
-5. Before a public launch: a privacy page (Google asks for one when an app leaves testing) and a page that credits sources.
+5. A page that credits sources. (The privacy page is at `/privacy` since 28 December 2026; the Google app was published the same day.)
 
 ## Differences from the guide, and why
 

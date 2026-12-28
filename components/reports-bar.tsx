@@ -6,9 +6,12 @@ import Link from "./link";
 
 const day = new Intl.DateTimeFormat("ar-EG", { dateStyle: "medium", timeZone: "Asia/Hebron" });
 
-/** The owner's bar of learners' reports; nothing at all when there are none. */
-export function ReportsBar({ reports }: { reports: Report[] }) {
-  if (!reports.length) return null;
+/** The owner's bar of learners' reports; nothing at all for anybody else. */
+export function ReportsBar({ reports }: { reports: Report[] | null }) {
+  if (!reports) return null;
+  if (!reports.length) return (
+    <div className="border-b border-line text-sm text-soft"><p className="wrap flex min-h-11 items-center gap-2"><Flag className="size-4" />{m.reports.none}</p></div>
+  );
   return (
     <details className="border-b border-line bg-saffron-wash">
       <summary className="wrap flex min-h-11 cursor-pointer items-center gap-2 font-medium text-saffron-ink">
