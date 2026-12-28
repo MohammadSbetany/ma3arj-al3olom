@@ -55,5 +55,10 @@ __pycache__/
 # private notes
 /notes.txt
 
+# the owner's review files: kept on the owner's computer only
+/content/REVIEW.md
+/content/missing-links*.xlsx
+/content/*review*.csv
+
 # Excel lock files
 ~$*

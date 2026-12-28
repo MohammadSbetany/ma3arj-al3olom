@@ -22,6 +22,7 @@ Full spec: BUILD_GUIDE.md. Read the relevant section before starting a task.
 - Local mode (no env vars): PGlite in .data/db runs the same migrations and supabase/seed.sql. Cloud mode: Supabase + DATABASE_URL.
 - content/*.yaml and content/youtube.json are the source of truth. `pipeline seed` turns them into supabase/seed.sql. Commit both.
 - The Shafi'i school is enabled (migration 0005). Which schools show is kept in two places: madhhabs.enabled and SHOWN in pipeline/pipeline/curriculum.py. Change both.
+- content/REVIEW.md, content/missing-links.xlsx and content/madhhab_review.csv are the owner's review files. They are git-ignored (owner's decision, 2026-12-28) and exist only on the owner's computer: never commit them, and nothing on GitHub may read them.
 - content/lists.xlsx is a snapshot of the content for the owner. Nothing reads it, and it does not update by itself.
 - Exception to the review-line rule, by the owner's decision (2026-12-27): an entry whose only open point is a missing link is published and shown as a title, and listed in content/REVIEW.md. Never leave out something the book mentions.
 - author_note holds the author's words for each stage, science and field, copied from the PDF (book pages 446-583). Never edit it to match the items.
@@ -30,7 +31,7 @@ Full spec: BUILD_GUIDE.md. Read the relevant section before starting a task.
 - A `note` on a group is the owner's own remark on the step (such as «one is enough»), shown above its items.
 - A series that YouTube lists backwards or mixed gets `lesson_order` in its YAML entry: `number` (by the number in each title) or a list of video ids to put first.
 - A lesson series that is not on YouTube keeps its sound files (labels «الدرس N») or its page in `links`, and opens on /learn/book/[slug] like a book. Sound files play from their own site; never copy them.
-- A book link must end in a file (pdf, zip, doc) or be listed in content/REVIEW.md under «كتب بلا ملف مباشر»; a pipeline test checks this. Check every new link against the title page and the author before adding it.
+- A book link must end in a file (pdf, zip, doc) or have its slug in pipeline/tests/books_without_file.txt; a pipeline test checks this. List it in content/REVIEW.md under «كتب بلا ملف مباشر» too, for the owner. Check every new link against the title page and the author before adding it.
 - Browser tests use port 3210; set E2E_PORT to run several sets at once.
 - Login is Google only; browsing works as a guest. There are no dashboard, notes, past-conversations, admin, export, sources, privacy or terms pages. Do not bring them back unless the owner asks.
 - The owner (Google address in ADMIN_EMAILS) sees a bar of learners' open reports under the header (components/reports-bar.tsx); «تم» closes one. Asked for by the owner on 2026-12-28. Read reports only through openReports() in lib/reports.ts, which checks isAdmin().

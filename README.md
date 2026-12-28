@@ -75,10 +75,7 @@ Next.js and React, Tailwind CSS, and Postgres. On your computer a small Postgres
 |---|---|
 | `SETUP.md` | Putting it online, step by step, and the keys each part needs |
 | `STATUS.md` | What is finished, what was tested, what waits for the owner |
-| `content/REVIEW.md` | Titles without a link, and notes about links and lessons |
-| `content/missing-links.xlsx` | The titles without a link, as a table to fill in |
 | `content/lists.xlsx` | Every book, series and lesson with its links. A snapshot: it does not update by itself |
-| `content/madhhab_review.csv` | Entries tagged as Shafi'i-school content |
 | `BUILD_GUIDE.md`, `CLAUDE.md` | The specification, and the rules for Claude Code |
 
 The passages in `content/sciences` are copied from the source book, and their rights belong to its author.

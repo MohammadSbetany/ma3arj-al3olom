@@ -155,10 +155,9 @@ def test_every_book_link_is_a_real_address():
             assert all(u.startswith("http") and " " not in u for u in urls), r["slug"]
 
 
-def test_every_book_opens_as_a_file_unless_it_is_listed_for_review():
-    """A link to a web page about the book is not the book; the few without a file are named in REVIEW.md."""
-    part = (common.ROOT / "content/REVIEW.md").read_text().split("## كتب بلا ملف مباشر")[1].split("\n## ")[0]
-    listed = set(re.findall(r"`([^`]+)`", part))
+def test_every_book_opens_as_a_file_unless_it_is_listed():
+    """A link to a web page about the book is not the book; the few without a file are named in books_without_file.txt."""
+    listed = set((common.ROOT / "pipeline/tests/books_without_file.txt").read_text().split())
     is_file = re.compile(r"\.(pdf|rar|zip|docx?)$|^https?://(www\.)?saaid\.org/book/", re.IGNORECASE)
     pages = {r["slug"] for d in common.load_sciences() for r in d["resources"] if r["kind"] == "book"
              for x in r.get("links") or [] if not is_file.search(x["url"])}

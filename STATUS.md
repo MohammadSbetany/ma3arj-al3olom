@@ -73,6 +73,8 @@ The first two columns do not count the hidden requests, so the old version was s
 
 ## Waiting for you
 
+Files 1 and 2 are on the owner's computer only; they are not on GitHub.
+
 1. `content/REVIEW.md` (what waits for a link first, then information; the 26 questions were answered on 28 December 2026): 46 references without a link, 2 sound series the owner is uploading, lesson counts that differ from the book, and the places where the student chooses between alternatives.
 2. `content/madhhab_review.csv`: check the Shafi'i tags (18 are marked uncertain). All of them are shown; a tag only matters if the school is hidden again.
 3. Permissions (guide, section 15): the book's author or publisher, then Faqieh, then every book you want to host.
