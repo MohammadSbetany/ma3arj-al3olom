@@ -220,7 +220,8 @@ it("the information and privacy pages show their text, and the footer leads only
   expect(foot.match(/href="[^"]+"/g)).toEqual(['href="/about"', 'href="/privacy"']);
   const p = await html(Privacy());
   for (const s of m.pages.privacy.sections) for (const line of [s.title, ...s.body]) expect(p).toContain(line);
-  expect(p).toContain(`href="mailto:${m.pages.privacy.email}"`);
+  expect(p).toContain(m.pages.privacy.report);
+  expect(p).not.toMatch(/mailto:|@/);
   // the page names these buttons
   expect(m.pages.privacy.sections.flatMap((s) => s.body).join()).toContain(`«${m.account.title}»، ثم اختر «${m.account.delete}»`);
   expect(foot).toContain(m.footer.mistakes);

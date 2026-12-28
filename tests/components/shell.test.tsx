@@ -155,6 +155,18 @@ describe("reporting a mistake", () => {
     expect((await screen.findByRole("status")).textContent).toBe(m.report.sent);
     expect(calls.at(-1)).toEqual({ url: "/api/reports", body: { lessonId: 4, kind: "other", body: "شرح" } });
   });
+  it("asks for no kind when there is only one, but wants some words", async () => {
+    const user = userEvent.setup();
+    render(<ReportDialog target={{}} kinds={["other"]} label="مشكلة" />);
+    await user.click(button("مشكلة"));
+    expect(screen.queryByLabelText(m.report.kind)).toBeNull();
+    expect((screen.getByLabelText(m.report.body) as HTMLTextAreaElement).required).toBe(true);
+    await user.type(screen.getByLabelText(m.report.body), "سؤال");
+    serve(() => Response.json({}));
+    await user.click(button(m.report.send));
+    expect((await screen.findByRole("status")).textContent).toBe(m.report.sent);
+    expect(calls.at(-1)).toEqual({ url: "/api/reports", body: { kind: "other", body: "سؤال" } });
+  });
 });
 
 describe("the transcript", () => {
