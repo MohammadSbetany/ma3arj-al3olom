@@ -1,8 +1,9 @@
-import { NextResponse } from "next/server";
+import { after, NextResponse } from "next/server";
 import { z } from "zod";
 import { getUser } from "@/lib/auth";
 import { asService, asVisitor } from "@/lib/db";
-import { allow, bad, clean, clientIp, readJson, sameOrigin } from "@/lib/http";
+import { allow, bad, clean, clientIp, readJson, sameOrigin, siteOrigin } from "@/lib/http";
+import { mailReport } from "@/lib/mail";
 
 /** Open reports kept at most, so that nobody can fill the database with them. */
 const MAX_OPEN = 2000;
@@ -24,15 +25,16 @@ export async function POST(req: Request) {
     return !b.resourceId || (await q("select 1 from resources where id = $1", [b.resourceId])).length > 0;
   });
   if (!ok) return bad(404, "not_found");
-  const full = await asService(async (q) => {
-    if ((await q("select 1 from reports where resolved_at is null limit $1", [MAX_OPEN])).length === MAX_OPEN) return true;
-    await q(
+  const saved = await asService(async (q) => {
+    if ((await q("select 1 from reports where resolved_at is null limit $1", [MAX_OPEN])).length === MAX_OPEN) return null;
+    return q<{ id: number }>(
       `insert into reports (user_id, kind, lesson_id, resource_id, body)
        select $1, $2, $3, $4, $5 where not ($2 = 'broken_video' and exists
-         (select 1 from reports where kind = 'broken_video' and lesson_id = $3 and resolved_at is null))`,
+         (select 1 from reports where kind = 'broken_video' and lesson_id = $3 and resolved_at is null)) returning id`,
       [user?.id ?? null, b.kind, b.lessonId ?? null, b.resourceId ?? null, clean(b.body).trim()]);
-    return false;
   });
-  if (full) return bad(429, "slow_down");
+  if (!saved) return bad(429, "slow_down");
+  // a second report about the same broken video is not saved, so it sends nothing
+  if (saved[0]) after(() => mailReport(saved[0].id, siteOrigin(req)));
   return NextResponse.json({ ok: true }, { status: 201 });
 }

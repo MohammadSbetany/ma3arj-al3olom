@@ -12,7 +12,7 @@ const onPublicHost = Boolean(process.env.VERCEL);
 
 export const isLocalMode = !hasSupabase && !hasRemoteDb && !onPublicHost;
 
-/** Google login: through Supabase online, and with Google's own keys on the owner's computer. */
+/** Google login. With these keys Google returns to this site, and its login page names this site; without them it goes through Supabase. */
 export const google = {
   id: process.env.GOOGLE_CLIENT_ID || "",
   secret: process.env.GOOGLE_CLIENT_SECRET || "",
@@ -20,7 +20,8 @@ export const google = {
   authUrl: process.env.GOOGLE_AUTH_URL || "https://accounts.google.com/o/oauth2/v2/auth",
   tokenUrl: process.env.GOOGLE_TOKEN_URL || "https://oauth2.googleapis.com/token",
 };
-export const canLogin = hasSupabase || (isLocalMode && Boolean(google.id && google.secret));
+export const hasGoogle = Boolean(google.id && google.secret);
+export const canLogin = hasSupabase || (isLocalMode && hasGoogle);
 
 /** The local session. Renewed at every visit, so a device stays logged in; browsers allow 400 days at most. */
 export const LOCAL_COOKIE = "maarij_local_user";

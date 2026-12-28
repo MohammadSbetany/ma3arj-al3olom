@@ -39,7 +39,8 @@ That is all you need on your computer. The rest of this section is for going onl
    ```
    (`uv` comes from https://docs.astral.sh/uv.)
 4. **Authentication > URL Configuration**: set the site URL, and add `https://YOUR-DOMAIN/auth/callback` and `http://localhost:3000/auth/callback` to the redirect URLs.
-5. **Authentication > Providers**: turn on **Google** and paste the same client ID and secret. Turn **Email** off. In Google, add the callback address that Supabase shows there to the client's redirect URIs.
+5. **Authentication > Providers**: turn on **Google** and paste the same client ID and secret. Turn **Email** off.
+6. **Your site's address on Google's page.** In Google, add `https://YOUR-DOMAIN/auth/callback` to the client's redirect URIs, and give the host `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` too. Google then returns to your site, which hands Google's proof to Supabase. Without these two keys the login goes through Supabase, and Google shows its address instead; that way needs the callback address that Supabase shows among the redirect URIs.
 
 ## 3. Vercel (hosting)
 
@@ -91,7 +92,7 @@ Then build the index for the search page: `uv run pipeline chunk`.
 
 ## Owner tasks
 
-**Learners' reports:** put your Google address in `ADMIN_EMAILS` (in `.env.local` on your computer, and in `.env.online` and the host's settings online), then log in with it. A bar with the open reports appears under the header, for you only. «تم» closes a report.
+**Learners' reports:** put your Google address in `ADMIN_EMAILS` (in `.env.local` on your computer, and in `.env.online` and the host's settings online), then log in with it. A bar with the open reports appears under the header, for you only. «تم» closes a report. To get them by email too, make a free account at resend.com with that same address, create a key with **Sending access**, and put it in `RESEND_API_KEY` in the host's settings (at most 20 emails a day).
 
 There are no admin pages. For the rest, run these in the Supabase SQL editor, one at a time.
 

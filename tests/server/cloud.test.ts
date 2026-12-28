@@ -11,6 +11,7 @@ type Result = { error: object | null };
 const auth = {
   getClaims: vi.fn(async () => ({ data: { claims: { sub: ID } } as { claims: { sub: string; email?: string; app_metadata?: object; user_metadata?: object } } | null })),
   signInWithOAuth: vi.fn<(o: object) => Promise<Result & { data: { url: string | null } }>>(async () => ({ data: { url: "https://accounts.google.com/x" }, error: null })),
+  signInWithIdToken: vi.fn<(o: object) => Promise<Result>>(async () => ({ error: null })),
   exchangeCodeForSession: vi.fn<(code: string) => Promise<Result>>(async () => ({ error: null })), signOut: vi.fn(async () => {}),
   admin: { deleteUser: vi.fn<(id: string) => Promise<Result>>(async () => ({ error: null })) },
 };
@@ -117,6 +118,29 @@ describe("signing in with Supabase", () => {
     expect(await to("")).toBe("https://app.test/login?failed=1");
     auth.exchangeCodeForSession.mockResolvedValueOnce({ error: {} });
     expect(await to("?code=1")).toBe("https://app.test/login?failed=1");
+  });
+  it("lets Google return to this site when the site has Google's keys, and hands the proof to Supabase", async () => {
+    vi.stubEnv("GOOGLE_CLIENT_ID", "my-app");
+    vi.stubEnv("GOOGLE_CLIENT_SECRET", "s");
+    const { GET: start } = await import("@/app/auth/google/route");
+    const { GET: callback } = await import("@/app/auth/callback/route");
+    const claims = { iss: "https://accounts.google.com", aud: "my-app", exp: 4e9, email: "cloud@test.com", email_verified: true };
+    const id_token = `a.${Buffer.from(JSON.stringify(claims)).toString("base64url")}.b`;
+    vi.stubGlobal("fetch", vi.fn(async () => Response.json({ id_token, access_token: "acc" })));
+    auth.signInWithOAuth.mockClear();
+    const round = async (state?: string) => {
+      const asked = new URL((await start(new Request("https://app.test/auth/google?next=/account"))).headers.get("location")!);
+      expect([asked.host, asked.searchParams.get("redirect_uri")]).toEqual(["accounts.google.com", "https://app.test/auth/callback"]);
+      return (await callback(new Request(`https://app.test/auth/callback?code=1&state=${state ?? asked.searchParams.get("state")}`))).headers.get("location");
+    };
+    expect(await round()).toBe("https://app.test/account");
+    expect(auth.signInWithIdToken).toHaveBeenCalledExactlyOnceWith({ provider: "google", token: id_token, access_token: "acc" });
+    expect(auth.signInWithOAuth).not.toHaveBeenCalled();
+    expect(request.cookies.has("maarij_local_user")).toBe(false);
+    expect(await round("other")).toBe("https://app.test/login?failed=1");
+    expect(auth.signInWithIdToken).toHaveBeenCalledOnce();
+    auth.signInWithIdToken.mockResolvedValueOnce({ error: {} });
+    expect(await round()).toBe("https://app.test/login?failed=1");
   });
   it("shows only Google on the login page", async () => {
     auth.getClaims.mockResolvedValueOnce({ data: null });

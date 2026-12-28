@@ -1,7 +1,7 @@
 import { cookies } from "next/headers";
 import { NextResponse } from "next/server";
 import { localAccount } from "@/lib/auth";
-import { hasSupabase, LOCAL_COOKIE, localCookie } from "@/lib/env";
+import { hasGoogle, hasSupabase, LOCAL_COOKIE, localCookie } from "@/lib/env";
 import { finishGoogle } from "@/lib/google";
 import { safeNext, siteOrigin } from "@/lib/http";
 import { supabaseServer } from "@/lib/supabase";
@@ -11,11 +11,11 @@ export async function GET(req: Request) {
   const site = siteOrigin(req);
   const p = new URL(req.url).searchParams;
   const code = p.get("code");
-  const to = hasSupabase ? await online(code, p.get("next")) : await local(code, p.get("state"), `${site}/auth/callback`);
+  const to = hasSupabase && !hasGoogle ? await throughSupabase(code, p.get("next")) : await own(code, p.get("state"), `${site}/auth/callback`);
   return NextResponse.redirect(new URL(to ?? "/login?failed=1", site));
 }
 
-async function online(code: string | null, next: string | null) {
+async function throughSupabase(code: string | null, next: string | null) {
   if (!code) return null;
   const { error } = await (await supabaseServer()).auth.exchangeCodeForSession(code);
   return error ? null : safeNext(next);
@@ -30,15 +30,19 @@ function parts(cookie: string): string[] {
   }
 }
 
-async function local(code: string | null, given: string | null, redirectUri: string) {
+async function own(code: string | null, given: string | null, redirectUri: string) {
   const jar = await cookies();
   const kept = jar.get("maarij_google")?.value;
   jar.delete("maarij_google");
   if (!code || !kept) return null;
   const [state, verifier, next] = parts(kept);
   if (!state || given !== state) return null;
-  const email = await finishGoogle(code, verifier, redirectUri);
-  if (!email) return null;
-  jar.set(LOCAL_COOKIE, await localAccount(email), localCookie);
+  const google = await finishGoogle(code, verifier, redirectUri);
+  if (!google) return null;
+  if (hasSupabase) {
+    // Supabase checks Google's signature itself and finds the same account as before, by the learner's Google id
+    const { error } = await (await supabaseServer()).auth.signInWithIdToken({ provider: "google", token: google.token, access_token: google.access });
+    if (error) return null;
+  } else jar.set(LOCAL_COOKIE, await localAccount(google.email), localCookie);
   return safeNext(next);
 }
