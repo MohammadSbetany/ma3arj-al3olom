@@ -1,0 +1,4 @@
+# used on the owner's computer only; the site reads its content from the database
+/pipeline
+/content
+/tests
