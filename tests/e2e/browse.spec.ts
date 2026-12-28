@@ -65,3 +65,26 @@ test("the Shafi'i section opens by address and by search", async ({ page }) => {
   await page.goto(`/search?q=${encodeURIComponent("منهاج الطالبين")}`);
   await expect(page.getByRole("link", { name: /منهاج الطالبين/ }).first()).toBeVisible();
 });
+
+test("the iPhone's home-screen app sends downloads to Safari, and nobody else is affected", async ({ browser }) => {
+  const ua = "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148";
+  const open = async (standalone: boolean) => {
+    const page = await (await browser.newContext({ userAgent: ua, viewport: { width: 360, height: 740 } })).newPage();
+    if (standalone) await page.addInitScript(() => Object.defineProperty(navigator, "standalone", { value: true }));
+    return page;
+  };
+  const app = await open(true), safari = await open(false);
+  const button = (p: typeof app) => p.locator("main").getByRole("link", { name: /فتح الكتب|تنزيل الكتاب/ });
+  for (const [path, file] of [["/learn/book/adab-albhth-walmnazra", "https://saaid.org/book/downloadurl.php?type=pdf&id=18140"], ["/learn/book/almstfad-mn-qss-alqran", /^https:\/\/.*\.zip$/], ["/kitab", /^https:\/\/drive\.google\.com\/uc\?export=download/]] as const) {
+    await safari.goto(path);
+    await expect(button(safari)).toHaveAttribute("href", file);
+    await app.goto(path);
+    await expect(button(app)).toHaveAttribute("href", `x-safari-${await button(safari).getAttribute("href")}`);
+  }
+  await button(app).click();
+  await expect(app.getByText("افتح الموقع في Safari لتنزيل هذا الكتاب.")).toBeVisible();
+  await noOverflow(app);
+  if (process.env.SHOT) await app.screenshot({ path: process.env.SHOT });
+  await app.getByRole("button", { name: "إغلاق" }).click();
+  await expect(app.getByRole("button", { name: "نسخ الرابط" })).toHaveCount(0);
+});

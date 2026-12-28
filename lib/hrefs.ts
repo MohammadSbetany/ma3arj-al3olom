@@ -19,6 +19,8 @@ export const hostName = (h: string) => h.replace(/^www\.|^s\d\.|^ebook\./, "");
 const SAAID = /^https?:\/\/(?:www\.)?saaid\.org\/book\/(?:open\.php\?|downloadurl\.php\?type=(\w+)&).*\b(?:id|book)=(\d+)/;
 /** Whether an address gives the book itself: a file the browser opens, or downloads when it cannot. */
 export const isFile = (url: string) => SAAID.test(url) || /\.(pdf|rar|zip|docx?)$/i.test(new URL(url).pathname);
+/** Whether a browser can only download it: saaid.org sends every file that way, and an archive or a Word file cannot be shown. */
+export const mustDownload = (url: string) => SAAID.test(url) || /\.(rar|zip|docx?)$/i.test(new URL(url).pathname) || /^https:\/\/drive\.google\.com\/uc\?.*\bexport=download\b/.test(url);
 /** Whether an address is a sound file the browser plays itself. */
 export const isAudio = (url: string) => /\.(mp3|m4a|ogg)$/i.test(new URL(url).pathname);
 /**

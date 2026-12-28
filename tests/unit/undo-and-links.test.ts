@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { apply, supersede, type Entry } from "@/lib/client/progress-store";
-import { isAudio, isFile, openLinks, volume } from "@/lib/hrefs";
+import { isAudio, isFile, mustDownload, openLinks, volume } from "@/lib/hrefs";
 import { emptyProgress } from "@/lib/progress/rules";
 
 const finish: Entry = { type: "lesson", id: 1, position: 95, watched: [[0, 95]], done: true, at: 1 };
@@ -30,6 +30,10 @@ describe("book links", () => {
     expect(openLinks([rar, link(`${at}?type=pdf&id=12803`)])).toEqual(pdf);
     expect(openLinks([rar])).toEqual([{ url: rar.url, part: null }]);
     expect(openLinks([link("https://saaid.org/book/open.php?book=12803")])).toEqual(pdf);
+  });
+  it("knows which files a browser can only download", () => {
+    for (const u of ["https://saaid.org/book/downloadurl.php?type=pdf&id=1", "https://a.univeyes.net/x/1.zip", "https://b.net/1.rar", "https://b.net/1.doc", "https://b.net/1.DOCX", "https://drive.google.com/uc?export=download&id=1"]) expect(mustDownload(u), u).toBe(true);
+    for (const u of ["https://archive.org/download/a/1.pdf", "https://drive.google.com/file/d/1/view", "https://archive.org/details/a"]) expect(mustDownload(u), u).toBe(false);
   });
   it("tells a file from a page about the book", () => {
     for (const u of ["https://archive.org/download/a/1.PDF", "https://a.univeyes.net/x/1.zip", "https://b.net/1.doc?x=1", "https://saaid.org/book/open.php?book=12803"]) expect(isFile(u), u).toBe(true);
