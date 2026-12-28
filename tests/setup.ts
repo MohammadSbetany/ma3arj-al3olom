@@ -16,6 +16,8 @@ vi.mock("next/headers", async () => {
     }),
   };
 });
+// work left for after the answer runs at once
+vi.mock("next/server", async (load) => ({ ...(await load<object>()), after: (f: () => unknown) => void f() }));
 vi.mock("next/cache", () => ({ revalidatePath: () => {} }));
 vi.mock("next/navigation", async () => {
   const { router } = await import("./request");

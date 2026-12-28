@@ -20,18 +20,18 @@ const Claims = z.object({
   iss: z.enum(["https://accounts.google.com", "accounts.google.com"]), aud: z.string(), exp: z.number(), email: z.email(), email_verified: z.literal(true),
 });
 
-/** Exchanges the code for the learner's confirmed address. Null when anything does not match. */
-export async function finishGoogle(code: string, verifier: string, redirectUri: string): Promise<string | null> {
+/** Exchanges the code for the learner's confirmed address, and the proof of it that Supabase asks for. Null when anything does not match. */
+export async function finishGoogle(code: string, verifier: string, redirectUri: string): Promise<{ email: string; token: string; access?: string } | null> {
   try {
     const r = await fetch(google.tokenUrl, {
       method: "POST", signal: AbortSignal.timeout(15_000),
       body: new URLSearchParams({ code, client_id: google.id, client_secret: google.secret, redirect_uri: redirectUri, grant_type: "authorization_code", code_verifier: verifier }),
     });
     if (!r.ok) return null;
-    const { id_token } = z.object({ id_token: z.string() }).parse(await r.json());
+    const { id_token, access_token } = z.object({ id_token: z.string(), access_token: z.string().optional() }).parse(await r.json());
     // it comes straight from Google over HTTPS, so its signature needs no separate check
     const c = Claims.parse(JSON.parse(Buffer.from(id_token.split(".")[1], "base64url").toString()));
-    return c.aud === google.id && c.exp * 1000 > Date.now() ? c.email : null;
+    return c.aud === google.id && c.exp * 1000 > Date.now() ? { email: c.email, token: id_token, access: access_token } : null;
   } catch {
     return null;
   }

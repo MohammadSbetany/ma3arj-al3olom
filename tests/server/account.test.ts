@@ -8,7 +8,7 @@ import { request } from "../request";
 import { form, get, one, signIn, withDatabase } from "./helpers";
 
 vi.mock("@/lib/env", async (load) => ({
-  ...(await load<object>()), canLogin: true,
+  ...(await load<object>()), canLogin: true, hasGoogle: true,
   google: { id: "my-app", secret: "s", authUrl: "https://accounts.google.com/auth", tokenUrl: "https://google.test/token" },
 }));
 withDatabase();
