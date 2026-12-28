@@ -26,6 +26,7 @@ Full spec: BUILD_GUIDE.md. Read the relevant section before starting a task.
 - content/lists.xlsx is a snapshot of the content for the owner. Nothing reads it, and it does not update by itself.
 - Exception to the review-line rule, by the owner's decision (2026-12-27): an entry whose only open point is a missing link is published and shown as a title, and listed in content/REVIEW.md. Never leave out something the book mentions.
 - author_note holds the author's words for each stage, science and field, copied from the PDF (book pages 446-583). Never edit it to match the items.
+- On a science's page a completion mark or an outside link never stands beside a title: both are on the title's own page. Only a title without a link is marked there, because it has no page. Asked for by the owner twice.
 - One group in the YAML is one numbered step, in book order. Things done بالتوازي share a group. Optional and reference items go in their own group and get no number; `pipeline validate` rejects a mixed group.
 - /kitab is the page about the book itself (link in the header). The PDF is the first edition, the one the content comes from, in the owner's Google Drive (the id is in the page); never put it in the repository.
 - A `note` on a group is the owner's own remark on the step (such as «one is enough»), shown above its items.

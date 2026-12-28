@@ -14,7 +14,6 @@ export function itemHref(i: ItemView, p: Progress): string {
   // a book may sit in several sciences: the page marks the place it was opened from
   return `/learn/book/${i.slug}?item=${i.id}`;
 }
-export const hostName = (h: string) => h.replace(/^www\.|^s\d\.|^ebook\./, "");
 
 const SAAID = /^https?:\/\/(?:www\.)?saaid\.org\/book\/(?:open\.php\?|downloadurl\.php\?type=(\w+)&).*\b(?:id|book)=(\d+)/;
 /** Whether an address gives the book itself: a file the browser opens, or downloads when it cannot. */
