@@ -58,25 +58,25 @@ stages:
     items:
     - option: 1
       resource: alkashf-fy-marfa-mn-lh-rwaya-fy-alktb-alsta
-      role: core
+      role: reference
       source_text: '- الكاشف في معرفة من له روايةٌ في الكتب الستة للإمام الذهبي.'
   - rule: all
     items:
     - option: 1
       resource: tqryb-althdhyb
-      role: core
+      role: reference
       source_text: ٢ تقريب التهذيب للحافظ ابن حجر.
   - rule: all
     items:
     - option: 1
       resource: thdhyb-althdhyb
-      role: core
+      role: reference
       source_text: ٣- تهذيب التهذيب للحافظ ابن حجر. ما تهذيب الكمال للإمام المزي، تحقيق الدكتور بشار معروف. ط. مؤسسة الرسالة.
   - rule: all
     items:
     - option: 1
       resource: thdhyb-alkmal-fy-asma-alrjal
-      role: core
+      role: reference
       source_text: ٣- تهذيب التهذيب للحافظ ابن حجر. ما تهذيب الكمال للإمام المزي، تحقيق الدكتور بشار معروف. ط. مؤسسة الرسالة.
 - number: 3
   title: المرحلة الثالثة
@@ -95,67 +95,71 @@ stages:
     items:
     - option: 1
       resource: althqat
-      role: core
+      role: reference
       source_text: '١- كتب الثقات من الرواة، مثل: الثقات لابن حبان ومعرفة الثقات للعجلي وتاريخ أسماء الثقات لابن شاهين، ويعتني الطالب بمعرفة منزلة النقاد من حيث الاعتدال والتشدد.'
     - option: 2
       resource: marfa-althqat
-      role: core
+      role: reference
       source_text: '١- كتب الثقات من الرواة، مثل: الثقات لابن حبان ومعرفة الثقات للعجلي وتاريخ أسماء الثقات لابن شاهين، ويعتني الطالب بمعرفة منزلة النقاد من حيث الاعتدال والتشدد.'
     - option: 3
       resource: tarykh-asma-althqat
-      role: core
+      role: reference
       source_text: '١- كتب الثقات من الرواة، مثل: الثقات لابن حبان ومعرفة الثقات للعجلي وتاريخ أسماء الثقات لابن شاهين، ويعتني الطالب بمعرفة منزلة النقاد من حيث الاعتدال والتشدد.'
   - rule: all
     items:
     - option: 1
       resource: aldafa-alkbyr
-      role: core
+      role: reference
       source_text: '- كتب الضعفاء والمجروحين، مثل: الضعفاء الكبير للعقيلي، والكامل في ضعفاء الرجال لابن عدي، والمجروحين من المحدثين لابن حبان، وطبقات المدلسين للحافظ ابن حجر، وكتب المراسيل.'
     - option: 2
       resource: alkaml-fy-dafa-alrjal
-      role: core
+      role: reference
       source_text: '- كتب الضعفاء والمجروحين، مثل: الضعفاء الكبير للعقيلي، والكامل في ضعفاء الرجال لابن عدي، والمجروحين من المحدثين لابن حبان، وطبقات المدلسين للحافظ ابن حجر، وكتب المراسيل.'
     - option: 3
       resource: almjrwhyn-mn-almhdthyn
-      role: core
+      role: reference
       source_text: '- كتب الضعفاء والمجروحين، مثل: الضعفاء الكبير للعقيلي، والكامل في ضعفاء الرجال لابن عدي، والمجروحين من المحدثين لابن حبان، وطبقات المدلسين للحافظ ابن حجر، وكتب المراسيل.'
     - option: 4
       resource: tbqat-almdlsyn
-      role: core
+      role: reference
       source_text: '- كتب الضعفاء والمجروحين، مثل: الضعفاء الكبير للعقيلي، والكامل في ضعفاء الرجال لابن عدي، والمجروحين من المحدثين لابن حبان، وطبقات المدلسين للحافظ ابن حجر، وكتب المراسيل.'
+    - option: 5
+      resource: ktb-almrasyl
+      role: reference
+      source_text: 'كتب الضعفاء والمجروحين ... وطبقات المدلسين للحافظ ابن حجر، وكتب المراسيل.'
   - rule: all
     items:
     - option: 1
       resource: myzan-alaatdal
-      role: core
+      role: reference
       source_text: '٣ - التراجم العامة التي تجمع بين الثقات والضعفاء، مثل: ميزان الاعتدال وتاريخ الإسلام، وكلاهما للإمام الذهبي، والتاريخ الكبير للإمام البخاري، و تاریخ ابن عساكر، ولسان الميزان وتعجيل المنفعة بزوائد رجال الأئمة الأربعة، وكلاهما للحافظ ابن حجر، والجرح والتعديل لابن أبي حاتم، وتاريخ ابن معين برواياته المختلفة.'
     - option: 2
       resource: tarykh-alislam
-      role: core
+      role: reference
       source_text: '٣ - التراجم العامة التي تجمع بين الثقات والضعفاء، مثل: ميزان الاعتدال وتاريخ الإسلام، وكلاهما للإمام الذهبي، والتاريخ الكبير للإمام البخاري، و تاریخ ابن عساكر، ولسان الميزان وتعجيل المنفعة بزوائد رجال الأئمة الأربعة، وكلاهما للحافظ ابن حجر، والجرح والتعديل لابن أبي حاتم، وتاريخ ابن معين برواياته المختلفة.'
     - option: 3
       resource: altarykh-alkbyr
-      role: core
+      role: reference
       source_text: '٣ - التراجم العامة التي تجمع بين الثقات والضعفاء، مثل: ميزان الاعتدال وتاريخ الإسلام، وكلاهما للإمام الذهبي، والتاريخ الكبير للإمام البخاري، و تاریخ ابن عساكر، ولسان الميزان وتعجيل المنفعة بزوائد رجال الأئمة الأربعة، وكلاهما للحافظ ابن حجر، والجرح والتعديل لابن أبي حاتم، وتاريخ ابن معين برواياته المختلفة.'
     - option: 4
       resource: tarykh-dmshq
-      role: core
+      role: reference
       source_text: '٣ - التراجم العامة التي تجمع بين الثقات والضعفاء، مثل: ميزان الاعتدال وتاريخ الإسلام، وكلاهما للإمام الذهبي، والتاريخ الكبير للإمام البخاري، و تاریخ ابن عساكر، ولسان الميزان وتعجيل المنفعة بزوائد رجال الأئمة الأربعة، وكلاهما للحافظ ابن حجر، والجرح والتعديل لابن أبي حاتم، وتاريخ ابن معين برواياته المختلفة.'
     - option: 5
       resource: lsan-almyzan
-      role: core
+      role: reference
       source_text: '٣ - التراجم العامة التي تجمع بين الثقات والضعفاء، مثل: ميزان الاعتدال وتاريخ الإسلام، وكلاهما للإمام الذهبي، والتاريخ الكبير للإمام البخاري، و تاریخ ابن عساكر، ولسان الميزان وتعجيل المنفعة بزوائد رجال الأئمة الأربعة، وكلاهما للحافظ ابن حجر، والجرح والتعديل لابن أبي حاتم، وتاريخ ابن معين برواياته المختلفة.'
     - option: 6
       resource: tajyl-almnfaa-bzwayd-rjal-alayma-alarbaa
-      role: core
+      role: reference
       source_text: '٣ - التراجم العامة التي تجمع بين الثقات والضعفاء، مثل: ميزان الاعتدال وتاريخ الإسلام، وكلاهما للإمام الذهبي، والتاريخ الكبير للإمام البخاري، و تاریخ ابن عساكر، ولسان الميزان وتعجيل المنفعة بزوائد رجال الأئمة الأربعة، وكلاهما للحافظ ابن حجر، والجرح والتعديل لابن أبي حاتم، وتاريخ ابن معين برواياته المختلفة.'
     - option: 7
       resource: aljrh-waltadyl-2
-      role: core
+      role: reference
       source_text: '٣ - التراجم العامة التي تجمع بين الثقات والضعفاء، مثل: ميزان الاعتدال وتاريخ الإسلام، وكلاهما للإمام الذهبي، والتاريخ الكبير للإمام البخاري، و تاریخ ابن عساكر، ولسان الميزان وتعجيل المنفعة بزوائد رجال الأئمة الأربعة، وكلاهما للحافظ ابن حجر، والجرح والتعديل لابن أبي حاتم، وتاريخ ابن معين برواياته المختلفة.'
     - option: 8
       resource: tarykh-abn-mayn
-      role: core
+      role: reference
       source_text: '٣ - التراجم العامة التي تجمع بين الثقات والضعفاء، مثل: ميزان الاعتدال وتاريخ الإسلام، وكلاهما للإمام الذهبي، والتاريخ الكبير للإمام البخاري، و تاریخ ابن عساكر، ولسان الميزان وتعجيل المنفعة بزوائد رجال الأئمة الأربعة، وكلاهما للحافظ ابن حجر، والجرح والتعديل لابن أبي حاتم، وتاريخ ابن معين برواياته المختلفة.'
   - rule: all
     items:
@@ -372,9 +376,9 @@ resources:
   status: published
   links:
   - label: 'الجزء 1: الألف - الظاء'
-    url: https://archive.org/download/FP4166/02_4167.pdf
-  - label: 'الجزء 2: العين - النساء'
     url: https://archive.org/download/FP4166/01_4166.pdf
+  - label: 'الجزء 2: العين - النساء'
+    url: https://archive.org/download/FP4166/02_4167.pdf
 - slug: tarykh-asma-althqat
   kind: book
   title: تاريخ أسماء الثقات
@@ -840,7 +844,8 @@ resources:
   author: محمد بن علي آدم الأثيوبي
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/2%D9%80%20213.3%20%D8%A7%D9%84%D8%AC%D8%B1%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D8%B9%D8%AF%D9%8A%D9%84/00559%D9%80%20%D9%82%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B9%D9%8A%D9%86%20%D9%81%D9%8A%20%D8%AA%D9%84%D8%AE%D9%8A%D8%B5%20%D8%AA%D8%B1%D8%A7%D8%AC%D9%85%20%D8%B1%D8%AC%D8%A7%D9%84%20%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%AD%D9%8A%D9%86%20%D8%B7%20%D8%A7%D8%A8%D9%86%20%D8%AA%D9%8A%D9%85%D9%8A%D8%A9%20---%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A8%D9%86%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D8%B9%D9%84%D9%8A%20%D8%A7%D9%84%D8%A7%D8%AB%D9%8A%D9%88%D8%A8%D9%8A.PDF/KTB_0022288.pdf
 - slug: trajm-rjal-aldarqtny-fy-snnh
   kind: book
   title: تراجم رجال الدارقطني في سننه
@@ -856,7 +861,8 @@ resources:
   author: حماد الأنصاري
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/2%D9%80%20213.3%20%D8%A7%D9%84%D8%AC%D8%B1%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D8%B9%D8%AF%D9%8A%D9%84/00394%D9%80%20%D8%A8%D9%84%D8%BA%D8%A9%20%D8%A7%D9%84%D9%82%D8%A7%D8%B5%D9%8A%20%D9%88%D8%A7%D9%84%D8%AF%D8%A7%D9%86%D9%8A%20%D9%81%D9%8A%20%D8%AA%D8%B1%D8%A7%D8%AC%D9%85%20%D8%B4%D9%8A%D9%88%D8%AE%20%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D8%A7%D9%86%D9%8A%20-%20%D8%A7%D9%84%D8%A3%D9%86%D8%B5%D8%A7%D8%B1%D9%8A%20---%20%D8%AD%D9%85%D8%A7%D8%AF%20%D8%A8%D9%86%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D8%A3%D9%86%D8%B5%D8%A7%D8%B1%D9%8A.PDF/KTB_0115363.pdf
 - slug: marfa-alrwaa-almkthryn
   kind: book
   title: معرفة الرواة المكثرين
@@ -865,3 +871,11 @@ resources:
   status: published
   links:
   - url: https://antique.univeyes.net/academy/trajm00000/trajm0916.pdf
+- slug: ktb-almrasyl
+  kind: book
+  title: كتب المراسيل
+  rights: unknown
+  status: published
+  link_note: 'كتاب «المراسيل» لأبي داود، وهو من أشهرها.'
+  links:
+  - url: https://archive.org/download/Aminedz13_hotmail_8419/8419.pdf

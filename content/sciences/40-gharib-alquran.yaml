@@ -19,27 +19,23 @@ stages:
 
     وكتب الغريب متقاربةٌ في الجملة، ولا يلزم قراءة كل هذه الكتب، بل يكفي واحدٌ أو اثنان، ويعتمد الطالب ما تيسر له، أو ما انتخبه مشايخه.'
   groups:
-  - rule: all
+  - rule: choose
+    choose_n: 1
+    note: يكفي واحد أو اثنان من هذه الكتب الأربعة.
     items:
     - option: 1
       resource: alsraj-fy-byan-ghryb-alqran
       role: core
       source_text: ١- السراج في بيان غريب القرآن للدكتور محمد الخضيري فك الله قيده، ط. دار المنهاج أو البيان.
-  - rule: all
-    items:
-    - option: 1
+    - option: 2
       resource: tfsyr-almshkl-mn-ghryb-alqran
       role: core
       source_text: ٢- تفسير المشكل من غريب القرآن للإمام مكي بن أبي طالب القيسي، تحقيق الدكتور علي البواب.
-  - rule: all
-    items:
-    - option: 1
+    - option: 3
       resource: nzha-alqlwb-ghryb-alqran
       role: core
       source_text: ٣- نزهة القلوب شرح غريب ألفاظ القرآن الكريم لأبي بكر السجستاني، وهذا كتاب نفيس.
-  - rule: all
-    items:
-    - option: 1
+    - option: 4
       resource: wjh-alnhar-alkashf-an-maany-klam-alwahd-alqhar
       role: core
       source_text: '- وجه النهار الكاشف عن معاني كلام الواحد القهار للدكتور عبد العزيز الحربي. ط. دار ابن حزم. وكتب الغريب متقاربة في الجملة، ولا يلزم قراءة كل هذه الكتب، بل يكفي واحد أو اثنان، ويعتمد الطالب ما تيسر له، أو ما انتخبه مشايخه.'

@@ -9,7 +9,7 @@ import { request } from "../request";
 const ID = "11111111-1111-4111-8111-111111111111";
 type Result = { error: object | null };
 const auth = {
-  getClaims: vi.fn(async () => ({ data: { claims: { sub: ID } } as { claims: { sub: string } } | null })),
+  getClaims: vi.fn(async () => ({ data: { claims: { sub: ID } } as { claims: { sub: string; email?: string; app_metadata?: object; user_metadata?: object } } | null })),
   signInWithOAuth: vi.fn<(o: object) => Promise<Result & { data: { url: string | null } }>>(async () => ({ data: { url: "https://accounts.google.com/x" }, error: null })),
   exchangeCodeForSession: vi.fn<(code: string) => Promise<Result>>(async () => ({ error: null })), signOut: vi.fn(async () => {}),
   admin: { deleteUser: vi.fn<(id: string) => Promise<Result>>(async () => ({ error: null })) },
@@ -68,6 +68,20 @@ describe("Postgres over the network", () => {
     // the pass is still valid for a while after an account is deleted, but the account is not there any more
     auth.getClaims.mockResolvedValueOnce({ data: { claims: { sub: "22222222-2222-4222-8222-222222222222" } } });
     expect(await getUser()).toBeNull();
+  });
+  it("knows the owner by an address that Google confirmed, and by nothing the learner can write", async () => {
+    vi.stubEnv("ADMIN_EMAILS", "cloud@test");
+    const { isAdmin } = await import("@/lib/auth");
+    const as = async (c: object) => {
+      auth.getClaims.mockResolvedValue({ data: { claims: { sub: ID, ...c } } });
+      return isAdmin();
+    };
+    const byGoogle = { app_metadata: { providers: ["google"] } };
+    expect(await as({ email: "Cloud@test", ...byGoogle })).toBe(true);
+    expect(await as({ email: "other@test", ...byGoogle })).toBe(false);
+    expect(await as({ email: "cloud@test", app_metadata: { providers: ["email"] } })).toBe(false);
+    expect(await as({ user_metadata: { email: "cloud@test" }, ...byGoogle })).toBe(false);
+    auth.getClaims.mockReset().mockImplementation(async () => ({ data: { claims: { sub: ID } } }));
   });
   it("encrypts the way to another machine, and checks its certificate when given", async () => {
     const pools: { ssl?: unknown; max: number }[] = [];

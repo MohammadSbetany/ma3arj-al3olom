@@ -61,14 +61,26 @@ describe("curriculum", () => {
     expect(one.slice(1, 4)).toEqual(["althfa-alsnya-shrh-almqdma-alajrwmya", "shrh-alajrwmya", "shrh-mtn-alajrwmya"]);
     expect(one.at(-1)).toBe("shrh-almqdma-alajrwmya (optional)");
     expect((await steps("nahw", 3)).filter((x) => !x.includes("optional")).at(-1)).toBe("awdh-almsalk-ila-alfya-abn-malk");
-    expect((await steps("nahw", 4)).slice(3, 5)).toEqual(["alkwakb-aldrya-shrh-mtmma-alajrwmya alfwakh-aljnya-shrh-mtmma-alajrwmya shrh-alfwakh-aljnya", "shrh-alashmwny-ala-alfya-abn-malk"]);
+    expect((await steps("nahw", 4)).slice(3, 5)).toEqual(["alkwakb-aldrya-shrh-mtmma-alajrwmya alfwakh-aljnya-shrh-mtmma-alajrwmya shrh-alfwakh-aljnya (optional)", "shrh-alashmwny-ala-alfya-abn-malk (optional)"]);
     expect((await steps("sarf", 1))[2]).toBe("mhnk-alatfal-mn-lban-maany-lamya-alafaal shrh-lamya-alafaal fth-aqfal-lamya-alafaal shrh-lamya-alafaal");
     expect(await steps("irab-alquran", 1)).toHaveLength(1);
     expect((await steps("gharib-alhadith", 1)).filter((x) => !x.includes("optional"))).toEqual(["alnhaya-fy-ghryb-alhdyth-walathr"]);
     const notes = await as(db, anon, (q) => q<{ note: string }>("select note from step_groups where note is not null"));
-    expect(notes).toHaveLength(3);
-    for (const { note } of notes) expect(note).toContain("يكفي");
+    expect(notes.filter(({ note }) => note.includes("يكفي"))).toHaveLength(5);
+    expect(notes).toHaveLength(16);
     expect(await as(db, anon, (q) => q("select 1 from items i join resources r on r.id = i.resource_id where r.slug = 'khzana-aladb'"))).toHaveLength(0);
+    // one printed number in the book is one step
+    expect((await steps("ilm-almantiq", 2)).filter((x) => !x.includes("optional"))).toHaveLength(2);
+    expect(await steps("gharib-alquran", 1)).toHaveLength(1);
+    expect((await steps("fiqh-madhhabi", 3))[0].split(" ")).toHaveLength(12);
+    expect(await steps("fiqh-madhhabi", 4)).toHaveLength(2);
+    expect((await steps("balagha", 2)).filter((x) => !x.includes("optional"))).toHaveLength(3);
+    expect(await steps("ilm-altazkiya", 1)).toHaveLength(16);
+    expect((await steps("tarikh-alusul", 1)).filter((x) => !x.includes("optional"))).toHaveLength(11);
+    expect(await steps("madhahib-muasira", 7)).toHaveLength(3);
+    // books to look things up in keep the book's numbers, because nothing in the stage is required
+    for (const [science, stage] of [["takhrij", 2], ["dirasat-alasanid", 2], ["rijal", 2], ["rijal", 3], ["ilal", 3], ["nahw", 4]] as const)
+      expect((await steps(science, stage)).every((x) => x.includes("optional"))).toBe(true);
   });
   it("sentences of the source book are not readable by the public", async () => {
     await expect(as(db, anon, (q) => q("select source_text from items limit 1"))).rejects.toThrow(/permission denied/);
@@ -108,11 +120,20 @@ describe("the Shafi'i school", () => {
 describe("privacy", () => {
   it("a learner cannot read or change another learner's rows", async () => {
     const [l] = await service(db, (q) => q<{ id: number }>("select l.id from lessons l join resources r on r.id = l.resource_id where r.madhhab is null limit 1"));
-    await as(db, { role: "user", id: a }, (q) => q("insert into notes (user_id, lesson_id, body) values ($1, $2, 'نص تجريبي')", [a, l.id]));
+    await service(db, (q) => q("insert into notes (user_id, lesson_id, body) values ($1, $2, 'نص تجريبي')", [a, l.id]));
+    expect(await as(db, { role: "user", id: a }, (q) => q("select * from notes"))).toHaveLength(1);
     expect(await as(db, { role: "user", id: b }, (q) => q("select * from notes"))).toHaveLength(0);
-    expect(await as(db, { role: "user", id: b }, (q) => q("update notes set body = 'x' returning id"))).toHaveLength(0);
-    await expect(as(db, { role: "user", id: b }, (q) => q("insert into notes (user_id, lesson_id) values ($1, $2)", [a, l.id]))).rejects.toThrow(/row-level security/);
+    const mark = "insert into item_completions (user_id, item_id) select $1, id from items limit 1";
+    await as(db, { role: "user", id: a }, (q) => q(`${mark} on conflict do nothing`, [a]));
+    expect(await as(db, { role: "user", id: b }, (q) => q("select * from item_completions where user_id = $1", [a]))).toHaveLength(0);
+    expect(await as(db, { role: "user", id: b }, (q) => q("delete from item_completions where user_id = $1 returning item_id", [a]))).toHaveLength(0);
+    await expect(as(db, { role: "user", id: b }, (q) => q(mark, [a]))).rejects.toThrow(/row-level security/);
     await expect(as(db, anon, (q) => q("select * from notes"))).rejects.toThrow(/permission denied/);
+  });
+  it("a learner who goes straight to the database cannot fill it", async () => {
+    const [l] = await service(db, (q) => q<{ id: number }>("select id from lessons limit 1"));
+    await expect(as(db, { role: "user", id: a }, (q) => q("insert into notes (user_id, lesson_id, body) values ($1, $2, 'x')", [a, l.id]))).rejects.toThrow(/permission denied/);
+    await expect(as(db, { role: "user", id: a }, (q) => q("insert into option_choices (user_id, group_id, option_no) select $1, id, 101 from step_groups limit 1", [a]))).rejects.toThrow(/option_choices_number/);
   });
   it("stored texts and reports are closed to the browser roles", async () => {
     for (const t of ["transcript_segments", "book_pages", "chunks", "reports"])

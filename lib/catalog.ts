@@ -192,7 +192,10 @@ const loadBook = (slug: string) => asVisitor(null, async (q) => {
     `select r.id, r.slug, r.title, r.kind, coalesce(a.name, p.name) person, r.edition, r.publisher, r.link_note, r.page_count, r.rights,
        r.text_from, r.pdf_path is not null has_pdf, r.archive_org_id
      from resources r left join people a on a.id = r.author_id left join people p on p.id = r.speaker_id where r.slug = $1`, [slug]);
-  if (!r || r.kind === "video" || r.kind === "video_series") return null;
+  if (!r) return null;
+  // a series with lessons has its own pages; one that only has outside links (sound files, a page) is shown here
+  if ((r.kind === "video" || r.kind === "video_series")
+    && (await q("select 1 from lessons where resource_id = $1 and number >= 0 limit 1", [r.id])).length) return null;
   const links = await q<LinkInfo>("select label, host, url from resource_links where resource_id = $1 order by sort", [r.id]);
   const sections = await q<BookPage["sections"][number]>(
     `select id, parent_id "parentId", title, seq from book_sections where resource_id = $1 order by sort`, [r.id]);

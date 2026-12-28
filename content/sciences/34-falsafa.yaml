@@ -40,6 +40,7 @@ stages:
     بقي التنويه أن كثيرًا من كتب الفلسفة تقدم المفهوم الغربي، ولهذا لا بد من القراءة بنَفَس التحليل والنقد، ومن إجراءات السلامة العناية بالكتب التي كتبها علماؤنا الكرام أولًا.'
   groups:
   - rule: all
+    note: يقرأ الطالب ما تيسر من كتب هذه المرحلة.
     items:
     - option: 1
       resource: drasat-fy-alflsfa-alywnanya-walislamya
@@ -152,28 +153,33 @@ resources:
   author: صالح الرقب
   rights: unknown
   status: published
-  links: []
+  link_note: 'نص الكتاب للقراءة في موقع «جامع الكتب الإسلامية»، وعنوانه فيه «دراسة في الفلسفة اليونانية والإسلامية»'
+  links:
+  - url: https://ketabonline.com/ar/books/21913/read
 - slug: aqdm-lk-alflsfa
   kind: book
   title: أقدم لك الفلسفة
   author: ديف روبنسون وجودي جروفز
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://archive.org/download/elshandawily3499/%D8%B3%D9%84%D8%B3%D9%84%D8%A9%20%20%D8%A3%D9%82%D8%AF%D9%85%20%D9%84%D9%83%20-%20%D8%A3%D9%82%D8%AF%D9%85%20%D9%84%D9%83%20%D8%A7%D9%84%D9%81%D9%84%D8%B3%D9%81%D8%A9%20-%20%D8%AF%D9%8A%D9%81%20%D8%B1%D9%88%D8%A8%D9%86%D8%B3%D9%88%D9%86%20%D9%88%D8%AC%D9%88%D8%AF%D9%8A%20%D8%AC%D8%B1%D9%88%D9%81%D8%B2.pdf
 - slug: drws-alflsfa
   kind: book
   title: دروس الفلسفة
   author: يوسف كرم وإبراهيم مدكور
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://archive.org/download/20261126_20261126_2302/%D8%AF%D8%B1%D9%88%D8%B3%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%81%D9%84%D8%B3%D9%81%D8%A9.pdf
 - slug: alflsfa-alass
   kind: book
   title: الفلسفة الأسس
   author: نيغيل واربورتون
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://shaqhaf.com/book871.html
 - slug: mdkhl-ila-alflsfa
   kind: book
   title: مدخل إلى الفلسفة
@@ -208,11 +214,13 @@ resources:
   - url: https://archive.org/download/booksscience1_gmail_20160928_1359/%D8%A3%D8%B3%D8%B3%20%D8%A7%D9%84%D9%81%D9%84%D8%B3%D9%81%D8%A9%20%D8%AF.%20%D8%AA%D9%88%D9%81%D9%8A%D9%82%20%D8%A7%D9%84%D8%B7%D9%88%D9%8A%D9%84%20.pdf
 - slug: nqd-alflsfa
   kind: book
-  title: نقد الفلسفة
+  title: تلخيص نقد الفلسفة
   author: سعود العريفي
   rights: unknown
   status: published
-  links: []
+  link_note: 'تلخيص كتاب «نقد الفلسفة» لسعود العريفي (54 صفحة).'
+  links:
+  - url: https://www.scribd.com/document/989224005/
 - slug: mdkhl-ila-nzrya-almarfa
   kind: book
   title: مدخل إلى نظرية المعرفة
@@ -243,9 +251,13 @@ resources:
   author: يوسف كرم
   rights: unknown
   status: published
-  link_note: تاريخ الفلسفة الحديثة
   links:
-  - url: https://s2.ketabonline.com/uploads/2020/04/2237376523872115944.pdf
+  - label: 'تاريخ الفلسفة اليونانية'
+    url: https://archive.org/download/plaintive27_gmail_20161129/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D8%A7%D9%84%D9%81%D9%84%D8%B3%D9%81%D8%A9%20%D8%A7%D9%84%D9%8A%D9%88%D9%86%D8%A7%D9%86%D9%8A%D8%A9%20%D9%8A%D9%88%D8%B3%D9%81%20%D9%83%D8%B1%D9%85.pdf
+  - label: 'تاريخ الفلسفة الأوروبية في العصر الوسيط'
+    url: https://archive.org/download/01590-pdf/01590%20%D9%83%D8%AA%D8%A7%D8%A8%20%20%20%20%20pdf%20%20%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D8%A7%D9%84%D9%81%D9%84%D8%B3%D9%81%D8%A9%20%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B9%D8%B5%D8%B1%20%D8%A7%D9%84%D9%88%D8%B3%D9%8A%D8%B7%20%D9%8A%D9%88%D8%B3%D9%81%20%D9%83%D8%B1%D9%85.pdf
+  - label: 'تاريخ الفلسفة الحديثة'
+    url: https://s2.ketabonline.com/uploads/2020/04/2237376523872115944.pdf
 - slug: drasat-fy-alflsfa-almaasra
   kind: book
   title: دراسات في الفلسفة المعاصرة
@@ -303,4 +315,5 @@ resources:
   author: دنكان بريتشارد
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://archive.org/download/405_20260807/%D9%85%D8%A7%20%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%9F%20%23%20%D8%AF%D9%86%D9%83%D8%A7%D9%86%20%D8%A8%D8%B1%D9%8A%D8%AA%D8%B4%D8%A7%D8%B1%D8%AF%20%23%20%D8%B9%D8%A7%D9%84%D9%85%20%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20405.pdf

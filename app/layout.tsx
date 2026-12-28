@@ -2,10 +2,12 @@ import type { Metadata, Viewport } from "next";
 import { headers } from "next/headers";
 import { FirstName } from "@/components/first-name";
 import { Providers } from "@/components/providers";
+import { ReportsBar } from "@/components/reports-bar";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { getUser } from "@/lib/auth";
 import { m } from "@/lib/i18n";
+import { openReports } from "@/lib/reports";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -21,7 +23,7 @@ export const viewport: Viewport = {
 const theme = `try{var t=localStorage.getItem('maarij.theme');document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){document.documentElement.dataset.theme='light'}`;
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
-  const [user, h] = await Promise.all([getUser(), headers()]);
+  const [user, h, reports] = await Promise.all([getUser(), headers(), openReports()]);
   return (
     <html lang="ar" dir="rtl" suppressHydrationWarning>
       <body className="flex min-h-dvh flex-col">
@@ -29,6 +31,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <a href="#main" className="btn-main fixed start-4 top-2 z-50 -translate-y-20 focus:translate-y-0">{m.nav.skip}</a>
         <Providers signedIn={Boolean(user)}>
           <SiteHeader user={user} />
+          <ReportsBar reports={reports} />
           <main id="main" className="flex-1">{user && !user.name ? <FirstName /> : children}</main>
           <SiteFooter />
         </Providers>

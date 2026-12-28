@@ -138,7 +138,9 @@ resources:
   speaker: مساعد الطيار
   rights: embed_only
   status: published
-  youtube_videos: []
+  link_note: 'صفحة السلسلة في موقع الشيخ مساعد الطيار: سبعة دروس'
+  links:
+  - url: https://attyyar.org/series/77
 - slug: akhtlaf-almfsryn-asbabh-watharh
   kind: book
   title: اختلاف المفسرين أسبابه وآثاره

@@ -99,7 +99,7 @@ stages:
     items:
     - option: 1
       resource: alilzamat-walttba
-      role: core
+      role: reference
       source_text: 'المرحلة الثالثة هذه المرحلة تُصرف للعناية بالكتب التطبيقية لهذا العلم، فيقصدها عند الحاجة، ويجتهد في تكرار النظر فيها؛ ليتعرف على طريقة الأئمة في تعليل الأحاديث، والقرائن المستعملة في ذلك، ويستعين بكتاب «القرائن وأثرها في الترجيح عند المحدثين للدكتور علي الصياح، ومن أهم الكتب في ذلك: الإلزامات والتتبع للإمام الدراقطني، ويستعين عليه بكتاب الأحاديث المنتقدة على الصحيحين» لأبي سفيان مصطفى باحو.'
   - rule: all
     items:
@@ -111,25 +111,26 @@ stages:
     items:
     - option: 1
       resource: alall
-      role: core
+      role: reference
       source_text: '- العلل لابن المديني.'
   - rule: all
     items:
     - option: 1
       resource: alall-labn-aby-hatm
-      role: core
+      role: reference
+      note: مع التركيز على المقدمة العللية التي في صدر التحقيق
       source_text: -٣- كتاب العلل لابن أبي حاتم ، تحقيق فريق من الباحثين بإشراف الدكتور سعد الحميد والدكتور خالد الجريسي، مع التركيز على المقدمة العللية الحافلة التي في صدر تحقيق الكتاب.
   - rule: all
     items:
     - option: 1
       resource: all-aldarqtny
-      role: core
+      role: reference
       source_text: ٤- علل الدارقطني.
   - rule: all
     items:
     - option: 1
       resource: almsnd-almsnf-almall
-      role: core
+      role: reference
       source_text: ه - المسند المصنف المعلل للدكتور بشار عواد معروف وآخرين. ط. دار الغرب الإسلامي – تونس. بقي التنويه أنَّ هذا العلم لا بد فيه من ثني الركب بين يدي أهل العلم المختصين؛ لدقة مسائله ووعورة مسلكه، ولا يكفي فيه الدراسة بانفكاك عن شيخ خبير به متقن.
 resources:
 - slug: tysyr-alwm-alhdyth-llmbtdyyn-all-alhdyth
@@ -138,7 +139,9 @@ resources:
   author: عمرو عبد المنعم سليم
   rights: unknown
   status: published
-  links: []
+  link_note: 'علل الحديث هي المذكرة الثالثة في هذا الكتاب.'
+  links:
+  - url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/2%D9%80%20213.1%20%D9%85%D8%B5%D8%B7%D9%84%D8%AD%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/00328%D9%80%20%D8%AA%D9%8A%D8%B3%D9%8A%D8%B1%20%D8%B9%D9%84%D9%88%D9%85%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%20%D9%84%D9%84%D9%85%D8%A8%D8%AA%D8%AF%D8%A6%D9%8A%D9%86%20-%20%D8%B3%D9%84%D9%8A%D9%85%20-%20%D8%B7%20%D8%A7%D9%84%D9%81%D8%A7%D8%B1%D9%88%D9%82%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9%20---%20%D8%B9%D9%85%D8%B1%D9%88%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%85%D9%86%D8%B9%D9%85%20%D8%B3%D9%84%D9%8A%D9%85.PDF/KTB_0005381.pdf
 - slug: shrh-all-alhdyth
   kind: book
   title: شرح علل الحديث
@@ -387,3 +390,6 @@ resources:
   author: همام سعيد
   rights: unknown
   status: published
+  link_note: 'المقدمة في المجلد الأول من «شرح علل الترمذي» بتحقيق همام سعيد: من الصفحة 5 إلى الصفحة 12 بترقيم الكتاب (الصفحات 13 إلى 20 في الملف).'
+  links:
+  - url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/2%D9%80%20213.1%20%D9%85%D8%B5%D8%B7%D9%84%D8%AD%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/01028%D9%80%20%D8%B4%D8%B1%D8%AD%20%D8%B9%D9%84%D9%84%20%D8%A7%D9%84%D8%AA%D8%B1%D9%85%D8%B0%D9%8A%20-%20%D8%A7%D8%A8%D9%86%20%D8%B1%D8%AC%D8%A8%20-%20%D8%AA%20%D8%B3%D8%B9%D9%8A%D8%AF%20-%20%D8%B7%20%D8%A7%D9%84%D8%B1%D8%B4%D8%AF%2001-02%20---%20%D8%B2%D9%8A%D9%86%20%D8%A7%D9%84%D8%AF%D9%8A%D9%86%20%D8%A7%D8%A8%D9%88%20%D8%A7%D9%84%D9%81%D8%B1%D8%AC%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20%D8%A7%D8%A8%D9%86%20%D8%B1%D8%AC%D8%A8%20%D8%A7%D9%84%D8%AD%D9%86%D8%A8%D9%84%D9%8A.PDF/01_0134608.pdf

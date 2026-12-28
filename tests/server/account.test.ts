@@ -66,6 +66,15 @@ describe("logging in with Google on this computer", () => {
   });
 });
 
+it("a damaged login cookie is a failed login, not a server error", async () => {
+  for (const kept of ["xx", "{}", "[]", "null"]) {
+    request.cookies.set("maarij_google", kept);
+    expect(place(await callback(get("/auth/callback?code=c")))).toContain("/login?failed=1");
+    request.cookies.set("maarij_google", kept);
+    expect(place(await callback(get("/auth/callback?code=c&state=undefined")))).toContain("/login?failed=1");
+  }
+});
+
 describe("leaving", () => {
   it("signs out", async () => {
     await signIn("خارج");
@@ -74,7 +83,7 @@ describe("leaving", () => {
     await saveName(form({ name: "اسم" }));
   });
   it("treats a forged cookie as a guest", async () => {
-    for (const v of ["x", "00000000-0000-4000-8000-000000000000"]) {
+    for (const v of ["x", "-".repeat(36), "00000000-0000-4000-8000-000000000000"]) {
       request.cookies.set("maarij_local_user", v);
       expect(await getUser()).toBeNull();
     }

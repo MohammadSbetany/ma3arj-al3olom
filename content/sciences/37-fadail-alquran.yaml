@@ -81,7 +81,9 @@ resources:
   title: شرح كتاب فضائل القرآن من صحيح البخاري
   rights: unknown
   status: published
-  links: []
+  link_note: 'المجلد 24 من «التوضيح لشرح الجامع الصحيح» لابن الملقن، وأوله شرح كتاب فضائل القرآن.'
+  links:
+  - url: https://files.turath.io/pdf/twdshgms/24_94004.pdf
 - slug: fdayl-alqran-2
   kind: book
   title: فضائل القرآن

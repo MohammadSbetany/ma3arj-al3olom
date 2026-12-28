@@ -2,8 +2,10 @@ import { NextResponse } from "next/server";
 import { z } from "zod";
 import { getUser } from "@/lib/auth";
 import { asService, asVisitor } from "@/lib/db";
-import { allow, bad, clientIp, readJson, sameOrigin } from "@/lib/http";
+import { allow, bad, clean, clientIp, readJson, sameOrigin } from "@/lib/http";
 
+/** Open reports kept at most, so that nobody can fill the database with them. */
+const MAX_OPEN = 2000;
 const id = z.number().int().positive().optional();
 const Body = z.object({
   kind: z.enum(["broken_video", "text_error", "rights", "other"]),
@@ -22,10 +24,15 @@ export async function POST(req: Request) {
     return !b.resourceId || (await q("select 1 from resources where id = $1", [b.resourceId])).length > 0;
   });
   if (!ok) return bad(404, "not_found");
-  await asService((q) => q(
-    `insert into reports (user_id, kind, lesson_id, resource_id, body)
-     select $1, $2, $3, $4, $5 where not ($2 = 'broken_video' and exists
-       (select 1 from reports where kind = 'broken_video' and lesson_id = $3 and resolved_at is null))`,
-    [user?.id ?? null, b.kind, b.lessonId ?? null, b.resourceId ?? null, b.body.trim()]));
+  const full = await asService(async (q) => {
+    if ((await q("select 1 from reports where resolved_at is null limit $1", [MAX_OPEN])).length === MAX_OPEN) return true;
+    await q(
+      `insert into reports (user_id, kind, lesson_id, resource_id, body)
+       select $1, $2, $3, $4, $5 where not ($2 = 'broken_video' and exists
+         (select 1 from reports where kind = 'broken_video' and lesson_id = $3 and resolved_at is null))`,
+      [user?.id ?? null, b.kind, b.lessonId ?? null, b.resourceId ?? null, clean(b.body).trim()]);
+    return false;
+  });
+  if (full) return bad(429, "slow_down");
   return NextResponse.json({ ok: true }, { status: 201 });
 }

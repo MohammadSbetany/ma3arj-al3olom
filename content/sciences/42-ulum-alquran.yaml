@@ -220,7 +220,9 @@ resources:
   author: محمد بكر إسماعيل
   rights: unknown
   status: published
-  links: []
+  link_note: 'نص الكتاب للقراءة في المكتبة الشاملة'
+  links:
+  - url: https://shamela.ws/book/10002
 - slug: rghba-altysyr-fy-shrh-mnzwma-alzmzmy-fy-altfsyr
   kind: book
   title: رغبة التيسير في شرح منظومة الزمزمي في التفسير
@@ -237,6 +239,34 @@ resources:
   rights: embed_only
   status: published
   youtube_playlist: PLeoewyzAA_Z0
+  lesson_order:
+  - 'vJB2dOtl6LE'
+  - 'K87lRGNYRrg'
+  - '4s3yLZZk3-0'
+  - '3n7PlU6IhXs'
+  - 'VzfEQ1RLHhQ'
+  - 'inlp4jbRNb0'
+  - 'VJyYWDbeQXo'
+  - 'vphlBRTCRfs'
+  - 'GtSuJtToFNc'
+  - 'txeRy-7fMbM'
+  - '8ZYexHO7u_4'
+  - 'uzf51uC5VgY'
+  - 'Tcjf4CCpRA4'
+  - '7ZltDmwNTSY'
+  - '35hrLf4QE5g'
+  - 'eCGOSrZZaWI'
+  - '7FMBcoFQSjE'
+  - '787JLdg0qyw'
+  - 'LaHQ84ffaLw'
+  - 'o_EYln0D2Ns'
+  - 'YOMT_DupYx4'
+  - 'lqyKPE8CQWI'
+  - 'QNS-oERtLWw'
+  - '9WwFcD5-prQ'
+  - '-QiSLkT9KQY'
+  - 'SocSj7HNO4w'
+  - 'EPxPLagPGoA'
 - slug: alayat-almnswkha-fy-alqran-alkrym
   kind: book
   title: الآيات المنسوخة في القرآن الكريم
@@ -352,7 +382,8 @@ resources:
   author: فضل عباس
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://archive.org/download/a556n/a556n.pdf
 - slug: almstfad-mn-qss-alqran
   kind: book
   title: المستفاد من قصص القرآن
@@ -367,4 +398,5 @@ resources:
   author: أحمد نوفل
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://truthseekerway.com/dl/qs/academic/quran-sciences/story/level-1/mnahej.pdf

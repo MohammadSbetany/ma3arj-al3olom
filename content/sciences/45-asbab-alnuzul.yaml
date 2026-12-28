@@ -30,6 +30,7 @@ stages:
       role: core
       source_text: ١- الاستماع لدورة أسباب النزول للشيخ عبد العزيز الطريفي، وتقع في أربع محاضرات، وهي منشورة مفرغة، ولا يستغني عنها طالب علم.
   - rule: all
+    note: لا يلزم قراءة كل كتب هذه المرحلة، بل ما تيسر منها.
     items:
     - option: 1
       resource: asbab-alnzwl-wathrha-fy-byan-alnsws
@@ -66,10 +67,11 @@ resources:
   speaker: عبد العزيز الطريفي
   rights: embed_only
   status: published
-  link_note: الدرسان 1 و2 من 4
   youtube_videos:
   - 7kQRIqjTe6I
   - NGzaJI5JsGU
+  - xqaBJRaAfNk
+  - 7l-3LGaPzUY
 - slug: asbab-alnzwl-wathrha-fy-byan-alnsws
   kind: book
   title: أسباب النزول وأثرها في بيان النصوص

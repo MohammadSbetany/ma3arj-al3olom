@@ -93,3 +93,11 @@ def test_small_parsers():
     assert books.strip_html("<p>أ</p><b>ب</b>") == "أ\nب"
     d = books.from_rows([{"content": "أ", "page_number": 7, "section_title": "باب"}, {"content": "ب", "page_number": 8}])
     assert [p["page_label"] for p in d["pages"]] == ["7", "8"] and len(d["sections"]) == 1
+
+
+def test_lessons_listed_backwards_are_put_in_order():
+    v = [{"id": i, "title": t} for i, t in (("c", "الدرس 10"), ("x", "إعلان"), ("b", "الدرس 02"), ("a", "الدرس 1"))]
+    ids = lambda order: "".join(x["id"] for x in curriculum.in_order(v, order))
+    assert ids(None) == "cxba"
+    assert ids("number") == "abcx"
+    assert ids(["a", "b"]) == "abcx"

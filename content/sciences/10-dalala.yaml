@@ -89,14 +89,17 @@ resources:
   author: أحمد مختار عمر
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/5%D9%80%20410.0%20%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/00300%D9%80%20%D8%B9%D9%84%D9%85%20%D8%A7%D9%84%D8%AF%D9%84%D8%A7%D9%84%D8%A9%20-%20%D8%B9%D9%85%D8%B1%20-%20%D8%B7%20%D8%B9%D8%A7%D9%84%D9%85%20%D8%A7%D9%84%D9%83%D8%AA%D8%A8%20---%20%D8%A3%D8%AD%D9%85%D8%AF%20%D9%85%D8%AE%D8%AA%D8%A7%D8%B1%20%D8%B9%D9%85%D8%B1.PDF/KTB_0048225.pdf
 - slug: alm-aldlala-2
   kind: book
   title: علم الدلالة
   author: فريد حيدر
   rights: unknown
   status: published
-  links: []
+  link_note: 'عنوانه الكامل: علم الدلالة، دراسة نظرية وتطبيقية'
+  links:
+  - url: https://www.alukah.net/Books/Files/Book_17270/BookFile/eilm_aldilalat_2016.pdf
 - slug: mqdma-fy-almy-aldlala-waltkhatb
   kind: book
   title: مقدمة في علمي الدلالة والتخاطب
@@ -111,14 +114,16 @@ resources:
   author: محمد حسن جبل
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://archive.org/download/20250324_20250324_2259/%D8%A7%D9%84%D9%85%D8%B9%D9%86%D9%89%20%D8%A7%D9%84%D9%84%D8%BA%D9%88%D9%8A%20%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%D9%85%D9%88%D8%B5%D9%84%D8%A9%20%D9%86%D8%B8%D8%B1%D9%8A%D8%A7%20%D9%88%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D9%8A%D8%A7.pdf
 - slug: alttwr-allghwy
   kind: book
   title: التطور اللغوي
   author: رمضان عبد التواب
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://archive.org/download/AlTataworAlLughawi/AlTataworAlLughawi.pdf
 - slug: alzahra-aldlalya
   kind: book
   title: الظاهرة الدلالية
@@ -132,4 +137,5 @@ resources:
   author: عادل مصطفى
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://archive.org/download/azm101010_gmail_20180302_2034/%D9%81%D9%87%D9%85%20%D8%A7%D9%84%D9%81%D9%87%D9%85%20-%20%D8%B9%D8%A7%D8%AF%D9%84%20%D9%85%D8%B5%D8%B7%D9%81%D9%89.pdf

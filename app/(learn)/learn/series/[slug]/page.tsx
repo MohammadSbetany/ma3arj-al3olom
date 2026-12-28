@@ -1,4 +1,4 @@
-import { notFound, redirect } from "next/navigation";
+import { redirect } from "next/navigation";
 import { getUser } from "@/lib/auth";
 import { asVisitor } from "@/lib/db";
 
@@ -11,6 +11,7 @@ export default async function SeriesPage({ params }: { params: Promise<{ slug: s
      ${user ? "left join lesson_progress p on p.lesson_id = l.id and p.user_id = $2" : ""}
      where r.slug = $1 and l.available and l.number >= 0
      order by ${user ? "p.completed_at is not null," : ""} l.number limit 1`, user ? [slug, user.id] : [slug]));
-  if (!l) notFound();
+  // a series that only has outside links (sound files, a page) is shown like a book; an unknown one is not found there
+  if (!l) redirect(`/learn/book/${slug}`);
   redirect(`/learn/lesson/${l.id}`);
 }

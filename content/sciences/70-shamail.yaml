@@ -68,9 +68,9 @@ resources:
   author: الملا علي القاري
   rights: unknown
   status: published
-  archive_org_id: 0575pdf1122
+  archive_org_id: 'AAlexandrina-021078'
   links:
-  - url: https://archive.org/download/0575pdf1122/0575%20-%20%D8%AC%D9%85%D8%B9%20%D8%A7%D9%84%D9%88%D8%B3%D8%A7%D8%A6%D9%84%20%D8%B4%D8%B1%D8%AD%20%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D8%A6%D9%84%20-%D8%A7%D9%84%D8%AA%D8%B1%D9%85%D8%B0%D9%8A%20-%20%D8%B9%D9%84%D9%8A%20%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D9%8A%20%D9%88%D8%A8%D9%87%D8%A7%D9%85%D8%B4%D9%87%20%D8%B4%D8%B1%D8%AD%20%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D8%A6%D9%84%20-%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%B1%D8%A4%D9%88%D9%81%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%88%D9%8A%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%B5%D9%8A%D8%BA%D8%A9%20%D8%A8%D9%8A%20%D8%AF%D9%8A%20%D8%A7%D9%81%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20pdf%20%20%20%20%201122.pdf
+  - url: https://archive.org/download/AAlexandrina-021078/021078_%D9%83%D8%AA%D8%A7%D8%A8_%D8%AC%D9%85%D8%B9_%D8%A7%D9%84%D9%88%D8%B3%D8%A7%D8%A6%D9%84_%D9%81%D9%89_%D8%B4%D8%B1%D8%AD_%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D8%A6%D9%84_%D9%84%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D8%B1%D9%88%D8%A7%D9%8A%D8%A9_%D9%88_%D8%B9%D8%A7%D9%84%D9%85_%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D9%8A%D8%A9.pdf
 - slug: ashrf-alwsayl-ila-fhm-alshmayl
   kind: book
   title: أشرف الوسائل إلى فهم الشمائل
@@ -85,7 +85,51 @@ resources:
   speaker: وليد المنيسي
   rights: embed_only
   status: published
-  youtube_videos: []
+  links:
+  - label: 'الدرس 1'
+    url: https://archive.org/download/minisi-shamail/075_Shamael_01.mp3
+  - label: 'الدرس 2'
+    url: https://archive.org/download/minisi-shamail/075_Shamael_02.mp3
+  - label: 'الدرس 3'
+    url: https://archive.org/download/minisi-shamail/075_Shamael_03.mp3
+  - label: 'الدرس 4'
+    url: https://archive.org/download/minisi-shamail/075_Shamael_04.mp3
+  - label: 'الدرس 5'
+    url: https://archive.org/download/minisi-shamail/075_Shamael_05.mp3
+  - label: 'الدرس 6'
+    url: https://archive.org/download/minisi-shamail/075_Shamael_06.mp3
+  - label: 'الدرس 7'
+    url: https://archive.org/download/minisi-shamail/075_Shamael_07.mp3
+  - label: 'الدرس 8'
+    url: https://archive.org/download/minisi-shamail/075_Shamael_08.mp3
+  - label: 'الدرس 9'
+    url: https://archive.org/download/minisi-shamail/075_Shamael_09.mp3
+  - label: 'الدرس 10'
+    url: https://archive.org/download/minisi-shamail/075_Shamael_10.mp3
+  - label: 'الدرس 11'
+    url: https://archive.org/download/minisi-shamail/075_Shamael_11.mp3
+  - label: 'الدرس 12'
+    url: https://archive.org/download/minisi-shamail/075_Shamael_12.mp3
+  - label: 'الدرس 13'
+    url: https://archive.org/download/minisi-shamail/075_Shamael_13.mp3
+  - label: 'الدرس 14'
+    url: https://archive.org/download/minisi-shamail/075_Shamael_14.mp3
+  - label: 'الدرس 15'
+    url: https://archive.org/download/minisi-shamail/075_Shamael_15.mp3
+  - label: 'الدرس 16'
+    url: https://archive.org/download/minisi-shamail/075_Shamael_16.mp3
+  - label: 'الدرس 17'
+    url: https://archive.org/download/minisi-shamail/075_Shamael_17.mp3
+  - label: 'الدرس 18'
+    url: https://archive.org/download/minisi-shamail/075_Shamael_18.mp3
+  - label: 'الدرس 19'
+    url: https://archive.org/download/minisi-shamail/075_Shamael_19.mp3
+  - label: 'الدرس 20'
+    url: https://archive.org/download/minisi-shamail/075_Shamael_20.mp3
+  - label: 'الدرس 21'
+    url: https://archive.org/download/minisi-shamail/075_Shamael_21.mp3
+  - label: 'الدرس 22'
+    url: https://archive.org/download/minisi-shamail/075_Shamael_22.mp3
 - slug: almwahb-alldnya-ala-alshmayl-almhmdya
   kind: book
   title: المواهب اللدنية على الشمائل المحمدية
@@ -102,6 +146,6 @@ resources:
   rights: unknown
   status: published
   link_note: بهامش «جمع الوسائل»
-  archive_org_id: 0575pdf1122
+  archive_org_id: 'AAlexandrina-021078'
   links:
-  - url: https://archive.org/download/0575pdf1122/0575%20-%20%D8%AC%D9%85%D8%B9%20%D8%A7%D9%84%D9%88%D8%B3%D8%A7%D8%A6%D9%84%20%D8%B4%D8%B1%D8%AD%20%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D8%A6%D9%84%20-%D8%A7%D9%84%D8%AA%D8%B1%D9%85%D8%B0%D9%8A%20-%20%D8%B9%D9%84%D9%8A%20%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D9%8A%20%D9%88%D8%A8%D9%87%D8%A7%D9%85%D8%B4%D9%87%20%D8%B4%D8%B1%D8%AD%20%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D8%A6%D9%84%20-%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%B1%D8%A4%D9%88%D9%81%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%88%D9%8A%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%B5%D9%8A%D8%BA%D8%A9%20%D8%A8%D9%8A%20%D8%AF%D9%8A%20%D8%A7%D9%81%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20pdf%20%20%20%20%201122.pdf
+  - url: https://archive.org/download/AAlexandrina-021078/021078_%D9%83%D8%AA%D8%A7%D8%A8_%D8%AC%D9%85%D8%B9_%D8%A7%D9%84%D9%88%D8%B3%D8%A7%D8%A6%D9%84_%D9%81%D9%89_%D8%B4%D8%B1%D8%AD_%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D8%A6%D9%84_%D9%84%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D8%B1%D9%88%D8%A7%D9%8A%D8%A9_%D9%88_%D8%B9%D8%A7%D9%84%D9%85_%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D9%8A%D8%A9.pdf

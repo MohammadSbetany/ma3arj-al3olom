@@ -172,50 +172,50 @@ stages:
     items:
     - option: 1
       resource: aliarab-an-nzm-qwaad-aliarab
-      role: core
+      role: optional
       source_text: ١- شرح موصل الطلاب إلى قواعد الإعراب لابن هشام للشيخ خالد الأزهري، ويمكن أن يُقَدِّمَ بين يديه كتاب الإعراب عن نظم قواعد الإعراب» للشيخ عبد الله الفوزان، ط. دار ابن الجوزي والنظم هو لابن ظهيرة الشافعي.
     - option: 2
       resource: shrh-mwsl-altlab-ila-qwaad-aliarab
-      role: core
+      role: optional
       source_text: ١- شرح موصل الطلاب إلى قواعد الإعراب لابن هشام للشيخ خالد الأزهري، ويمكن أن يُقَدِّمَ بين يديه كتاب الإعراب عن نظم قواعد الإعراب» للشيخ عبد الله الفوزان، ط. دار ابن الجوزي والنظم هو لابن ظهيرة الشافعي.
   - rule: all
     items:
     - option: 1
       resource: maany-alnhw
-      role: core
+      role: optional
       source_text: ٢- معاني النحو للشيخ فاضل سامرائي، وهو كتاب نفيس يُثَور النحو ومعانيه في ساحة التطبيق والاستنباط والتمثيل من كلام الوحي، مع التنبيه على أن الكتاب يتخلله اجتهادات قد لا يوافق عليها.
   - rule: all
     items:
     - option: 1
       resource: mghny-allbyb-an-ktb-alaaaryb
-      role: core
+      role: optional
       source_text: ٣- مغني اللبيب عن كتب الأعاريب لابن هشام تحقيق وشرح الشيخ محمد محيي الدين عبد الحميد.
   - rule: all
     items:
     - option: 1
       resource: alkwakb-aldrya-shrh-mtmma-alajrwmya
-      role: core
+      role: optional
       source_text: ٤- الكواكب الدرية شرح المقدمة الآجرومية» للإمام الأهدل، وهذا الكتاب يعتني بكثرة التقسيمات والعلل النحوية والتمثيل الإعرابي، وهو كالشارح لكتاب الفواكه الجنية شرح متممة الآجرومية للإمام الفاكهي، لكنَّ كتاب الفاكهي دقيق العبارة، فيستعان عليه بشرح الشيخ رشدي القلم له في مائة درس، وما سمعت شرحًا للشيخ رشدي القلم في النحو أحسن منه. ه- شرح الأشموني على الألفية؛ فإنه شرح بالغ النفاسة.
     - option: 2
       resource: alfwakh-aljnya-shrh-mtmma-alajrwmya
-      role: core
+      role: optional
       source_text: ٤- الكواكب الدرية شرح المقدمة الآجرومية» للإمام الأهدل، وهذا الكتاب يعتني بكثرة التقسيمات والعلل النحوية والتمثيل الإعرابي، وهو كالشارح لكتاب الفواكه الجنية شرح متممة الآجرومية للإمام الفاكهي، لكنَّ كتاب الفاكهي دقيق العبارة، فيستعان عليه بشرح الشيخ رشدي القلم له في مائة درس، وما سمعت شرحًا للشيخ رشدي القلم في النحو أحسن منه. ه- شرح الأشموني على الألفية؛ فإنه شرح بالغ النفاسة.
     - option: 3
       resource: shrh-alfwakh-aljnya
-      role: core
+      role: optional
       note: 100 درس
       source_text: ٤- الكواكب الدرية شرح المقدمة الآجرومية» للإمام الأهدل، وهذا الكتاب يعتني بكثرة التقسيمات والعلل النحوية والتمثيل الإعرابي، وهو كالشارح لكتاب الفواكه الجنية شرح متممة الآجرومية للإمام الفاكهي، لكنَّ كتاب الفاكهي دقيق العبارة، فيستعان عليه بشرح الشيخ رشدي القلم له في مائة درس، وما سمعت شرحًا للشيخ رشدي القلم في النحو أحسن منه. ه- شرح الأشموني على الألفية؛ فإنه شرح بالغ النفاسة.
   - rule: all
     items:
     - option: 1
       resource: shrh-alashmwny-ala-alfya-abn-malk
-      role: core
+      role: optional
       source_text: ٤- الكواكب الدرية شرح المقدمة الآجرومية» للإمام الأهدل، وهذا الكتاب يعتني بكثرة التقسيمات والعلل النحوية والتمثيل الإعرابي، وهو كالشارح لكتاب الفواكه الجنية شرح متممة الآجرومية للإمام الفاكهي، لكنَّ كتاب الفاكهي دقيق العبارة، فيستعان عليه بشرح الشيخ رشدي القلم له في مائة درس، وما سمعت شرحًا للشيخ رشدي القلم في النحو أحسن منه. ه- شرح الأشموني على الألفية؛ فإنه شرح بالغ النفاسة.
   - rule: all
     items:
     - option: 1
       resource: ahmrar-abn-bwna-ala-alalfya
-      role: core
+      role: optional
       source_text: '- احمرار ابن بونا على الألفية؛ لأنه استدرك الأبواب التي لم تُذكر فيها، وهذا من اهتمامات السادة الشناقطة.'
 resources:
 - slug: mharat-althlyl-alnhwy
@@ -273,9 +273,9 @@ resources:
   author: عبيد ربه الشنقيطي
   rights: unknown
   status: published
-  link_note: المتن ضمن شرحه «فتح رب البرية» للحازمي
+  archive_org_id: 'nathm_ajurromia'
   links:
-  - url: https://s2.ketabonline.com/uploads/2020/04/422044371536613555.pdf
+  - url: https://archive.org/download/nathm_ajurromia/0012395.pdf
 - slug: shrh-nzm-alajrwmya-labyd-rbh
   kind: video_series
   title: شرح نظم الآجرومية لعبيد ربه
@@ -283,6 +283,7 @@ resources:
   rights: embed_only
   status: published
   youtube_playlist: PLB1u8z2WoO6b_tgfolXV6rW3lnG9MQpB5
+  lesson_order: number
 - slug: shrh-almqdma-alajrwmya
   kind: book
   title: شرح المقدمة الآجرومية
@@ -466,7 +467,9 @@ resources:
   speaker: رشدي القلم
   rights: embed_only
   status: published
-  youtube_videos: []
+  link_note: 'مئة درس صوتي بصيغة قديمة (rm) لا تعمل في المتصفح: نزّل الملف وافتحه ببرنامج مثل VLC.'
+  links:
+  - url: https://archive.org/details/Kalam-fawakih
 - slug: shrh-alashmwny-ala-alfya-abn-malk
   kind: book
   title: شرح الأشموني على ألفية ابن مالك

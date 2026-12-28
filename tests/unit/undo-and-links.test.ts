@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { apply, supersede, type Entry } from "@/lib/client/progress-store";
-import { isFile, openLinks, volume } from "@/lib/hrefs";
+import { isAudio, isFile, openLinks, volume } from "@/lib/hrefs";
 import { emptyProgress } from "@/lib/progress/rules";
 
 const finish: Entry = { type: "lesson", id: 1, position: 95, watched: [[0, 95]], done: true, at: 1 };
@@ -34,6 +34,11 @@ describe("book links", () => {
   it("tells a file from a page about the book", () => {
     for (const u of ["https://archive.org/download/a/1.PDF", "https://a.univeyes.net/x/1.zip", "https://b.net/1.doc?x=1", "https://saaid.org/book/open.php?book=12803"]) expect(isFile(u), u).toBe(true);
     for (const u of ["https://archive.org/details/a", "https://www.noor-book.com/كتاب-النحو-pdf", "https://ebook.univeyes.com/105818"]) expect(isFile(u), u).toBe(false);
+  });
+
+  it("knows a sound file the browser plays from a page or a book", () => {
+    for (const u of ["https://archive.org/download/a/001.mp3", "https://archive.org/download/a/Lesson_01.MP3", "https://b.net/1.m4a?x=1"]) expect(isAudio(u), u).toBe(true);
+    for (const u of ["https://archive.org/details/a", "https://archive.org/download/a/1.pdf", "https://archive.org/download/a/01.rm"]) expect(isAudio(u), u).toBe(false);
   });
   it("keeps volumes and other addresses", () => {
     expect(openLinks([link("https://archive.org/download/a/1.pdf", "ج1"), link("https://archive.org/download/a/2.pdf", "ج2")]))

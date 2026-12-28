@@ -1,6 +1,7 @@
 import "server-only";
 import { cached } from "./cache";
 import { asService, asVisitor } from "./db";
+import { clean } from "./http";
 import { clock, digits, fmt, m } from "./i18n";
 
 export type Hit = { href: string; title: string; sub: string };
@@ -16,7 +17,7 @@ const placeOf = (p: Passage) =>
 const hrefOf = (p: Passage) => (p.lessonId ? `/learn/lesson/${p.lessonId}?t=${Math.floor(p.startS ?? 0)}` : `/learn/book/${p.slug}?p=${p.seq ?? 1}`);
 
 export function searchAll(text: string): Promise<Results> {
-  const t = text.trim().slice(0, 100);
+  const t = clean(text).trim().slice(0, 100);
   return cached(`search:${t}`, () => find(t));
 }
 

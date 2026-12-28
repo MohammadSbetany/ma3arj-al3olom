@@ -187,7 +187,8 @@ resources:
   author: أشرف محمد فؤاد طلعت
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://archive.org/download/safer_al3almen/safer_al3almen.pdf
 - slug: tlkhys-alfwayd-wtqryb-almtbaad-fy-shrh-aqyla-atr
   kind: book
   title: تلخيص الفوائد وتقريب المتباعد في شرح عقيلة أتراب القصائد
@@ -255,7 +256,8 @@ resources:
   author: محمد أبو الخير
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://truthseekerway.com/dl/qs/tajwid/fawasel/bWMrthwX1Blj8Aw3vMHk.pdf
 - slug: fwasl-alayat-alqranya
   kind: book
   title: فواصل الآيات القرآنية
@@ -313,7 +315,8 @@ resources:
   author: سعيد أبو العلا حمزة
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://archive.org/download/20230301_20230301_0949/%D9%88%D8%B9%D9%84%D8%A7%D9%85%D8%A7%D8%AA%D8%8C%20%D9%85%D9%88%D8%B3%D9%88%D8%B9%D8%A9%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D9%81%D9%8A%20%D8%B6%D8%A8%D8%B7%20%D8%A7%D9%84%D9%85%D8%AA%D8%B4%D8%A7%D8%A8%D9%87%D8%A7%D8%AA.pdf
 - slug: dlyl-alayat-mtshabha-alalfaz-fy-ktab-allh-alazyz
   kind: book
   title: دليل الآيات متشابهة الألفاظ في كتاب الله العزيز

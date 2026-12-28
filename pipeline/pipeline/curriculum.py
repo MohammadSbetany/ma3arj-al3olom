@@ -140,6 +140,19 @@ def _lesson(v: dict, checked: str | None) -> dict:
     return {**{k: v[k] for k in keep if v.get(k) is not None}, "checked_at": checked}
 
 
+def in_order(lessons: list[dict], order: str | list[str] | None) -> list[dict]:
+    """YouTube's own order, unless the series is listed backwards or mixed there.
+
+    "number" sorts by the first number in each title; a list of video ids puts those first, in that order.
+    """
+    if order == "number":
+        found = [re.search(r"\d+", v["title"]) for v in lessons]
+        rank = {v["id"]: int(m.group()) if m else 10**6 for v, m in zip(lessons, found, strict=True)}
+    else:
+        rank = {v: n for n, v in enumerate(order or [])}
+    return sorted(lessons, key=lambda v: rank.get(v["id"], 10**6))
+
+
 def payload(sciences: list[dict], yt: dict) -> dict:
     people: dict[str, str] = {}
     resources, out, pre = [], [], []
@@ -159,6 +172,7 @@ def payload(sciences: list[dict], yt: dict) -> dict:
                 flat = {v["id"]: v for p in yt["playlists"].values() for v in p["lessons"]} | yt["videos"]
                 found = [flat.get(v) or {"id": v, "title": r["title"]} for v in r.get("youtube_videos") or []]
             ids = set()
+            found = in_order(found, r.get("lesson_order"))
             x["lessons"] = [_lesson(v, checked) for v in found if not (v["id"] in ids or ids.add(v["id"]))]
             resources.append(x)
         sc = {k: d.get(k) for k in ("slug", "parent", "title", "summary", "author_note", "madhhab",

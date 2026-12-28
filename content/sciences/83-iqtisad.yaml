@@ -23,6 +23,7 @@ stages:
     ٦- ويجتهد المتفقه في الاستماع لبعض المحاضرات والدورات العلمية في هذا العلم، وهي كثيرةٌ على الشبكة، من مثل محاضرات الشيخ علي القره داغي، والشيخ علي السالوس.'
   groups:
   - rule: all
+    note: يقرأ الطالب حاجته من كتب هذه المرحلة.
     items:
     - option: 1
       resource: aswl-alaqtsad-alislamy
@@ -80,6 +81,7 @@ stages:
     ٧- قضايا فقهية معاصرة في المال والاقتصاد للدكتور نزيه حماد. ط. دار القلم.'
   groups:
   - rule: all
+    note: يقرأ الطالب حاجته من كتب هذه المرحلة.
     items:
     - option: 1
       resource: almaayyr-alshraya
@@ -177,6 +179,7 @@ stages:
     ومن أراد المزيد فأحيله على مقالتين كتبهما الدكتور عبد العزيز الدغيثر، الأولى بعنوان: أهم الكتب التأسيسية في فقه المعاملات، وهي منشورةٌ على موقع الألوكة، والأخرى بعنوان: كتب تأسيسية في المعاملات المالية، وهي منشورةٌ على موقع صيد الفوائد.'
   groups:
   - rule: all
+    note: يقرأ الطالب حاجته من كتب هذه المرحلة.
     items:
     - option: 1
       resource: alaqwd-almsmaa-fy-alfqh-alislamy-aqd-albya
@@ -341,21 +344,25 @@ resources:
   author: عبد الوهاب أبو سليمان
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/4%D9%80%20217.0%20%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85/00632%D9%80%20%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9%20-%20%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85%20---%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%88%D9%87%D8%A7%D8%A8%20%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85%20%D8%A3%D8%A8%D9%88%20%D8%B3%D9%84%D9%8A%D9%85%D8%A7%D9%86.PDF/KTB_0065697.pdf
 - slug: rtaj-almaamlat
   kind: book
   title: رتاج المعاملات
   author: فهد الحمود
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/4%D9%80%20217.0%20%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85/00314%D9%80%20%D8%B1%D8%AA%D8%A7%D8%AC%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA%20%D9%82%D8%B1%D8%A7%D8%A9%20%D8%AA%D8%A7%D8%B5%D9%8A%D9%84%D9%8A%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%87%D9%8A%20%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9%20---%20%D8%AF.%D9%81%D9%87%D8%AF%20%D8%A8%D9%86%20%D8%B5%D8%A7%D9%84%D8%AD%20%D8%A7%D9%84%D8%AD%D9%85%D9%88%D8%AF.PDF/KTB_0116278.pdf
 - slug: hqyba-alqrh-daghy-alaqtsadya
   kind: book
   title: حقيبة القره داغي الاقتصادية
   author: علي القره داغي
   rights: unknown
   status: published
-  links: []
+  link_note: 'كتب الحقيبة كلها في ملف واحد.'
+  links:
+  - url: https://archive.org/download/a1347n/a1347n.pdf
 - slug: mhadrat-fy-alaqtsad-alislamy
   kind: video
   title: محاضرات في الاقتصاد الإسلامي
@@ -432,7 +439,8 @@ resources:
   author: محمد مصطفى الشنقيطي
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/4%D9%80%20217.0%20%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85/00880%D9%80%20%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9%20%D9%84%D8%A3%D9%87%D9%85%20%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%AF%20%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AD%D8%AF%D8%AB%D8%A9%20-%20%D8%A7%D9%84%D8%B4%D9%86%D9%82%D9%8A%D8%B7%D9%8A%20---%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D9%86%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%A7%D8%A8%D9%88%D9%87%20%D8%A7%D9%84%D8%B4%D9%86%D9%82%D9%8A%D8%B7%D9%8A.PDF/KTB_0016566.pdf
 - slug: qdaya-fqhya-maasra-fy-almal-walaqtsad
   kind: book
   title: قضايا فقهية معاصرة في المال والاقتصاد
@@ -447,7 +455,8 @@ resources:
   author: مصطفى الزرقا
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://archive.org/download/mjoo5/mjoo5.pdf
 - slug: almdkhl-ila-nzrya-alaltzam-alaama-fy-alfqh-alisl
   kind: book
   title: المدخل إلى نظرية الالتزام العامة في الفقه الإسلامي
@@ -511,7 +520,8 @@ resources:
   author: عبد الستار أبو غدة
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://archive.org/download/AAlexandrina-427551/427551_%D8%A7%D9%84%D8%AE%D9%8A%D8%A7%D8%B1_%D9%88%D8%A3%D8%AB%D8%B1%D9%87_%D9%81%D9%89_%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%AF_%D9%85%D8%AF%D8%AE%D9%84_%D8%A5%D9%84%D9%89_%D9%86%D8%B8%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D8%AE%D9%8A%D8%A7%D8%B1_%D9%88%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9_%D9%81_%D8%AE%D9%8A%D8%A7%D8%B1%D8%A7.pdf
 - slug: aqd-alastsnaa-aw-aqd-almqawla-fy-alfqh-alislamy
   kind: book
   title: عقد الاستصناع أو عقد المقاولة في الفقه الإسلامي
@@ -569,14 +579,16 @@ resources:
   author: عبد الله العمراني
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/4%D9%80%20217.0%20%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85/00752%D9%80%20%D8%A7%D9%84%D9%85%D9%86%D9%81%D8%B9%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%82%D8%B1%D8%B6%20-%20%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D8%A7%D9%86%D9%8A%20---%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%84%D9%87%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D8%A7%D9%86%D9%8A.PDF/KTB_0059998.pdf
 - slug: alhyaza-fy-alaqwd-fy-alfqh-alislamy
   kind: book
   title: الحيازة في العقود في الفقه الإسلامي
   author: نزيه حماد
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/4%D9%80%20217.0%20%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85/00312%D9%80%20%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%B2%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%AF%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20-%20%D8%AD%D9%85%D8%A7%D8%AF%20---%20%D9%86%D8%B2%D9%8A%D8%AF%20%D8%AD%D9%85%D8%A7%D8%AF.PDF/KTB.pdf
 - slug: alghsh-wathrh-fy-alaqwd
   kind: book
   title: الغش وأثره في العقود
@@ -591,7 +603,8 @@ resources:
   author: رفيق المصري
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/4%D9%80%20217.0%20%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85/00202%D9%80%20%D8%A7%D9%84%D9%85%D9%8A%D8%B3%D8%B1%20%D9%88%D8%A7%D9%84%D9%82%D9%85%D8%A7%D8%B1%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D8%AC%D9%88%D8%A7%D8%A6%D8%B2%20-%20%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%20---%20%D8%B1%D9%81%D9%8A%D9%82%20%D9%8A%D9%88%D9%86%D8%B3%20%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A.PDF/KTB.pdf
 - slug: alhyl-alfqhya-fy-almaamlat-almalya
   kind: book
   title: الحيل الفقهية في المعاملات المالية
@@ -605,7 +618,8 @@ resources:
   author: قطب مصطفى سانو
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/4%D9%80%20217.0%20%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85/00246%D9%80%20%D8%A7%D9%84%D8%A5%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%20%D8%A3%D8%AD%D9%83%D8%A7%D9%85%D9%87%20%D9%88%D8%B6%D9%88%D8%A7%D8%A8%D8%B7%D9%87%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20-%20%D8%B3%D8%A7%D9%86%D9%88%20---%20%D8%AF.%20%D9%82%D8%B7%D8%A8%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%B3%D8%A7%D9%86%D9%88.PDF/KTB_0055915.pdf
 - slug: altwrq-almsrfy
   kind: book
   title: التورق المصرفي
@@ -629,4 +643,4 @@ resources:
   rights: link_only
   status: published
   links:
-  - url: https://new.saaid.org/Doat/aldgithr/d193.pdf
+  - url: https://saaid.org/Doat/aldgithr/d193.pdf

@@ -179,7 +179,9 @@ resources:
   author: عبد الله الكيلاني
   rights: unknown
   status: published
-  links: []
+  link_note: 'من موقع الناشر: المعهد العالمي للفكر الإسلامي'
+  links:
+  - url: https://iiit.org/wp-content/uploads/2025/05/%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9_%D9%85%D8%AF%D8%AE%D9%84-%D8%A5%D9%84%D9%89-%D8%AA%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%AE%D8%B7%D8%A7%D8%A8-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A.pdf
 - slug: alsyasa-alshraya-fy-islah-alraay-walraya
   kind: book
   title: السياسة الشرعية في إصلاح الراعي والرعية
@@ -204,7 +206,8 @@ resources:
   author: أحلام دريدي
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://drive.google.com/file/d/14zeY_MQRWjIQOZ82cl8qlyqX227nItbr/view
 - slug: khsays-altshrya-alislamy-fy-alsyasa-walhkm
   kind: book
   title: خصائص التشريع الإسلامي في السياسة والحكم
@@ -253,7 +256,9 @@ resources:
   author: حسن الترابي
   rights: unknown
   status: published
-  links: []
+  link_note: 'نسخة نصية (ملف وورد) لا مصورة عن المطبوع'
+  links:
+  - url: https://archive.org/download/mahadiahmed137_gmail/%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9%20%D9%88%D8%A7%D9%84%D8%AD%D9%83%D9%85.doc
 - slug: majm-alfaz-wmstlhat-alalaqat-aldwlya-fy-alfqh-al
   kind: book
   title: معجم ألفاظ ومصطلحات العلاقات الدولية في الفقه الإسلامي

@@ -288,9 +288,7 @@ stages:
       resource: shrh-qwaad-alasma-walsfat
       role: core
       source_text: ٤- أحاديث العقيدة التي يوهم ظاهرها التعارض في الصحيحين للدكتور سليمان الدبيخي ه ضوابط التكفير عند أهل السنة والجماعة للدكتور عبد الله القرني. ط. مؤسسة الرسالة، ويستمع لبعض المحاضرات المتعلقة بالموضوع للشيخ إبراهيم الرحيلي، وهي منشورةٌ على الشبكة، وله فيه كتاب قيم وعليه استدراكات يسيرة. - إشكالية الإعذار بالجهل في البحث العقدي الاتجاهات، البنية الاستدلالية، الأصول المنهجية للدكتور سلطان العميري. ط. مركز نماء للبحوث والدراسات. ۷- شرح قواعد الأسماء والصفات للشيخ أحمد النجار، وكذلك القواعد والضوابط السلفية في أسماء وصفات رب البرية، فقد عرض قواعد هذا الباب وبين آراء المخالفين بشكل حسن.
-  - rule: all
-    items:
-    - option: 1
+    - option: 2
       resource: alqwaad-waldwabt-alslfya-fy-asma-wsfat-rb-albrya
       role: core
       source_text: ٤- أحاديث العقيدة التي يوهم ظاهرها التعارض في الصحيحين للدكتور سليمان الدبيخي ه ضوابط التكفير عند أهل السنة والجماعة للدكتور عبد الله القرني. ط. مؤسسة الرسالة، ويستمع لبعض المحاضرات المتعلقة بالموضوع للشيخ إبراهيم الرحيلي، وهي منشورةٌ على الشبكة، وله فيه كتاب قيم وعليه استدراكات يسيرة. - إشكالية الإعذار بالجهل في البحث العقدي الاتجاهات، البنية الاستدلالية، الأصول المنهجية للدكتور سلطان العميري. ط. مركز نماء للبحوث والدراسات. ۷- شرح قواعد الأسماء والصفات للشيخ أحمد النجار، وكذلك القواعد والضوابط السلفية في أسماء وصفات رب البرية، فقد عرض قواعد هذا الباب وبين آراء المخالفين بشكل حسن.
@@ -419,7 +417,9 @@ resources:
   author: صالح العصيمي
   rights: unknown
   status: published
-  links: []
+  link_note: 'النسخة الإلكترونية الثالثة، وفيها دمج خمس تعليقات.'
+  links:
+  - url: https://www.mimham.net/tan-1049-54
 - slug: shrh-thlatha-alaswl-wadltha
   kind: video
   title: شرح ثلاثة الأصول وأدلتها
@@ -485,7 +485,11 @@ resources:
   author: سلطان العميري
   rights: unknown
   status: published
-  links: []
+  links:
+  - label: 'مجلد 1'
+    url: https://archive.org/download/4-5769377397749058001/4_5769377397749058001.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/2_20210807_20210807_1421/2.pdf
 - slug: shrh-alaqyda-alwastya-2
   kind: video_series
   title: شرح العقيدة الواسطية
@@ -504,21 +508,19 @@ resources:
     url: https://saaid.org/book/downloadurl.php?type=rar&id=4719
 - slug: shrh-alaqyda-althawya-almysr
   kind: book
-  title: شرح العقيدة الطحاوية الميسر
+  title: التوضيحات الجلية على شرح العقيدة الطحاوية
   author: محمد بن عبد الرحمن الخميس
   rights: unknown
   status: published
   links:
-  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=15233
+  - url: https://archive.org/download/0378-pdf_202101/0378%20pdf%20%D8%A7%D9%84%D8%AA%D9%88%D8%B6%D9%8A%D8%AD%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AC%D9%84%D9%8A%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%B4%D8%B1%D8%AD%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B7%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20-%20%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3.pdf
 - slug: talyqat-ala-shrh-althawya
-  kind: video
+  kind: video_series
   title: تعليقات على شرح الطحاوية
   speaker: عبد العزيز آل عبد اللطيف
   rights: embed_only
   status: published
-  link_note: الدرس الأول
-  youtube_videos:
-  - uEQR_hhr1sY
+  youtube_playlist: PLvtJvPja0KAT6pffL4ZJCYHAQcmD0TRxE
 - slug: alkhrasanya-fy-shrh-aqyda-alrazyyn
   kind: book
   title: الخراسانية في شرح عقيدة الرازيين
@@ -582,7 +584,9 @@ resources:
   speaker: أحمد العبد اللطيف
   rights: embed_only
   status: published
-  youtube_videos: []
+  link_note: 'هذا الشرح مطبوعًا في كتاب؛ ولم نجد التسجيل الصوتي.'
+  links:
+  - url: https://archive.org/download/20241225_20241225_0052/%D8%B4%D8%B1%D8%AD%20%D8%A7%D9%84%D8%B1%D8%B3%D8%A7%D9%84%D8%A9%20%D8%A7%D9%84%D8%AA%D8%AF%D9%85%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%94%D8%AD%D9%85%D8%AF%20%D8%A8%D9%86%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D8%B7%D9%8A%D9%81%20%D8%A7%D9%93%D9%84%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D8%B7%D9%8A%D9%81.pdf
 - slug: alantsar-lltdmrya
   kind: book
   title: الانتصار للتدمرية
@@ -711,7 +715,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://saaid.org/book/open.php?book=16365
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=16365
 - slug: alwla-walbra-fy-alislam
   kind: book
   title: الولاء والبراء في الإسلام
@@ -829,14 +833,16 @@ resources:
   author: حسين عبد الرازق
   rights: link_only
   status: published
-  links: []
+  links:
+  - url: https://www.facebook.com/100064727555134/posts/667552030015096/
 - slug: khta-drasa-alaqyda-2
   kind: article
   title: خطة دراسة العقيدة
   author: ماهر أمير
   rights: link_only
   status: published
-  links: []
+  links:
+  - url: https://archive.org/download/20240902_20240902_1344/%D9%85%D9%86%D9%87%D8%AC%20%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9%20%D9%85%D8%A7%D9%87%D8%B1%20%D8%A3%D9%85%D9%8A%D8%B1.pdf
 - slug: dlyl-almktba-alaqdya
   kind: book
   title: دليل المكتبة العقدية

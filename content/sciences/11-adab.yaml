@@ -124,10 +124,6 @@ stages:
       resource: shrh-shar-aby-fras-alhmdany
       role: core
       source_text: ٢- شرح شعر عمر بن أبي ربيعة وأبي فراس الحمداني وغيرهما للشيخ محمد رشيد، ويطلع كذلك على القصائد المشهورة للمتنبي وأبي نواس وأبي تمام وأضرابهم. وحي القلم لمصطفى صادق الرافعي. فيض الخاطر لأحمد أمين.
-    - option: 3
-      resource: alqsayd-almshhwra-llmtnby-waby-nwas
-      role: parallel
-      source_text: ٢- شرح شعر عمر بن أبي ربيعة وأبي فراس الحمداني وغيرهما للشيخ محمد رشيد، ويطلع كذلك على القصائد المشهورة للمتنبي وأبي نواس وأبي تمام وأضرابهم.
   - rule: all
     items:
     - option: 1
@@ -239,7 +235,7 @@ resources:
   speaker: محمد رشيد
   rights: embed_only
   status: published
-  link_note: شرح معلقتي زهير ولبيد
+  link_note: شرح معلقات زهير ولبيد والنابغة
   youtube_videos:
   - aU4j2WBnmpk
   - l8Eq6yS67_E
@@ -267,6 +263,16 @@ resources:
   - Xsw72iqLMjc
   - lpCmydzRiJU
   - F4UgOBWzmnc
+  - WVmETiOUBtQ
+  - UazKe3Or7O8
+  - 71Z61g235as
+  - Az9jqHEiyb0
+  - ZrxxBmrvMww
+  - 58us7XnCo9Q
+  - 8mLUuhcuHIU
+  - ZnOpE2wDJFI
+  - cL1ivU-hdRo
+  - C4Xmi4KUIrk
 - slug: shrh-almalqat-lltbryzy
   kind: video_series
   title: شرح المعلقات للتبريزي
@@ -541,7 +547,9 @@ resources:
   speaker: محمد رشيد
   rights: embed_only
   status: published
-  youtube_videos: []
+  link_note: 'عنوانها في القناة: كيف تبدأ دراسة الشعر وتذوقه.'
+  youtube_videos:
+  - 3BpzIxYaBng
 - slug: alshar-walshara
   kind: book
   title: الشعر والشعراء
@@ -557,9 +565,12 @@ resources:
   author: ابن رشيق القيرواني
   rights: unknown
   status: published
-  archive_org_id: '20240829_20240829_1437'
+  archive_org_id: '3omda-ibn-rachiq'
   links:
-  - url: https://archive.org/download/20240829_20240829_1437/%D8%A7%D9%84%D8%B9%D9%85%D8%AF%D8%A9_%D9%81%D9%8A_%D9%85%D8%AD%D8%A7%D8%B3%D9%86_%D8%A7%D9%84%D8%B4%D8%B9%D8%B1_%D9%88%D8%A2%D8%AF%D8%A7%D8%A8%D9%87_%D9%88%D9%86%D9%82%D8%AF%D9%87_%D8%A7%D8%A8%D9%86_%D8%B1%D8%B4%D9%8A%D9%82_%D8%A7%D9%84%D9%82%D9%8A%D8%B1%D9%88%D8%A7%D9%86%D9%8A.pdf
+  - label: 'ج1'
+    url: https://archive.org/download/3omda-ibn-rachiq/%D8%A7%D9%84%D8%B9%D9%85%D8%AF%D8%A9%20%D9%81%D9%8A%20%D8%B5%D9%86%D8%A7%D8%B9%D8%A9%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%20%D9%88%D9%86%D9%82%D8%AF%D9%87%20-%D8%AC1-%20%D8%AA-%D9%85%D8%AD%D9%85%D8%AF%20%D9%85%D8%AD%D9%8A%D9%8A%20%D8%A7%D9%84%D8%AF%D9%8A%D9%86%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF.pdf
+  - label: 'ج2'
+    url: https://archive.org/download/3omda-ibn-rachiq/%D8%A7%D9%84%D8%B9%D9%85%D8%AF%D8%A9%20%D9%81%D9%8A%20%D8%B5%D9%86%D8%A7%D8%B9%D8%A9%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%20%D9%88%D9%86%D9%82%D8%AF%D9%87%20-%D8%AC2-%20%D8%AA.%D9%85%D8%AD%D9%85%D8%AF%20%D9%85%D8%AD%D9%8A%D9%8A%20%D8%A7%D9%84%D8%AF%D9%8A%D9%86%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF.pdf
 - slug: almwshh-fy-makhdh-alalma-ala-alshara
   kind: book
   title: الموشح في مآخذ العلماء على الشعراء
@@ -586,8 +597,3 @@ resources:
   links:
   - label: 'الكتاب'
     url: https://archive.org/download/FP125859/125859.pdf
-- slug: alqsayd-almshhwra-llmtnby-waby-nwas
-  kind: book
-  title: القصائد المشهورة للمتنبي وأبي نواس وأبي تمام
-  rights: unknown
-  status: published

@@ -381,6 +381,10 @@ stages:
       resource: almwafqat
       role: optional
       source_text: ١١- الموافقات للشاطبي بتحقيق الحسين آيت سعيد، من منشورات البشير بنعطية، فاس - المغرب، وقامت وزارة الأوقاف القطرية بطباعته وتوزيعه، وهو أفضل تحقيق للكتاب، مع العناية بتعليقات الشيخ عبد الله دراز، وهذا كتاب فذ يُقطع بخسارة طالب العلم إن لم يدمن النظر فيه، والاقتيات عليه.
+    - option: 2
+      resource: talyqat-draz-ala-almwafqat
+      role: optional
+      source_text: 'مع العناية بتعليقات الشيخ عبد الله دراز، وهذا كتاب فذ يُقطع بخسارة طالب العلم إن لم يدمن النظر فيه، والاقتيات عليه.'
   - rule: all
     items:
     - option: 1
@@ -489,7 +493,9 @@ resources:
   madhhab: shafii
   rights: unknown
   status: published
-  links: []
+  link_note: 'عنوانه: التدريبات على مسائل الورقات.'
+  links:
+  - url: https://archive.org/download/20210722_20210722_1650/%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%D8%A7%D8%AA%20%D8%B9%D9%84%D9%89%20%D9%85%D8%B3%D8%A7%D8%A6%D9%84%20%D8%A7%D9%84%D9%88%D8%B1%D9%82%D8%A7%D8%AA.pdf
 - slug: mtn-alwrqat
   kind: book
   title: متن الورقات
@@ -507,7 +513,8 @@ resources:
   madhhab: shafii
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/4%D9%80%20216.1%20%D8%A3%D8%B5%D9%88%D9%84%20%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D9%88%D9%82%D9%88%D8%A7%D8%B9%D8%AF%D9%87/00565%D9%80%20%D8%A7%D9%84%D9%88%D8%AC%D9%8A%D8%B2%20%D9%81%D9%8A%20%D8%A3%D8%B5%D9%88%D9%84%20%D8%A7%D9%84%D8%AA%D8%B4%D8%B1%D9%8A%D8%B9%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20-%20%D9%87%D9%8A%D8%AA%D9%88%20---%20%D8%AF.%D9%85%D8%AD%D9%85%D8%AF%20%D8%AD%D8%B3%D9%86%20%D9%87%D9%8A%D8%AA%D9%88.PDF/KTB_0115959.pdf
 - slug: shrh-alwjyz-fy-aswl-altshrya
   kind: video_series
   title: شرح الوجيز في أصول التشريع
@@ -532,6 +539,8 @@ resources:
   madhhab: shafii
   rights: embed_only
   status: published
+  link_note: 'شرح جمال بن محمود العدني، وهو من شروح عدة على الكتاب.'
+  youtube_playlist: PLuTvspFrl_QM3qem-ZSr8ApXpoNNiSelK
 - slug: aswl-alfqh-alislamy
   kind: book
   title: أصول الفقه الإسلامي
@@ -571,7 +580,7 @@ resources:
   speaker: فريد الأنصاري
   rights: embed_only
   status: published
-  youtube_videos: []
+  youtube_playlist: PL3qqwOBI8YJOrAhsvJjI7EZ8WGEHyWBsk
 - slug: msadr-aswl-alfqh-wrwafdha
   kind: video
   title: مصادر أصول الفقه وروافدها
@@ -595,6 +604,7 @@ resources:
   rights: embed_only
   status: published
   youtube_playlist: PLxQnfwkf6ksikmgHdZC2OrP72n8hhOnqh
+  lesson_order: number
 - slug: alaqa-aswl-alfqh-balalwm-alakhra
   kind: video
   title: علاقة أصول الفقه بالعلوم الأخرى
@@ -699,6 +709,7 @@ resources:
   rights: embed_only
   status: published
   youtube_playlist: PLHrRbdXRN506r5Cn_7WagsT_OYVaN6E_A
+  lesson_order: number
 - slug: nhaya-alswl-shrh-mnhaj-alwswl
   kind: book
   title: نهاية السول شرح منهاج الوصول
@@ -748,7 +759,15 @@ resources:
   madhhab: shafii
   rights: unknown
   status: published
-  links: []
+  links:
+  - label: 'الجزء 1'
+    url: https://archive.org/download/03_20230810_20230810/01.pdf
+  - label: 'الجزء 2'
+    url: https://archive.org/download/03_20230810_20230810/02.pdf
+  - label: 'الجزء 3'
+    url: https://archive.org/download/03_20230810_20230810/03.pdf
+  - label: 'الجزء 4'
+    url: https://archive.org/download/03_20230810_20230810/04.pdf
 - slug: shrh-jma-aljwama-2
   kind: video_series
   title: شرح جمع الجوامع
@@ -999,7 +1018,8 @@ resources:
   madhhab: shafii
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://archive.org/download/maqalat_alshafii_fi_alusul/%D9%85%D8%AC%D8%B1%D8%AF_%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA_%D8%A7%D9%84%D8%B4%D8%A7%D9%81%D8%B9%D9%8A_%D9%81%D9%8A_%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D9%84_compressed.pdf
 - slug: alrsala
   kind: book
   title: الرسالة
@@ -1069,3 +1089,29 @@ resources:
   madhhab: shafii
   rights: unknown
   status: published
+  link_note: 'حاشية المطيعي على نهاية السول جزء من هذا الكتاب، واسمها المطبوع «سلم الوصول لشرح نهاية السول».'
+  links:
+  - label: 'مجلد 1'
+    url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/4%D9%80%20216.1%20%D8%A3%D8%B5%D9%88%D9%84%20%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D9%88%D9%82%D9%88%D8%A7%D8%B9%D8%AF%D9%87/02831%D9%80%20%D8%B3%D9%84%D9%85%20%D8%A7%D9%84%D9%88%D8%B5%D9%88%D9%84%20%D9%84%D8%B4%D8%B1%D8%AD%20%D9%86%D9%87%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B3%D9%88%D9%84%20%D9%84%D9%84%D8%A5%D8%B3%D9%86%D9%88%D9%8A%20-%20%D8%A7%D9%84%D9%85%D8%B7%D9%8A%D8%B9%D9%8A%20-%20%D8%B7%20%D8%A7%D9%84%D9%81%D8%A7%D8%B1%D9%88%D9%82%2001-04%20---%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A8%D8%AE%D9%8A%D8%AA%20%D8%A7%D9%84%D9%85%D8%B7%D9%8A%D8%B9%D9%8A.PDF/01_0125484.pdf
+  - label: 'مجلد 2'
+    url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/4%D9%80%20216.1%20%D8%A3%D8%B5%D9%88%D9%84%20%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D9%88%D9%82%D9%88%D8%A7%D8%B9%D8%AF%D9%87/02831%D9%80%20%D8%B3%D9%84%D9%85%20%D8%A7%D9%84%D9%88%D8%B5%D9%88%D9%84%20%D9%84%D8%B4%D8%B1%D8%AD%20%D9%86%D9%87%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B3%D9%88%D9%84%20%D9%84%D9%84%D8%A5%D8%B3%D9%86%D9%88%D9%8A%20-%20%D8%A7%D9%84%D9%85%D8%B7%D9%8A%D8%B9%D9%8A%20-%20%D8%B7%20%D8%A7%D9%84%D9%81%D8%A7%D8%B1%D9%88%D9%82%2001-04%20---%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A8%D8%AE%D9%8A%D8%AA%20%D8%A7%D9%84%D9%85%D8%B7%D9%8A%D8%B9%D9%8A.PDF/02_0125485.pdf
+  - label: 'مجلد 3'
+    url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/4%D9%80%20216.1%20%D8%A3%D8%B5%D9%88%D9%84%20%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D9%88%D9%82%D9%88%D8%A7%D8%B9%D8%AF%D9%87/02831%D9%80%20%D8%B3%D9%84%D9%85%20%D8%A7%D9%84%D9%88%D8%B5%D9%88%D9%84%20%D9%84%D8%B4%D8%B1%D8%AD%20%D9%86%D9%87%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B3%D9%88%D9%84%20%D9%84%D9%84%D8%A5%D8%B3%D9%86%D9%88%D9%8A%20-%20%D8%A7%D9%84%D9%85%D8%B7%D9%8A%D8%B9%D9%8A%20-%20%D8%B7%20%D8%A7%D9%84%D9%81%D8%A7%D8%B1%D9%88%D9%82%2001-04%20---%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A8%D8%AE%D9%8A%D8%AA%20%D8%A7%D9%84%D9%85%D8%B7%D9%8A%D8%B9%D9%8A.PDF/03_0125486.pdf
+  - label: 'مجلد 4'
+    url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/4%D9%80%20216.1%20%D8%A3%D8%B5%D9%88%D9%84%20%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D9%88%D9%82%D9%88%D8%A7%D8%B9%D8%AF%D9%87/02831%D9%80%20%D8%B3%D9%84%D9%85%20%D8%A7%D9%84%D9%88%D8%B5%D9%88%D9%84%20%D9%84%D8%B4%D8%B1%D8%AD%20%D9%86%D9%87%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B3%D9%88%D9%84%20%D9%84%D9%84%D8%A5%D8%B3%D9%86%D9%88%D9%8A%20-%20%D8%A7%D9%84%D9%85%D8%B7%D9%8A%D8%B9%D9%8A%20-%20%D8%B7%20%D8%A7%D9%84%D9%81%D8%A7%D8%B1%D9%88%D9%82%2001-04%20---%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A8%D8%AE%D9%8A%D8%AA%20%D8%A7%D9%84%D9%85%D8%B7%D9%8A%D8%B9%D9%8A.PDF/04_0125487.pdf
+- slug: talyqat-draz-ala-almwafqat
+  kind: book
+  title: تعليقات عبد الله دراز على الموافقات
+  author: عبد الله دراز
+  rights: unknown
+  status: published
+  archive_org_id: mwfkat
+  links:
+  - label: المجلد 1
+    url: https://archive.org/download/mwfkat/1.pdf
+  - label: المجلد 2
+    url: https://archive.org/download/mwfkat/2.pdf
+  - label: المجلد 3
+    url: https://archive.org/download/mwfkat/3.pdf
+  - label: المجلد 4
+    url: https://archive.org/download/mwfkat/4.pdf

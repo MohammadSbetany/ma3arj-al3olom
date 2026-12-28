@@ -45,6 +45,7 @@ stages:
     وينبغي النظر في التفاسير التي ظهرت فيها ثمرة التدبر، ومن أغناها عند المعاصرين: التحرير والتنوير لابن عاشور، وتفسير الشعراوي، والتفسير البياني للقرآن الكريم لبنت الشاطئ، وكتب الدكتور فاضل السامرائي ككتابه المشهور «لمسات بيانية في نصوصٍ من التنزيل»، وكذلك كتاب حدائق الروح والريحان للهرري ففيه بعض اللطائف، وغير ذلك.'
   groups:
   - rule: all
+    note: لا يلزم قراءة كتب هذه المرحلة جميعها.
     items:
     - option: 1
       resource: mfatyh-lltaaml-ma-alqran
@@ -172,7 +173,8 @@ resources:
   author: عيادة الكبيسي
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/1%D9%80%20211.9%20%D9%85%D8%A8%D8%A7%D8%AD%D8%AB%20%D9%82%D8%B1%D8%A2%D9%86%D9%8A%D8%A9%20%D8%B9%D8%A7%D9%85%D8%A9/00152%D9%80%20%D8%A3%D8%A8%D8%B1%D8%B2%20%D8%A3%D8%B3%D8%B3%20%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%85%D9%84%20%D9%85%D8%B9%20%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%20%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85%20-%20%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B3%D9%8A%20---%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A8%D9%86%20%D8%A3%D9%8A%D9%88%D8%A8%20%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B3%D9%8A.PDF/KTB_0049029.pdf
 - slug: mnhjyat-fy-tdbr-ayat-alktab
   kind: video
   title: منهجيات في تدبر آيات الكتاب
@@ -196,28 +198,35 @@ resources:
   author: عبد المحسن المطيري
   rights: unknown
   status: published
-  links: []
+  link_note: 'عنوانه: مبادئ تدبر القرآن الكريم.'
+  links:
+  - url: https://files.quranpedia.net/attachments/documents/BOOK_26464_1.pdf
 - slug: afla-ytdbrwn-alqran
   kind: book
   title: أفلا يتدبرون القرآن
   author: طه جابر العلواني
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://icprespective.com/wp-content/uploads/2016/03/%D8%A3%D9%81%D9%84%D8%A7-%D9%8A%D8%AA%D8%AF%D8%A8%D8%B1%D9%88%D9%86-%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86.pdf
 - slug: altdbr-mfhwmh-warkanh-wanwaah
   kind: book
   title: التدبر مفهومه وأركانه وأنواعه
   author: خالد السبت
   rights: unknown
   status: published
-  links: []
+  link_note: 'عنوانه: الخلاصة في تدبر القرآن الكريم، وفيه مفهوم التدبر وأركانه وأنواعه.'
+  links:
+  - url: https://archive.org/download/2604211835FP/khtdquka.pdf
 - slug: tdbr-alqran-wdwrh-fy-alnhwd-alhdary
   kind: book
   title: تدبر القرآن ودوره في النهوض الحضاري
   author: فؤاد البنا
   rights: unknown
   status: published
-  links: []
+  link_note: 'عنوانه: منهج تدبر القرآن كطريق للنهوض الحضاري المنشود.'
+  links:
+  - url: https://drive.google.com/file/d/1naXLfkiXYl_wIVDKflC3zVdLWxlWBmFG/view
 - slug: tdbr-alqran-alkrym
   kind: book
   title: تدبر القرآن الكريم
@@ -232,7 +241,8 @@ resources:
   author: إبراهيم الدويش
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/1%D9%80%20211.9%20%D9%85%D8%A8%D8%A7%D8%AD%D8%AB%20%D9%82%D8%B1%D8%A2%D9%86%D9%8A%D8%A9%20%D8%B9%D8%A7%D9%85%D8%A9/00088%D9%80%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%B7%D8%A9%20%D8%A7%D9%84%D8%B0%D9%87%D9%86%D9%8A%D8%A9%20%D9%84%D9%84%D9%82%D8%B1%D8%A2%D9%86%20%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A8%D9%82%D8%B1%D8%A9%20%D8%A3%D9%86%D9%85%D9%88%D8%B0%D8%AC%D8%A7%20-%20%D8%A7%D9%84%D8%AF%D9%88%D9%8A%D8%B4%20%D8%BA%D9%8A%D8%B1%20%D9%85%D9%84%D9%88%D9%86%20---%20%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85%20%D8%A8%D9%86%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%84%D9%87%20%D8%A7%D9%84%D8%AF%D9%88%D9%8A%D8%B4.PDF/KTB_0126184.pdf
 - slug: mfhwm-altfsyr-waltawyl-walastnbat-waltdbr-walmfs
   kind: book
   title: مفهوم التفسير والتأويل والاستنباط والتدبر والمفسر
@@ -256,7 +266,8 @@ resources:
   author: محمد الصاوي
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://rasael.com/api/theses/file/view/66131
 - slug: mnhj-alastnbat-mn-alqran-alkrym
   kind: book
   title: منهج الاستنباط من القرآن الكريم

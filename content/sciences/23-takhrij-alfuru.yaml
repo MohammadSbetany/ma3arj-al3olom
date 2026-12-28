@@ -96,7 +96,9 @@ resources:
   author: عثمان شوشان
   rights: unknown
   status: published
-  links: []
+  link_note: 'المجلدان في ملف واحد (910 صفحات)'
+  links:
+  - url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/4%D9%80%20216.1%20%D8%A3%D8%B5%D9%88%D9%84%20%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D9%88%D9%82%D9%88%D8%A7%D8%B9%D8%AF%D9%87/00910%D9%80%20%D8%AA%D8%AE%D8%B1%D9%8A%D8%AC%20%D8%A7%D9%84%D9%81%D8%B1%D9%88%D8%B9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D9%84%20-%20%D8%B4%D9%88%D8%B4%D8%A7%D9%86%201%20-%202%20---%20%D8%B9%D8%AB%D9%85%D8%A7%D9%86%20%D8%A8%D9%86%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1%20%D8%B4%D9%88%D8%B4%D8%A7%D9%86.PDF/KTB_0037933.pdf
 - slug: altmhyd-fy-tkhryj-alfrwa-ala-alaswl
   kind: book
   title: التمهيد في تخريج الفروع على الأصول

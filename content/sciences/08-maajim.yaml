@@ -128,7 +128,23 @@ resources:
   speaker: خالد فهمي
   rights: embed_only
   status: published
-  youtube_videos: []
+  links:
+  - label: 'الدرس 1'
+    url: https://archive.org/download/Fiqh_alloghah/001.mp3
+  - label: 'الدرس 2'
+    url: https://archive.org/download/Fiqh_alloghah/002.mp3
+  - label: 'الدرس 3'
+    url: https://archive.org/download/Fiqh_alloghah/003.mp3
+  - label: 'الدرس 4'
+    url: https://archive.org/download/Fiqh_alloghah/004.mp3
+  - label: 'الدرس 5'
+    url: https://archive.org/download/Fiqh_alloghah/005.mp3
+  - label: 'الدرس 6'
+    url: https://archive.org/download/Fiqh_alloghah/006.mp3
+  - label: 'الدرس 7'
+    url: https://archive.org/download/Fiqh_alloghah/007.mp3
+  - label: 'الدرس 8'
+    url: https://archive.org/download/Fiqh_alloghah/008.mp3
 - slug: almajm-alarby-nshath-wttwrh
   kind: book
   title: المعجم العربي نشأته وتطوره
@@ -144,7 +160,8 @@ resources:
   author: عمار بن خميسي
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://www.alkeltawia.com/books/adab002.pdf
 - slug: almsbah-almnyr
   kind: book
   title: المصباح المنير
@@ -160,14 +177,25 @@ resources:
   author: أبو مالك العوضي
   rights: link_only
   status: published
-  links: []
+  links:
+  - url: https://www.alukah.net/culture/0/52075/
 - slug: shrh-almntqa-mn-almsbah-almnyr
   kind: video_series
   title: شرح المنتقى من المصباح المنير
   speaker: أبو مالك العوضي
   rights: embed_only
   status: published
-  youtube_videos: []
+  links:
+  - label: 'الدرس 1'
+    url: https://archive.org/download/abo-malik-muntaka/01.mp3
+  - label: 'الدرس 2'
+    url: https://archive.org/download/abo-malik-muntaka/02.mp3
+  - label: 'الدرس 3'
+    url: https://archive.org/download/abo-malik-muntaka/03.mp3
+  - label: 'الدرس 4'
+    url: https://archive.org/download/abo-malik-muntaka/misbah4.mp3
+  - label: 'الدرس 5'
+    url: https://archive.org/download/abo-malik-muntaka/Misbah5.mp3
 - slug: mkhtar-alshah
   kind: book
   title: مختار الصحاح
@@ -220,7 +248,8 @@ resources:
   author: محمد العدناني
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://archive.org/download/dwsu6/dwsu6.pdf
 - slug: alqamws-almhyt
   kind: book
   title: القاموس المحيط
@@ -278,4 +307,5 @@ resources:
   author: أبو مالك العوضي
   rights: link_only
   status: published
-  links: []
+  links:
+  - url: https://www.alukah.net/fatawa_counsels/0/55044/

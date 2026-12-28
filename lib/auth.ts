@@ -8,15 +8,14 @@ import { supabaseServer } from "./supabase";
 /** A new account has no name until the learner writes one. */
 export type User = { id: string; name: string | null };
 
+// checks the signature here instead of asking the login server at every page; a deleted account has no profile row
+const claims = cache(async () => (await (await supabaseServer()).auth.getClaims()).data?.claims ?? null);
+
 async function userId(): Promise<string | null> {
-  if (hasSupabase) {
-    // checks the signature here instead of asking the login server at every page; a deleted account has no profile row
-    const { data } = await (await supabaseServer()).auth.getClaims();
-    return data?.claims.sub ?? null;
-  }
+  if (hasSupabase) return (await claims())?.sub ?? null;
   if (!isLocalMode) return null;
   const v = (await cookies()).get(LOCAL_COOKIE)?.value ?? "";
-  return /^[0-9a-f-]{36}$/.test(v) ? v : null;
+  return /^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/.test(v) ? v : null;
 }
 
 export const getUser = cache(async (): Promise<User | null> => {
@@ -26,6 +25,20 @@ export const getUser = cache(async (): Promise<User | null> => {
     q<{ display_name: string | null }>("select display_name from profiles where user_id = $1", [id]),
   );
   return p ? { id, name: p.display_name } : null;
+});
+
+/** The owner: an account whose address is in ADMIN_EMAILS and was confirmed by Google. */
+export const isAdmin = cache(async (): Promise<boolean> => {
+  const owners = (process.env.ADMIN_EMAILS ?? "").toLowerCase().split(",").map((s) => s.trim()).filter(Boolean);
+  if (!owners.length) return false;
+  const user = await getUser();
+  if (!user) return false;
+  if (hasSupabase) {
+    const c = await claims();
+    // app_metadata is written by the login server only; user_metadata could be changed by the learner
+    return Boolean(c?.app_metadata?.providers?.includes("google") && c.email && owners.includes(c.email.toLowerCase()));
+  }
+  return (await asService((q) => q("select 1 from auth.users where id = $1 and email = any($2)", [user.id, owners]))).length > 0;
 });
 
 /** Local mode only: the account of an address that Google has confirmed, made at the first login. */

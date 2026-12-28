@@ -28,8 +28,12 @@ Full spec: BUILD_GUIDE.md. Read the relevant section before starting a task.
 - One group in the YAML is one numbered step, in book order. Things done بالتوازي share a group. Optional and reference items go in their own group and get no number; `pipeline validate` rejects a mixed group.
 - /kitab is the page about the book itself (link in the header). The PDF is the first edition, the one the content comes from, in the owner's Google Drive (the id is in the page); never put it in the repository.
 - A `note` on a group is the owner's own remark on the step (such as «one is enough»), shown above its items.
+- A series that YouTube lists backwards or mixed gets `lesson_order` in its YAML entry: `number` (by the number in each title) or a list of video ids to put first.
+- A lesson series that is not on YouTube keeps its sound files (labels «الدرس N») or its page in `links`, and opens on /learn/book/[slug] like a book. Sound files play from their own site; never copy them.
+- A book link must end in a file (pdf, zip, doc) or be listed in content/REVIEW.md under «كتب بلا ملف مباشر»; a pipeline test checks this. Check every new link against the title page and the author before adding it.
 - Browser tests use port 3210; set E2E_PORT to run several sets at once.
 - Login is Google only; browsing works as a guest. There are no dashboard, notes, past-conversations, admin, export, sources, privacy or terms pages. Do not bring them back unless the owner asks.
+- The owner (Google address in ADMIN_EMAILS) sees a bar of learners' open reports under the header (components/reports-bar.tsx); «تم» closes one. Asked for by the owner on 2026-12-28. Read reports only through openReports() in lib/reports.ts, which checks isAdmin().
 - Imports never override what the owner set in the database (rights, hidden entries).
 - Published content is read as a guest and kept in memory for a minute (lib/cache.ts, CONTENT_CACHE_SECONDS; 0 in tests). Never put anything there that belongs to one learner.
 - Import Link from components/link, never from next/link: it does not load pages ahead, which would multiply the requests.
