@@ -1,9 +1,9 @@
 "use client";
 import Link from "./link";
-import { BookOpen, Check, Circle, CircleCheck, ExternalLink, FileText, Play } from "lucide-react";
+import { BookOpen, Check, Circle, CircleCheck, FileText, Play } from "lucide-react";
 import type { GroupView, ItemView } from "@/lib/catalog";
 import type { useProgress } from "@/lib/client/progress-store";
-import { canOpen, hostName, itemHref } from "@/lib/hrefs";
+import { canOpen, itemHref } from "@/lib/hrefs";
 import { count, digits, fmt, m, num } from "@/lib/i18n";
 import { groupProgress, isExtra, itemProgress, lessonProgress, lessonsInRange, type Progress } from "@/lib/progress/rules";
 
@@ -84,9 +84,8 @@ function ItemRow({ i, progress, record, flag }: { i: ItemView; progress: Progres
   const v = itemProgress(i, progress);
   const done = v >= 1;
   const quiet = flag && isExtra(i);
-  // a book or article is opened and marked on its own page; a title without a link is marked here
-  const video = i.kind === "video" || i.kind === "video_series";
-  const byHand = !canOpen(i) || (video && (i.role === "memorize" || i.access === "link"));
+  // everything that opens is opened and marked on its own page; only a title without a link has nowhere else to be marked
+  const markHere = !canOpen(i);
   const parts = i.access === "video" ? lessonsInRange(i) : [];
   const seen = parts.filter((l) => lessonProgress(l, progress) >= 1).length;
   const meta = [m.kind[i.kind], i.person, i.access === "video" && i.lessonCount > 1 ? count(i.lessonCount, "lesson") : null, i.note].filter(Boolean);
@@ -111,12 +110,7 @@ function ItemRow({ i, progress, record, flag }: { i: ItemView; progress: Progres
         )}
       </div>
       <div className="flex shrink-0 items-center gap-1 max-sm:w-full max-sm:ps-8">
-        {video && i.access === "link" && i.links.length === 1 && (
-          <a href={i.links[0].url} target="_blank" rel="noopener" className="btn-quiet">
-            <ExternalLink className="size-4" /><bdi dir="ltr">{hostName(i.links[0].host)}</bdi><span className="sr-only">{m.item.external}</span>
-          </a>
-        )}
-        {byHand && (
+        {markHere && (
           <button type="button" aria-pressed={done} onClick={() => record({ type: "item", id: i.id, done: !done })}
             className={`icon-btn ${done ? "text-green" : ""}`} title={done ? m.item.unmark : m.item.markDone}>
             {done ? <CircleCheck className="size-6" /> : <Circle className="size-6" />}

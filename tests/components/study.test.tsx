@@ -110,12 +110,14 @@ describe("a science's page", () => {
     expect(JSON.parse(localStorage.getItem("maarij.guest")!).choices[5]).toHaveLength(2);
     expect(calls).toHaveLength(0);
   });
-  it("marks by hand only a video that cannot be followed, and shows progress in a series", async () => {
+  it("puts a mark beside a title only when it has no link, and shows progress in a series", async () => {
     const link = item({ id: 3, kind: "video", title: "مقطع خارجي", role: "memorize", links: [{ label: null, host: "www.youtube.com", url: "https://www.youtube.com/x" }] });
-    board(science([stage(1, [group([item({ note: "ملاحظة", linkNote: "تنبيه" }), series({ role: "parallel" }), link])])]), { progress: P({ lessons: { 21: { watched: [[0, 100]], position: 0, done: true, at: 1 } } }) });
+    board(science([stage(1, [group([item({ note: "ملاحظة", linkNote: "تنبيه" }), series({ role: "parallel" }), link, item({ id: 4, title: "بلا رابط", access: "none", links: [] })])])]), { progress: P({ lessons: { 21: { watched: [[0, 100]], position: 0, done: true, at: 1 } } }) });
     expect(screen.getByText("الدرس ٢ من ٢")).toBeTruthy();
-    expect(screen.getByRole("link", { name: /youtube\.com/ }).getAttribute("target")).toBe("_blank");
-    const mark = button(new RegExp(`${m.item.markDone}: مقطع خارجي`));
+    expect(screen.getByRole("link", { name: "مقطع خارجي" }).getAttribute("href")).toMatch(/^\/learn\/book\//);
+    expect(screen.queryByRole("link", { name: /youtube\.com/ })).toBeNull();
+    expect(screen.getAllByRole("button", { name: new RegExp(m.item.markDone) })).toHaveLength(1);
+    const mark = button(new RegExp(`${m.item.markDone}: بلا رابط`));
     fireEvent.click(mark);
     expect(mark.getAttribute("aria-pressed")).toBe("true");
     fireEvent.click(mark);
