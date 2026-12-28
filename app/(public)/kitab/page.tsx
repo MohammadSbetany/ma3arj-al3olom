@@ -1,5 +1,6 @@
 import { BookOpen, Download } from "lucide-react";
 import Image from "next/image";
+import { FileLink } from "@/components/file-link";
 import { m } from "@/lib/i18n";
 
 const t = m.pages.kitab;
@@ -24,7 +25,7 @@ export default function Page() {
           <p className="text-soft">{t.edition}</p>
           <div className="mt-5 flex flex-wrap gap-2">
             <a href={READ} target="_blank" rel="noopener" className="btn-main"><BookOpen className="size-5" />{t.read}{outside}</a>
-            <a href={DOWNLOAD} className="btn-line"><Download className="size-4" />{t.open}</a>
+            <FileLink url={DOWNLOAD} newTab={false} className="btn-line"><Download className="size-4" />{t.open}</FileLink>
           </div>
         </div>
       </div>

@@ -4,9 +4,10 @@ import { Circle, CircleCheck, ExternalLink } from "lucide-react";
 import { useEffect } from "react";
 import type { BookPage } from "@/lib/catalog";
 import { setLast, useProgress } from "@/lib/client/progress-store";
-import { isAudio, isFile, openLinks, volume } from "@/lib/hrefs";
+import { isAudio, isFile, mustDownload, openLinks, volume } from "@/lib/hrefs";
 import { fmt, m, num } from "@/lib/i18n";
 import type { Progress } from "@/lib/progress/rules";
+import { FileLink, SaveHint } from "./file-link";
 import { PdfReader } from "./pdf-reader";
 import { Reader } from "./reader";
 import { ReportDialog } from "./report-dialog";
@@ -64,9 +65,9 @@ function Links({ book }: { book: BookPage }) {
     : links.some((l) => isAudio(l.url)) ? m.item.openAudio
     : links.some((l) => isFile(l.url)) ? m.item.openBook
     : lessons ? m.item.lessonsPage : m.item.bookPage;
-  const to = (url: string) => ({ href: url, target: "_blank", rel: "noopener" });
   const outside = <span className="sr-only">({m.item.external})</span>;
-  if (links.length === 1) return <a {...to(links[0].url)} className="btn-main"><ExternalLink className="size-4" />{open}{outside}</a>;
+  const hint = links.some((l) => isFile(l.url) && !mustDownload(l.url)) && <SaveHint />;
+  if (links.length === 1) return <><FileLink url={links[0].url} className="btn-main"><ExternalLink className="size-4" />{open}{outside}</FileLink>{hint}</>;
   const parts = links.map((l, n) => ({ url: l.url, page: book.kind !== "article" && open === m.item.openBook && !isFile(l.url), ...(l.part ? volume(l.part) : { name: num(n + 1), about: null }) }));
   const short = parts.every((p) => !p.about && !p.page && p.name.length < 20);
   return (
@@ -75,7 +76,7 @@ function Links({ book }: { book: BookPage }) {
       <ul className={`mt-2 grid gap-2 ${short ? "grid-cols-[repeat(auto-fill,minmax(8.5rem,1fr))]" : "sm:grid-cols-2"}`}>
         {parts.map((p) => (
           <li key={p.url}>
-            <a {...to(p.url)} className={`btn-line h-full w-full ${short ? "" : "justify-start py-2 text-start"}`}>
+            <FileLink url={p.url} className={`btn-line h-full w-full ${short ? "" : "justify-start py-2 text-start"}`}>
               <ExternalLink className="size-4 shrink-0" />
               <span className="min-w-0">
                 <bdi className="block">{p.name}</bdi>
@@ -83,10 +84,11 @@ function Links({ book }: { book: BookPage }) {
                 {p.page && <span className="block text-sm font-normal text-soft">({m.item.bookPage})</span>}
               </span>
               {outside}
-            </a>
+            </FileLink>
           </li>
         ))}
       </ul>
+      {hint}
     </section>
   );
 }

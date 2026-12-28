@@ -37,6 +37,7 @@ Full spec: BUILD_GUIDE.md. Read the relevant section before starting a task.
 - The owner (Google address in ADMIN_EMAILS) sees a bar of learners' open reports under the header (components/reports-bar.tsx); «تم» closes one, and it says so when there are none. Asked for by the owner on 2026-12-28. Read reports only through openReports() in lib/reports.ts, which checks isAdmin().
 - Imports never override what the owner set in the database (rights, hidden entries).
 - Published content is read as a guest and kept in memory for a minute (lib/cache.ts, CONTENT_CACHE_SECONDS; 0 in tests). Never put anything there that belongs to one learner.
+- On the iPhone's home screen (and only there: lib/client/iphone-app.ts) files cannot be downloaded, so a book's file goes through components/file-link.tsx, which opens it in Safari. Laptop, Android and normal Safari must keep the plain link. Decided by the owner on 2026-12-28.
 - Import Link from components/link, never from next/link: it does not load pages ahead, which would multiply the requests.
 - The author's texts on a science's page (introductions and stage) are open and close when pressed; those on the home page start closed (components/author-text.tsx). Decided by the owner on 2026-12-27.
 - Migration 0001 still creates the vector extension on the way to 0006, so @electric-sql/pglite-pgvector must stay.
