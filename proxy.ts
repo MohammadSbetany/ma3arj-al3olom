@@ -1,6 +1,6 @@
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
-import { LOCAL_COOKIE, localCookie } from "@/lib/env";
+import { LOCAL_COOKIE, localCookie, umamiId } from "@/lib/env";
 
 const dev = process.env.NODE_ENV === "development";
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
@@ -14,7 +14,7 @@ export async function proxy(req: NextRequest) {
     "style-src 'self' 'unsafe-inline'",
     "img-src 'self' data: https://i.ytimg.com",
     "font-src 'self'",
-    `connect-src 'self'${supabaseUrl ? ` ${supabaseUrl}` : ""}${dev ? " ws:" : ""}`,
+    `connect-src 'self'${supabaseUrl ? ` ${supabaseUrl}` : ""}${umamiId && " https://gateway.umami.is"}${dev ? " ws:" : ""}`,
     // the official YouTube player, and the Internet Archive's official book reader
     "frame-src https://www.youtube-nocookie.com https://www.youtube.com https://archive.org",
     "worker-src 'self' blob:",

@@ -23,6 +23,9 @@ export const google = {
 export const hasGoogle = Boolean(google.id && google.secret);
 export const canLogin = hasSupabase || (isLocalMode && hasGoogle);
 
+/** Umami's number for this site: public, and used on the real site only, so that tests and trials are not counted. */
+export const umamiId = process.env.VERCEL_ENV === "production" ? "a20517b0-ea71-403e-9d46-49204c7c1365" : "";
+
 /** The local session. Renewed at every visit, so a device stays logged in; browsers allow 400 days at most. */
 export const LOCAL_COOKIE = "maarij_local_user";
 export const localCookie = { httpOnly: true, sameSite: "lax", path: "/", maxAge: 60 * 60 * 24 * 400 } as const;
