@@ -101,11 +101,14 @@ resources:
   author: علي نايف بقاعي
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/2%D9%80%20213.3%20%D8%A7%D9%84%D8%AC%D8%B1%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D8%B9%D8%AF%D9%8A%D9%84/00222%D9%80%20%D9%85%D9%86%D8%A7%D9%87%D8%AC%20%D8%A7%D9%84%D9%85%D8%AD%D8%AF%D8%AB%D9%8A%D9%86%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85%20%D9%88%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9%20---%20%D8%B9%D9%84%D9%8A%20%D9%86%D8%A7%D9%8A%D9%81%20%D8%A8%D9%82%D8%A7%D8%B9%D9%8A.PDF/KTB_0061559.pdf
 - slug: mnahj-almhdthyn-ard-mqarn
   kind: book
   title: مناهج المحدثين عرض مقارن
   author: علي خضير حجي
   rights: unknown
   status: published
-  links: []
+  link_note: 'القسم الأول من الكتاب.'
+  links:
+  - url: https://drive.google.com/file/d/11rWdDZmizhQivs5M5CgdrtMTwZm4x1-m/view

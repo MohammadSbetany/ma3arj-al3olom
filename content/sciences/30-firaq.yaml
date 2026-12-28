@@ -243,11 +243,13 @@ resources:
   speaker: يوسف الغفيص
   rights: embed_only
   status: published
-  link_note: الدروس 1 و2 و3
+  link_note: الدروس من 1 إلى 5
   youtube_videos:
   - mU72zEkanG8
   - _VzFtEPS8d8
   - A7DKIL2dGbA
+  - jtfkcJPBww0
+  - VOF-0nO6yrM
 - slug: drasat-fy-alahwa-walfrq-walbda
   kind: book
   title: دراسات في الأهواء والفرق والبدع

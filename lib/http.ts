@@ -63,4 +63,7 @@ export async function clientIp(): Promise<string> {
   return h.get("x-forwarded-for")?.split(",")[0].trim() || "local";
 }
 
+/** Text from a visitor without the zero byte, which Postgres refuses. */
+export const clean = (s: string) => s.replaceAll("\0", "");
+
 export const toId = (s: string) => (/^\d{1,12}$/.test(s) ? Number(s) : null);

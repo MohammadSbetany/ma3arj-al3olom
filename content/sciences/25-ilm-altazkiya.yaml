@@ -45,6 +45,7 @@ stages:
     ١٦- ويستمع أثناء اشتغاله بذلك لبعض المحاضرات والدورات المبثوثة في هذا الجانب مثل: دروس الشيخ محمد راتب النابلسي والشيخ محمد بن محمد المختار الشنقيطي والشيخ عبد الرحيم الطحان، والسلسلة الصوتية «منازل الإيمان» للشيخ فريد الأنصاري.'
   groups:
   - rule: all
+    note: ينتقي الطالب من كتب هذه المرحلة ما تيسر وتوفر.
     items:
     - option: 1
       resource: altryq-ila-alqran
@@ -76,15 +77,11 @@ stages:
       resource: rd-ily-rwhy
       role: core
       source_text: ٤ رُدَّ إليَّ روحي بأي قلب نلقاه؟ ثم جرعات الدواء للشيخ خالد أبو شادي فرج الله عنه.
-  - rule: all
-    items:
-    - option: 1
+    - option: 2
       resource: bay-qlb-nlqah
       role: core
       source_text: ٤ رُدَّ إليَّ روحي بأي قلب نلقاه؟ ثم جرعات الدواء للشيخ خالد أبو شادي فرج الله عنه.
-  - rule: all
-    items:
-    - option: 1
+    - option: 3
       resource: jraat-aldwa
       role: core
       source_text: ٤ رُدَّ إليَّ روحي بأي قلب نلقاه؟ ثم جرعات الدواء للشيخ خالد أبو شادي فرج الله عنه.
@@ -196,6 +193,7 @@ stages:
     ١٠- الجزء الثاني من موسوعة أسماء الله الحسنى وصفاته الفضلى من الكتاب والسنة للشيخ محمد راتب النابلسي.'
   groups:
   - rule: all
+    note: ينتقي الطالب من كتب هذه المرحلة ما تيسر وتوفر.
     items:
     - option: 1
       resource: mn-ktm-da-h-qtlh
@@ -285,6 +283,7 @@ stages:
     بقيت الإشارة إلى أنَّ علمَ التزكية كامنٌ في كثيرٍ من العلوم؛ كالتفسير والأبواب المعقودة لذلك في متون السنة، وبعض كتب السيرة، فيتتبعه الحريص على ذلك، بالإضافة للدور الفعال لسماع القرآن وطول التهجد به في تطهير النفس وتزكيتها.'
   groups:
   - rule: all
+    note: ينتقي الطالب من كتب هذه المرحلة ما تيسر وتوفر.
     items:
     - option: 1
       resource: fy-zlal-alqran-almqdma-walbqra-wywsf-wayat-ahd
@@ -357,7 +356,8 @@ resources:
   author: أمير الشيشي
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://drive.google.com/file/d/128dAG4rf0i4CdaaKkt28mA96gev3dJaL/view
 - slug: shrh-tayya-alilbyry
   kind: video_series
   title: شرح تائية الإلبيري
@@ -499,8 +499,9 @@ resources:
   author: محمد راتب النابلسي
   rights: unknown
   status: published
+  link_note: الملف يجمع أجزاء الموسوعة كلها
   links:
-  - url: https://saaid.org/book/open.php?book=16365
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=16365
 - slug: drws-altzkya-mwswaa-alnablsy
   kind: video_series
   title: دروس التزكية (موسوعة النابلسي)
@@ -539,14 +540,17 @@ resources:
   author: أديب الصانع
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://www.mediafire.com/file/0d8gu83e703h6x7/file
 - slug: fdayh-alftn
   kind: book
   title: فضائح الفتن
   author: محمد أحمد الراشد
   rights: unknown
   status: published
-  links: []
+  link_note: 'نص الكتاب للقراءة في موقع «جامع الكتب الإسلامية»'
+  links:
+  - url: https://ketabonline.com/ar/books/22858/read
 - slug: sraj-alghrba-ila-mnazl-alsada
   kind: book
   title: سراج الغرباء إلى منازل السعداء
@@ -561,10 +565,9 @@ resources:
   author: ابن عطاء الله السكندري
   rights: unknown
   status: published
-  link_note: مع شرح الشرنوبي
-  archive_org_id: way2llh22_20170904_1507
+  archive_org_id: '20221212_20221212_0333'
   links:
-  - url: https://archive.org/download/way2llh22_20170904_1507/40507.pdf
+  - url: https://archive.org/download/20221212_20221212_0333/%D9%85%D8%AA%D9%86%20%D8%A7%D9%84%D8%AD%D9%83%D9%85%20%D8%A7%D9%84%D8%B9%D8%B7%D8%A7%D8%A6%D9%8A%D8%A9.pdf
 - slug: shrh-alhkm-alatayya
   kind: video_series
   title: شرح الحكم العطائية
@@ -628,8 +631,9 @@ resources:
   author: محمد راتب النابلسي
   rights: unknown
   status: published
+  link_note: الملف يجمع أجزاء الموسوعة كلها
   links:
-  - url: https://saaid.org/book/open.php?book=16365
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=16365
 - slug: fy-zlal-alqran-almqdma-walbqra-wywsf-wayat-ahd
   kind: book
   title: في ظلال القرآن (المقدمة والبقرة ويوسف وآيات أحد)
@@ -668,22 +672,26 @@ resources:
   author: مجموعة من الباحثين
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://archive.org/download/20240527_20240527_0801/%D8%A7%D9%84%D8%A5%D9%83%D8%B3%D9%8A%D8%B1_%D8%AE%D9%84%D8%A7%D8%B5%D8%A9_%D8%A3%D8%B9%D9%85%D8%A7%D9%84_%D8%A7%D9%84%D9%82%D9%84%D9%88%D8%A8_%D9%85%D9%86_%D9%85%D8%AF%D8%A7%D8%B1%D8%AC_%D8%A7%D9%84%D8%B3%D8%A7%D9%84%D9%83%D9%8A%D9%86_%D9%84%D8%A3%D8%A8%D9%86_%D8%A7%D9%84%D9%82%D9%8A%D9%85.pdf
 - slug: mwswaa-asma-allh-alhsna-aljz-an-althalth-walraba
   kind: book
   title: موسوعة أسماء الله الحسنى (الجزءان الثالث والرابع)
   author: محمد راتب النابلسي
   rights: unknown
   status: published
+  link_note: الملف يجمع أجزاء الموسوعة كلها
   links:
-  - url: https://saaid.org/book/open.php?book=16365
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=16365
 - slug: ayat-allh-fy-alanfs
   kind: book
   title: آيات الله في الأنفس
   author: محمد راتب النابلسي
   rights: unknown
   status: published
-  links: []
+  link_note: 'عنوانه: آيات الله في الإنسان.'
+  links:
+  - url: https://archive.org/download/01181-pdf/01181%20%D9%83%D8%AA%D8%A7%D8%A8%20%20%20%20%20pdf%20%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%20%D8%B1%D8%A7%D8%AA%D8%A8%20%D9%86%D8%A7%D8%A8%D9%84%D8%B3%D9%8A%20%20%D8%A7%D9%84%D9%86%D8%A7%D8%A8%D9%84%D8%B3%D9%8A%20%20%D8%A7%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D9%84%D9%87%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D9%86%D8%B3%D8%A7%D9%86.pdf
 - slug: ayat-allh-fy-alafaq
   kind: book
   title: آيات الله في الآفاق

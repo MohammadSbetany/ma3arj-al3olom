@@ -18,7 +18,7 @@ export function LessonView({ data, signedIn, initial, startAt }: { data: LessonP
   const { progress, record } = useProgress(signedIn, initial);
   const saved = progress.lessons[lesson.id];
   const [time, setTime] = useState(0);
-  const [error, setError] = useState<number | null>(lesson.available ? null : 100);
+  const [error, setError] = useState<number | null>(!lesson.available ? 100 : lesson.embeddable ? null : 101);
   const player = useRef<PlayerHandle>(null);
   const at = lessons.findIndex((l) => l.id === lesson.id);
   const next = lessons.slice(at + 1).find((l) => l.available);

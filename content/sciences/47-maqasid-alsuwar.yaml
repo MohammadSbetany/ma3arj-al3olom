@@ -125,7 +125,9 @@ resources:
   author: عبد الله التليدي
   rights: unknown
   status: published
-  links: []
+  link_note: 'نسخة محفوظة في أرشيف الإنترنت عن موقع رابطة العلماء السوريين، فالرابط الأصلي لم يعد يعمل'
+  links:
+  - url: https://web.archive.org/web/20250110113751id_/https://www.islamsyria.com/portal/uploads/CMS/maktabah/makasd%20alquran.pdf
 - slug: qbs-mn-nwr-alqran-alkrym
   kind: book
   title: قبس من نور القرآن الكريم
@@ -156,7 +158,8 @@ resources:
   author: حنان اللحام
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://www.scribd.com/document/435409951/
 - slug: amhat-mqasd-alqran-wtrq-marftha-wmqasdha
   kind: book
   title: أمهات مقاصد القرآن وطرق معرفتها ومقاصدها

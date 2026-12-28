@@ -6,6 +6,7 @@ import { GET as transcript } from "@/app/api/lessons/[id]/transcript/route";
 import { POST as progress } from "@/app/api/progress/route";
 import { POST as report } from "@/app/api/reports/route";
 import { asService } from "@/lib/db";
+import { searchAll } from "@/lib/search";
 import { loadProgress } from "@/lib/user-progress";
 import { BOOK, get, hostBook, LINKED, one, params, post, school, signIn, transcribedLesson, withDatabase } from "./helpers";
 
@@ -149,12 +150,32 @@ describe("transcripts", () => {
   });
 });
 
+it("damaged addresses and words are refused or read as empty, never a server error", async () => {
+  // the sample book and transcript were loaded by the tests above
+  for (const slug of ["%E0%A4%A", "a\0b", "../x"]) for (const open of [pages, pdf, searchBook]) expect((await open(get("/x"), params({ slug }))).status).toBe(404);
+  expect(await (await pages(get("/x?from=1e300"), params({ slug: BOOK }))).json()).toEqual({ pages: [] });
+  expect((await pages(get("/x?label=1%00&volume=%00"), params({ slug: BOOK }))).status).toBe(404);
+  expect((await (await searchBook(get(`/x?q=${encodeURIComponent("الزعفران\0")}`), params({ slug: BOOK }))).json()).hits.length).toBeGreaterThan(0);
+  const l = await one<{ lesson_id: number }>("select lesson_id from transcript_segments limit 1");
+  expect((await (await transcript(get("/x?q=%00"), params({ id: String(l.lesson_id) }))).json()).segments).toHaveLength(5);
+  expect((await searchAll("النحو\0")).sciences.length).toBeGreaterThan(0);
+});
+
 describe("reports", () => {
   const send = (b: object, h?: Record<string, string>) => report(post("/api/reports", b, h));
   it("accepts a guest's report about something visible", async () => {
     const { id } = await lesson();
     expect((await send({ kind: "other", lessonId: id, body: "  ملاحظة  " })).status).toBe(201);
     expect(await one("select body, user_id from reports where lesson_id = $1", [id])).toEqual({ body: "ملاحظة", user_id: null });
+  });
+  it("stops taking reports when very many are open, so that nobody can fill the database", async () => {
+    const { id } = await lesson();
+    expect((await send({ kind: "other", lessonId: id, body: "أ\0ب" })).status).toBe(201);
+    expect(await one("select 1 ok from reports where body = 'أب'")).toEqual({ ok: 1 });
+    await asService((q) => q("insert into reports (kind, body) select 'other', 'كثير' from generate_series(1, 2000)"));
+    expect((await send({ kind: "other", lessonId: id })).status).toBe(429);
+    await asService((q) => q("update reports set resolved_at = now() where body = 'كثير'"));
+    expect((await send({ kind: "other", lessonId: id })).status).toBe(201);
   });
   it("keeps one open report per broken video", async () => {
     const user = await signIn("مبلغ");

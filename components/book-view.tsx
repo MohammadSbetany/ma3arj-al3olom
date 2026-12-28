@@ -4,7 +4,7 @@ import { Circle, CircleCheck, ExternalLink } from "lucide-react";
 import { useEffect } from "react";
 import type { BookPage } from "@/lib/catalog";
 import { setLast, useProgress } from "@/lib/client/progress-store";
-import { isFile, openLinks, volume } from "@/lib/hrefs";
+import { isAudio, isFile, openLinks, volume } from "@/lib/hrefs";
 import { fmt, m, num } from "@/lib/i18n";
 import type { Progress } from "@/lib/progress/rules";
 import { PdfReader } from "./pdf-reader";
@@ -31,7 +31,7 @@ export function BookView({ book, signedIn, initial, openAt }: { book: BookPage; 
   );
   const mark = book.itemId && (
     <button type="button" aria-pressed={done} onClick={() => record({ type: "item", id: book.itemId!, done: !done })} title={done ? m.item.unmark : undefined} className={`btn-line ${done ? "border-green text-green" : ""}`}>
-      {done ? <CircleCheck className="size-5" /> : <Circle className="size-5" />}{done ? m.item.done : m.item.markRead}
+      {done ? <CircleCheck className="size-5" /> : <Circle className="size-5" />}{done ? m.item.done : book.kind === "video" || book.kind === "video_series" ? m.item.markDone : m.item.markRead}
     </button>
   );
 
@@ -59,7 +59,11 @@ export function BookView({ book, signedIn, initial, openAt }: { book: BookPage; 
 function Links({ book }: { book: BookPage }) {
   const links = openLinks(book.links);
   if (!links.length) return <p className="text-soft">{m.item.noLink}</p>;
-  const open = book.kind === "article" ? m.item.openArticle : links.some((l) => isFile(l.url)) ? m.item.openBook : m.item.bookPage;
+  const lessons = book.kind === "video" || book.kind === "video_series";
+  const open = book.kind === "article" ? m.item.openArticle
+    : links.some((l) => isAudio(l.url)) ? m.item.openAudio
+    : links.some((l) => isFile(l.url)) ? m.item.openBook
+    : lessons ? m.item.lessonsPage : m.item.bookPage;
   const to = (url: string) => ({ href: url, target: "_blank", rel: "noopener" });
   const outside = <span className="sr-only">({m.item.external})</span>;
   if (links.length === 1) return <a {...to(links[0].url)} className="btn-main"><ExternalLink className="size-4" />{open}{outside}</a>;

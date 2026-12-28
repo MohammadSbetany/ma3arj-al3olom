@@ -91,7 +91,9 @@ Then build the index for the search page: `uv run pipeline chunk`.
 
 ## Owner tasks
 
-There are no admin pages. Run these in the Supabase SQL editor, one at a time.
+**Learners' reports:** put your Google address in `ADMIN_EMAILS` (in `.env.local` on your computer, and in the host's settings online), then log in with it. A bar with the open reports appears under the header, for you only. «تم» closes a report.
+
+There are no admin pages. For the rest, run these in the Supabase SQL editor, one at a time.
 
 ```sql
 -- Reports from learners, and removal requests (kind = 'rights'). Check these regularly.

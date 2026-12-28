@@ -62,9 +62,21 @@ stages:
       role: optional
       source_text: ه المدخل لدراسة القرآن والسنة والعلوم الإسلامية للدكتور شعبان إسماعيل. وإذا أراد التوسع قرأ الفكر السامي في تاريخ الفقه الإسلامي للحجوي، و تاريخ التشريع الإسلامي للخضري، وعما من عمدة كتب هذا العلم، ويقرأ ما كتبه الشيخ محمد أبو زهرة عن الأئمة الأربعة ومذاهبهم وأصولهم، فقد أفرد كتابًا في ذلك، وما كتبه كذلك عن تاريخ المذاهب الفقهية. لكل إمام كـ
     - option: 3
+      resource: abw-hnyfa-hyath-wasrh
+      role: optional
+      source_text: 'ويقرأ ما كتبه الشيخ محمد أبو زهرة عن الأئمة الأربعة ومذاهبهم وأصولهم، فقد أفرد لكل إمامٍ كتابًا في ذلك'
+    - option: 4
+      resource: malk-hyath-wasrh
+      role: optional
+      source_text: 'ويقرأ ما كتبه الشيخ محمد أبو زهرة عن الأئمة الأربعة ومذاهبهم وأصولهم، فقد أفرد لكل إمامٍ كتابًا في ذلك'
+    - option: 5
       resource: alshafay-hyath-wasrh-arawh-wfqhh-wktbh-an-bqya-a
       role: optional
-    - option: 4
+    - option: 6
+      resource: abn-hnbl-hyath-wasrh
+      role: optional
+      source_text: 'ويقرأ ما كتبه الشيخ محمد أبو زهرة عن الأئمة الأربعة ومذاهبهم وأصولهم، فقد أفرد لكل إمامٍ كتابًا في ذلك'
+    - option: 7
       resource: tarykh-almdhahb-alislamya
       role: optional
       source_text: ه المدخل لدراسة القرآن والسنة والعلوم الإسلامية للدكتور شعبان إسماعيل. وإذا أراد التوسع قرأ الفكر السامي في تاريخ الفقه الإسلامي للحجوي، و تاريخ التشريع الإسلامي للخضري، وعما من عمدة كتب هذا العلم، ويقرأ ما كتبه الشيخ محمد أبو زهرة عن الأئمة الأربعة ومذاهبهم وأصولهم، فقد أفرد كتابًا في ذلك، وما كتبه كذلك عن تاريخ المذاهب الفقهية. لكل إمام كـ
@@ -106,6 +118,10 @@ stages:
       role: core
       source_text: ٣- المدخل إلى مذهب الإمام الشافعي للدكتور أكرم القواسمي، واختصرته في نحو خمسين صفحة مع إثراء لبعض أفكاره، وألقيته في خمس محاضرات صوتية منشورة على قناة التليغرام الشخصية (۱). الكاف. المعتمد عند الشافعية بين النظرية والتطبيق للدكتور محمد عمر
     - option: 2
+      resource: mkhtsr-almdkhl-ila-mdhhb-alimam-alshafay
+      role: parallel
+      source_text: 'واختصرته في نحو خمسين صفحة مع إثراءٍ لبعض أفكاره، وألقيته في خمس محاضرات صوتية منشورة على قناة التليغرام الشخصية'
+    - option: 3
       resource: shrh-mkhtsr-almdkhl-ila-mdhhb-alimam-alshafay
       role: parallel
       note: 5 محاضرات
@@ -214,6 +230,7 @@ resources:
   author: علي جمعة
   rights: unknown
   status: published
+  link_note: سماه المؤلف «المدخل إلى علم الفقه»
   archive_org_id: WAQ143993
   links:
   - url: https://archive.org/download/WAQ143993/143993.pdf
@@ -261,7 +278,7 @@ resources:
   - url: https://archive.org/download/20210210_20210210_0310/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D8%A7%D9%84%D8%AA%D8%B4%D8%B1%D9%8A%D8%B9%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D8%AE%D8%B6%D8%B1%D9%8A.pdf
 - slug: alshafay-hyath-wasrh-arawh-wfqhh-wktbh-an-bqya-a
   kind: book
-  title: الشافعي حياته وعصره آراؤه وفقهه (وكتبه عن بقية الأئمة الأربعة)
+  title: الشافعي حياته وعصره آراؤه وفقهه
   author: محمد أبو زهرة
   madhhab: shafii
   rights: unknown
@@ -313,7 +330,8 @@ resources:
   madhhab: shafii
   rights: embed_only
   status: published
-  youtube_videos: []
+  link_note: 'طُبع المختصر بعنوان «قصة المذهب الشافعي من التأسيس حتى الكمال»، والدروس من قناة المؤلف'
+  youtube_playlist: PLcLQwrUNTwBcVchqMKyG1YUbWRUxkJ8-l
 - slug: almatmd-and-alshafaya-drasa-nzrya-ttbyqya
   kind: book
   title: المعتمد عند الشافعية دراسة نظرية تطبيقية
@@ -321,7 +339,8 @@ resources:
   madhhab: shafii
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://archive.org/download/20230705_202307/%D8%A7%D9%84%D9%85%D8%B9%D8%AA%D9%85%D8%AF%20%D8%B9%D9%86%D8%AF%20%D8%A7%D9%84%D8%B4%D8%A7%D9%81%D8%B9%D9%8A%D8%A9.pdf
 - slug: abqrya-alimam-alshafay
   kind: book
   title: عبقرية الإمام الشافعي
@@ -329,7 +348,8 @@ resources:
   madhhab: shafii
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://archive.org/download/3bqrya_Imam_al_Shafii/3bqrya_Imam_al_Shafii.pdf
 - slug: nhaya-almtlb-fy-draya-almdhhb-mqdma-abd-alazym-a
   kind: book
   title: نهاية المطلب في دراية المذهب (مقدمة عبد العظيم الديب)
@@ -397,6 +417,8 @@ resources:
   madhhab: shafii
   rights: unknown
   status: published
+  links:
+  - url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/4%D9%80%20217.3%20%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%B4%D8%A7%D9%81%D8%B9%D9%8A/00167%D9%80%20%D9%85%D8%AE%D8%AA%D8%B5%D8%B1%20%D8%A7%D9%84%D9%81%D9%88%D8%A7%D8%A6%D8%AF%20%D8%A7%D9%84%D9%85%D9%83%D9%8A%D8%A9%20-%20%D8%A7%D9%84%D8%B3%D9%82%D8%A7%D9%81%20---%20%D8%B9%D9%84%D9%88%D9%8A%20%D8%A8%D9%86%20%D8%A3%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D8%B3%D9%82%D8%A7%D9%81%20%D8%A7%D9%84%D8%B4%D8%A7%D9%81%D8%B9%D9%8A%20%D8%A7%D9%84%D9%85%D9%83%D9%8A.PDF/KTB_0064462.pdf
 - slug: alfwayd-almdnya-fymn-yfta-bqwlh-mn-ayma-alshafay
   kind: book
   title: الفوائد المدنية فيمن يفتى بقوله من أئمة الشافعية
@@ -422,14 +444,16 @@ resources:
   madhhab: shafii
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://archive.org/download/20240921_20240921_2009/%D8%AA%D8%A8%D8%B5%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%A7%D8%AC.pdf
 - slug: drasa-shhya-lmstlhat-almdhahb-alarbaa-alfqhya
   kind: book
   title: دراسة شهية لمصطلحات المذاهب الأربعة الفقهية
   author: المليباري
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://archive.org/download/20240512_20240512_1333/%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D8%B4%D9%87%D9%8A%D8%A9%20%D9%84%D9%85%D8%B5%D8%B7%D9%84%D8%AD%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%B0%D8%A7%D9%87%D8%A8%20%D8%A7%D9%84%D8%A7%D8%B1%D8%A8%D8%B9%D8%A9%20%D8%A7%D9%84%D9%81%D9%82%D9%87%D9%8A%D8%A9.pdf
 - slug: almdkhl-alfqhy-alaam
   kind: book
   title: المدخل الفقهي العام
@@ -438,3 +462,40 @@ resources:
   status: published
   links:
   - url: https://archive.org/download/20200628_20200628_0931/%D8%A7%D9%84%D9%85%D8%AF%D8%AE%D9%84%20%D8%A7%D9%84%D9%81%D9%82%D9%87%D9%8A%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85%20%D9%84%D9%84%D8%B2%D8%B1%D9%82%D8%A7.pdf
+- slug: abw-hnyfa-hyath-wasrh
+  kind: book
+  title: أبو حنيفة حياته وعصره آراؤه وفقهه
+  author: محمد أبو زهرة
+  rights: unknown
+  status: published
+  archive_org_id: '20200705_20200705_1056'
+  links:
+  - url: https://archive.org/download/20200705_20200705_1056/%D8%A7%D8%A8%D9%88%20%D8%AD%D9%86%D9%8A%D9%81%D8%A9%20..%20%D8%AD%D9%8A%D8%A7%D8%AA%D9%87%20%D9%88%D8%B9%D8%B5%D8%B1%D9%87-%20%D8%A3%D8%A8%D9%88%20%D8%B2%D9%87%D8%B1%D8%A9.pdf
+- slug: malk-hyath-wasrh
+  kind: book
+  title: مالك حياته وعصره آراؤه وفقهه
+  author: محمد أبو زهرة
+  rights: unknown
+  status: published
+  archive_org_id: alfirdwsiy2018_gmail_0783_201808
+  links:
+  - url: https://archive.org/download/alfirdwsiy2018_gmail_0783_201808/0783%20-%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AC%D9%85%20-%20%D9%85%D8%A7%D9%84%D9%83%20%D8%AD%D9%8A%D8%A7%D8%AA%D9%87%20%D9%88%D8%B9%D8%B5%D8%B1%D9%87%20%D8%A3%D8%B1%D8%A7%D8%A4%D9%87%20%D9%88%D9%81%D9%82%D9%87%D9%87%20%D9%84%D9%85%D8%AD%D9%85%D8%AF%20%D8%A3%D8%A8%D9%88%20%D8%B2%D9%87%D8%B1%D8%A9%20%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%82%D8%B1%D8%A7%20%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20.pdf
+- slug: abn-hnbl-hyath-wasrh
+  kind: book
+  title: ابن حنبل حياته وعصره آراؤه وفقهه
+  author: محمد أبو زهرة
+  rights: unknown
+  status: published
+  archive_org_id: alfirdwsiy2018_gmail_0595_201808
+  links:
+  - url: https://archive.org/download/alfirdwsiy2018_gmail_0595_201808/0595%20-%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AC%D9%85%20-%20%D8%A7%D8%A8%D9%86%20%D8%AD%D9%86%D8%A8%D9%84%20%D8%AD%D9%8A%D8%A7%D8%AA%D9%87%20%D9%88%D8%B9%D8%B5%D8%B1%D9%87%20-%20%D8%A3%D8%A8%D9%88%20%D8%B2%D9%87%D8%B1%D8%A9%20%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%82%D8%B1%D8%A7%20%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20.pdf
+- slug: mkhtsr-almdkhl-ila-mdhhb-alimam-alshafay
+  kind: book
+  title: مختصر المدخل إلى مذهب الإمام الشافعي
+  author: محمد بن محمد الأسطل
+  madhhab: shafii
+  rights: unknown
+  status: published
+  link_note: 'طُبع بعنوان «قصة المذهب الشافعي من التأسيس حتى الكمال»، وهو في أصله اختصار لكتاب المدخل إلى مذهب الإمام الشافعي للقواسمي'
+  links:
+  - url: https://saaid.org/book/open.php?cat=7&book=18797

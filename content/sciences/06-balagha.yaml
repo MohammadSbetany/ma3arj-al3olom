@@ -70,11 +70,9 @@ stages:
       resource: shrh-aljwhr-almknwn
       role: parallel
       source_text: -۱- حلية اللب المصون شرح الجوهر المكنون للدمنهوري، ويستمع بالتوازي للشرح الصوتي للشيخ البشير عصام المراكشي على الجوهر المكنون ويقع في ثلاثين درسًا، وهو شرح مبثوثٌ على الشبكة، وقد نُشِر تفريغه من مُدَّة، حفظ المتن لمن لم يحفظ مائة المعاني والبيان، ولا حاجة لحفظ المتنين. - المنهاج الواضح في البلاغة لحامد عوني، وهو شرح نفيس.
-  - rule: all
-    items:
-    - option: 1
+    - option: 3
       resource: aljwhr-almknwn
-      role: optional
+      role: memorize
       note: لمن لم يحفظ «مائة المعاني والبيان»
       source_text: -۱- حلية اللب المصون شرح الجوهر المكنون للدمنهوري، ويستمع بالتوازي للشرح الصوتي للشيخ البشير عصام المراكشي على الجوهر المكنون ويقع في ثلاثين درسًا، وهو شرح مبثوثٌ على الشبكة، وقد نُشِر تفريغه من مُدَّة، حفظ المتن لمن لم يحفظ مائة المعاني والبيان، ولا حاجة لحفظ المتنين. - المنهاج الواضح في البلاغة لحامد عوني، وهو شرح نفيس.
   - rule: all
@@ -204,6 +202,7 @@ resources:
   rights: embed_only
   status: published
   youtube_playlist: PLJx6Rs0m9SD4
+  lesson_order: number
 - slug: shrh-bghya-almbtdy-fy-alfnwn-althlatha
   kind: book
   title: شرح بغية المبتدي في الفنون الثلاثة
@@ -224,7 +223,8 @@ resources:
   author: محمد نصيف
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://archive.org/download/23455667/%D8%A7%D9%84%D8%AA%D8%A8%D9%8A%D8%A7%D9%86%20%D9%84%D9%85%D8%AD%D9%85%D8%AF%20%D9%86%D8%A7%D8%B5%D9%81.pdf
 - slug: shrh-maya-almaany-walbyan
   kind: video_series
   title: شرح مائة المعاني والبيان
@@ -272,7 +272,17 @@ resources:
   author: حامد عوني
   rights: unknown
   status: published
-  links: []
+  links:
+  - label: 'الجزء 1'
+    url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/5%D9%80%20414.0%20%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%BA%D8%A9/01180%D9%80%20%D8%A7%D9%84%D9%85%D9%86%D9%87%D8%A7%D8%AC%20%D8%A7%D9%84%D9%88%D8%A7%D8%B6%D8%AD%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%BA%D8%A9%20-%20%D8%B9%D9%88%D9%86%D9%8A%20-%20%D8%B7%20%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1%D9%8A%D8%A9%2001-05%20---%20%D8%AD%D8%A7%D9%85%D8%AF%20%D8%B9%D9%88%D9%86%D9%8A.PDF/01_0008952.pdf
+  - label: 'الجزء 2'
+    url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/5%D9%80%20414.0%20%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%BA%D8%A9/01180%D9%80%20%D8%A7%D9%84%D9%85%D9%86%D9%87%D8%A7%D8%AC%20%D8%A7%D9%84%D9%88%D8%A7%D8%B6%D8%AD%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%BA%D8%A9%20-%20%D8%B9%D9%88%D9%86%D9%8A%20-%20%D8%B7%20%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1%D9%8A%D8%A9%2001-05%20---%20%D8%AD%D8%A7%D9%85%D8%AF%20%D8%B9%D9%88%D9%86%D9%8A.PDF/02_0008953.pdf
+  - label: 'الجزء 3'
+    url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/5%D9%80%20414.0%20%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%BA%D8%A9/01180%D9%80%20%D8%A7%D9%84%D9%85%D9%86%D9%87%D8%A7%D8%AC%20%D8%A7%D9%84%D9%88%D8%A7%D8%B6%D8%AD%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%BA%D8%A9%20-%20%D8%B9%D9%88%D9%86%D9%8A%20-%20%D8%B7%20%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1%D9%8A%D8%A9%2001-05%20---%20%D8%AD%D8%A7%D9%85%D8%AF%20%D8%B9%D9%88%D9%86%D9%8A.PDF/03_0008954.pdf
+  - label: 'الجزء 4'
+    url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/5%D9%80%20414.0%20%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%BA%D8%A9/01180%D9%80%20%D8%A7%D9%84%D9%85%D9%86%D9%87%D8%A7%D8%AC%20%D8%A7%D9%84%D9%88%D8%A7%D8%B6%D8%AD%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%BA%D8%A9%20-%20%D8%B9%D9%88%D9%86%D9%8A%20-%20%D8%B7%20%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1%D9%8A%D8%A9%2001-05%20---%20%D8%AD%D8%A7%D9%85%D8%AF%20%D8%B9%D9%88%D9%86%D9%8A.PDF/04_0008955.pdf
+  - label: 'الجزء 5'
+    url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/5%D9%80%20414.0%20%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%BA%D8%A9/01180%D9%80%20%D8%A7%D9%84%D9%85%D9%86%D9%87%D8%A7%D8%AC%20%D8%A7%D9%84%D9%88%D8%A7%D8%B6%D8%AD%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%BA%D8%A9%20-%20%D8%B9%D9%88%D9%86%D9%8A%20-%20%D8%B7%20%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1%D9%8A%D8%A9%2001-05%20---%20%D8%AD%D8%A7%D9%85%D8%AF%20%D8%B9%D9%88%D9%86%D9%8A.PDF/05_0008956.pdf
 - slug: alblagha-ttwr-wtarykh
   kind: book
   title: البلاغة تطور وتاريخ
@@ -329,6 +339,7 @@ resources:
   rights: embed_only
   status: published
   youtube_playlist: PLdhJzyQW78iAz5nyZqnwXuAI0D_qtOzhI
+  lesson_order: number
 - slug: asrar-alblagha
   kind: book
   title: أسرار البلاغة

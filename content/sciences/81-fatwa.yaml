@@ -163,7 +163,11 @@ resources:
   author: محمد يسري إبراهيم
   rights: unknown
   status: published
-  links: []
+  links:
+  - label: 'الكتاب'
+    url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/4%D9%80%20217.9%20%D8%A7%D9%84%D9%81%D8%AA%D8%A7%D9%88%D9%89/00152%D9%80%20%D9%85%D9%8A%D8%AB%D8%A7%D9%82%20%D8%A7%D9%84%D8%A5%D9%81%D8%AA%D8%A7%D8%A1%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B5%D8%B1%20-%20%D9%8A%D8%B3%D8%B1%D9%8A%20---%20%D9%85%D8%AD%D9%85%D8%AF%20%D9%8A%D8%B3%D8%B1%D9%8A%20%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85.PDF/KTB_0109569.pdf
+  - label: 'صفحة العنوان'
+    url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/4%D9%80%20217.9%20%D8%A7%D9%84%D9%81%D8%AA%D8%A7%D9%88%D9%89/00152%D9%80%20%D9%85%D9%8A%D8%AB%D8%A7%D9%82%20%D8%A7%D9%84%D8%A5%D9%81%D8%AA%D8%A7%D8%A1%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B5%D8%B1%20-%20%D9%8A%D8%B3%D8%B1%D9%8A%20---%20%D9%85%D8%AD%D9%85%D8%AF%20%D9%8A%D8%B3%D8%B1%D9%8A%20%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85.PDF/KTBp_0109569.pdf
 - slug: ishkalyat-alftwa
   kind: video
   title: إشكاليات الفتوى
@@ -194,14 +198,16 @@ resources:
   author: صالح الشمراني
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/4%D9%80%20217.0%20%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85/00231%D9%80%20%D8%A5%D8%B1%D8%B3%D8%A7%D9%84%20%D8%A7%D9%84%D8%B4%D9%88%D8%A7%D8%B8%20%D8%B9%D9%84%D9%89%20%D9%85%D9%86%20%D8%AA%D8%AA%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B4%D9%88%D8%A7%D8%B0%20-%20%D8%A7%D9%84%D8%B4%D9%85%D8%B1%D8%A7%D9%86%D9%8A%20---%20%D8%B5%D8%A7%D9%84%D8%AD%20%D8%A8%D9%86%20%D8%B9%D9%84%D9%8A%20%D8%A8%D9%86%20%D8%A3%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D8%B4%D9%85%D8%B1%D8%A7%D9%86%D9%8A.PDF/KTB_0081736.pdf
 - slug: alnhj-alaqwa-fy-arkan-alftwa
   kind: book
   title: النهج الأقوى في أركان الفتوى
   author: أحمد العريني
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/4%D9%80%20216.1%20%D8%A3%D8%B5%D9%88%D9%84%20%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D9%88%D9%82%D9%88%D8%A7%D8%B9%D8%AF%D9%87/00776%D9%80%20%D8%A7%D9%84%D9%86%D9%87%D8%AC%20%D8%A7%D9%84%D8%A3%D9%82%D9%88%D9%89%20%D9%81%D9%8A%20%D8%A3%D8%B1%D9%83%D8%A7%D9%86%20%D8%A7%D9%84%D9%81%D8%AA%D9%88%D9%89%20-%20%D8%A7%D9%84%D8%B9%D8%B1%D9%8A%D9%86%D9%8A%20---%20%D8%A7%D8%AD%D9%85%D8%AF%20%D8%B3%D9%84%D9%8A%D9%85%D8%A7%D9%86%20%D9%8A%D9%88%D8%B3%D9%81%20%D8%A7%D9%84%D8%B9%D8%B1%D9%8A%D9%86%D9%8A.PDF/KTB_0091169.pdf
 - slug: snaaa-alftwa-wfqh-alaqlyat
   kind: book
   title: صناعة الفتوى وفقه الأقليات
@@ -268,7 +274,14 @@ resources:
   madhhab: shafii
   rights: unknown
   status: published
-  links: []
+  link_note: 'عنوانها: التجرد والاهتمام بجمع فتاوى شيخ الإسلام، وهي المجلدات 3 إلى 5 من «المكتبة البلقينية» (ط. أروقة)'
+  links:
+  - label: 'ج1'
+    url: https://archive.org/download/fp152141_202504/03_152143.pdf
+  - label: 'ج2'
+    url: https://archive.org/download/fp152141_202504/04_152144.pdf
+  - label: 'ج3'
+    url: https://archive.org/download/fp152141_202504/05_152145.pdf
 - slug: alftawa-alfqhya-alkbra
   kind: book
   title: الفتاوى الفقهية الكبرى
@@ -316,7 +329,8 @@ resources:
   author: مصطفى الزرقا
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/4%D9%80%20217.9%20%D8%A7%D9%84%D9%81%D8%AA%D8%A7%D9%88%D9%89/00704%D9%80%20%D9%81%D8%AA%D8%A7%D9%88%D9%89%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%A7%D9%84%D8%B2%D8%B1%D9%82%D8%A7%20---%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%A7%D9%84%D8%B2%D8%B1%D9%82%D8%A7.PDF/KTB_0055115.pdf
 - slug: mjmwa-ftawa-abn-baz
   kind: book
   title: مجموع فتاوى ابن باز

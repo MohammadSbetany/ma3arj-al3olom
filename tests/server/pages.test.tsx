@@ -154,7 +154,11 @@ describe("a lesson and its series", () => {
     const user = await signIn("متابع");
     await saveEntries(user, [{ type: "lesson", id: lesson.id, position: 1, watched: [], done: true, at: Date.now() }]);
     await expect(Series(params({ slug }))).rejects.toThrow(/REDIRECT \/learn\/lesson\/(?!undefined)/);
-    await expect(Series(params({ slug: "none" }))).rejects.toThrow("NOT_FOUND");
+    // a series of sound files has no lessons here: its links are on a page like a book's, also from the search
+    await expect(Series(params({ slug: "shrh-alfwakh-aljnya" }))).rejects.toThrow("REDIRECT /learn/book/shrh-alfwakh-aljnya");
+    expect(await book("shrh-alfwakh-aljnya")).toContain("الفواكه الجنية");
+    await expect(Series(params({ slug: "none" }))).rejects.toThrow("REDIRECT /learn/book/none");
+    await expect(book("none")).rejects.toThrow("NOT_FOUND");
   });
 });
 
@@ -210,8 +214,15 @@ it("the information page shows its text, and the footer leads only to it", async
   const h = await html(About());
   for (const line of m.pages.about.body) expect(h).toContain(line);
   expect(h).not.toContain("الشافعي");
-  expect((await html(<SiteFooter />)).match(/href="[^"]+"/g)).toEqual(['href="/about"']);
+  const foot = await html(<SiteFooter />);
+  expect(foot.match(/href="[^"]+"/g)).toEqual(['href="/about"']);
+  expect(foot).toContain(m.footer.mistakes);
   expect(await html(<NotFound />)).toContain(m.common.notFound);
+});
+it("one address cannot search without end", async () => {
+  const search = () => html(Search(query({ q: "النحو" })));
+  for (let i = 0; i < 300; i++) await search();
+  expect(await search()).toContain(m.search.busy);
 });
 it("no page mentions the removed assistant", async () => {
   await signIn("باحث");

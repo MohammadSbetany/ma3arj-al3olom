@@ -19,6 +19,8 @@ export const hostName = (h: string) => h.replace(/^www\.|^s\d\.|^ebook\./, "");
 const SAAID = /^https?:\/\/(?:www\.)?saaid\.org\/book\/(?:open\.php\?|downloadurl\.php\?type=(\w+)&).*\b(?:id|book)=(\d+)/;
 /** Whether an address gives the book itself: a file the browser opens, or downloads when it cannot. */
 export const isFile = (url: string) => SAAID.test(url) || /\.(pdf|rar|zip|docx?)$/i.test(new URL(url).pathname);
+/** Whether an address is a sound file the browser plays itself. */
+export const isAudio = (url: string) => /\.(mp3|m4a|ogg)$/i.test(new URL(url).pathname);
 /**
  * The addresses to open in a new tab, each book once; a label is kept only when it names a part of the book.
  * saaid.org has no page to read a book on, so its file is downloaded directly, as PDF when it offers both forms.

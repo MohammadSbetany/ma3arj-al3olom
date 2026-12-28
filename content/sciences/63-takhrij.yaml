@@ -77,55 +77,55 @@ stages:
     items:
     - option: 1
       resource: thfa-alashraf-bmarfa-alatraf
-      role: core
+      role: reference
       source_text: ١- تحفة الأشراف بمعرفة الأطراف للإمام المزي. جامع الأصول في أحاديث الرسول صلى الله عليه وسلم للإمام ابن الأثير.
   - rule: all
     items:
     - option: 1
       resource: jama-alaswl-fy-ahadyth-alrswl
-      role: core
+      role: reference
       source_text: ١- تحفة الأشراف بمعرفة الأطراف للإمام المزي. جامع الأصول في أحاديث الرسول صلى الله عليه وسلم للإمام ابن الأثير.
   - rule: all
     items:
     - option: 1
       resource: nsb-alraya-lahadyth-alhdaya
-      role: core
+      role: reference
       source_text: -٣- نصب الراية لأحاديث الهداية للإمام الزيلعي
   - rule: all
     items:
     - option: 1
       resource: albdr-almnyr-fy-tkhryj-ahadyth-alshrh-alkbyr
-      role: core
+      role: reference
       source_text: ٤- البدر المنير في تخريج الأحاديث والآثار الواقعة في الشرح الكبير للإمام ابن الملقن .
   - rule: all
     items:
     - option: 1
       resource: altlkhys-alhbyr-fy-tkhryj-ahadyth-alrafay-alkbyr
-      role: core
+      role: reference
       source_text: ه - التلخيص الحبير في تخريج أحاديث الرافعي الكبير للحافظ ابن حجر، وهو مختصر للبدر المنير وزيادة عليه أو إثراء له.
   - rule: all
     items:
     - option: 1
       resource: tnqyh-althqyq-fy-ahadyth-altalyq
-      role: core
+      role: reference
       source_text: '- تنقيح التحقيق في أحاديث التعليق لابن عبد الهادي.'
   - rule: all
     items:
     - option: 1
       resource: irwa-alghlyl-fy-tkhryj-ahadyth-mnar-alsbyl
-      role: core
+      role: reference
       source_text: '- إرواء الغليل في تخريج أحاديث منار السبيل للشيخ الألباني.'
   - rule: all
     items:
     - option: 1
       resource: slsla-alahadyth-alshyha
-      role: core
+      role: reference
       source_text: '- السلسلة الصحيحة للشيخ الألباني.'
   - rule: all
     items:
     - option: 1
       resource: slsla-alahadyth-aldayfa-walmwdwaa
-      role: core
+      role: reference
       source_text: '- السلسلة الضعيفة للشيخ الألباني.'
 resources:
 - slug: aswl-altkhryj-wdrasa-alasanyd

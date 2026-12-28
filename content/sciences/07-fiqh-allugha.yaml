@@ -176,10 +176,9 @@ resources:
   author: ابن جني
   rights: unknown
   status: published
-  archive_org_id: '2_20260211_20260211_2130'
   links:
   - label: ج1
-    url: https://archive.org/download/2_20260211_20260211_2130/%D8%A7%D9%84%D8%AE%D8%B5%D8%A7%D8%A6%D8%B5%20%D9%84%D8%A7%D8%A8%D9%86%20%D8%AC%D9%86%D9%8A%201.pdf
+    url: https://archive.org/download/BBib-Alex-03214/%D8%A7%D9%84%D8%AE%D8%B5%D8%A7%D8%A6%D8%B5_%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_01_03214_%D8%A3%D8%A8%D9%8A_%D8%A7%D9%84%D9%81%D8%AA%D8%AD_%D8%B9%D8%AB%D9%85%D8%A7%D9%86_%D8%A8%D9%86_%D8%AC%D9%86%D9%8A.pdf
   - label: ج2
     url: https://archive.org/download/2_20260211_20260211_2130/%D8%A7%D9%84%D8%AE%D8%B5%D8%A7%D8%A6%D8%B5%20%D8%AC2.pdf
   - label: ج3

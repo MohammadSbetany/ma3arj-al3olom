@@ -227,6 +227,10 @@ stages:
       role: optional
       source_text: '- زخرف القول.. معالجة لأبرز المقولات المؤسسة للانحراف الفكري المعاصر للدكتور فهد العجلان والشيخ عبد الله العجيري. ط. مركز تكوين. - النظريات العلمية الحديثة مسيرتها الفكرية وأسلوب الفكر التغريبي العربي في التعامل معها للدكتور حسن الأسمري. ومن أراد التوسع فينظر ما يصدر عن برنامج صناعة المحاور من مواد صوتية ومكتوبة؛ فإنهم اعتنوا بهذا الباب عناية حسنة، وكذلك الكتب الصادرة عن مركز دلائل.'
     - option: 2
+      resource: ktb-brnamj-snaaa-almhawr
+      role: optional
+      source_text: '- زخرف القول.. معالجة لأبرز المقولات المؤسسة للانحراف الفكري المعاصر للدكتور فهد العجلان والشيخ عبد الله العجيري. ط. مركز تكوين. - النظريات العلمية الحديثة مسيرتها الفكرية وأسلوب الفكر التغريبي العربي في التعامل معها للدكتور حسن الأسمري. ومن أراد التوسع فينظر ما يصدر عن برنامج صناعة المحاور من مواد صوتية ومكتوبة؛ فإنهم اعتنوا بهذا الباب عناية حسنة، وكذلك الكتب الصادرة عن مركز دلائل.'
+    - option: 3
       resource: isdarat-mrkz-dlayl
       role: optional
 - number: 6
@@ -295,9 +299,7 @@ stages:
       resource: afy-alsna-shk
       role: core
       source_text: ٣- أفي السنة شك ! للشيخ أحمد السيد . ط مركز الفكر المعاصر، وكذلك کتاب «تثبيت حجية السنة ونقض أصول المنكرين له أيضًا.
-  - rule: all
-    items:
-    - option: 1
+    - option: 2
       resource: tthbyt-hjya-alsna-wnqd-aswl-almnkryn
       role: core
       source_text: ٣- أفي السنة شك ! للشيخ أحمد السيد . ط مركز الفكر المعاصر، وكذلك کتاب «تثبيت حجية السنة ونقض أصول المنكرين له أيضًا.
@@ -499,7 +501,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://saaid.org/book/open.php?book=16530
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=16530
 - slug: alnzryat-alalmya-alhdytha-msyrtha-alfkrya
   kind: book
   title: النظريات العلمية الحديثة مسيرتها الفكرية
@@ -515,12 +517,19 @@ resources:
   rights: embed_only
   status: published
   youtube_playlist: PL4YZU7za2BTZLpYIO-lD5Mw0vWfpmCc0a
+  lesson_order:
+  - '5RAif_8nkMo'
+  - 'zSUtOY6sFGU'
+  - 'siyIWQDI4wE'
+  - '2mnUmyAqm5Q'
 - slug: isdarat-mrkz-dlayl
   kind: article
   title: إصدارات مركز دلائل
   rights: link_only
   status: published
-  links: []
+  link_note: 'صفحة «كتب المركز» في موقع مركز دلائل'
+  links:
+  - url: https://dalailcentre.com/2016-03-16-15-55-29/books
 - slug: mylyshya-alilhad
   kind: book
   title: ميليشيا الإلحاد

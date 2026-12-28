@@ -2,13 +2,14 @@
 import { cookies } from "next/headers";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
-import { getUser } from "@/lib/auth";
+import { getUser, isAdmin } from "@/lib/auth";
 import { asService } from "@/lib/db";
 import { hasSupabase, LOCAL_COOKIE } from "@/lib/env";
+import { clean, toId } from "@/lib/http";
 import { m } from "@/lib/i18n";
 import { supabaseAdmin, supabaseServer } from "@/lib/supabase";
 
-const str = (f: FormData, k: string) => String(f.get(k) ?? "").trim();
+const str = (f: FormData, k: string) => clean(String(f.get(k) ?? "")).trim();
 
 export async function signOut() {
   if (hasSupabase) await (await supabaseServer()).auth.signOut();
@@ -21,6 +22,14 @@ export async function saveName(f: FormData) {
   const name = str(f, "name").slice(0, 60);
   if (!user || name.length < 2) return;
   await asService((q) => q("update profiles set display_name = $2 where user_id = $1", [user.id, name]));
+  revalidatePath("/", "layout");
+}
+
+/** The owner has dealt with a report: it leaves the bar and stays in the database. */
+export async function closeReport(f: FormData) {
+  const id = toId(str(f, "id"));
+  if (!id || !(await isAdmin())) return;
+  await asService((q) => q("update reports set resolved_at = now() where id = $1 and resolved_at is null", [id]));
   revalidatePath("/", "layout");
 }
 

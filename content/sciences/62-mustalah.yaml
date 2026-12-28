@@ -183,10 +183,9 @@ resources:
   author: ابن حجر العسقلاني
   rights: unknown
   status: published
-  link_note: ضمن شرحها «نزهة النظر»
-  archive_org_id: waq56432
+  archive_org_id: '20210729_20210729_1503'
   links:
-  - url: https://www.archive.org/download/waq56432/56432.pdf
+  - url: https://archive.org/download/20210729_20210729_1503/%D9%85%D8%AA%D9%86%20%D9%86%D8%AE%D8%A8%D8%A9%20%D8%A7%D9%84%D9%81%D9%83%D8%B1.pdf
 - slug: mqdma-abn-alslah
   kind: book
   title: مقدمة ابن الصلاح

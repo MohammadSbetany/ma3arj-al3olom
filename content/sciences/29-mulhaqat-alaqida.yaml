@@ -162,7 +162,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://saaid.org/book/open.php?book=14443
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=14443
 - slug: aladab-alshraya
   kind: book
   title: الآداب الشرعية

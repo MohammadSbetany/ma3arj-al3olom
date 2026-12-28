@@ -116,7 +116,8 @@ resources:
   author: خليل الكبيسي
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/1%D9%80%20212.1%20%D8%A3%D8%B5%D9%88%D9%84%20%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1/00384%D9%80%20%D8%B9%D9%84%D9%85%20%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1%20%D8%A3%D8%B5%D9%88%D9%84%D9%87%20%D9%88%D9%82%D9%88%D8%A7%D8%B9%D8%AF%D9%87%20-%20%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B3%D9%8A%20---%20%D8%AE%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B3%D9%8A.PDF/KTB.pdf
 - slug: almntqa-mn-ktb-aldrasat-alqranya
   kind: video_series
   title: المنتقى من كتب الدراسات القرآنية
@@ -130,7 +131,9 @@ resources:
   author: محمد أبو زيد
   rights: unknown
   status: published
-  links: []
+  link_note: 'طُبع بعنوان «مناهج المفسرين، وهو مختصر التفسير والمفسرون».'
+  links:
+  - url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/1%D9%80%20212.1%20%D8%A3%D8%B5%D9%88%D9%84%20%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1/00352%D9%80%20%D9%85%D9%86%D8%A7%D9%87%D8%AC%20%D8%A7%D9%84%D9%85%D9%81%D8%B3%D8%B1%D9%8A%D9%86%20%D9%88%D9%87%D9%88%20%D9%85%D8%AE%D8%AA%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1%20%D9%88%D8%A7%D9%84%D9%85%D9%81%D8%B3%D8%B1%D9%88%D9%86%20-%20%D8%A3%D8%A8%D9%88%20%D8%B2%D9%8A%D8%AF%20---%20%D8%AF.%D9%85%D8%AD%D9%85%D8%AF%20%D8%A7%D8%A8%D9%88%20%D8%B2%D9%8A%D8%AF%20%D8%A7%D8%A8%D9%88%20%D8%B2%D9%8A%D8%AF.PDF/KTB_0114457.pdf
 - slug: altfsyr-walmfsrwn
   kind: book
   title: التفسير والمفسرون
@@ -156,7 +159,11 @@ resources:
   speaker: صالح العصيمي
   rights: embed_only
   status: published
-  youtube_videos: []
+  link_note: 'ثلاثة مجالس في قناة الشيخ: «كيفية تلقي علم التفسير» (جزآن) و«بناء ملكة المفسر».'
+  youtube_videos:
+  - ZeJvOe6IUd4
+  - uMHDpuaPM-4
+  - Kol3lCJGOJg
 - slug: altryq-ila-snaaa-almfsr
   kind: video_series
   title: الطريق إلى صناعة المفسر
@@ -176,7 +183,7 @@ resources:
   youtube_videos:
   - C-LMUKOOoAU
 - slug: bdaya-almfsr
-  kind: video_series
+  kind: video
   title: بداية المفسر
   speaker: مساعد الطيار
   rights: embed_only
@@ -198,9 +205,23 @@ resources:
   youtube_videos:
   - wvqWeoyhikQ
 - slug: altaryf-bktb-altfsyr
-  kind: video_series
+  kind: video
   title: التعريف بكتب التفسير
   speaker: مساعد الطيار
   rights: embed_only
   status: published
-  youtube_videos: []
+  links:
+  - label: 'الدرس 1'
+    url: https://archive.org/download/ta3ref_Tayar/01.mp3
+  - label: 'الدرس 2'
+    url: https://archive.org/download/ta3ref_Tayar/02.mp3
+  - label: 'الدرس 3'
+    url: https://archive.org/download/ta3ref_Tayar/03.mp3
+  - label: 'الدرس 4'
+    url: https://archive.org/download/ta3ref_Tayar/04.mp3
+  - label: 'الدرس 5'
+    url: https://archive.org/download/ta3ref_Tayar/05.mp3
+  - label: 'الدرس 6'
+    url: https://archive.org/download/ta3ref_Tayar/06.mp3
+  - label: 'الدرس 7'
+    url: https://archive.org/download/ta3ref_Tayar/07.mp3

@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { asService, asVisitor } from "@/lib/db";
 import { getUser } from "@/lib/auth";
-import { allow, bad, clientIp, toId } from "@/lib/http";
+import { allow, bad, clean, clientIp, toId } from "@/lib/http";
 
 export async function GET(req: Request, { params }: { params: Promise<{ id: string }> }) {
   const id = toId((await params).id);
@@ -13,7 +13,7 @@ export async function GET(req: Request, { params }: { params: Promise<{ id: stri
     q<{ text_from: string }>(`select l.text_from from lessons l join resources r on r.id = l.resource_id where l.id = $1
       and r.rights in ('public_domain','licensed','permission_granted','embed_only')`, [id]));
   if (!l) return bad(404, "not_found");
-  const find = new URL(req.url).searchParams.get("q")?.trim().slice(0, 100);
+  const find = clean(new URL(req.url).searchParams.get("q") ?? "").trim().slice(0, 100);
   if (find) {
     const hits = await asService((q) => q<{ idx: number }>(
       `select n::int idx from (select row_number() over (order by idx) - 1 n, content from transcript_segments where lesson_id = $1) x

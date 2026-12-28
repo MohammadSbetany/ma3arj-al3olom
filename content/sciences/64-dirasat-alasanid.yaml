@@ -55,17 +55,17 @@ stages:
     items:
     - option: 1
       resource: msnd-alimam-ahmd-bthqyq-alarnwwt
-      role: core
+      role: reference
       source_text: ٢- أحكام الشيخ شعيب الأرنؤوط وتعليقاته على مسند الإمام أحمد. ط. مؤسسة الرسالة.
   - rule: all
     items:
     - option: 1
       resource: jama-altrmdhy-btalyq-ahmd-shakr
-      role: core
+      role: reference
       source_text: ٣- تعليقات العلامة أحمد شاكر على جامع الترمذي وعلى مسند الإمام أحمد.
     - option: 2
       resource: msnd-alimam-ahmd-btalyq-ahmd-shakr
-      role: core
+      role: reference
       source_text: ٣- تعليقات العلامة أحمد شاكر على جامع الترمذي وعلى مسند الإمام أحمد.
   - rule: all
     items:
@@ -77,11 +77,11 @@ stages:
     items:
     - option: 1
       resource: mnhj-alimam-ahmd-fy-altalyl-wathrh-fy-aljrh-walt
-      role: core
+      role: optional
       source_text: '٤- ويمكن أن يستفيد من البرامج الحاسوبية التي تذكر الحكم على الأحاديث، وكذلك المواقع المبثوثة على الشبكة مثل موقع «حديث»؛ فإنه يذكر الحكم وأهم معلومات التخريج. ه- ويحسن أن يقرأ مناهج بعض الأئمة في ذلك، فيقرأ مثلا: منهج الإمام أحمد في التعليل وأثره في الجرح والتعديل من خلال كتابه العلل ومعرفة الرجال للدكتور أبو بكر بن الطيب كافي، ومنهج الإمام علي بن المديني في إعلال الحديث للدكتور نضال ثلجي. ط. دار المقتبس.'
     - option: 2
       resource: mnhj-alimam-aly-bn-almdyny-fy-ialal-alhdyth
-      role: core
+      role: optional
       source_text: '٤- ويمكن أن يستفيد من البرامج الحاسوبية التي تذكر الحكم على الأحاديث، وكذلك المواقع المبثوثة على الشبكة مثل موقع «حديث»؛ فإنه يذكر الحكم وأهم معلومات التخريج. ه- ويحسن أن يقرأ مناهج بعض الأئمة في ذلك، فيقرأ مثلا: منهج الإمام أحمد في التعليل وأثره في الجرح والتعديل من خلال كتابه العلل ومعرفة الرجال للدكتور أبو بكر بن الطيب كافي، ومنهج الإمام علي بن المديني في إعلال الحديث للدكتور نضال ثلجي. ط. دار المقتبس.'
 resources:
 - slug: tysyr-drasa-alasanyd-llmbtdyyn
@@ -281,7 +281,8 @@ resources:
   title: موقع «حديث» للحكم على الأحاديث
   rights: link_only
   status: published
-  links: []
+  links:
+  - url: https://hdith.com/
 - slug: mnhj-alimam-ahmd-fy-altalyl-wathrh-fy-aljrh-walt
   kind: book
   title: منهج الإمام أحمد في التعليل وأثره في الجرح والتعديل
@@ -297,4 +298,6 @@ resources:
   author: نضال ثلجي
   rights: unknown
   status: published
-  links: []
+  link_note: 'أطروحة المؤلف في الجامعة الأردنية'
+  links:
+  - url: https://tadween.sa/documents/researchDatabase/0bq9822f7k.pdf

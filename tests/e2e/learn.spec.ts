@@ -241,3 +241,32 @@ test("the login page lets a visitor continue as a guest", async ({ page }) => {
   await expect(page.locator("header").getByRole("link", { name: "دخول" })).toBeVisible();
   await firstLesson(page);
 });
+
+test("a report reaches the owner's bar, which nobody else sees, and leaves it when closed", async ({ page, browser }) => {
+  const bar = (p: typeof page) => p.locator("summary", { hasText: "بلاغات عن أخطاء" });
+  await page.goto("/learn/book/mjmwa-alftawa");
+  await page.getByRole("button", { name: "الإبلاغ عن خطأ" }).click();
+  await page.getByLabel("نوع الخطأ").selectOption("text_error");
+  await page.getByLabel("اشرح باختصار").fill("رقم المجلد الثالث خطأ");
+  await page.getByRole("button", { name: "إرسال" }).click();
+  await expect(page.getByText("وصل بلاغك. شكرًا لك.")).toBeVisible();
+  await page.reload();
+  await expect(bar(page)).toHaveCount(0);
+
+  const owner = await (await browser.newContext({ viewport: { width: 360, height: 740 } })).newPage();
+  await owner.goto("/login?next=/about");
+  await owner.getByRole("link", { name: "الدخول بحساب Google" }).click();
+  await owner.getByLabel("email").fill("malik@gmail.com");
+  await owner.getByRole("button", { name: "choose" }).click();
+  await owner.waitForURL("**/about");
+  await owner.getByLabel("الاسم").fill("مالك");
+  await owner.getByRole("button", { name: "متابعة" }).click();
+  await expect(owner.getByRole("heading", { level: 1, name: "عن التطبيق" })).toBeVisible();
+  await bar(owner).click();
+  const mine = owner.getByRole("listitem").filter({ hasText: "رقم المجلد الثالث خطأ" });
+  await expect(mine.getByRole("link")).toHaveAttribute("href", "/learn/book/mjmwa-alftawa");
+  expect(await owner.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  if (process.env.SHOT) await owner.screenshot({ path: process.env.SHOT });
+  await mine.getByRole("button", { name: "تم" }).click();
+  await expect(mine).toHaveCount(0);
+});

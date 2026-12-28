@@ -122,10 +122,10 @@ resources:
   speaker: مساعد الطيار
   rights: embed_only
   status: published
-  link_note: الأجزاء 1 و2 و4
   youtube_videos:
   - _UTQy15TwZ0
   - YNvMekflXqg
+  - REkYJwhbMVM
   - nJumOCv2hZ8
 - slug: mnahj-almfsryn
   kind: video_series

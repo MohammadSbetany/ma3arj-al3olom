@@ -126,14 +126,16 @@ resources:
   author: فتحي الموصلي
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://drive.google.com/file/d/16yntySw3OV8vGev83-DyPw8lUC1eRRya/view
 - slug: mkhtsr-aswl-nqd-almkhalf
   kind: book
   title: مختصر أصول نقد المخالف
   author: فارس المصري
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://drive.google.com/file/d/1Qciz3MUpj1_OuYW6POaXKiuxUp8W4YHq/view
 - slug: snaaa-altfkyr-alaqdy-ma-ytalq-balmnazra
   kind: book
   title: صناعة التفكير العقدي (ما يتعلق بالمناظرة)
@@ -148,13 +150,18 @@ resources:
   author: عبد الملك السعدي
   rights: unknown
   status: published
-  links: []
+  link_note: 'في آخر هذا الملف، بعد «الشرح الواضح المنسق» للمؤلف.'
+  links:
+  - url: https://archive.org/download/20230416_20230416_0813/%D8%A7%D9%84%D8%B4%D8%B1%D8%AD_%D8%A7%D9%84%D9%88%D8%A7%D8%B6%D8%AD_%D8%A7%D9%84%D9%85%D9%86%D8%B3%D9%82_%D9%84%D9%85%D8%AA%D9%86_%D8%A7%D9%84%D8%B3%D9%84%D9%85_%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D9%82_%D9%81%D9%8A_%D9%81%D9%86_%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82.pdf
 - slug: alshrh-alwadh-almnsq-lmtn-alslm-almnwrq
   kind: book
   title: الشرح الواضح المنسق لمتن السلم المنورق
   author: عبد الملك السعدي
   rights: unknown
   status: published
+  link_note: 'ومعه في الملف نفسه «حسن المحاورة في آداب البحث والمناظرة» للمؤلف.'
+  links:
+  - url: https://archive.org/download/20230416_20230416_0813/%D8%A7%D9%84%D8%B4%D8%B1%D8%AD_%D8%A7%D9%84%D9%88%D8%A7%D8%B6%D8%AD_%D8%A7%D9%84%D9%85%D9%86%D8%B3%D9%82_%D9%84%D9%85%D8%AA%D9%86_%D8%A7%D9%84%D8%B3%D9%84%D9%85_%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D9%82_%D9%81%D9%8A_%D9%81%D9%86_%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82.pdf
 - slug: mnhj-aljdl-walmnazra-fy-tqryr-msayl-alaatqad
   kind: book
   title: منهج الجدل والمناظرة في تقرير مسائل الاعتقاد

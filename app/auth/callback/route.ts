@@ -21,13 +21,22 @@ async function online(code: string | null, next: string | null) {
   return error ? null : safeNext(next);
 }
 
+function parts(cookie: string): string[] {
+  try {
+    const v: unknown = JSON.parse(cookie);
+    return Array.isArray(v) ? v.map(String) : [];
+  } catch {
+    return [];
+  }
+}
+
 async function local(code: string | null, given: string | null, redirectUri: string) {
   const jar = await cookies();
   const kept = jar.get("maarij_google")?.value;
   jar.delete("maarij_google");
   if (!code || !kept) return null;
-  const [state, verifier, next] = JSON.parse(kept) as string[];
-  if (given !== state) return null;
+  const [state, verifier, next] = parts(kept);
+  if (!state || given !== state) return null;
   const email = await finishGoogle(code, verifier, redirectUri);
   if (!email) return null;
   jar.set(LOCAL_COOKIE, await localAccount(email), localCookie);

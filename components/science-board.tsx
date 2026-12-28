@@ -97,6 +97,7 @@ function Step({ s, slug, value, active, current, rise }: { s: StageView; slug: s
 
 function StageBody({ s, progress, record, single }: { s: StageView; progress: Progress; record: ReturnType<typeof useProgress>["record"]; single: boolean }) {
   const required = stageProgress(s, progress) !== null;
+  const lookup = s.groups[0]?.items[0]?.role === "reference";
   return (
     <section aria-labelledby="stage" className={single ? "mt-6" : "border-t-4 border-blue pt-6"}>
       <h2 id="stage" className={single ? "sr-only" : "text-xl"}>{s.title}</h2>
@@ -108,7 +109,7 @@ function StageBody({ s, progress, record, single }: { s: StageView; progress: Pr
         </p>
       ))}
       {s.authorNote && <AuthorIntro text={s.authorNote} />}
-      {s.groups.length > 0 && !required && <p className="mt-3 text-soft">{m.science.extraOnly}</p>}
+      {s.groups.length > 0 && !required && <p className="mt-3 text-soft">{lookup ? m.science.lookupOnly : m.science.extraOnly}</p>}
       {s.groups.length ? <GroupSteps groups={s.groups} progress={progress} record={record} /> : <p className="mt-4 text-soft">{m.science.allHidden}</p>}
       {s.pending > 0 && <p className="mt-6 text-sm text-soft">{fmt(m.science.pending, { n: s.pending })}</p>}
     </section>

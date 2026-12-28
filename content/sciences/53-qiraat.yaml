@@ -337,6 +337,7 @@ stages:
     ١٠- ويقرأ في الدر المصون للسمين الحلبي؛ فإنَّ له عنايةً وافيةً بالتوجيه خاصة اللغوي.'
   groups:
   - rule: all
+    note: تحصل الكفاية بكتابي «الكشف» للقيسي و«الموضح» للشيرازي.
     items:
     - option: 1
       resource: qlayd-alfkr-fy-twjyh-alqra-at-alashr
@@ -447,7 +448,17 @@ resources:
   author: المنتجب الهمذاني
   rights: unknown
   status: published
-  links: []
+  links:
+  - label: 'ج1'
+    url: https://books.quranonlinelibrary.com/books/4670/Al-durah-al-faridah-fi-sharah-al-qaseedah-(al-mujalid-al-awal).pdf
+  - label: 'ج2'
+    url: https://books.quranonlinelibrary.com/books/4670.01/Al-durah-al-faridah-fi-sharah-al-qaseedah-(al-mujalid-al-sani).pdf
+  - label: 'ج3'
+    url: https://books.quranonlinelibrary.com/books/4670.02/Al-durah-al-faridah-fi-sharah-al-qaseedah-(al-mujalid-al-Salis).pdf
+  - label: 'ج4'
+    url: https://books.quranonlinelibrary.com/books/4670.03/Al-durah-al-faridah-fi-sharah-al-qaseedah-(al-mujalid-al-rabay).pdf
+  - label: 'ج5'
+    url: https://books.quranonlinelibrary.com/books/4670.04/Al-durah-al-faridah-fi-sharah-al-qaseedah-al-mujalid-al-khamis).pdf
 - slug: allaly-alfryda-fy-shrh-alqsyda
   kind: book
   title: اللآلئ الفريدة في شرح القصيدة
@@ -479,7 +490,8 @@ resources:
   author: محمد نبهان مصري
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/1%D9%80%20211.8%20%D8%A7%D9%84%D8%AA%D8%AC%D9%88%D9%8A%D8%AF%20%D9%88%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA/00471%D9%80%20%D9%82%D8%B7%D8%B1%20%D9%85%D9%86%20%D8%BA%D9%8A%D8%AB%20%D8%A7%D9%84%D9%86%D9%81%D8%B9%20%D9%81%D9%8A%20%D8%A3%D8%B5%D9%88%D9%84%20%D9%88%D9%83%D9%84%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B3%D8%A8%D8%B9%20-%20%D9%85%D8%B5%D8%B1%D9%8A%20---%20%D9%85%D8%AD%D9%85%D8%AF%20%D9%86%D8%A8%D9%87%D8%A7%D9%86%20%D8%A8%D9%86%20%D8%AD%D8%B3%D9%8A%D9%86%20%D9%85%D8%B5%D8%B1%D9%8A.PDF/KTB_0110183.pdf
 - slug: almnh-alilhya-fy-jma-alqra-at-alsba-mn-tryq-alsh
   kind: book
   title: المنح الإلهية في جمع القراءات السبع من طريق الشاطبية
@@ -513,7 +525,11 @@ resources:
   author: محمد إبراهيم محمد سالم
   rights: unknown
   status: published
-  links: []
+  links:
+  - label: 'الجزء 1'
+    url: https://archive.org/download/tohfah_mardiah_jam3salem_2/tohfah_mardiah_jam3salem_1.pdf
+  - label: 'الجزء 2'
+    url: https://archive.org/download/tohfah_mardiah_jam3salem_2/tohfah_mardiah_jam3salem_2.pdf
 - slug: aliydah-lmtn-aldra-fy-alqra-at-althlath
   kind: book
   title: الإيضاح لمتن الدرة في القراءات الثلاث
@@ -537,7 +553,11 @@ resources:
   author: النويري
   rights: unknown
   status: published
-  links: []
+  links:
+  - label: 'مجلد 1'
+    url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/1%D9%80%20211.8%20%D8%A7%D9%84%D8%AA%D8%AC%D9%88%D9%8A%D8%AF%20%D9%88%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA/00860%D9%80%20%D8%B4%D8%B1%D8%AD%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%B6%D9%8A%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%20%D8%A7%D9%84%D9%85%D8%B1%D9%88%D9%8A%D8%A9%20-%20%D8%A7%D9%84%D9%86%D9%88%D9%8A%D8%B1%D9%8A%20-%20%D8%AA%20%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D8%A7%D9%88%D9%8A%20-%20%D8%B7%20%D8%A7%D9%84%D8%B1%D8%B4%D8%AF%201-2%20---%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A8%D9%86%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A8%D9%86%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A3%D8%A8%D9%88%20%D8%A7%D9%84%D9%82%D8%A7%D8%B3%D9%85%20%D8%A7%D9%84%D9%86%D9%88%D9%8A%D8%B1%D9%8A.PDF/01_0061658.pdf
+  - label: 'مجلد 2'
+    url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/1%D9%80%20211.8%20%D8%A7%D9%84%D8%AA%D8%AC%D9%88%D9%8A%D8%AF%20%D9%88%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA/00860%D9%80%20%D8%B4%D8%B1%D8%AD%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%B6%D9%8A%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%20%D8%A7%D9%84%D9%85%D8%B1%D9%88%D9%8A%D8%A9%20-%20%D8%A7%D9%84%D9%86%D9%88%D9%8A%D8%B1%D9%8A%20-%20%D8%AA%20%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D8%A7%D9%88%D9%8A%20-%20%D8%B7%20%D8%A7%D9%84%D8%B1%D8%B4%D8%AF%201-2%20---%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A8%D9%86%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A8%D9%86%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A3%D8%A8%D9%88%20%D8%A7%D9%84%D9%82%D8%A7%D8%B3%D9%85%20%D8%A7%D9%84%D9%86%D9%88%D9%8A%D8%B1%D9%8A.PDF/02_0061659.pdf
 - slug: shrh-aldra-almdya-3
   kind: book
   title: شرح الدرة المضية
@@ -559,7 +579,11 @@ resources:
   author: مؤمن السكندري
   rights: unknown
   status: published
-  links: []
+  links:
+  - label: 'الكتاب'
+    url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/1%D9%80%20211.8%20%D8%A7%D9%84%D8%AA%D8%AC%D9%88%D9%8A%D8%AF%20%D9%88%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA/00192%D9%80%20%D8%AD%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B3%D9%81%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1%D8%B1%D8%A9%20%D9%81%D9%8A%D9%85%D8%A7%20%D8%B2%D8%A7%D8%AF%D8%AA%D9%87%20%D8%A7%D9%84%D8%B7%D9%8A%D8%A8%D8%A9%20%D8%B9%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D8%B7%D8%A8%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D8%AF%D8%B1%D8%A9%20-%20%D8%A7%D9%84%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%20-%20%D8%BA%D9%8A%D8%B1%D9%85%D9%84%D9%88%D9%86%20---%20%D9%85%D8%A4%D9%85%D9%86%20%D8%B3%D8%B9%D9%8A%D8%AF%20%D8%AD%D8%B3%D9%86%20%D8%A7%D9%84%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A.PDF/KTB_0114602.pdf
+  - label: 'صفحة العنوان'
+    url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/1%D9%80%20211.8%20%D8%A7%D9%84%D8%AA%D8%AC%D9%88%D9%8A%D8%AF%20%D9%88%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA/00192%D9%80%20%D8%AD%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B3%D9%81%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1%D8%B1%D8%A9%20%D9%81%D9%8A%D9%85%D8%A7%20%D8%B2%D8%A7%D8%AF%D8%AA%D9%87%20%D8%A7%D9%84%D8%B7%D9%8A%D8%A8%D8%A9%20%D8%B9%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D8%B7%D8%A8%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D8%AF%D8%B1%D8%A9%20-%20%D8%A7%D9%84%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%20-%20%D8%BA%D9%8A%D8%B1%D9%85%D9%84%D9%88%D9%86%20---%20%D9%85%D8%A4%D9%85%D9%86%20%D8%B3%D8%B9%D9%8A%D8%AF%20%D8%AD%D8%B3%D9%86%20%D8%A7%D9%84%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A.PDF/KTBp_0114602.pdf
 - slug: shrh-tyba-alnshr-fy-alqra-at-alashr
   kind: book
   title: شرح طيبة النشر في القراءات العشر
@@ -664,7 +688,8 @@ resources:
   author: عبد الكريم صالح
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://archive.org/download/lis_arb76/lis_arb7605.pdf
 - slug: alakhtlaf-fy-wqwf-alqran-alkrym
   kind: book
   title: الاختلاف في وقوف القرآن الكريم
@@ -695,7 +720,8 @@ resources:
   author: عبد الرازق بن علي موسى
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/1%D9%80%20211.8%20%D8%A7%D9%84%D8%AA%D8%AC%D9%88%D9%8A%D8%AF%20%D9%88%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA/00066%D9%80%20%D8%AA%D8%A3%D9%85%D9%84%D8%A7%D8%AA%20%D8%AD%D9%88%D9%84%20%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B9%D9%84%D9%85%D8%A7%D8%A1%20%D9%84%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%A7%D8%AA%D8%B1%D8%A9%20-%20%D9%85%D9%88%D8%B3%D9%89%20---%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%B1%D8%A7%D8%B2%D9%82%20%D8%A8%D9%86%20%D8%B9%D9%84%D9%8A%20%D8%A8%D9%86%20%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85%20%D9%85%D9%88%D8%B3%D9%89.PDF/KTB_0025563.pdf
 - slug: mkhtsr-blwgh-alamnya-shrh-ithaf-albrya
   kind: book
   title: مختصر بلوغ الأمنية شرح إتحاف البرية
@@ -744,7 +770,12 @@ resources:
   author: الإزميري
   rights: unknown
   status: published
-  links: []
+  link_note: 'نص الكتاب للقراءة في موقع «جامع الكتب الإسلامية»'
+  links:
+  - label: 'مجلد 1'
+    url: https://ketabonline.com/ar/books/54919/read?part=1&page=1
+  - label: 'مجلد 2'
+    url: https://ketabonline.com/ar/books/54919/read?part=2&page=1
 - slug: shrh-mqrb-althryr-llnshr-walthbyr
   kind: book
   title: شرح مقرب التحرير للنشر والتحبير
@@ -768,6 +799,7 @@ resources:
   author: محمد سالم محيسن
   rights: unknown
   status: published
+  link_note: الجزء الأول، إلى سورة النساء
   links:
   - url: https://archive.org/download/alfirdwsiy2018_gmail_1452_201809/%D8%A7%D9%84%D9%85%D8%BA%D9%86%D9%8A%20%D9%81%D9%8A%20%D8%AA%D9%88%D8%AC%D9%8A%D9%87%20%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%20%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%A7%D8%AA%D8%B1%D9%87%20%20%D9%83%D8%AA%D8%A7%D8%A8%20%20%20%D8%A7%D9%82%D8%B1%D8%A7%20%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%201452.pdf
 - slug: alkshf-an-wjwh-alqra-at-alsba-wallha
@@ -801,7 +833,11 @@ resources:
   author: محمد عبد الله قاسم
   rights: unknown
   status: published
-  links: []
+  links:
+  - label: 'الجزء 1'
+    url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/5%D9%80%20415.0%20%D8%A7%D9%84%D9%86%D8%AD%D9%88%20%D9%88%D8%A7%D9%84%D8%B5%D8%B1%D9%81/01044%D9%80%20%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D9%84%20%D8%A7%D9%84%D9%86%D8%AD%D9%88%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D8%B5%D8%B1%D9%81%D9%8A%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AD%D8%AC%D8%A9%20%D9%84%D8%A7%D8%A8%D9%8A%20%D8%B9%D9%84%D9%8A%20%D8%A7%D9%84%D9%81%D8%A7%D8%B1%D8%B3%D9%8A%201%3D2%20---%20%D8%AF.%D9%85%D8%AD%D9%85%D8%AF%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87%20%D9%82%D8%A7%D8%B3%D9%85.PDF/01_0114552.pdf
+  - label: 'الجزء 2'
+    url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/5%D9%80%20415.0%20%D8%A7%D9%84%D9%86%D8%AD%D9%88%20%D9%88%D8%A7%D9%84%D8%B5%D8%B1%D9%81/01044%D9%80%20%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D9%84%20%D8%A7%D9%84%D9%86%D8%AD%D9%88%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D8%B5%D8%B1%D9%81%D9%8A%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AD%D8%AC%D8%A9%20%D9%84%D8%A7%D8%A8%D9%8A%20%D8%B9%D9%84%D9%8A%20%D8%A7%D9%84%D9%81%D8%A7%D8%B1%D8%B3%D9%8A%201%3D2%20---%20%D8%AF.%D9%85%D8%AD%D9%85%D8%AF%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87%20%D9%82%D8%A7%D8%B3%D9%85.PDF/02_0114553.pdf
 - slug: hja-alqra-at
   kind: book
   title: حجة القراءات

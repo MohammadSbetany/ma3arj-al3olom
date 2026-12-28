@@ -113,7 +113,8 @@ resources:
   author: محمد الشطي وإبراهيم الحناوي
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://archive.org/download/00432_202609/00432.pdf
 - slug: alm-asbab-wrwd-alhdyth
   kind: book
   title: علم أسباب ورود الحديث
@@ -135,7 +136,8 @@ resources:
   author: محمد عصري زين العابدين
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://huggingface.co/datasets/ieasybooks-org/prophet-mosque-library/resolve/main/pdf/2%D9%80%20213.1%20%D9%85%D8%B5%D8%B7%D9%84%D8%AD%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/00304%D9%80%20%D8%B3%D8%A8%D8%A8%20%D9%88%D8%B1%D9%88%D8%AF%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%20%D8%B6%D9%88%D8%A7%D8%A8%D8%B7%20%D9%88%D9%85%D8%B9%D8%A7%D9%8A%D9%8A%D8%B1%20---%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%B9%D8%B5%D8%B1%D9%8A%20%D8%B2%D9%8A%D9%86%20%D8%A7%D9%84%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86.PDF/KTB_0082006.pdf
 - slug: asbab-wrwd-alhdyth-wathr-marftha-fy-twjyh-alahka
   kind: book
   title: أسباب ورود الحديث وأثر معرفتها في توجيه الأحكام

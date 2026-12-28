@@ -2,13 +2,13 @@ import { NextResponse } from "next/server";
 import { getUser } from "@/lib/auth";
 import { hostedBook } from "@/lib/books";
 import { asService } from "@/lib/db";
-import { allow, bad, clientIp } from "@/lib/http";
+import { allow, bad, clean, clientIp } from "@/lib/http";
 
 export async function GET(req: Request, { params }: { params: Promise<{ slug: string }> }) {
   if (!allow(`bs:${await clientIp()}`, 300)) return bad(429, "slow_down");
-  const book = await hostedBook(decodeURIComponent((await params).slug), (await getUser())?.id ?? null);
+  const book = await hostedBook((await params).slug, (await getUser())?.id ?? null);
   if (!book) return bad(404, "not_found");
-  const text = (new URL(req.url).searchParams.get("q") ?? "").trim().slice(0, 100);
+  const text = clean(new URL(req.url).searchParams.get("q") ?? "").trim().slice(0, 100);
   if (text.length < 2) return NextResponse.json({ hits: [] });
   const hits = await asService((q) => q(
     `select seq, volume, page_label "label",

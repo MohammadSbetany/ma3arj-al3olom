@@ -122,7 +122,8 @@ resources:
   madhhab: shafii
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://drive.google.com/file/d/1zGWjyyVVy7-sLXkP44w4WkrDrZaHSsny/view
 - slug: iydah-alqwaad-alfqhya
   kind: book
   title: إيضاح القواعد الفقهية

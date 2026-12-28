@@ -721,7 +721,7 @@ resources:
     url: https://archive.org/download/fp72241_202504/02_72242.pdf
   - label: 'الجزء 3: التوبة - الكهف'
     url: https://archive.org/download/fp72241_202504/03_72243.pdf
-  - label: 'الجزء 4: التوبة - الكهف'
+  - label: 'الجزء 4: مريم - غافر'
     url: https://archive.org/download/fp72241_202504/04_72244.pdf
   - label: 'الجزء 5: فصلت - الناس'
     url: https://archive.org/download/fp72241_202504/05_72245.pdf
@@ -733,7 +733,19 @@ resources:
   author: سيد قطب
   rights: unknown
   status: published
-  links: []
+  links:
+  - label: 'مجلد 1'
+    url: https://archive.org/download/ThilalQuran/delalquraan1.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/ThilalQuran/delalquraan2.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/ThilalQuran/delalquraan3.pdf
+  - label: 'مجلد 4'
+    url: https://archive.org/download/ThilalQuran/delalquraan4.pdf
+  - label: 'مجلد 5'
+    url: https://archive.org/download/ThilalQuran/delalquraan5.pdf
+  - label: 'مجلد 6'
+    url: https://archive.org/download/ThilalQuran/delalquraan6.pdf
 - slug: tfsyr-alqran-alazym
   kind: book
   title: تفسير القرآن العظيم
@@ -1458,7 +1470,79 @@ resources:
   author: مركز تفسير
   rights: unknown
   status: published
-  links: []
+  links:
+  - label: 'مجلد 1'
+    url: https://archive.org/download/36_20191108_201911/1.pdf
+  - label: 'مجلد 2'
+    url: https://archive.org/download/36_20191108_201911/2.pdf
+  - label: 'مجلد 3'
+    url: https://archive.org/download/36_20191108_201911/3.pdf
+  - label: 'مجلد 4'
+    url: https://archive.org/download/36_20191108_201911/4.pdf
+  - label: 'مجلد 5'
+    url: https://archive.org/download/36_20191108_201911/5.pdf
+  - label: 'مجلد 6'
+    url: https://archive.org/download/36_20191108_201911/6.pdf
+  - label: 'مجلد 7'
+    url: https://archive.org/download/36_20191108_201911/7.pdf
+  - label: 'مجلد 8'
+    url: https://archive.org/download/36_20191108_201911/8.pdf
+  - label: 'مجلد 9'
+    url: https://archive.org/download/36_20191108_201911/9.pdf
+  - label: 'مجلد 10'
+    url: https://archive.org/download/36_20191108_201911/10.pdf
+  - label: 'مجلد 11'
+    url: https://archive.org/download/36_20191108_201911/11.pdf
+  - label: 'مجلد 12'
+    url: https://archive.org/download/36_20191108_201911/12.pdf
+  - label: 'مجلد 13'
+    url: https://archive.org/download/36_20191108_201911/13.pdf
+  - label: 'مجلد 14'
+    url: https://archive.org/download/36_20191108_201911/14.pdf
+  - label: 'مجلد 15'
+    url: https://archive.org/download/36_20191108_201911/15.pdf
+  - label: 'مجلد 16'
+    url: https://archive.org/download/36_20191108_201911/16.pdf
+  - label: 'مجلد 17'
+    url: https://archive.org/download/36_20191108_201911/17.pdf
+  - label: 'مجلد 18'
+    url: https://archive.org/download/36_20191108_201911/18.pdf
+  - label: 'مجلد 19'
+    url: https://archive.org/download/36_20191108_201911/19.pdf
+  - label: 'مجلد 20'
+    url: https://archive.org/download/36_20191108_201911/20.pdf
+  - label: 'مجلد 21'
+    url: https://archive.org/download/36_20191108_201911/21.pdf
+  - label: 'مجلد 22'
+    url: https://archive.org/download/36_20191108_201911/22.pdf
+  - label: 'مجلد 23'
+    url: https://archive.org/download/36_20191108_201911/23.pdf
+  - label: 'مجلد 24'
+    url: https://archive.org/download/36_20191108_201911/24.pdf
+  - label: 'مجلد 25'
+    url: https://archive.org/download/36_20191108_201911/25.pdf
+  - label: 'مجلد 26'
+    url: https://archive.org/download/36_20191108_201911/26.pdf
+  - label: 'مجلد 27'
+    url: https://archive.org/download/36_20191108_201911/27.pdf
+  - label: 'مجلد 28'
+    url: https://archive.org/download/36_20191108_201911/28.pdf
+  - label: 'مجلد 29'
+    url: https://archive.org/download/36_20191108_201911/29.pdf
+  - label: 'مجلد 30'
+    url: https://archive.org/download/36_20191108_201911/30.pdf
+  - label: 'مجلد 31'
+    url: https://archive.org/download/36_20191108_201911/31.pdf
+  - label: 'مجلد 32'
+    url: https://archive.org/download/36_20191108_201911/32.pdf
+  - label: 'مجلد 33'
+    url: https://archive.org/download/36_20191108_201911/33.pdf
+  - label: 'مجلد 34'
+    url: https://archive.org/download/36_20191108_201911/34.pdf
+  - label: 'مجلد 35'
+    url: https://archive.org/download/36_20191108_201911/35.pdf
+  - label: 'مجلد 36'
+    url: https://archive.org/download/36_20191108_201911/36.pdf
 - slug: alasas-fy-altfsyr
   kind: book
   title: الأساس في التفسير
@@ -1766,11 +1850,13 @@ resources:
   author: عبد الهادي حميتو
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://archive.org/download/lis_tg22/lisanarb.com_tg2202.pdf
 - slug: athr-akhtlaf-alqra-at-alarba-ashra-fy-mbahth-ala
   kind: book
   title: أثر اختلاف القراءات الأربع عشرة في مباحث العقيدة والفقه
   author: وليد المنيسي
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://truthseekerway.com/dl/qs/quran-library/pdf/l9dxeLai.pdf

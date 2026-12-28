@@ -57,7 +57,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://saaid.org/book/open.php?book=15026
+  - url: https://saaid.org/book/downloadurl.php?type=pdf&id=15026
 - slug: rwaya-albyan-tfsyr-ayat-alahkam
   kind: book
   title: روائع البيان تفسير آيات الأحكام
