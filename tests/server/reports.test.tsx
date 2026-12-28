@@ -48,6 +48,18 @@ describe("the owner's bar of reports", () => {
     expect((await openReports())?.map((r) => r.lesson_id)).toEqual([lesson.id]);
     expect(await one("select resolved_at is not null closed from reports where id = $1", [id])).toEqual({ closed: true });
   });
+  it("counts visits on the real site only, and never the owner's", async () => {
+    expect(await page()).not.toContain("umami");
+    vi.stubEnv("VERCEL_ENV", "production");
+    vi.resetModules();
+    const { default: Real } = await import("@/app/layout");
+    const real = async () => renderToStaticMarkup(await Real({ children: "محتوى" }));
+    const h = await real();
+    expect(h).toContain('src="https://cloud.umami.is/script.js"');
+    for (const kept of ["data-exclude-search", "data-exclude-hash", "data-do-not-track"]) expect(h).toContain(`${kept}="true"`);
+    await signIn("malik");
+    expect(await real()).not.toContain("umami");
+  });
   it("shows it to nobody when no owner is named", async () => {
     vi.stubEnv("ADMIN_EMAILS", "");
     await signIn("malik");

@@ -5,7 +5,9 @@ import { Providers } from "@/components/providers";
 import { ReportsBar } from "@/components/reports-bar";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
+import { Visits } from "@/components/visits";
 import { getUser } from "@/lib/auth";
+import { umamiId } from "@/lib/env";
 import { m } from "@/lib/i18n";
 import { openReports } from "@/lib/reports";
 import "./globals.css";
@@ -35,6 +37,8 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           <main id="main" className="flex-1">{user && !user.name ? <FirstName /> : children}</main>
           <SiteFooter />
         </Providers>
+        {/* reports is null for everybody but the owner, whose own visits are not counted */}
+        {umamiId && !reports && <Visits id={umamiId} nonce={h.get("x-nonce") ?? undefined} />}
       </body>
     </html>
   );

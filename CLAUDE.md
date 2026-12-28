@@ -35,6 +35,7 @@ Full spec: BUILD_GUIDE.md. Read the relevant section before starting a task.
 - Browser tests use port 3210; set E2E_PORT to run several sets at once.
 - Login is Google only; browsing works as a guest. There are no dashboard, notes, past-conversations, admin, export, sources or terms pages. Do not bring them back unless the owner asks. /privacy came back at the owner's request on 2026-12-28 (Google needs it, link in the footer; no email on it, people write through its report button): when what is stored about a learner changes, change its text too.
 - Online, Google returns to this site itself when GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET are set (its page then names the site, not supabase.co), and signInWithIdToken makes the Supabase session. Without them the login goes through Supabase.
+- Visits are counted with Umami on the real site only (components/visits.tsx; asked for by the owner on 2026-12-28): no names, no search words, not the owner. The privacy page describes exactly this.
 - A new report is also mailed to the first ADMIN_EMAILS address when RESEND_API_KEY is set (lib/mail.ts, at most 20 a day). A failed mail never fails the report.
 - The owner (Google address in ADMIN_EMAILS) sees a bar of learners' open reports under the header (components/reports-bar.tsx); «تم» closes one, and it says so when there are none. Asked for by the owner on 2026-12-28. Read reports only through openReports() in lib/reports.ts, which checks isAdmin().
 - Imports never override what the owner set in the database (rights, hidden entries).

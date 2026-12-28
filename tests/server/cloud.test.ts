@@ -192,6 +192,10 @@ describe("the security policy on every response", () => {
     const [a, b] = [(await visit()).headers.get("content-security-policy")!, (await visit()).headers.get("content-security-policy")!];
     expect(a).not.toBe(b);
     expect(a).not.toContain("supabase");
+    expect(a).not.toContain("umami");
+    vi.stubEnv("VERCEL_ENV", "production");
+    vi.resetModules();
+    expect((await visit()).headers.get("content-security-policy")).toContain("connect-src 'self' https://gateway.umami.is;");
   });
   it("renews the local session when a page is opened, and at no other time", async () => {
     vi.stubEnv("NEXT_PUBLIC_SUPABASE_URL", "");
