@@ -15,6 +15,7 @@ import Layout from "@/app/layout";
 import NotFound from "@/app/not-found";
 import { SiteFooter } from "@/components/site-footer";
 import { asService } from "@/lib/db";
+import { allow, clientIp } from "@/lib/http";
 import { m } from "@/lib/i18n";
 import { saveEntries } from "@/lib/user-progress";
 import { get, BOOK, hostBook, LINKED, one, params, school, signIn, transcribedLesson, withDatabase } from "./helpers";
@@ -221,7 +222,9 @@ it("the information page shows its text, and the footer leads only to it", async
 });
 it("one address cannot search without end", async () => {
   const search = () => html(Search(query({ q: "النحو" })));
-  for (let i = 0; i < 300; i++) await search();
+  expect(await search()).not.toContain(m.search.busy);
+  // the rest of this minute's searches, without waiting for each
+  allow(`search:${await clientIp()}`, 300, 299);
   expect(await search()).toContain(m.search.busy);
 });
 it("no page mentions the removed assistant", async () => {
