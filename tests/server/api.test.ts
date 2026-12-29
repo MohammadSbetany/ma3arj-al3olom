@@ -41,6 +41,42 @@ describe("saving progress", () => {
     await save({ type: "item", id: item.id, done: false }, { type: "choice", id: item.group_id, options: [] });
     expect(await loadProgress(user)).toMatchObject({ items: {}, choices: {} });
   });
+  it("replaces a choice with the new one: repeated, unknown and another group's options are dropped", async () => {
+    const user = await signIn("مختار");
+    const [a, b] = await asService((q) => q<{ id: number; options: number[] }>(
+      `select g.id, array_agg(distinct i.option_no order by i.option_no) options from step_groups g join items i on i.group_id = g.id
+       where g.rule = 'choose' group by g.id having count(distinct i.option_no) > 1 order by g.id limit 2`));
+    const [one, two] = a.options;
+    const none = Array.from({ length: 100 }, (_, i) => i + 1).filter((o) => !a.options.includes(o));
+    const choose = async (id: number, options: number[]) => {
+      expect(await (await save({ type: "choice", id, options })).json()).toEqual({ saved: 1 });
+      return (await loadProgress(user)).choices;
+    };
+    expect(await choose(a.id, [two, one, two, none[0], two, one])).toEqual({ [a.id]: [one, two] });
+    expect(await choose(a.id, [one])).toEqual({ [a.id]: [one] });
+    expect(await choose(b.id, [b.options[1]])).toEqual({ [a.id]: [one], [b.id]: [b.options[1]] });
+    // twenty at once, most of them unknown
+    expect(await choose(a.id, [...none.slice(0, 19), two])).toEqual({ [a.id]: [two], [b.id]: [b.options[1]] });
+    // a group that does not exist stores nothing
+    expect(await choose(99_999_999, [1, 2])).not.toHaveProperty("99999999");
+    // twenty options at most
+    expect((await save({ type: "choice", id: a.id, options: Array.from({ length: 21 }, () => one) })).status).toBe(400);
+    // another learner's choices are untouched
+    await signIn("مختار آخر");
+    await save({ type: "choice", id: a.id, options: [] });
+    expect((await loadProgress(user)).choices[a.id]).toEqual([two]);
+  });
+  it("counts a choice by its options, so that one request cannot carry thousands of them", async () => {
+    await signIn("كثير الاختيار");
+    const full = { type: "choice", id: 99_999_999, options: Array.from({ length: 20 }, (_, i) => i + 1) };
+    // 3000 entries as before, but 63,000 options and entries together
+    expect((await save(...Array.from({ length: 3000 }, () => full))).status).toBe(429);
+    await signIn("قليل الاختيار");
+    expect((await save(...Array.from({ length: 300 }, () => full))).status).toBe(200);
+    // 300 × 21 twice is over the minute's 12,000
+    expect((await save(...Array.from({ length: 300 }, () => full))).status).toBe(429);
+    expect((await save({ type: "enroll", id: 1 })).status).toBe(429);
+  });
   it("marks a lesson, takes the mark back, and keeps it back", async () => {
     const user = await signIn("متراجع");
     const { id } = await lesson();

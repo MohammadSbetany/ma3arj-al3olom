@@ -84,9 +84,10 @@ async function setItem(q: Query, user: string, id: number, done: boolean) {
 
 async function setChoice(q: Query, user: string, group: number, options: number[]) {
   await q("delete from option_choices where user_id = $1 and group_id = $2", [user, group]);
-  for (const o of options.slice(0, 20))
-    await q(`insert into option_choices (user_id, group_id, option_no) select $1, $2, $3
-             where exists (select 1 from items where group_id = $2 and option_no = $3) on conflict do nothing`, [user, group, o]);
+  // every option in one statement, so that a long list is not a long row of queries
+  if (options.length)
+    await q(`insert into option_choices (user_id, group_id, option_no) select $1::uuid, $2::bigint, o from unnest($3::int[]) o
+             where exists (select 1 from items where group_id = $2 and option_no = o) on conflict do nothing`, [user, group, options.slice(0, 20)]);
 }
 
 /** A device clock may be wrong: never store a time in the future. */

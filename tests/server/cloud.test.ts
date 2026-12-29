@@ -70,6 +70,15 @@ describe("Postgres over the network", () => {
     auth.getClaims.mockResolvedValueOnce({ data: { claims: { sub: "22222222-2222-4222-8222-222222222222" } } });
     expect(await getUser()).toBeNull();
   });
+  it("writes a choice's options as one list, the same way as the local database", async () => {
+    const { asService, asVisitor } = await import("@/lib/db");
+    const { saveEntries } = await import("@/lib/user-progress");
+    const [g] = await asService((q) => q<{ id: number; no: number }>("select i.group_id id, i.option_no no from items i join step_groups g on g.id = i.group_id where g.rule = 'choose' order by i.id limit 1"));
+    expect(await saveEntries(ID, [{ type: "choice", id: Number(g.id), options: [g.no, 99, g.no] }])).toBe(1);
+    expect(await asVisitor(ID, (q) => q("select option_no from option_choices"))).toEqual([{ option_no: g.no }]);
+    expect(await saveEntries(ID, [{ type: "choice", id: Number(g.id), options: [] }])).toBe(1);
+    expect(await asVisitor(ID, (q) => q("select option_no from option_choices"))).toEqual([]);
+  });
   it("knows the owner by an address that Google confirmed, and by nothing the learner can write", async () => {
     vi.stubEnv("ADMIN_EMAILS", "cloud@test");
     const { isAdmin } = await import("@/lib/auth");
