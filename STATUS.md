@@ -10,7 +10,7 @@ Version 0.1: built and tested on one computer. **Not ready for the public yet.**
 | Stages and chapters | 195 |
 | Different references | 1,331 |
 | With a link | 1,285 |
-| Without a link | 45, shown as a title only |
+| Without a link | 42, shown as a title only |
 | Stages with the author's own text | 195 of 195 |
 | Tagged Shafi'i, shown since 2026-12-26 | 145 references and 4 whole sciences |
 | Lessons with their real titles and order | 5,685 |
@@ -75,7 +75,7 @@ The first two columns do not count the hidden requests, so the old version was s
 
 Files 1 and 2 are on the owner's computer only; they are not on GitHub.
 
-1. `content/REVIEW.md` (what waits for a link first, then information; the 26 questions were answered on 28 December 2026): 45 references without a link, lesson counts that differ from the book, and the places where the student chooses between alternatives.
+1. `content/REVIEW.md` (what waits for a link first, then information; the 26 questions were answered on 28 December 2026): 42 references without a link, lesson counts that differ from the book, and the places where the student chooses between alternatives.
 2. `content/madhhab_review.csv`: check the Shafi'i tags (18 are marked uncertain). All of them are shown; a tag only matters if the school is hidden again.
 3. Permissions (guide, section 15): the book's author or publisher, then Faqieh, then every book you want to host.
 4. Accounts and keys: see `SETUP.md`.

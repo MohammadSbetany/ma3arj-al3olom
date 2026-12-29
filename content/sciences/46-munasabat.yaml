@@ -74,7 +74,8 @@ resources:
   author: نور الدين عتر
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://archive.org/download/27_20230823/%D9%85%D8%AC%D9%84%D8%A9%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%D8%A8%D8%AF%D8%A8%D9%8A-11.PDF#page=77
 - slug: mrasd-almtala-fy-tnasb-almqata-walmtala
   kind: book
   title: مراصد المطالع في تناسب المقاطع والمطالع
