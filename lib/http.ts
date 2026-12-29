@@ -32,6 +32,13 @@ export function safeNext(s: string | null): string {
   }
 }
 
+/** A redirect for one person, once: it may carry a cookie, so no browser and no cache on the way may keep it. */
+export function redirectOnce(to: string | URL): NextResponse {
+  const r = NextResponse.redirect(to);
+  r.headers.set("cache-control", "no-store");
+  return r;
+}
+
 /** The address the visitor sees, also behind a proxy. */
 export function siteOrigin(req: Request): string {
   const u = new URL(req.url);

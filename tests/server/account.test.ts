@@ -50,6 +50,15 @@ describe("logging in with Google on this computer", () => {
     for (const next of ["/%09/evil.example", "/%2F%2Fevil.example", "/%5Cevil.example", "/account?to=//evil.example#//evil.example"])
       expect((await login({ next })).back, next).toBe(`http://app.test${next}`);
   });
+  it("no answer of the two login addresses may be kept by a browser or by a cache on the way", async () => {
+    const answers: Response[] = [];
+    const go = await start(get("/auth/google?next=/account"));
+    vi.stubGlobal("fetch", vi.fn(async () => token(claims)));
+    answers.push(go, await callback(get(`/auth/callback?code=c0de&state=${new URL(place(go)).searchParams.get("state")}`)));
+    expect(place(answers[1])).toBe("http://app.test/account");
+    answers.push(await callback(get("/auth/callback")), await callback(get("/auth/callback?code=1&state=1")));
+    for (const r of answers) expect([r.status, r.headers.get("cache-control")], place(r)).toEqual([307, "no-store"]);
+  });
   it("refuses an answer that is not for this browser, this app or a confirmed address", async () => {
     const no = "http://app.test/login?failed=1";
     expect((await login({ state: "other" })).back).toBe(no);

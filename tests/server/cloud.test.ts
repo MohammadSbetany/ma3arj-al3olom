@@ -112,7 +112,11 @@ describe("Postgres over the network", () => {
 describe("signing in with Supabase", () => {
   it("sends the learner to Google, which returns to this site", async () => {
     const { GET } = await import("@/app/auth/google/route");
-    const to = async (q = "") => (await GET(new Request(`https://app.test/auth/google${q}`))).headers.get("location");
+    const to = async (q = "") => {
+      const r = await GET(new Request(`https://app.test/auth/google${q}`));
+      expect(r.headers.get("cache-control")).toBe("no-store");
+      return r.headers.get("location");
+    };
     expect(await to("?next=/account")).toBe("https://accounts.google.com/x");
     expect(auth.signInWithOAuth.mock.calls[0][0]).toEqual({ provider: "google", options: { redirectTo: "https://app.test/auth/callback?next=%2Faccount" } });
     auth.signInWithOAuth.mockResolvedValueOnce({ data: { url: null }, error: null });
