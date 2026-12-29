@@ -42,3 +42,26 @@ grant execute on function few_pieces(int4multirange,int), keep_few_pieces() to s
 -- rows that are too long today
 update lesson_progress set watched = watched where (select count(*) from unnest(watched)) > 200;
 update book_progress set read_pages = read_pages where (select count(*) from unnest(read_pages)) > 200;
+
+-- The site search follows the same rule as the pages it leads to. A book's text is shown by the reader for three rights only
+-- (HOSTABLE in lib/catalog.ts), and the search also took 'embed_only', the right to show a book in the Internet Archive's own reader.
+-- That right still opens a lesson's transcript, beside its video, so it still counts for the text of lessons.
+create or replace function search_text(q text, p_resource_ids bigint[] default null, p_limit int default 40)
+returns table (chunk_id bigint, score double precision)
+language plpgsql stable as $$
+declare tq tsquery;
+begin
+  tq := nullif(concat_ws(' | ',
+          nullif(replace(plainto_tsquery('simple', ar_norm(q))::text, '&', '|'), ''),
+          nullif(replace(plainto_tsquery('arabic', q)::text, '&', '|'), '')), '')::tsquery;
+  if tq is null then return; end if;
+  return query
+  select c.id, ts_rank_cd(c.tsv, tq, 1)::double precision s
+  from chunks c join resources r on r.id = c.resource_id
+  where c.tsv @@ tq and r.status = 'published' and madhhab_on(r.madhhab)
+    and (r.rights in ('public_domain','licensed','permission_granted') or (r.rights = 'embed_only' and c.lesson_id is not null))
+    and (p_resource_ids is null or r.id = any(p_resource_ids))
+  order by s desc, c.id limit p_limit;
+end $$;
+revoke execute on function search_text(text,bigint[],int) from public, anon, authenticated;
+grant execute on function search_text(text,bigint[],int) to service_role;

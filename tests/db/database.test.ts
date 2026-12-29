@@ -249,6 +249,31 @@ describe("text search", () => {
       await q("update resources set rights = 'unknown' where id = $1", [x.id]);
     });
   });
+  it("shows a book's text only where the reader would, and a lesson's only where its transcript is shown", async () => {
+    await service(db, async (q) => {
+      const [book] = await q<{ id: number }>("select id from resources where status = 'published' and madhhab is null and kind = 'book' order by id limit 1");
+      const [l] = await q<{ id: number; resource_id: number; rights: string }>(
+        "select l.id, l.resource_id, r.rights from lessons l join resources r on r.id = l.resource_id where r.status = 'published' and r.madhhab is null and l.available order by l.id limit 1");
+      await q("insert into chunks (resource_id, seq_from, content, content_hash) values ($1, 1, 'نص كتاب تجريبي', 'b')", [book.id]);
+      await q("insert into chunks (resource_id, lesson_id, start_s, end_s, content, content_hash) values ($1, $2, 0, 9, 'نص درس تجريبي', 'l')", [l.resource_id, l.id]);
+      const found = async () => (await q<{ lesson: boolean }>("select c.lesson_id is not null lesson from search_text('تجريبي') x join chunks c on c.id = x.chunk_id order by 1")).map((x) => (x.lesson ? "lesson" : "book"));
+      const rights = (id: number, to: string) => q("update resources set rights = $2::rights_status where id = $1", [id, to]);
+      // every video comes with this right: it is played from YouTube, and its transcript is shown beside it
+      await rights(l.resource_id, "embed_only");
+      // a book that may only be shown in the Internet Archive's own reader keeps its text out of the search
+      for (const [to, seen] of [["embed_only", ["lesson"]], ["link_only", ["lesson"]], ["unknown", ["lesson"]], ["permission_granted", ["book", "lesson"]]] as const) {
+        await rights(book.id, to);
+        expect(await found(), to).toEqual(seen);
+      }
+      await rights(book.id, "unknown");
+      for (const [to, seen] of [["link_only", []], ["unknown", []], ["licensed", ["lesson"]]] as const) {
+        await rights(l.resource_id, to);
+        expect(await found(), to).toEqual(seen);
+      }
+      await rights(l.resource_id, l.rights);
+      await q("delete from chunks");
+    });
+  });
   it("keeps the levelled spelling of every name beside it", async () => {
     for (const [t, c] of [["sciences", "title"], ["resources", "title"], ["lessons", "title"], ["people", "name"]])
       expect(await n(service(db, (q) => q(`select count(*)::int n from ${t} where ${c}_norm is distinct from ar_norm(${c})`))), t).toBe(0);
