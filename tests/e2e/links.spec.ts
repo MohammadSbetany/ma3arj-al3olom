@@ -112,7 +112,7 @@ test("the walk reaches the whole app", async () => {
   const count = { sciences: of(/^\/science\/[a-z0-9-]+$/).length, stages: of(/^\/science\/[a-z0-9-]+\?stage=\d+$/).length, titles: of(BOOK).length, lessons: of(LESSON).length, lessonsNotOpened: lessonsSkipped, all: pages.size, outsideLinks: outside.size, seconds: Math.round(took / 1000) };
   await test.info().attach("crawl", { body: JSON.stringify(count, null, 1), contentType: "application/json" });
   console.log(`crawl: ${JSON.stringify(count)}`);
-  // STATUS.md: 75 sciences, 195 stages and chapters, 1,331 references of which 45 have no link and so no page
+  // STATUS.md: 75 sciences, 195 stages and chapters, 1,331 references, of which those without a link have no page
   expect(count.sciences).toBeGreaterThanOrEqual(70);
   expect(count.stages).toBeGreaterThanOrEqual(190);
   expect(count.titles).toBeGreaterThanOrEqual(1000);
@@ -174,8 +174,8 @@ test("a science's page lists titles only: no outside link, and a mark only besid
     }
   }
   expect(wrong).toEqual([]);
-  // STATUS.md: 45 references have no link; some stand in more than one stage
-  expect(bare).toBeGreaterThanOrEqual(40);
+  // STATUS.md says how many references have no link; the number falls as links are found, so only "some" is asked for here
+  expect(bare).toBeGreaterThan(0);
   expect(opening).toBeGreaterThan(1000);
 });
 

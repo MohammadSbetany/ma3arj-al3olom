@@ -93,7 +93,8 @@ resources:
   author: عبد الله سمك
   rights: unknown
   status: published
-  links: []
+  links:
+  - url: https://www.alhesn.net/upload/upload1611290965273.pdf
 - slug: almwswaa-almysra-fy-aladyan-walmdhahb-walahzab-a-2
   kind: book
   title: الموسوعة الميسرة في الأديان والمذاهب والأحزاب المعاصرة (قسم الأديان)

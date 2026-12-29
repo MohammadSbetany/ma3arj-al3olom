@@ -282,7 +282,8 @@ resources:
   author: الهيئة العالمية لتدبر القرآن الكريم
   rights: link_only
   status: published
-  links: []
+  links:
+  - url: https://web.archive.org/web/20191017181646/http://www.tadabborq.com/tadabbor/detailsarticles/articles/17
 - slug: altfsyr-albyany-llqran-alkrym
   kind: book
   title: التفسير البياني للقرآن الكريم
