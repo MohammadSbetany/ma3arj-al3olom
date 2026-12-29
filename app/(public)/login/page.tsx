@@ -3,6 +3,7 @@ import { redirect } from "next/navigation";
 import { getUser } from "@/lib/auth";
 import { canLogin } from "@/lib/env";
 import { safeNext } from "@/lib/http";
+import { Logo } from "@/components/stairs";
 import { m } from "@/lib/i18n";
 
 export const metadata = { title: m.login.title };
@@ -13,6 +14,7 @@ export default async function Login({ searchParams }: { searchParams: Promise<{ 
   if (await getUser()) redirect(next);
   return (
     <div className="wrap max-w-md py-12">
+      <Logo className="mb-5 size-14" />
       <h1 className="text-2xl font-bold">{m.login.title}</h1>
       <p className="mt-2 text-soft">{m.login.why}</p>
       {s.failed && <p role="alert" className="mt-4 text-red">{m.login.failed}</p>}

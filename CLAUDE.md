@@ -23,6 +23,8 @@ Full spec: BUILD_GUIDE.md. Read the relevant section before starting a task.
 - content/*.yaml and content/youtube.json are the source of truth. `pipeline seed` turns them into supabase/seed.sql. Commit both.
 - The Shafi'i school is enabled (migration 0005). Which schools show is kept in two places: madhhabs.enabled and SHOWN in pipeline/pipeline/curriculum.py. Change both.
 - content/REVIEW.md, content/missing-links.xlsx and content/madhhab_review.csv are the owner's review files. They are git-ignored (owner's decision, 2026-12-28) and exist only on the owner's computer: never commit them, and nothing on GitHub may read them.
+- content/zip-books.xlsx (git-ignored too) lists the books whose link is a ZIP or RAR file, for the owner to replace with PDF or Word files.
+- The logo is drawn once in app/icon.svg and repeated in `Logo` (components/stairs.tsx); app/favicon.ico, app/apple-icon.png and public/icon-*.png are pictures of it. Change them together.
 - content/lists.xlsx is a snapshot of the content for the owner. Nothing reads it, and it does not update by itself.
 - Exception to the review-line rule, by the owner's decision (2026-12-27): an entry whose only open point is a missing link is published and shown as a title, and listed in content/REVIEW.md. Never leave out something the book mentions.
 - author_note holds the author's words for each stage, science and field, copied from the PDF (book pages 446-583). Never edit it to match the items.
