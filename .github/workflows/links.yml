@@ -1,0 +1,39 @@
+name: Outside links
+# Asks each outside link of the content whether it still answers. Never on a push: once a week, or by hand.
+on:
+  workflow_dispatch:
+    inputs:
+      youtube:
+        description: "YouTube: format = ask nothing, first = the first lesson of each series, all = every lesson (about an hour more)"
+        type: choice
+        options: [first, format, all]
+        default: first
+      limit:
+        description: "Only this many links, spread over the sites (0 = all)"
+        type: number
+        default: 0
+  schedule:
+    # Saturday, 03:17 UTC
+    - cron: "17 3 * * 6"
+permissions: { contents: read }
+concurrency:
+  group: links
+  cancel-in-progress: false
+jobs:
+  links:
+    name: Dead links
+    runs-on: ubuntu-latest
+    # two requests at a time for each site, a second apart: the 3,100 archive.org links alone take about 40 minutes
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22 }
+      # the script needs no package; it fails only for a dead link, never for one it could not check
+      - run: node scripts/check-links.mjs --youtube "$YOUTUBE" --report links-report ${LIMIT:+--limit "$LIMIT"}
+        env:
+          YOUTUBE: ${{ inputs.youtube || 'first' }}
+          LIMIT: ${{ inputs.limit > 0 && inputs.limit || '' }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: links-report, path: "links-report.*", if-no-files-found: ignore, retention-days: 30 }
