@@ -24,6 +24,8 @@ export async function POST(req: Request) {
   if (!allow(`progress:${user.id}`, 240)) return bad(429, "slow_down");
   const body = await readJson(req, z.object({ entries: z.array(Entry).min(1).max(3000) }), 2_000_000);
   if (!body) return bad(400, "invalid");
-  if (!allow(`entries:${user.id}`, 12_000, body.entries.length)) return bad(429, "slow_down");
+  // a choice weighs as much as the options it carries
+  const size = body.entries.reduce((n, e) => n + (e.type === "choice" ? 1 + e.options.length : 1), 0);
+  if (!allow(`entries:${user.id}`, 12_000, size)) return bad(429, "slow_down");
   return NextResponse.json({ saved: await saveEntries(user.id, body.entries) });
 }

@@ -17,8 +17,20 @@ export function sameOrigin(req: Request): boolean {
   }
 }
 
-/** Only addresses inside this site, so a link to the login page cannot send anyone elsewhere. */
-export const safeNext = (s: string | null) => (s?.startsWith("/") && !s.startsWith("//") && !s.startsWith("/\\") ? s : "/");
+/**
+ * Only addresses inside this site, so a link to the login page cannot send anyone elsewhere.
+ * Read the way a browser reads it: a browser drops tabs and line ends, takes a backslash for "/" and removes "/.", and any of these can leave "//another.site".
+ */
+export function safeNext(s: string | null): string {
+  if (!s?.startsWith("/")) return "/";
+  try {
+    const u = new URL(s, "http://x");
+    const to = u.pathname + u.search + u.hash;
+    return u.origin === "http://x" && !to.startsWith("//") ? to : "/";
+  } catch {
+    return "/";
+  }
+}
 
 /** The address the visitor sees, also behind a proxy. */
 export function siteOrigin(req: Request): string {

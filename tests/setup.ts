@@ -11,7 +11,8 @@ vi.mock("next/headers", async () => {
     cookies: async () => ({
       get: (name: string) => (request.cookies.has(name) ? { name, value: request.cookies.get(name)! } : undefined),
       getAll: () => [...request.cookies].map(([name, value]) => ({ name, value })),
-      set: (name: string, value: string) => void request.cookies.set(name, value),
+      // the options are passed on too, for a test that watches them; the map itself ignores them
+      set: (name: string, value: string, options?: object) => void Reflect.apply(request.cookies.set, request.cookies, [name, value, options]),
       delete: (name: string) => void request.cookies.delete(name),
     }),
   };
