@@ -16,11 +16,11 @@ export function withDatabase() {
     await (await g.__maarijDb)?.close();
     g.__maarijDb = undefined;
   });
-  let ip = 0;
   beforeEach(() => {
     request.cookies.clear();
-    // a new address each time, so that one test's requests never use up another's limit
-    request.headers = new Headers({ host: "app.test", "x-forwarded-for": `10.0.${ip >> 8}.${ip++ & 255}` });
+    request.headers = new Headers({ host: "app.test" });
+    // off Vercel every visitor shares one limit, so each test starts with none used
+    (globalThis as unknown as { __maarijLimits?: Map<string, unknown> }).__maarijLimits?.clear();
   });
 }
 

@@ -5,6 +5,9 @@ const nextConfig: NextConfig = {
   // the local database and its seed are read from disk at run time
   outputFileTracingIncludes: { "/*": ["./supabase/**/*.sql"] },
   poweredByHeader: false,
+  // With a proxy, Next keeps a copy of every request's body in memory, 10 MB by default. The longest body the app takes is
+  // 2,000,000 bytes (app/api/progress); a longer one is cut here and then refused there.
+  experimental: { proxyClientMaxBodySize: 2_100_000 },
   turbopack: { rules: { "*.css": { loaders: ["@tailwindcss/turbopack"], as: "*.css" } } },
   async headers() {
     return [

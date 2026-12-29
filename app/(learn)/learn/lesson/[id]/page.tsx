@@ -6,7 +6,7 @@ import { getLesson } from "@/lib/catalog";
 import { toId } from "@/lib/http";
 import { loadProgress } from "@/lib/user-progress";
 
-type Props = { params: Promise<{ id: string }>; searchParams: Promise<{ t?: string }> };
+type Props = { params: Promise<{ id: string }>; searchParams: Promise<{ t?: string | string[] }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const id = toId((await params).id);

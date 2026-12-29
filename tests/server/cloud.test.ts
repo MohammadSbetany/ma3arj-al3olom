@@ -70,6 +70,15 @@ describe("Postgres over the network", () => {
     auth.getClaims.mockResolvedValueOnce({ data: { claims: { sub: "22222222-2222-4222-8222-222222222222" } } });
     expect(await getUser()).toBeNull();
   });
+  it("writes a choice's options as one list, the same way as the local database", async () => {
+    const { asService, asVisitor } = await import("@/lib/db");
+    const { saveEntries } = await import("@/lib/user-progress");
+    const [g] = await asService((q) => q<{ id: number; no: number }>("select i.group_id id, i.option_no no from items i join step_groups g on g.id = i.group_id where g.rule = 'choose' order by i.id limit 1"));
+    expect(await saveEntries(ID, [{ type: "choice", id: Number(g.id), options: [g.no, 99, g.no] }])).toBe(1);
+    expect(await asVisitor(ID, (q) => q("select option_no from option_choices"))).toEqual([{ option_no: g.no }]);
+    expect(await saveEntries(ID, [{ type: "choice", id: Number(g.id), options: [] }])).toBe(1);
+    expect(await asVisitor(ID, (q) => q("select option_no from option_choices"))).toEqual([]);
+  });
   it("knows the owner by an address that Google confirmed, and by nothing the learner can write", async () => {
     vi.stubEnv("ADMIN_EMAILS", "cloud@test");
     const { isAdmin } = await import("@/lib/auth");
@@ -103,7 +112,11 @@ describe("Postgres over the network", () => {
 describe("signing in with Supabase", () => {
   it("sends the learner to Google, which returns to this site", async () => {
     const { GET } = await import("@/app/auth/google/route");
-    const to = async (q = "") => (await GET(new Request(`https://app.test/auth/google${q}`))).headers.get("location");
+    const to = async (q = "") => {
+      const r = await GET(new Request(`https://app.test/auth/google${q}`));
+      expect(r.headers.get("cache-control")).toBe("no-store");
+      return r.headers.get("location");
+    };
     expect(await to("?next=/account")).toBe("https://accounts.google.com/x");
     expect(auth.signInWithOAuth.mock.calls[0][0]).toEqual({ provider: "google", options: { redirectTo: "https://app.test/auth/callback?next=%2Faccount" } });
     auth.signInWithOAuth.mockResolvedValueOnce({ data: { url: null }, error: null });
@@ -113,7 +126,7 @@ describe("signing in with Supabase", () => {
     const { GET } = await import("@/app/auth/callback/route");
     const to = async (q: string) => (await GET(new Request(`https://app.test/auth/callback${q}`))).headers.get("location");
     expect(await to("?code=1&next=/account")).toBe("https://app.test/account");
-    expect(await to("?code=1&next=//evil.example")).toBe("https://app.test/");
+    for (const next of ["//evil.example", "/%09/evil.example", "/%0A%5Cevil.example", "/.//evil.example"]) expect(await to(`?code=1&next=${next}`), next).toBe("https://app.test/");
     expect(await to("?code=1")).toBe("https://app.test/");
     expect(await to("")).toBe("https://app.test/login?failed=1");
     auth.exchangeCodeForSession.mockResolvedValueOnce({ error: {} });
@@ -159,12 +172,22 @@ describe("signing in with Supabase", () => {
     await expect(deleteAccount(form({ confirm: m.account.deleteWord }))).rejects.toThrow("REDIRECT /");
     expect(auth.admin.deleteUser).toHaveBeenLastCalledWith(ID);
   });
-  it("reads and writes the session cookies", async () => {
+  it("reads and writes the session cookies, which no script in a page can read", async () => {
+    const set = vi.spyOn(request.cookies, "set");
+    // what @supabase/ssr itself asks for
+    const options = { path: "/", sameSite: "lax", httpOnly: false, maxAge: 34_560_000 };
+    // a developer's own computer has no https, whatever a header says
+    await (await import("@/lib/supabase")).supabaseServer();
+    jar.setAll([{ name: "s", value: "1", options }]);
+    expect(set).toHaveBeenLastCalledWith("s", "1", { ...options, httpOnly: true, secure: false });
+    vi.stubEnv("VERCEL", "1");
+    vi.resetModules();
     const { supabaseServer } = await import("@/lib/supabase");
     await supabaseServer();
-    jar.setAll([{ name: "s", value: "1", options: {} }]);
+    jar.setAll([{ name: "s", value: "1", options }]);
     expect(jar.getAll()).toEqual([{ name: "s", value: "1" }]);
-    const set = vi.spyOn(request.cookies, "set").mockImplementation(() => { throw new Error("read only"); });
+    expect(set).toHaveBeenLastCalledWith("s", "1", { ...options, httpOnly: true, secure: true });
+    set.mockImplementation(() => { throw new Error("read only"); });
     expect(() => jar.setAll([{ name: "s", value: "2", options: {} }])).not.toThrow();
     set.mockRestore();
   });
@@ -176,15 +199,24 @@ describe("the security policy on every response", () => {
     const wait = visit();
     const res = await wait;
     const csp = res.headers.get("content-security-policy")!;
-    expect(csp).toContain("connect-src 'self' https://x.supabase.co");
+    expect(csp).toContain("connect-src 'self';");
+    expect(csp).not.toContain("supabase");
     expect(csp).toContain("frame-ancestors 'none'");
     expect(csp).toMatch(/script-src 'self' 'nonce-[^']+' 'strict-dynamic'/);
     expect(jar.getAll()).toEqual([{ name: "a", value: "1" }]);
-    auth.getClaims.mockImplementationOnce(async () => {
-      jar.setAll([{ name: "s", value: "2", options: { path: "/" } }]);
+    const renewed = () => auth.getClaims.mockImplementationOnce(async () => {
+      jar.setAll([{ name: "s", value: "2", options: { path: "/", httpOnly: false } }]);
       return { data: null };
     });
-    expect((await visit()).cookies.get("s")?.value).toBe("2");
+    renewed();
+    // the renewed session is hidden from the page's scripts; a developer's own computer has no https, whatever a header says
+    const { proxy } = await import("@/proxy");
+    expect((await proxy(new NextRequest("http://localhost:3000/", { headers: { "x-forwarded-proto": "https" } }))).cookies.get("s")).toMatchObject({ value: "2", path: "/", httpOnly: true, secure: false });
+    // on the real site it is sent over https only
+    vi.stubEnv("VERCEL", "1");
+    vi.resetModules();
+    renewed();
+    expect((await visit()).cookies.get("s")).toMatchObject({ value: "2", path: "/", httpOnly: true, secure: true });
   });
   it("uses a new nonce each time, and no Supabase locally", async () => {
     vi.stubEnv("NEXT_PUBLIC_SUPABASE_URL", "");
@@ -209,6 +241,20 @@ describe("the security policy on every response", () => {
 });
 
 describe("configuration", () => {
+  it("lets a test stand in for Google, but never on the real site", async () => {
+    vi.stubEnv("GOOGLE_AUTH_URL", "http://127.0.0.1:1/auth");
+    vi.stubEnv("GOOGLE_TOKEN_URL", "http://127.0.0.1:1/token");
+    expect((await import("@/lib/env")).google).toMatchObject({ authUrl: "http://127.0.0.1:1/auth", tokenUrl: "http://127.0.0.1:1/token" });
+    vi.stubEnv("VERCEL", "1");
+    vi.resetModules();
+    expect((await import("@/lib/env")).google).toMatchObject({ authUrl: "https://accounts.google.com/o/oauth2/v2/auth", tokenUrl: "https://oauth2.googleapis.com/token" });
+  });
+  it("believes the headers of a proxy on Vercel alone", async () => {
+    expect((await import("@/lib/env")).trustForwarded).toBe(false);
+    vi.stubEnv("VERCEL", "1");
+    vi.resetModules();
+    expect((await import("@/lib/env")).trustForwarded).toBe(true);
+  });
   it("refuses half a configuration, and local mode on a public host", async () => {
     vi.stubEnv("DATABASE_URL", "");
     expect((await import("@/lib/env")).assertConfigured).toThrow(/Incomplete/);

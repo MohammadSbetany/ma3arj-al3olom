@@ -7,6 +7,10 @@ import { mailReport } from "@/lib/mail";
 
 /** Open reports kept at most, so that nobody can fill the database with them. */
 const MAX_OPEN = 2000;
+/** Guests are refused earlier: a flood of junk from them leaves this much room for learners with an account. */
+const KEPT_FOR_ACCOUNTS = 500;
+/** One account's reports in a day, counted by the report's own user_id, so that an account cannot use up that room either. */
+const ACCOUNT_PER_DAY = 10;
 const id = z.number().int().positive().optional();
 const Body = z.object({
   kind: z.enum(["broken_video", "text_error", "rights", "other"]),
@@ -26,7 +30,9 @@ export async function POST(req: Request) {
   });
   if (!ok) return bad(404, "not_found");
   const saved = await asService(async (q) => {
-    if ((await q("select 1 from reports where resolved_at is null limit $1", [MAX_OPEN])).length === MAX_OPEN) return null;
+    const room = user ? MAX_OPEN : MAX_OPEN - KEPT_FOR_ACCOUNTS;
+    if ((await q("select 1 from reports where resolved_at is null limit $1", [room])).length === room) return null;
+    if (user && (await q("select 1 from reports where user_id = $1 and created_at > now() - interval '1 day' limit $2", [user.id, ACCOUNT_PER_DAY])).length === ACCOUNT_PER_DAY) return null;
     return q<{ id: number }>(
       `insert into reports (user_id, kind, lesson_id, resource_id, body)
        select $1, $2, $3, $4, $5 where not ($2 = 'broken_video' and exists

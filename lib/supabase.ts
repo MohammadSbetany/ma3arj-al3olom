@@ -2,7 +2,7 @@ import "server-only";
 import { createServerClient } from "@supabase/ssr";
 import { createClient } from "@supabase/supabase-js";
 import { cookies } from "next/headers";
-import { supabaseAnonKey, supabaseUrl } from "./env";
+import { sessionCookie, supabaseAnonKey, supabaseUrl } from "./env";
 
 export async function supabaseServer() {
   const jar = await cookies();
@@ -11,7 +11,7 @@ export async function supabaseServer() {
       getAll: () => jar.getAll(),
       setAll: (list) => {
         try {
-          list.forEach(({ name, value, options }) => jar.set(name, value, options));
+          list.forEach(({ name, value, options }) => jar.set(name, value, { ...options, ...sessionCookie }));
         } catch {
           // Server Components cannot write cookies; proxy.ts refreshes the session instead.
         }

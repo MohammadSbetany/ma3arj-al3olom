@@ -8,9 +8,10 @@ import { m } from "@/lib/i18n";
 
 export const metadata = { title: m.login.title };
 
-export default async function Login({ searchParams }: { searchParams: Promise<{ next?: string; failed?: string }> }) {
+export default async function Login({ searchParams }: { searchParams: Promise<{ next?: string | string[]; failed?: string | string[] }> }) {
   const s = await searchParams;
-  const next = safeNext(s.next ?? null);
+  // an address given twice arrives as a list, and is read as none
+  const next = safeNext(typeof s.next === "string" ? s.next : null);
   if (await getUser()) redirect(next);
   return (
     <div className="wrap max-w-md py-12">

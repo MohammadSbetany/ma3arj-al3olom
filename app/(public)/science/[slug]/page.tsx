@@ -5,7 +5,7 @@ import { getUser } from "@/lib/auth";
 import { getScience } from "@/lib/catalog";
 import { loadProgress } from "@/lib/user-progress";
 
-type Props = { params: Promise<{ slug: string }>; searchParams: Promise<{ stage?: string }> };
+type Props = { params: Promise<{ slug: string }>; searchParams: Promise<{ stage?: string | string[] }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const s = await getScience((await params).slug);

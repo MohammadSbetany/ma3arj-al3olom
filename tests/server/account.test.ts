@@ -43,7 +43,31 @@ describe("logging in with Google on this computer", () => {
     expect(await getUser()).toEqual({ id: user!.id, name: "طالب علم" });
   });
   it("never leaves the site", async () => {
-    for (const next of ["//evil.example", "/\\evil.example", "https://evil.example", ""]) expect((await login({ next })).back).toBe("http://app.test/");
+    for (const next of ["//evil.example", "/\\evil.example", "https://evil.example", "", "/\t/evil.example", "/\n/evil.example", "/\r/evil.example", "/\t\\evil.example",
+      "/\\/evil.example", "/.//evil.example", "/x/..//evil.example", "/%2e//evil.example", "/./\\evil.example"])
+      expect((await login({ next })).back, JSON.stringify(next)).toBe("http://app.test/");
+    // an encoded sign is a part of a page's name on this site, and stays one
+    for (const next of ["/%09/evil.example", "/%2F%2Fevil.example", "/%5Cevil.example", "/account?to=//evil.example#//evil.example"])
+      expect((await login({ next })).back, next).toBe(`http://app.test${next}`);
+  });
+  it("takes the site's address from the request itself, not from headers that a visitor can write", async () => {
+    const forged = { "x-forwarded-host": "evil.example", "x-forwarded-proto": "https" };
+    const go = await start(get("/auth/google?next=/account", forged));
+    expect(new URL(place(go)).searchParams.get("redirect_uri")).toBe("http://app.test/auth/callback");
+    const sent = vi.fn<(url: string, init: { body: URLSearchParams }) => Promise<Response>>(async () => token(claims));
+    vi.stubGlobal("fetch", sent);
+    expect(place(await callback(get(`/auth/callback?code=c0de&state=${new URL(place(go)).searchParams.get("state")}`, forged)))).toBe("http://app.test/account");
+    expect(sent.mock.calls[0][1].body.get("redirect_uri")).toBe("http://app.test/auth/callback");
+    expect(place(await callback(get("/auth/callback", forged)))).toBe("http://app.test/login?failed=1");
+  });
+  it("no answer of the two login addresses may be kept by a browser or by a cache on the way", async () => {
+    const answers: Response[] = [];
+    const go = await start(get("/auth/google?next=/account"));
+    vi.stubGlobal("fetch", vi.fn(async () => token(claims)));
+    answers.push(go, await callback(get(`/auth/callback?code=c0de&state=${new URL(place(go)).searchParams.get("state")}`)));
+    expect(place(answers[1])).toBe("http://app.test/account");
+    answers.push(await callback(get("/auth/callback")), await callback(get("/auth/callback?code=1&state=1")));
+    for (const r of answers) expect([r.status, r.headers.get("cache-control")], place(r)).toEqual([307, "no-store"]);
   });
   it("refuses an answer that is not for this browser, this app or a confirmed address", async () => {
     const no = "http://app.test/login?failed=1";
