@@ -182,6 +182,48 @@ describe("progress", () => {
     expect(r).toMatchObject({ position_s: 50, watched: "{[0,91)}" });
     expect(r.completed_at).not.toBeNull();
   });
+  it("closes the narrowest gaps when there are too many pieces, and leaves the rest as it is", async () => {
+    await service(db, async (q) => {
+      const few = async (m: string, max: number) => (await q<{ m: string }>("select few_pieces($1::int4multirange, $2)::text m", [m, max]))[0].m;
+      const four = "{[0,10),[12,20),[100,110),[111,120)}";
+      expect(await few(four, 200)).toBe(four);
+      expect(await few(four, 4)).toBe(four);
+      expect(await few(four, 3)).toBe("{[0,10),[12,20),[100,120)}");
+      expect(await few(four, 2)).toBe("{[0,20),[100,120)}");
+      expect(await few(four, 1)).toBe("{[0,120)}");
+      expect(await few("{}", 200)).toBe("{}");
+    });
+  });
+  it("keeps a row in at most 200 pieces however it is written, and never loses a second or a page", async () => {
+    // what the attack sent: thousands of stretches that never touch
+    const broken = (n: number, from = 0) => `{${Array.from({ length: n }, (_, i) => `[${from + 2 * i},${from + 2 * i + 1})`).join(",")}}`;
+    type Row = { pieces: number; whole: boolean; bytes: number };
+    const row = `(select count(*)::int from unnest(p.w)) pieces, p.w @> $3::int4multirange whole, pg_column_size(p.w) bytes`;
+    await service(db, async (q) => {
+      const [l] = await q<{ id: number }>("select id from lessons where duration_s is null order by id desc limit 1");
+      const lesson = async (m: string) => (await q<Row>(`select ${row} from (select watched w from save_lesson_progress($1, $2, 0, $3, false)) p`, [b, l.id, m]))[0];
+      const first = await lesson(broken(5000));
+      expect(first).toMatchObject({ pieces: 200, whole: true });
+      expect(first.bytes).toBeLessThan(4000);
+      // again with other stretches, as two devices would
+      expect(await lesson(broken(5000, 20_001))).toMatchObject({ pieces: 200, whole: true });
+      // taking back a mark goes around the function
+      expect(await q(`update lesson_progress set watched = watched * $3::int4multirange where user_id = $1 and lesson_id = $2
+        returning (select count(*)::int from unnest(watched)) pieces`, [b, l.id, broken(5000, 1)])).toEqual([{ pieces: 200 }]);
+      // a row that was too long before this rule is put right at its next save
+      await q("alter table lesson_progress disable trigger few_pieces");
+      await q("update lesson_progress set watched = $3 where user_id = $1 and lesson_id = $2", [b, l.id, broken(5000)]);
+      await q("alter table lesson_progress enable trigger few_pieces");
+      expect(await lesson("{[0,1)}")).toMatchObject({ pieces: 200, whole: true });
+
+      const [book] = await q<{ id: number }>("update resources set page_count = 20000 where id = (select id from resources where kind = 'book' order by id limit 1) returning id");
+      const [pages] = await q<Row>(`select ${row} from (select read_pages w from save_book_progress($1, $2, 1, $3)) p`, [b, book.id, broken(5000, 1)]);
+      expect(pages).toMatchObject({ pieces: 200, whole: true });
+      await q("update resources set page_count = null where id = $1", [book.id]);
+      await q("delete from lesson_progress where user_id = $1", [b]);
+      await q("delete from book_progress where user_id = $1", [b]);
+    });
+  });
 });
 
 describe("the removed assistant", () => {
