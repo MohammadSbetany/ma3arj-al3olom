@@ -58,6 +58,10 @@ describe("home", () => {
   it("lists the sciences, and marks what is coming soon", async () => {
     const h = await html(Home());
     expect(h).toContain('href="/science/nahw"');
+    // the owner's advice comes before everything else
+    expect(h.indexOf(m.home.readFirst)).toBeGreaterThan(0);
+    expect(h.indexOf(m.home.readFirst)).toBeLessThan(h.indexOf("<h1"));
+    expect(h).toContain('href="/kitab"');
     expect(h).not.toContain(m.home.soon);
     await school(false);
     expect(await html(Home())).toContain(m.home.soon);

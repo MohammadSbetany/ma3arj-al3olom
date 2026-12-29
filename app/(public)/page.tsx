@@ -1,3 +1,4 @@
+import { BookOpen } from "lucide-react";
 import Link from "@/components/link";
 import { AuthorIntro } from "@/components/author-text";
 import { ContinueCard } from "@/components/continue-card";
@@ -18,6 +19,10 @@ export default async function Home() {
   if (!roots.length) return <p className="wrap py-16">{m.home.empty}</p>;
   return (
     <div className="wrap">
+      <p className="mt-5 flex items-start gap-3 rounded-lg bg-saffron-wash px-4 py-3">
+        <BookOpen className="mt-1 size-5 shrink-0 text-saffron-ink" aria-hidden="true" />
+        <span>{m.home.readFirst} <Link href="/kitab" className="font-medium text-blue underline underline-offset-4">{m.home.readFirstBook}</Link>.</span>
+      </p>
       <div className="grid items-center gap-x-12 gap-y-6 py-8 md:grid-cols-[1fr_22rem] md:py-12">
         <div>
           <h1 className="text-2xl font-bold sm:text-[2rem]">{m.app.tagline}</h1>
