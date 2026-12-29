@@ -22,9 +22,22 @@ export const SOURCES = ["supabase/seed.sql", "app/(public)/kitab/page.tsx"];
 export const USER_AGENT = "Mozilla/5.0 (compatible; link-checker/1.0)";
 export const DEFAULTS = { perHost: 2, pauseMs: 1000, timeoutMs: 20_000, giveUpAfter: 5, firstBytes: 1024 };
 
+/**
+ * @typedef {{ url: string, kind: string, where: string[] }} Target one address, and the titles (slugs) that use it
+ * @typedef {{ status?: number, error?: string, challenge?: boolean, retryAfter?: string | null }} Answer
+ * @typedef {{ verdict: "ok" | "dead" | "unchecked", reason: string }} Verdict
+ * @typedef {Target & Verdict & { asked: number, limited: boolean }} Result
+ * @typedef {{ url: string, where: string[], reason?: string }} Bad something that is not an address or a video id at all
+ * @typedef {{ fetch?: Function, wait?: (ms: number) => Promise<void>, pauseMs?: number, timeoutMs?: number, perHost?: number, giveUpAfter?: number, firstBytes?: number, onResult?: (r: Result) => void }} Options
+ */
+
 /* ---------- what to check ---------- */
 
-/** Every resource of the seed: its outside links and its YouTube lessons. */
+/**
+ * Every resource of the seed: its outside links and its YouTube lessons.
+ * @param {string} sql
+ * @returns {{ slug: string, title: string, links: string[], lessons: string[] }[]}
+ */
 export function readSeed(sql) {
   const resources = [];
   for (const line of sql.split("\n")) {
@@ -49,6 +62,9 @@ export const oembed = (id) => `https://www.youtube.com/oembed?format=json&url=${
 /**
  * The list of checks: each address once, with the titles that use it.
  * `youtube`: "format" asks YouTube nothing; "first" asks about the first lesson of each series; "all" about every lesson.
+ * @param {{ slug: string, title: string, links: string[], lessons: string[] }[]} resources
+ * @param {{ youtube?: string, extra?: string[] }} [options]
+ * @returns {{ targets: Target[], badIds: Bad[], malformed: Bad[] }}
  */
 export function plan(resources, { youtube = "first", extra = [] } = {}) {
   const byUrl = new Map();
@@ -82,7 +98,12 @@ export function wellFormed(url) {
   }
 }
 
-/** The same choice at every run, spread over the sites, so that a trial does not ask one site twenty times. */
+/**
+ * The same choice at every run, spread over the sites, so that a trial does not ask one site twenty times.
+ * @param {Target[]} targets
+ * @param {number} limit
+ * @returns {Target[]}
+ */
 export function pick(targets, limit, seed = 20261230) {
   if (!limit || limit >= targets.length) return targets;
   let s = seed;
@@ -129,6 +150,8 @@ export function isChallenge(status, headers) {
  *  - "dead": the site says it is gone (404, 410), or the site's name does not exist;
  *  - "unchecked": anything that says nothing about the link itself: refused, limited, challenged, a server in
  *    trouble, a timeout. These are never called dead.
+ * @param {Answer} answer
+ * @returns {Verdict}
  */
 export function classify(answer) {
   if (answer.error) {
@@ -146,7 +169,11 @@ export function classify(answer) {
   return { verdict: "unchecked", reason: `unexpected answer (${status})` };
 }
 
-/** Whether a second, different request is worth it. Never after a challenge or a request to slow down. */
+/**
+ * Whether a second, different request is worth it. Never after a challenge or a request to slow down.
+ * @param {Answer} first
+ * @returns {"get" | "same" | null}
+ */
 export function secondTry(first) {
   if (first.challenge || first.status === 429) return null;
   if (first.error) return first.error === "certificate" ? null : "same";
@@ -173,6 +200,9 @@ async function ask(url, method, o) {
 /**
  * What two tries say together. The second one decides, with one exception: a site's name that was found on one try
  * and missing on the other is not called dead.
+ * @param {Answer} first
+ * @param {Answer | null} second
+ * @returns {Verdict}
  */
 export function settle(first, second) {
   if (!second) return classify(first);
@@ -180,7 +210,12 @@ export function settle(first, second) {
   return classify(second);
 }
 
-/** One link: HEAD (oEmbed answers GET only), then at most one more request. */
+/**
+ * One link: HEAD (oEmbed answers GET only), then at most one more request.
+ * @param {Target} target
+ * @param {Options} [options]
+ * @returns {Promise<Result>}
+ */
 export async function checkOne(target, options = {}) {
   const o = { ...DEFAULTS, fetch: globalThis.fetch, wait: (ms) => new Promise((ok) => setTimeout(ok, ms)), ...options };
   const small = target.kind === "youtube";
@@ -198,6 +233,9 @@ export async function checkOne(target, options = {}) {
 /**
  * Every link, at most `perHost` at a time to one site with a pause after each. A site that challenges or limits
  * `giveUpAfter` times is not asked again in this run: the rest of its links are reported as "could not check".
+ * @param {Target[]} targets
+ * @param {Options} [options]
+ * @returns {Promise<Result[]>}
  */
 export async function checkAll(targets, options = {}) {
   const o = { ...DEFAULTS, fetch: globalThis.fetch, wait: (ms) => new Promise((ok) => setTimeout(ok, ms)), onResult: () => {}, ...options };
@@ -229,6 +267,10 @@ export async function checkAll(targets, options = {}) {
 
 /* ---------- the report ---------- */
 
+/**
+ * @param {(Target & Verdict)[]} results
+ * @param {{ badIds?: Bad[], malformed?: Bad[] }} [bad]
+ */
 export function summarise(results, { badIds = [], malformed = [] } = {}) {
   const of = (v) => results.filter((r) => r.verdict === v);
   const dead = [...of("dead"), ...malformed.map((x) => ({ ...x, reason: "not a web address" })), ...badIds.map((x) => ({ ...x, reason: "not a YouTube video id" }))];

@@ -227,7 +227,8 @@ describe("asking one link", () => {
   });
 
   it("a limit or a robot check is taken as the answer: no second request, no other name, no way around", async () => {
-    for (const answer of [429, { status: 403, headers: { "cf-mitigated": "challenge" } }, { status: 503, headers: { server: "cloudflare" } }]) {
+    const refusals: Answer[] = [429, { status: 403, headers: { "cf-mitigated": "challenge" } }, { status: 503, headers: { server: "cloudflare" } }];
+    for (const answer of refusals) {
       const s = site(answer, 200);
       expect(await check(s)).toMatchObject({ verdict: "unchecked", asked: 1, limited: true });
       expect(s.asked).toHaveLength(1);
@@ -312,11 +313,11 @@ describe("asking all of them", () => {
 
 describe("the report", () => {
   const results = [
-    { ...link("https://a.test/ok.pdf"), verdict: "ok", reason: "200" },
-    { ...link("https://a.test/gone.pdf"), verdict: "dead", reason: "404" },
-    { ...link("https://b.test/shut.pdf"), verdict: "unchecked", reason: "refused (403)" },
-    { ...link("https://c.test/slow.pdf"), verdict: "unchecked", reason: "no answer in time" },
-    { ...link("https://c.test/slow2.pdf"), verdict: "unchecked", reason: "no answer in time" },
+    { ...link("https://a.test/ok.pdf"), verdict: "ok" as const, reason: "200" },
+    { ...link("https://a.test/gone.pdf"), verdict: "dead" as const, reason: "404" },
+    { ...link("https://b.test/shut.pdf"), verdict: "unchecked" as const, reason: "refused (403)" },
+    { ...link("https://c.test/slow.pdf"), verdict: "unchecked" as const, reason: "no answer in time" },
+    { ...link("https://c.test/slow2.pdf"), verdict: "unchecked" as const, reason: "no answer in time" },
   ];
 
   it("fails for a dead link only", () => {
