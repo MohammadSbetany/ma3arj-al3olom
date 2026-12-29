@@ -9,6 +9,8 @@ const env = {
   // the second owner belongs to tests/e2e/function.spec.ts, so that the first one's first login stays with learn.spec.ts
   ADMIN_EMAILS: "malik@gmail.com,sahib@gmail.com",
   NEXT_PUBLIC_SUPABASE_URL: "", NEXT_PUBLIC_SUPABASE_ANON_KEY: "", DATABASE_URL: "",
+  // each test visitor gives an address of its own (tests/e2e/helpers.ts), so that their limits stay apart
+  TRUST_FORWARDED: "1",
 };
 Object.assign(process.env, env);
 

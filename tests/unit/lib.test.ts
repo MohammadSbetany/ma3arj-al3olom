@@ -163,9 +163,8 @@ describe("requests", () => {
 
   it("a write is accepted from this site's own pages only", () => {
     expect(sameOrigin(req({ host: "app.test", origin: "http://app.test" }))).toBe(true);
-    // behind the host's proxy the visitor's address is the forwarded one
-    expect(sameOrigin(req({ host: "inner:3000", "x-forwarded-host": "app.test", origin: "https://app.test" }))).toBe(true);
-    expect(sameOrigin(req({ host: "inner:3000", "x-forwarded-host": "app.test", origin: "http://inner:3000" }))).toBe(false);
+    // off the real host a proxy's headers are not believed (tests/unit/http.test.ts has both cases)
+    expect(sameOrigin(req({ host: "inner:3000", "x-forwarded-host": "app.test", origin: "https://app.test" }))).toBe(false);
     for (const origin of ["https://evil.example", "https://app.test.evil.example", "https://evil.example/app.test", "http://app.test:8080", "null", "not an address"])
       expect(sameOrigin(req({ host: "app.test", origin })), origin).toBe(false);
     // no Origin at all: only the browser's own word that the page belongs to the site
@@ -174,16 +173,16 @@ describe("requests", () => {
     for (const site of ["same-site", "cross-site", "none"]) expect(sameOrigin(req({ host: "app.test", "sec-fetch-site": site })), site).toBe(false);
   });
 
-  it("knows the address the visitor sees, also behind a proxy", () => {
+  it("knows the address the visitor sees", () => {
     expect(siteOrigin(req({ host: "app.test" }))).toBe("http://app.test");
     expect(siteOrigin(req({ host: "localhost:3000" }, "http://localhost:3000/x"))).toBe("http://localhost:3000");
-    expect(siteOrigin(req({ host: "inner:3000", "x-forwarded-host": "app.test", "x-forwarded-proto": "https" }))).toBe("https://app.test");
+    expect(siteOrigin(req({ host: "inner:3000", "x-forwarded-host": "app.test", "x-forwarded-proto": "https" }))).toBe("http://inner:3000");
     expect(siteOrigin(req({}, "https://app.test/auth/google?next=/a"))).toBe("https://app.test");
   });
 
-  it("takes the first address of a forwarded list for its limits, and has a name for a visitor without one", async () => {
+  it("has one name for every visitor where no proxy tells their addresses apart", async () => {
     request.headers = new Headers({ "x-forwarded-for": " 203.0.113.9 , 10.0.0.1" });
-    expect(await clientIp()).toBe("203.0.113.9");
+    expect(await clientIp()).toBe("local");
     request.headers = new Headers();
     expect(await clientIp()).toBe("local");
     request.headers = new Headers({ "x-forwarded-for": "" });
