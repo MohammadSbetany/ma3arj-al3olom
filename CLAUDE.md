@@ -50,5 +50,5 @@ Full spec: BUILD_GUIDE.md. Read the relevant section before starting a task.
 - What is done and what waits for the owner: STATUS.md.
 
 ## Commands
-pnpm dev | pnpm typecheck | pnpm lint | pnpm test | pnpm test:coverage | pnpm build && pnpm e2e | pnpm db:reset
+pnpm dev | pnpm typecheck | pnpm lint | pnpm test | pnpm test:coverage | pnpm build && pnpm e2e | pnpm db:reset | pnpm links
 cd pipeline && uv run pipeline validate|seed|import|youtube|faqieh|asr|books|chunk

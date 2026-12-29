@@ -28,7 +28,7 @@ export function ScienceBoard({ science, signedIn, initial, selected }: { science
     <div className="wrap py-6 md:py-10">
       <header className="flex flex-wrap items-end gap-x-8 gap-y-4">
         <div className="min-w-0 flex-1 basis-72">
-          {science.field && <Link href={`/#${science.field.slug}`} className="inline-flex min-h-8 items-center text-sm text-soft hover:text-blue">{science.field.title}</Link>}
+          {science.field && <Link href={`/#${science.field.slug}`} className="-my-1.5 inline-flex min-h-11 items-center text-sm text-soft hover:text-blue">{science.field.title}</Link>}
           <h1 className="text-2xl font-bold sm:text-3xl">{science.title}</h1>
           <p className="mt-1 text-soft">{count(main.length, "stage")}{started && total !== null ? `، ${fmt(m.home.percent, { n: pct(total)! })}` : ""}</p>
           {science.summary && <p className="mt-3 max-w-[65ch]">{science.summary}</p>}

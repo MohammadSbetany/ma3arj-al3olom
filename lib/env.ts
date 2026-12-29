@@ -14,9 +14,10 @@ export const isLocalMode = !hasSupabase && !hasRemoteDb && !onPublicHost;
 
 /**
  * Whether the x-forwarded-* headers are read. Vercel writes them itself, over whatever a visitor sent. Anywhere else nothing stands
- * in front of this server, so a visitor could write them: there the request's own address is used.
+ * in front of this server, so a visitor could write them: there the request's own address is used. Whoever runs the server behind
+ * a proxy of their own that writes these headers says so with TRUST_FORWARDED=1; the browser tests do, to be many visitors.
  */
-export const trustForwarded = onPublicHost;
+export const trustForwarded = onPublicHost || process.env.TRUST_FORWARDED === "1";
 
 /** Google login. With these keys Google returns to this site, and its login page names this site; without them it goes through Supabase. */
 export const google = {

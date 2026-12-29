@@ -11,6 +11,7 @@
     "test": "vitest run",
     "test:coverage": "vitest run --coverage",
     "e2e": "playwright test",
+    "links": "node scripts/check-links.mjs",
     "seed": "cd pipeline && uv run pipeline seed",
     "db:reset": "node scripts/reset-local.mjs"
   },
