@@ -8,7 +8,7 @@ The order, the choice of books and the author's notes come from the book «مع�
 
 ## What is in it
 
-- 75 sciences in 8 fields, 195 stages, 1,331 books and series, and 5,685 lessons. 46 titles have no link yet and are shown as titles only.
+- 75 sciences in 8 fields, 195 stages, 1,331 books and series, and 5,685 lessons. 45 titles have no link yet and are shown as titles only.
 - The author's own text for every stage, numbered steps, and choices where the book gives alternatives.
 - YouTube lessons play inside the app, except a few whose owners do not allow it. Books and sound lessons open from their own sites, and the app keeps no copy of them.
 - Search in sciences, books and lessons, with or without diacritics.
