@@ -16,9 +16,9 @@ export const isLocalMode = !hasSupabase && !hasRemoteDb && !onPublicHost;
 export const google = {
   id: process.env.GOOGLE_CLIENT_ID || "",
   secret: process.env.GOOGLE_CLIENT_SECRET || "",
-  // only the browser tests change these addresses
-  authUrl: process.env.GOOGLE_AUTH_URL || "https://accounts.google.com/o/oauth2/v2/auth",
-  tokenUrl: process.env.GOOGLE_TOKEN_URL || "https://oauth2.googleapis.com/token",
+  // only the browser tests change these addresses, and never on the real site
+  authUrl: (!onPublicHost && process.env.GOOGLE_AUTH_URL) || "https://accounts.google.com/o/oauth2/v2/auth",
+  tokenUrl: (!onPublicHost && process.env.GOOGLE_TOKEN_URL) || "https://oauth2.googleapis.com/token",
 };
 export const hasGoogle = Boolean(google.id && google.secret);
 export const canLogin = hasSupabase || (isLocalMode && hasGoogle);

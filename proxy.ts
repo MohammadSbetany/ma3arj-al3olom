@@ -14,7 +14,8 @@ export async function proxy(req: NextRequest) {
     "style-src 'self' 'unsafe-inline'",
     "img-src 'self' data: https://i.ytimg.com",
     "font-src 'self'",
-    `connect-src 'self'${supabaseUrl ? ` ${supabaseUrl}` : ""}${umamiId && " https://gateway.umami.is"}${dev ? " ws:" : ""}`,
+    // the browser never talks to Supabase: only this server does
+    `connect-src 'self'${umamiId && " https://gateway.umami.is"}${dev ? " ws:" : ""}`,
     // the official YouTube player, and the Internet Archive's official book reader
     "frame-src https://www.youtube-nocookie.com https://www.youtube.com https://archive.org",
     "worker-src 'self' blob:",

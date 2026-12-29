@@ -194,7 +194,8 @@ describe("the security policy on every response", () => {
     const wait = visit();
     const res = await wait;
     const csp = res.headers.get("content-security-policy")!;
-    expect(csp).toContain("connect-src 'self' https://x.supabase.co");
+    expect(csp).toContain("connect-src 'self';");
+    expect(csp).not.toContain("supabase");
     expect(csp).toContain("frame-ancestors 'none'");
     expect(csp).toMatch(/script-src 'self' 'nonce-[^']+' 'strict-dynamic'/);
     expect(jar.getAll()).toEqual([{ name: "a", value: "1" }]);
@@ -234,6 +235,14 @@ describe("the security policy on every response", () => {
 });
 
 describe("configuration", () => {
+  it("lets a test stand in for Google, but never on the real site", async () => {
+    vi.stubEnv("GOOGLE_AUTH_URL", "http://127.0.0.1:1/auth");
+    vi.stubEnv("GOOGLE_TOKEN_URL", "http://127.0.0.1:1/token");
+    expect((await import("@/lib/env")).google).toMatchObject({ authUrl: "http://127.0.0.1:1/auth", tokenUrl: "http://127.0.0.1:1/token" });
+    vi.stubEnv("VERCEL", "1");
+    vi.resetModules();
+    expect((await import("@/lib/env")).google).toMatchObject({ authUrl: "https://accounts.google.com/o/oauth2/v2/auth", tokenUrl: "https://oauth2.googleapis.com/token" });
+  });
   it("refuses half a configuration, and local mode on a public host", async () => {
     vi.stubEnv("DATABASE_URL", "");
     expect((await import("@/lib/env")).assertConfigured).toThrow(/Incomplete/);
