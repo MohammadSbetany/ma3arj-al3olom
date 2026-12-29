@@ -26,6 +26,12 @@ export const canLogin = hasSupabase || (isLocalMode && hasGoogle);
 /** Umami's number for this site: public, and used on the real site only, so that tests and trials are not counted. */
 export const umamiId = process.env.VERCEL_ENV === "production" ? "a20517b0-ea71-403e-9d46-49204c7c1365" : "";
 
+/**
+ * Added to the Supabase session cookies. Only the server reads them, so no script in a page may: a script that got into a page could
+ * otherwise take the learner's session away. They travel over https alone, except on a developer's own http://localhost.
+ */
+export const sessionCookie = (proto: string | null) => ({ httpOnly: true, secure: onPublicHost || Boolean(proto?.startsWith("https")) });
+
 /** The local session. Renewed at every visit, so a device stays logged in; browsers allow 400 days at most. */
 export const LOCAL_COOKIE = "maarij_local_user";
 export const localCookie = { httpOnly: true, sameSite: "lax", path: "/", maxAge: 60 * 60 * 24 * 400 } as const;

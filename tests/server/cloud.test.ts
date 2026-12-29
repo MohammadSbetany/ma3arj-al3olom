@@ -159,12 +159,21 @@ describe("signing in with Supabase", () => {
     await expect(deleteAccount(form({ confirm: m.account.deleteWord }))).rejects.toThrow("REDIRECT /");
     expect(auth.admin.deleteUser).toHaveBeenLastCalledWith(ID);
   });
-  it("reads and writes the session cookies", async () => {
+  it("reads and writes the session cookies, which no script in a page can read", async () => {
     const { supabaseServer } = await import("@/lib/supabase");
+    const set = vi.spyOn(request.cookies, "set");
     await supabaseServer();
-    jar.setAll([{ name: "s", value: "1", options: {} }]);
+    // what @supabase/ssr itself asks for
+    const options = { path: "/", sameSite: "lax", httpOnly: false, maxAge: 34_560_000 };
+    jar.setAll([{ name: "s", value: "1", options }]);
     expect(jar.getAll()).toEqual([{ name: "s", value: "1" }]);
-    const set = vi.spyOn(request.cookies, "set").mockImplementation(() => { throw new Error("read only"); });
+    expect(set).toHaveBeenLastCalledWith("s", "1", { ...options, httpOnly: true, secure: true });
+    // a developer's own computer has no https
+    request.headers.set("x-forwarded-proto", "http");
+    await supabaseServer();
+    jar.setAll([{ name: "s", value: "1", options }]);
+    expect(set).toHaveBeenLastCalledWith("s", "1", { ...options, httpOnly: true, secure: false });
+    set.mockImplementation(() => { throw new Error("read only"); });
     expect(() => jar.setAll([{ name: "s", value: "2", options: {} }])).not.toThrow();
     set.mockRestore();
   });
@@ -180,11 +189,18 @@ describe("the security policy on every response", () => {
     expect(csp).toContain("frame-ancestors 'none'");
     expect(csp).toMatch(/script-src 'self' 'nonce-[^']+' 'strict-dynamic'/);
     expect(jar.getAll()).toEqual([{ name: "a", value: "1" }]);
-    auth.getClaims.mockImplementationOnce(async () => {
-      jar.setAll([{ name: "s", value: "2", options: { path: "/" } }]);
+    const renewed = () => auth.getClaims.mockImplementationOnce(async () => {
+      jar.setAll([{ name: "s", value: "2", options: { path: "/", httpOnly: false } }]);
       return { data: null };
     });
-    expect((await visit()).cookies.get("s")?.value).toBe("2");
+    renewed();
+    // the renewed session is hidden from the page's scripts, and sent over https only
+    expect((await visit()).cookies.get("s")).toMatchObject({ value: "2", path: "/", httpOnly: true, secure: true });
+    renewed();
+    const { proxy } = await import("@/proxy");
+    expect((await proxy(new NextRequest("http://localhost:3000/"))).cookies.get("s")).toMatchObject({ httpOnly: true, secure: false });
+    renewed();
+    expect((await proxy(new NextRequest("http://10.0.0.1:3000/", { headers: { "x-forwarded-proto": "https" } }))).cookies.get("s")).toMatchObject({ httpOnly: true, secure: true });
   });
   it("uses a new nonce each time, and no Supabase locally", async () => {
     vi.stubEnv("NEXT_PUBLIC_SUPABASE_URL", "");
