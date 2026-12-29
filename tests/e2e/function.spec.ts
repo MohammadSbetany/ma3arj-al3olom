@@ -395,6 +395,16 @@ test.describe("a learner's work", () => {
     await expect(page.locator("main header")).toContainText(percent);
   });
 
+  test("a title marked on a science's page shows as progress on the home page", async ({ page }, info) => {
+    test.fixme(!process.env.SHOW_KNOWN, "possible defect: marking a title on a science's page does not put that science among the learner's own (components/science-board.tsx:38 enrols only from the start button), so the home page shows no progress for it");
+    await login(page, mail("معلّم عنوان", info), "معلّم عنوان");
+    await page.goto(`/science/${SLUG.scienceWithBareTitle}?stage=1`);
+    await save(page, bareMark(page));
+    await expect(page.locator("main header")).toContainText(percent);
+    await page.goto("/");
+    await expect(page.locator(`main a[href="/science/${SLUG.scienceWithBareTitle}"]`)).toContainText(percent);
+  });
+
   test("what a guest marked and chose moves into the account at the first login, and leaves the browser", async ({ page, browser }, info) => {
     const email = mail("ضيف صار متعلمًا", info);
     await page.goto(`/science/${SLUG.scienceWithBareTitle}?stage=1`);

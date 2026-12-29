@@ -89,7 +89,7 @@ for (const kind of KINDS) {
 
 test("the link above a title, up to its stage or field, is tall enough to tap", async ({ page, hasTouch }) => {
   test.skip(!hasTouch, "a size for fingers");
-  test.fixme(true, "defect: this link is 32px tall (min-h-8 in components/book-view.tsx:26, lesson-view.tsx:85, science-board.tsx:31); everything else to tap is 44px");
+  test.fixme(!process.env.SHOW_KNOWN, "defect: this link is 32px tall (min-h-8 in components/book-view.tsx:26, lesson-view.tsx:86, science-board.tsx:31); everything else to tap is 44px");
   for (const path of [`/science/${SLUG.science}`, `/learn/book/${SLUG.volumes}`, await lessonPath(page.request)]) {
     await page.goto(path);
     const box = await page.locator(UP).first().boundingBox();

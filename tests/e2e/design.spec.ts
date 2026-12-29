@@ -293,6 +293,17 @@ test.describe("the owner's rules that show in a page", () => {
     await expect(stage.locator("summary")).toHaveText(m.science.authorNote);
   });
 
+  test("the pages the owner removed answer «not found» in Arabic, with a way home", async ({ page }) => {
+    for (const path of ["/dashboard", "/admin", "/sources", "/terms", "/notes", "/assistant"]) {
+      const answer = await page.goto(path);
+      expect(answer?.status(), path).toBe(404);
+      await expect(page.getByRole("heading", { level: 1 })).toHaveText(m.common.notFound);
+      await expect(page.locator("main").getByRole("link", { name: m.common.backHome })).toHaveAttribute("href", "/");
+    }
+    // nothing in the frame of a page leads to them
+    await expect(page.locator('a[href^="/dashboard"], a[href^="/admin"], a[href^="/sources"], a[href^="/terms"], a[href^="/notes"], a[href^="/assistant"]')).toHaveCount(0);
+  });
+
   test("the privacy page carries no address to write to, and is reached from the footer of any page", async ({ page }) => {
     await page.goto(`/learn/book/${SLUG.volumes}`);
     await page.locator("footer").getByRole("link", { name: m.footer.privacy, exact: true }).click();
