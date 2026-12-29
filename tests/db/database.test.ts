@@ -182,6 +182,48 @@ describe("progress", () => {
     expect(r).toMatchObject({ position_s: 50, watched: "{[0,91)}" });
     expect(r.completed_at).not.toBeNull();
   });
+  it("closes the narrowest gaps when there are too many pieces, and leaves the rest as it is", async () => {
+    await service(db, async (q) => {
+      const few = async (m: string, max: number) => (await q<{ m: string }>("select few_pieces($1::int4multirange, $2)::text m", [m, max]))[0].m;
+      const four = "{[0,10),[12,20),[100,110),[111,120)}";
+      expect(await few(four, 200)).toBe(four);
+      expect(await few(four, 4)).toBe(four);
+      expect(await few(four, 3)).toBe("{[0,10),[12,20),[100,120)}");
+      expect(await few(four, 2)).toBe("{[0,20),[100,120)}");
+      expect(await few(four, 1)).toBe("{[0,120)}");
+      expect(await few("{}", 200)).toBe("{}");
+    });
+  });
+  it("keeps a row in at most 200 pieces however it is written, and never loses a second or a page", async () => {
+    // what the attack sent: thousands of stretches that never touch
+    const broken = (n: number, from = 0) => `{${Array.from({ length: n }, (_, i) => `[${from + 2 * i},${from + 2 * i + 1})`).join(",")}}`;
+    type Row = { pieces: number; whole: boolean; bytes: number };
+    const row = `(select count(*)::int from unnest(p.w)) pieces, p.w @> $3::int4multirange whole, pg_column_size(p.w) bytes`;
+    await service(db, async (q) => {
+      const [l] = await q<{ id: number }>("select id from lessons where duration_s is null order by id desc limit 1");
+      const lesson = async (m: string) => (await q<Row>(`select ${row} from (select watched w from save_lesson_progress($1, $2, 0, $3, false)) p`, [b, l.id, m]))[0];
+      const first = await lesson(broken(5000));
+      expect(first).toMatchObject({ pieces: 200, whole: true });
+      expect(first.bytes).toBeLessThan(4000);
+      // again with other stretches, as two devices would
+      expect(await lesson(broken(5000, 20_001))).toMatchObject({ pieces: 200, whole: true });
+      // taking back a mark goes around the function
+      expect(await q(`update lesson_progress set watched = watched * $3::int4multirange where user_id = $1 and lesson_id = $2
+        returning (select count(*)::int from unnest(watched)) pieces`, [b, l.id, broken(5000, 1)])).toEqual([{ pieces: 200 }]);
+      // a row that was too long before this rule is put right at its next save
+      await q("alter table lesson_progress disable trigger few_pieces");
+      await q("update lesson_progress set watched = $3 where user_id = $1 and lesson_id = $2", [b, l.id, broken(5000)]);
+      await q("alter table lesson_progress enable trigger few_pieces");
+      expect(await lesson("{[0,1)}")).toMatchObject({ pieces: 200, whole: true });
+
+      const [book] = await q<{ id: number }>("update resources set page_count = 20000 where id = (select id from resources where kind = 'book' order by id limit 1) returning id");
+      const [pages] = await q<Row>(`select ${row} from (select read_pages w from save_book_progress($1, $2, 1, $3)) p`, [b, book.id, broken(5000, 1)]);
+      expect(pages).toMatchObject({ pieces: 200, whole: true });
+      await q("update resources set page_count = null where id = $1", [book.id]);
+      await q("delete from lesson_progress where user_id = $1", [b]);
+      await q("delete from book_progress where user_id = $1", [b]);
+    });
+  });
 });
 
 describe("the removed assistant", () => {
@@ -205,6 +247,31 @@ describe("text search", () => {
       expect(await q("select * from search_text('مدرسه')")).toHaveLength(1);
       await q("delete from chunks");
       await q("update resources set rights = 'unknown' where id = $1", [x.id]);
+    });
+  });
+  it("shows a book's text only where the reader would, and a lesson's only where its transcript is shown", async () => {
+    await service(db, async (q) => {
+      const [book] = await q<{ id: number }>("select id from resources where status = 'published' and madhhab is null and kind = 'book' order by id limit 1");
+      const [l] = await q<{ id: number; resource_id: number; rights: string }>(
+        "select l.id, l.resource_id, r.rights from lessons l join resources r on r.id = l.resource_id where r.status = 'published' and r.madhhab is null and l.available order by l.id limit 1");
+      await q("insert into chunks (resource_id, seq_from, content, content_hash) values ($1, 1, 'نص كتاب تجريبي', 'b')", [book.id]);
+      await q("insert into chunks (resource_id, lesson_id, start_s, end_s, content, content_hash) values ($1, $2, 0, 9, 'نص درس تجريبي', 'l')", [l.resource_id, l.id]);
+      const found = async () => (await q<{ lesson: boolean }>("select c.lesson_id is not null lesson from search_text('تجريبي') x join chunks c on c.id = x.chunk_id order by 1")).map((x) => (x.lesson ? "lesson" : "book"));
+      const rights = (id: number, to: string) => q("update resources set rights = $2::rights_status where id = $1", [id, to]);
+      // every video comes with this right: it is played from YouTube, and its transcript is shown beside it
+      await rights(l.resource_id, "embed_only");
+      // a book that may only be shown in the Internet Archive's own reader keeps its text out of the search
+      for (const [to, seen] of [["embed_only", ["lesson"]], ["link_only", ["lesson"]], ["unknown", ["lesson"]], ["permission_granted", ["book", "lesson"]]] as const) {
+        await rights(book.id, to);
+        expect(await found(), to).toEqual(seen);
+      }
+      await rights(book.id, "unknown");
+      for (const [to, seen] of [["link_only", []], ["unknown", []], ["licensed", ["lesson"]]] as const) {
+        await rights(l.resource_id, to);
+        expect(await found(), to).toEqual(seen);
+      }
+      await rights(l.resource_id, l.rights);
+      await q("delete from chunks");
     });
   });
   it("keeps the levelled spelling of every name beside it", async () => {

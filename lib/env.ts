@@ -12,6 +12,12 @@ const onPublicHost = Boolean(process.env.VERCEL);
 
 export const isLocalMode = !hasSupabase && !hasRemoteDb && !onPublicHost;
 
+/**
+ * Whether the x-forwarded-* headers are read. Vercel writes them itself, over whatever a visitor sent. Anywhere else nothing stands
+ * in front of this server, so a visitor could write them: there the request's own address is used.
+ */
+export const trustForwarded = onPublicHost;
+
 /** Google login. With these keys Google returns to this site, and its login page names this site; without them it goes through Supabase. */
 export const google = {
   id: process.env.GOOGLE_CLIENT_ID || "",
@@ -28,9 +34,9 @@ export const umamiId = process.env.VERCEL_ENV === "production" ? "a20517b0-ea71-
 
 /**
  * Added to the Supabase session cookies. Only the server reads them, so no script in a page may: a script that got into a page could
- * otherwise take the learner's session away. They travel over https alone, except on a developer's own http://localhost.
+ * otherwise take the learner's session away. On the real site they travel over https alone; a developer's own computer has only http.
  */
-export const sessionCookie = (proto: string | null) => ({ httpOnly: true, secure: onPublicHost || Boolean(proto?.startsWith("https")) });
+export const sessionCookie = { httpOnly: true, secure: onPublicHost } as const;
 
 /** The local session. Renewed at every visit, so a device stays logged in; browsers allow 400 days at most. */
 export const LOCAL_COOKIE = "maarij_local_user";

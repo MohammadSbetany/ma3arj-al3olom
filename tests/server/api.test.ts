@@ -7,6 +7,7 @@ import { POST as progress } from "@/app/api/progress/route";
 import { POST as report } from "@/app/api/reports/route";
 import { asService } from "@/lib/db";
 import { searchAll } from "@/lib/search";
+import { union } from "@/lib/progress/ranges";
 import { loadProgress } from "@/lib/user-progress";
 import { BOOK, get, hostBook, LINKED, one, params, post, school, signIn, transcribedLesson, withDatabase } from "./helpers";
 
@@ -105,6 +106,42 @@ describe("saving progress", () => {
     const { id } = await lesson();
     await save({ type: "lesson", id, position: 1, watched: [], done: false, at: Date.now() + 1e9 });
     expect((await loadProgress(user)).lessons[id].at).toBeLessThanOrEqual(Date.now() + 1000);
+  });
+  it("refuses broken-up stretches by the thousand, and what it accepts stays small in the database", async () => {
+    await signIn("مفتت");
+    const lessons = await asService((q) => q<{ id: number }>("select l.id from lessons l join resources r on r.id = l.resource_id where r.status = 'published' and r.madhhab is null and l.available order by l.id limit 30"));
+    const broken = (n: number) => Array.from({ length: n }, (_, i) => [2 * i, 2 * i + 1]);
+    const each = (n: number, ids = lessons) => ids.map(({ id }) => ({ type: "lesson", id, position: 0, watched: broken(n), done: false, at: Date.now() }));
+    // the attack as it was sent: 30 lessons of 5,000 stretches each
+    expect((await save(...each(5000))).status).toBe(400);
+    expect((await save(...each(501).slice(0, 1))).status).toBe(400);
+    expect((await save({ type: "book", id: 1, last: 1, read: broken(501), at: 1 })).status).toBe(400);
+    // 30 × 501 is more than a minute allows
+    expect((await save(...each(500))).status).toBe(429);
+    const user = await signIn("مفتت آخر");
+    expect(await (await save(...each(500, lessons.slice(0, 20)))).json()).toEqual({ saved: 20 });
+    expect((await save(...each(500, lessons.slice(20, 25)))).status).toBe(429);
+    const kept = await one<{ n: number; pieces: number; bytes: number }>(
+      "select count(*)::int n, max((select count(*) from unnest(watched)))::int pieces, max(pg_column_size(watched))::int bytes from lesson_progress where user_id = $1", [user]);
+    expect(kept).toMatchObject({ n: 20, pieces: 200 });
+    expect(kept.bytes).toBeLessThan(4000);
+    expect(JSON.stringify((await loadProgress(user)).lessons).length).toBeLessThan(20 * 4000);
+  });
+  it("keeps a real watching session exactly as the browser has it", async () => {
+    const user = await signIn("مشاهد");
+    const { id } = await lesson();
+    // watched in stretches of five seconds, with a jump now and then, and each save carries everything so far
+    let watched: [number, number][] = [];
+    for (let t = 0, n = 0; n < 120; n++, t += n % 7 ? 5 : 95) {
+      watched = union(watched, [[t, t + 5]]);
+      if (n % 10 === 9) expect((await save({ type: "lesson", id, position: t + 5, watched, done: false, at: Date.now() })).status).toBe(200);
+    }
+    expect(watched.length).toBeGreaterThan(10);
+    expect((await loadProgress(user)).lessons[id]).toMatchObject({ watched, position: watched.at(-1)![1], done: false });
+    // another device adds its own, and nothing is lost or added
+    const other: [number, number][] = [[2, 9], [5000, 5100]];
+    await save({ type: "lesson", id, position: 1, watched: other, done: false, at: 1 });
+    expect((await loadProgress(user)).lessons[id].watched).toEqual(union(watched, other));
   });
   it("slows down a flood", async () => {
     await signIn("مستعجل");

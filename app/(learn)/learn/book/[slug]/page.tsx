@@ -6,7 +6,7 @@ import { getBook } from "@/lib/catalog";
 import { toId } from "@/lib/http";
 import { loadProgress } from "@/lib/user-progress";
 
-type Props = { params: Promise<{ slug: string }>; searchParams: Promise<{ p?: string; item?: string }> };
+type Props = { params: Promise<{ slug: string }>; searchParams: Promise<{ p?: string | string[]; item?: string | string[] }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const b = await getBook((await params).slug);
@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function Book({ params, searchParams }: Props) {
   const user = await getUser();
   const { p: at, item } = await searchParams;
-  const book = await getBook((await params).slug, toId(item ?? ""));
+  const book = await getBook((await params).slug, toId(typeof item === "string" ? item : ""));
   if (!book) notFound();
   const p = Number(at);
   const progress = await loadProgress(user?.id ?? null, book.context?.scienceId);

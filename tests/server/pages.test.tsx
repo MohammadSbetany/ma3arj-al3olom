@@ -196,10 +196,19 @@ describe("login and account", () => {
     for (const x of [m.login.off, m.login.failed, m.login.guest]) expect(h).toContain(x);
     expect(h).not.toContain("/auth/google");
     expect((await googleLogin(get("/auth/google"))).headers.get("location")).toBe("http://app.test/login?failed=1");
+    // ?next=/a&next=/b arrives as a list, and is read as no address at all
+    expect(await html(Login(query({ next: ["/account", "/about"], failed: ["1", "2"] })))).toContain(m.login.guest);
     await signIn("داخل");
     await expect(html(Login(query()))).rejects.toThrow(/^REDIRECT \/$/);
     await expect(html(Login(query({ next: "/account" })))).rejects.toThrow("REDIRECT /account");
     for (const next of ["/\t/evil.example", "/.//evil.example"]) await expect(html(Login(query({ next })))).rejects.toThrow(/^REDIRECT \/$/);
+    await expect(html(Login(query({ next: ["/account", "/about"] })))).rejects.toThrow(/^REDIRECT \/$/);
+  });
+  it("a search parameter given twice is read as missing or as its first value, never a server error", async () => {
+    const twice = ["2", "3"];
+    expect((await Lesson({ ...params({ id: String(lesson.id) }), ...query({ t: twice }) })).props.startAt).toBeNull();
+    expect((await Book({ ...params({ slug: LINKED }), ...query({ p: twice, item: twice }) })).props.openAt).toBeNull();
+    expect(await science("nahw", { stage: twice })).toContain("النحو");
   });
   it("asks a new learner for a name before anything else", async () => {
     const id = await signIn("جديد");
