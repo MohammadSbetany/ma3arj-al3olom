@@ -2,13 +2,17 @@ import "server-only";
 import { headers } from "next/headers";
 import { NextResponse } from "next/server";
 import type { ZodType } from "zod";
+import { trustForwarded } from "./env";
 
 export const bad = (status: number, code: string) => NextResponse.json({ error: code }, { status });
+
+/** A header that the host's proxy writes. Where there is no such proxy a visitor could write it, so it is not read (trustForwarded in lib/env.ts). */
+const forwarded = (h: Headers, name: "for" | "host" | "proto") => (trustForwarded ? h.get(`x-forwarded-${name}`)?.split(",")[0].trim() || null : null);
 
 /** Blocks writes started by another website. Browsers always send Origin on these requests. */
 export function sameOrigin(req: Request): boolean {
   const origin = req.headers.get("origin");
-  const host = req.headers.get("x-forwarded-host") ?? req.headers.get("host");
+  const host = forwarded(req.headers, "host") ?? req.headers.get("host");
   if (!origin) return req.headers.get("sec-fetch-site") === "same-origin";
   try {
     return new URL(origin).host === host;
@@ -42,8 +46,8 @@ export function redirectOnce(to: string | URL): NextResponse {
 /** The address the visitor sees, also behind a proxy. */
 export function siteOrigin(req: Request): string {
   const u = new URL(req.url);
-  const h = (k: string) => req.headers.get(k);
-  return `${h("x-forwarded-proto") ?? u.protocol.slice(0, -1)}://${h("x-forwarded-host") ?? h("host") ?? u.host}`;
+  const proto = forwarded(req.headers, "proto");
+  return `${proto === "http" || proto === "https" ? proto : u.protocol.slice(0, -1)}://${forwarded(req.headers, "host") ?? req.headers.get("host") ?? u.host}`;
 }
 
 /** Stops reading as soon as the body is too long, so a huge one never fills the server's memory. */
@@ -63,7 +67,8 @@ export async function readJson<T>(req: Request, schema: ZodType<T>, maxBytes = 2
   }
 }
 
-const buckets = new Map<string, { n: number; until: number }>();
+// kept beside the server's other memory (lib/cache.ts), where the tests can empty it
+const buckets = ((globalThis as unknown as { __maarijLimits?: Map<string, { n: number; until: number }> }).__maarijLimits ??= new Map());
 
 /** Fixed window per key, kept in this server's memory. Limits per address are high because a whole mosque or university can share one. */
 export function allow(key: string, limit: number, cost = 1, windowMs = 60_000): boolean {
@@ -77,9 +82,10 @@ export function allow(key: string, limit: number, cost = 1, windowMs = 60_000): 
   return (b.n += cost) <= limit;
 }
 
+/** The visitor's address as Vercel gives it. Anywhere else there is no address to believe, and everybody shares one limit. */
 export async function clientIp(): Promise<string> {
   const h = await headers();
-  return h.get("x-forwarded-for")?.split(",")[0].trim() || "local";
+  return forwarded(h, "for") ?? "local";
 }
 
 /** Text from a visitor without the zero byte, which Postgres refuses. */

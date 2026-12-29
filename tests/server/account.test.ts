@@ -50,6 +50,16 @@ describe("logging in with Google on this computer", () => {
     for (const next of ["/%09/evil.example", "/%2F%2Fevil.example", "/%5Cevil.example", "/account?to=//evil.example#//evil.example"])
       expect((await login({ next })).back, next).toBe(`http://app.test${next}`);
   });
+  it("takes the site's address from the request itself, not from headers that a visitor can write", async () => {
+    const forged = { "x-forwarded-host": "evil.example", "x-forwarded-proto": "https" };
+    const go = await start(get("/auth/google?next=/account", forged));
+    expect(new URL(place(go)).searchParams.get("redirect_uri")).toBe("http://app.test/auth/callback");
+    const sent = vi.fn<(url: string, init: { body: URLSearchParams }) => Promise<Response>>(async () => token(claims));
+    vi.stubGlobal("fetch", sent);
+    expect(place(await callback(get(`/auth/callback?code=c0de&state=${new URL(place(go)).searchParams.get("state")}`, forged)))).toBe("http://app.test/account");
+    expect(sent.mock.calls[0][1].body.get("redirect_uri")).toBe("http://app.test/auth/callback");
+    expect(place(await callback(get("/auth/callback", forged)))).toBe("http://app.test/login?failed=1");
+  });
   it("no answer of the two login addresses may be kept by a browser or by a cache on the way", async () => {
     const answers: Response[] = [];
     const go = await start(get("/auth/google?next=/account"));

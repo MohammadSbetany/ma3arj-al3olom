@@ -32,7 +32,6 @@ export async function proxy(req: NextRequest) {
 
   const key = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
   if (supabaseUrl && key) {
-    const safe = sessionCookie(req.headers.get("x-forwarded-proto") ?? req.nextUrl.protocol);
     const sb = createServerClient(supabaseUrl, key, {
       cookies: {
         getAll: () => req.cookies.getAll(),
@@ -40,7 +39,7 @@ export async function proxy(req: NextRequest) {
           list.forEach(({ name, value }) => req.cookies.set(name, value));
           headers.set("cookie", req.cookies.toString());
           res = NextResponse.next({ request: { headers } });
-          list.forEach(({ name, value, options }) => res.cookies.set(name, value, { ...options, ...safe }));
+          list.forEach(({ name, value, options }) => res.cookies.set(name, value, { ...options, ...sessionCookie }));
         },
       },
     });

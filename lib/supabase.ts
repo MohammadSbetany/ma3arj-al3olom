@@ -1,18 +1,17 @@
 import "server-only";
 import { createServerClient } from "@supabase/ssr";
 import { createClient } from "@supabase/supabase-js";
-import { cookies, headers } from "next/headers";
+import { cookies } from "next/headers";
 import { sessionCookie, supabaseAnonKey, supabaseUrl } from "./env";
 
 export async function supabaseServer() {
   const jar = await cookies();
-  const safe = sessionCookie((await headers()).get("x-forwarded-proto"));
   return createServerClient(supabaseUrl, supabaseAnonKey, {
     cookies: {
       getAll: () => jar.getAll(),
       setAll: (list) => {
         try {
-          list.forEach(({ name, value, options }) => jar.set(name, value, { ...options, ...safe }));
+          list.forEach(({ name, value, options }) => jar.set(name, value, { ...options, ...sessionCookie }));
         } catch {
           // Server Components cannot write cookies; proxy.ts refreshes the session instead.
         }

@@ -48,11 +48,7 @@ describe("a new report by mail", () => {
     expect(await send({ kind: "other", body: "بعدها" })).toBe(201);
     expect(sent).toHaveBeenCalledTimes(2);
     await signIn("صاحب حساب");
-    for (let n = 1; n <= 6; n++) {
-      // each from another address, as the limit of ten a minute is not what is tested here
-      request.headers.set("x-forwarded-for", `10.9.9.${n}`);
-      expect(await send({ kind: "other", body: `من حساب ${n}` })).toBe(201);
-    }
+    for (let n = 1; n <= 6; n++) expect(await send({ kind: "other", body: `من حساب ${n}` })).toBe(201);
     expect(sent).toHaveBeenCalledTimes(7);
     expect(mail(5).text).toContain(m.reports.mailClose);
     expect(mail(6).text).toBe(`${m.report.other}\n\nمن حساب 5\n\n${m.reports.mailLast}`);

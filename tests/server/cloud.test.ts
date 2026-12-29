@@ -173,19 +173,20 @@ describe("signing in with Supabase", () => {
     expect(auth.admin.deleteUser).toHaveBeenLastCalledWith(ID);
   });
   it("reads and writes the session cookies, which no script in a page can read", async () => {
-    const { supabaseServer } = await import("@/lib/supabase");
     const set = vi.spyOn(request.cookies, "set");
-    await supabaseServer();
     // what @supabase/ssr itself asks for
     const options = { path: "/", sameSite: "lax", httpOnly: false, maxAge: 34_560_000 };
+    // a developer's own computer has no https, whatever a header says
+    await (await import("@/lib/supabase")).supabaseServer();
+    jar.setAll([{ name: "s", value: "1", options }]);
+    expect(set).toHaveBeenLastCalledWith("s", "1", { ...options, httpOnly: true, secure: false });
+    vi.stubEnv("VERCEL", "1");
+    vi.resetModules();
+    const { supabaseServer } = await import("@/lib/supabase");
+    await supabaseServer();
     jar.setAll([{ name: "s", value: "1", options }]);
     expect(jar.getAll()).toEqual([{ name: "s", value: "1" }]);
     expect(set).toHaveBeenLastCalledWith("s", "1", { ...options, httpOnly: true, secure: true });
-    // a developer's own computer has no https
-    request.headers.set("x-forwarded-proto", "http");
-    await supabaseServer();
-    jar.setAll([{ name: "s", value: "1", options }]);
-    expect(set).toHaveBeenLastCalledWith("s", "1", { ...options, httpOnly: true, secure: false });
     set.mockImplementation(() => { throw new Error("read only"); });
     expect(() => jar.setAll([{ name: "s", value: "2", options: {} }])).not.toThrow();
     set.mockRestore();
@@ -208,13 +209,14 @@ describe("the security policy on every response", () => {
       return { data: null };
     });
     renewed();
-    // the renewed session is hidden from the page's scripts, and sent over https only
-    expect((await visit()).cookies.get("s")).toMatchObject({ value: "2", path: "/", httpOnly: true, secure: true });
-    renewed();
+    // the renewed session is hidden from the page's scripts; a developer's own computer has no https, whatever a header says
     const { proxy } = await import("@/proxy");
-    expect((await proxy(new NextRequest("http://localhost:3000/"))).cookies.get("s")).toMatchObject({ httpOnly: true, secure: false });
+    expect((await proxy(new NextRequest("http://localhost:3000/", { headers: { "x-forwarded-proto": "https" } }))).cookies.get("s")).toMatchObject({ value: "2", path: "/", httpOnly: true, secure: false });
+    // on the real site it is sent over https only
+    vi.stubEnv("VERCEL", "1");
+    vi.resetModules();
     renewed();
-    expect((await proxy(new NextRequest("http://10.0.0.1:3000/", { headers: { "x-forwarded-proto": "https" } }))).cookies.get("s")).toMatchObject({ httpOnly: true, secure: true });
+    expect((await visit()).cookies.get("s")).toMatchObject({ value: "2", path: "/", httpOnly: true, secure: true });
   });
   it("uses a new nonce each time, and no Supabase locally", async () => {
     vi.stubEnv("NEXT_PUBLIC_SUPABASE_URL", "");
@@ -246,6 +248,12 @@ describe("configuration", () => {
     vi.stubEnv("VERCEL", "1");
     vi.resetModules();
     expect((await import("@/lib/env")).google).toMatchObject({ authUrl: "https://accounts.google.com/o/oauth2/v2/auth", tokenUrl: "https://oauth2.googleapis.com/token" });
+  });
+  it("believes the headers of a proxy on Vercel alone", async () => {
+    expect((await import("@/lib/env")).trustForwarded).toBe(false);
+    vi.stubEnv("VERCEL", "1");
+    vi.resetModules();
+    expect((await import("@/lib/env")).trustForwarded).toBe(true);
   });
   it("refuses half a configuration, and local mode on a public host", async () => {
     vi.stubEnv("DATABASE_URL", "");
