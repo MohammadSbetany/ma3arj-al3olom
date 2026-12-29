@@ -66,4 +66,6 @@ it("every response refuses to be framed or guessed, and the cover stays in the b
   expect(h).toMatchObject({ "X-Frame-Options": "DENY", "X-Content-Type-Options": "nosniff", "Cross-Origin-Opener-Policy": "same-origin" });
   expect(h["Strict-Transport-Security"]).toContain("max-age=63072000");
   expect(files.source).toBe("/kitab.webp");
+  // a little above the longest body the app reads (2,000,000 bytes in app/api/progress/route.ts), far below Next's own 10 MB
+  expect(config.experimental?.proxyClientMaxBodySize).toBe(2_100_000);
 });
