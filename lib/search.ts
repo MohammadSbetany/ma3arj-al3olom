@@ -18,7 +18,7 @@ const hrefOf = (p: Passage) => (p.lessonId ? `/learn/lesson/${p.lessonId}?t=${Ma
 
 export function searchAll(text: string): Promise<Results> {
   const t = clean(text).trim().slice(0, 100);
-  return cached(`search:${t}`, () => find(t));
+  return cached(`search:${t}`, () => find(t), "searches");
 }
 
 async function find(t: string): Promise<Results> {
