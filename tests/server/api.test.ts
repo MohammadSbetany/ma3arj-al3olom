@@ -177,6 +177,25 @@ describe("reports", () => {
     await asService((q) => q("update reports set resolved_at = now() where body = 'كثير'"));
     expect((await send({ kind: "other", lessonId: id })).status).toBe(201);
   });
+  it("keeps room for learners with an account when guests fill theirs, and no account can fill that room", async () => {
+    await asService((q) => q("delete from reports"));
+    await asService((q) => q("insert into reports (kind, body) select 'other', 'كثير' from generate_series(1, 1500)"));
+    expect((await send({ kind: "other" })).status).toBe(429);
+    const user = await signIn("صاحب بلاغ");
+    expect((await send({ kind: "other", body: "حقيقي" })).status).toBe(201);
+    expect(await one("select user_id from reports where body = 'حقيقي'")).toEqual({ user_id: user });
+    // ten a day for one account, whatever address they come from
+    await asService((q) => q("insert into reports (kind, body, user_id) select 'other', 'كثير', $1 from generate_series(1, 8)", [user]));
+    expect((await send({ kind: "other" })).status).toBe(201);
+    expect((await send({ kind: "other" })).status).toBe(429);
+    await asService((q) => q("update reports set created_at = now() - interval '25 hours' where user_id = $1", [user]));
+    expect((await send({ kind: "other" })).status).toBe(201);
+    await signIn("صاحب بلاغ آخر");
+    expect((await send({ kind: "other" })).status).toBe(201);
+    await asService((q) => q("insert into reports (kind, body) select 'other', 'كثير' from generate_series(1, 500)"));
+    expect((await send({ kind: "other" })).status).toBe(429);
+    await asService((q) => q("delete from reports"));
+  });
   it("keeps one open report per broken video", async () => {
     const user = await signIn("مبلغ");
     const { id } = await one<{ id: number }>("select id from lessons where available order by id desc limit 1");
