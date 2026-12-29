@@ -238,6 +238,15 @@ it("one address cannot search without end", async () => {
   allow(`search:${await clientIp()}`, 300, 299);
   expect(await search()).toContain(m.search.busy);
 });
+it("names the site in Arabic for the browser tab and the phone's home screen, with its logo", async () => {
+  const { default: manifest } = await import("@/app/manifest");
+  const { metadata } = await import("@/app/layout");
+  expect(manifest()).toMatchObject({ name: m.app.name, short_name: m.app.name, lang: "ar", dir: "rtl", display: "browser" });
+  expect(manifest().icons?.map((i) => i.src)).toEqual(["/icon-192.png", "/icon-512.png", "/icon-512.png"]);
+  expect(metadata).toMatchObject({ title: { default: m.app.name, template: `%s – ${m.app.name}` }, applicationName: m.app.name, appleWebApp: { title: m.app.name } });
+  const header = await html(Layout({ children: "" }));
+  expect(header).toContain('<rect width="64" height="64" rx="14" fill="#1d5080"');
+});
 it("no page mentions the removed assistant", async () => {
   await signIn("باحث");
   const pages = [Home(), Login(query()).catch(() => null), About(), Account(), Lesson({ ...params({ id: String(lesson.id) }), ...query() }), Layout({ children: "" })];

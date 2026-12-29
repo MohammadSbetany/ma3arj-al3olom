@@ -15,6 +15,9 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: { default: m.app.name, template: `%s – ${m.app.name}` },
   description: m.app.tagline,
+  applicationName: m.app.name,
+  // the name under the icon on a phone's home screen
+  appleWebApp: { title: m.app.name },
 };
 export const viewport: Viewport = {
   width: "device-width",

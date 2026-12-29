@@ -59,6 +59,7 @@ __pycache__/
 /content/REVIEW.md
 /content/missing-links*.xlsx
 /content/*review*.csv
+/content/zip-books*.xlsx
 
 # Excel lock files
 ~$*
