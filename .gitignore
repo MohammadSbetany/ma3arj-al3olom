@@ -63,3 +63,6 @@ __pycache__/
 
 # Excel lock files
 ~$*
+
+# copies of the project that helper agents work in
+/.claude/worktrees/
