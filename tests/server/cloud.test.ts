@@ -113,7 +113,7 @@ describe("signing in with Supabase", () => {
     const { GET } = await import("@/app/auth/callback/route");
     const to = async (q: string) => (await GET(new Request(`https://app.test/auth/callback${q}`))).headers.get("location");
     expect(await to("?code=1&next=/account")).toBe("https://app.test/account");
-    expect(await to("?code=1&next=//evil.example")).toBe("https://app.test/");
+    for (const next of ["//evil.example", "/%09/evil.example", "/%0A%5Cevil.example", "/.//evil.example"]) expect(await to(`?code=1&next=${next}`), next).toBe("https://app.test/");
     expect(await to("?code=1")).toBe("https://app.test/");
     expect(await to("")).toBe("https://app.test/login?failed=1");
     auth.exchangeCodeForSession.mockResolvedValueOnce({ error: {} });

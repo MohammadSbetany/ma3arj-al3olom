@@ -199,6 +199,7 @@ describe("login and account", () => {
     await signIn("داخل");
     await expect(html(Login(query()))).rejects.toThrow(/^REDIRECT \/$/);
     await expect(html(Login(query({ next: "/account" })))).rejects.toThrow("REDIRECT /account");
+    for (const next of ["/\t/evil.example", "/.//evil.example"]) await expect(html(Login(query({ next })))).rejects.toThrow(/^REDIRECT \/$/);
   });
   it("asks a new learner for a name before anything else", async () => {
     const id = await signIn("جديد");
