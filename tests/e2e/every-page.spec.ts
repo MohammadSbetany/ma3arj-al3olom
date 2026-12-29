@@ -24,7 +24,7 @@ const KINDS: Kind[] = [
   { name: "a science", path: `/science/${SLUG.science}`, title: "النحو", shows: (p) => p.getByRole("navigation", { name: m.science.path }) },
   { name: "a stage", path: `/science/${SLUG.science}?stage=2`, title: "النحو", shows: (p) => p.locator('a[aria-current="step"][href$="stage=2"]') },
   { name: "a stage with a title without a link", path: `/science/${SLUG.scienceWithBareTitle}?stage=1`, title: "الصرف", shows: (p) => main(p).getByText(m.item.noLink).first() },
-  { name: "a video lesson", path: (p) => lessonPath(p.request), title: /الدرس/, shows: (p) => p.getByRole("button", { name: m.lesson.finish }) },
+  { name: "a video lesson", path: (p) => lessonPath(p.request), title: /المدخل إلى اللغة العربية/, shows: (p) => p.getByRole("button", { name: m.lesson.finish }) },
   { name: "a series of sound lessons", path: `/learn/book/${SLUG.sound}`, title: /الفواكه الجنية/, shows: (p) => p.getByRole("region", { name: m.item.openAudio }) },
   { name: "a book with one file", path: `/learn/book/${SLUG.oneFile}`, title: /./, shows: (p) => main(p).getByRole("link", { name: new RegExp(`^${m.item.openBook}`) }) },
   { name: "a book in several volumes", path: `/learn/book/${SLUG.volumes}`, title: "مجموع الفتاوى", shows: (p) => p.getByRole("region", { name: m.item.openBook }) },

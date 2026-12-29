@@ -13,8 +13,8 @@ export const SLUG = {
   science: "nahw",
   /** a science whose first stage has a title without a link */
   scienceWithBareTitle: "sarf",
-  /** a series of YouTube lessons */
-  series: "mharat-althlyl-alnhwy",
+  /** a series of YouTube lessons; tests/e2e/prepare.ts gives its first lesson a clearly fake transcript */
+  series: "mdkhl-ila-alm-allgha",
   /** a series of sound files, shown like a book */
   sound: "shrh-alfwakh-aljnya",
   /** one PDF file */
