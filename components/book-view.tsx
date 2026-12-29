@@ -23,7 +23,7 @@ export function BookView({ book, signedIn, initial, openAt }: { book: BookPage; 
   const done = book.itemId ? Boolean(progress.items[book.itemId]) : false;
   const head = (
     <header>
-      {context && <Link data-up href={`/science/${context.scienceSlug}?stage=${context.stage}`} className="inline-flex min-h-8 items-center text-sm text-soft hover:text-blue">{context.scienceTitle}{context.stageTitle !== context.scienceTitle && `، ${context.stageTitle}`}</Link>}
+      {context && <Link data-up href={`/science/${context.scienceSlug}?stage=${context.stage}`} className="-my-1.5 inline-flex min-h-11 items-center text-sm text-soft hover:text-blue">{context.scienceTitle}{context.stageTitle !== context.scienceTitle && `، ${context.stageTitle}`}</Link>}
       <h1 className="text-2xl font-bold"><bdi>{book.title}</bdi></h1>
       {book.person && <p className="text-lg text-soft">{book.person}</p>}
       {(book.edition || book.publisher) && <p className="text-soft">{fmt(m.book.edition, { t: [book.publisher, book.edition].filter(Boolean).join("، ") })}</p>}

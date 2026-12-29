@@ -83,7 +83,7 @@ export function LessonView({ data, signedIn, initial, startAt }: { data: LessonP
           )}
         </div>
         <div className="px-4 pt-4 sm:px-0">
-          {context && <Link data-up href={`/science/${context.scienceSlug}?stage=${context.stage}`} className="inline-flex min-h-8 items-center text-sm text-soft hover:text-blue">{context.scienceTitle}{context.stageTitle !== context.scienceTitle && `، ${context.stageTitle}`}</Link>}
+          {context && <Link data-up href={`/science/${context.scienceSlug}?stage=${context.stage}`} className="-my-1.5 inline-flex min-h-11 items-center text-sm text-soft hover:text-blue">{context.scienceTitle}{context.stageTitle !== context.scienceTitle && `، ${context.stageTitle}`}</Link>}
           <h1 className="text-xl font-semibold"><bdi>{lesson.title}</bdi></h1>
           <p className="text-soft">{resource.title}{resource.person && `، ${resource.person}`}{lessons.length > 1 && `، ${fmt(m.lesson.lessonOf, { n: at + 1, m: lessons.length })}`}</p>
           {resource.linkNote && <p className="text-sm text-soft">{resource.linkNote}</p>}

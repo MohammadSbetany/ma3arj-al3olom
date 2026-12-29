@@ -112,8 +112,8 @@ export async function axe(page: Page): Promise<string[]> {
  *  - a link inside a sentence or a title in a list (drawn inline): it is as tall as its line of text, and WCAG 2.5.8
  *    leaves such links out; the rows of a list are far enough apart;
  *  - the "skip to content" link: it is off the screen until a keyboard reaches it;
- *  - the small link above a page's title that leads up to its stage or field (UP): it is 32px tall by design, and
- *    every-page.spec.ts keeps a test of its own for it, marked as a known defect;
+ *  - the small link above a page's title that leads up to its stage or field (UP): every-page.spec.ts keeps a test
+ *    of its own for it;
  *  - anything inside YouTube's player or a book's own reader frame: not ours.
  */
 export const UP = 'a[data-up], main header a[href^="/#"]';
