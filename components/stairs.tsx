@@ -15,7 +15,7 @@ export function Stairs({ steps, className = "h-7" }: { steps: (number | null)[];
   );
 }
 
-/** The logo: stairs (معارج) rising to an eight-pointed star. The same drawing as app/icon.svg; its colours do not follow the theme. */
+/** The logo: stairs (معارج) rising to an eight-pointed star. The same drawing as public/icon.svg; its colours do not follow the theme. */
 export function Logo({ className = "size-7" }: { className?: string }) {
   return (
     <svg viewBox="0 0 64 64" className={`shrink-0 ${className}`} aria-hidden="true">

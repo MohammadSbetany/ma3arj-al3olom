@@ -4,7 +4,7 @@ import { Circle, CircleCheck, ExternalLink } from "lucide-react";
 import { useEffect } from "react";
 import type { BookPage } from "@/lib/catalog";
 import { setLast, useProgress } from "@/lib/client/progress-store";
-import { isAudio, isFile, mustDownload, openLinks, volume } from "@/lib/hrefs";
+import { inDrive, isAudio, isFile, mustDownload, openLinks, volume } from "@/lib/hrefs";
 import { fmt, m, num } from "@/lib/i18n";
 import type { Progress } from "@/lib/progress/rules";
 import { FileLink, SaveHint } from "./file-link";
@@ -66,7 +66,7 @@ function Links({ book }: { book: BookPage }) {
     : links.some((l) => isFile(l.url)) ? m.item.openBook
     : lessons ? m.item.lessonsPage : m.item.bookPage;
   const outside = <span className="sr-only">({m.item.external})</span>;
-  const hint = links.some((l) => isFile(l.url) && !mustDownload(l.url)) && <SaveHint />;
+  const hint = links.some((l) => isFile(l.url) && !mustDownload(l.url) && !inDrive(l.url)) && <SaveHint />;
   if (links.length === 1) return <><FileLink url={links[0].url} className="btn-main"><ExternalLink className="size-4" />{open}{outside}</FileLink>{hint}</>;
   const parts = links.map((l, n) => ({ url: l.url, page: book.kind !== "article" && open === m.item.openBook && !isFile(l.url), ...(l.part ? volume(l.part) : { name: num(n + 1), about: null }) }));
   const short = parts.every((p) => !p.about && !p.page && p.name.length < 20);

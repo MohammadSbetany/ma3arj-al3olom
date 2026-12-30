@@ -17,6 +17,7 @@ test.describe("icons and the manifest", () => {
     for (const [path, type, starts] of [
       ["/favicon.ico", /^image\/(x-icon|vnd\.microsoft\.icon)/, "00000100"],
       ["/icon.svg", /^image\/svg\+xml/, Buffer.from("<svg").toString("hex")],
+      ["/icon.png", /^image\/png/, PNG],
       ["/apple-icon.png", /^image\/png/, PNG],
       ["/icon-192.png", /^image\/png/, PNG],
       ["/icon-512.png", /^image\/png/, PNG],
@@ -28,7 +29,7 @@ test.describe("icons and the manifest", () => {
       expect(r.headers()["content-type"], path).toMatch(type);
       expect((await r.body()).toString("hex").startsWith(starts), `${path} begins like its kind`).toBe(true);
     }
-    for (const [path, want] of [["/apple-icon.png", "180x180"], ["/icon-192.png", "192x192"], ["/icon-512.png", "512x512"]] as const)
+    for (const [path, want] of [["/icon.png", "96x96"], ["/apple-icon.png", "180x180"], ["/icon-192.png", "192x192"], ["/icon-512.png", "512x512"]] as const)
       expect(size(await (await request.get(path)).body()), path).toBe(want);
   });
 
@@ -49,6 +50,8 @@ test.describe("icons and the manifest", () => {
     const links = await page.locator('head link[rel~="icon"], head link[rel="apple-touch-icon"], head link[rel="manifest"]').evaluateAll((all) => all.map((l) => [l.getAttribute("rel"), l.getAttribute("href")] as const));
     const rels = links.map(([rel]) => rel);
     for (const rel of ["icon", "apple-touch-icon", "manifest"]) expect(rels, rel).toContain(rel);
+    // Safari before version 26 leaves the tab without an icon when it is offered an SVG
+    expect(links.filter(([rel, href]) => rel === "icon" && href?.includes(".svg"))).toEqual([]);
     for (const [rel, href] of links) expect((await request.get(href!)).status(), `${rel} ${href}`).toBe(200);
     await expect(page.locator('head meta[name="apple-mobile-web-app-title"]')).toHaveAttribute("content", m.app.name);
     await expect(page.locator('head meta[name="viewport"]')).toHaveAttribute("content", /width=device-width/);

@@ -36,8 +36,8 @@ describe("book links", () => {
     for (const u of ["https://archive.org/download/a/1.pdf", "https://drive.google.com/file/d/1/view", "https://archive.org/details/a"]) expect(mustDownload(u), u).toBe(false);
   });
   it("tells a file from a page about the book", () => {
-    for (const u of ["https://archive.org/download/a/1.PDF", "https://a.univeyes.net/x/1.zip", "https://b.net/1.doc?x=1", "https://saaid.org/book/open.php?book=12803"]) expect(isFile(u), u).toBe(true);
-    for (const u of ["https://archive.org/details/a", "https://www.noor-book.com/كتاب-النحو-pdf", "https://ebook.univeyes.com/105818"]) expect(isFile(u), u).toBe(false);
+    for (const u of ["https://archive.org/download/a/1.PDF", "https://a.univeyes.net/x/1.zip", "https://b.net/1.doc?x=1", "https://drive.google.com/file/d/1/view", "https://saaid.org/book/open.php?book=12803"]) expect(isFile(u), u).toBe(true);
+    for (const u of ["https://archive.org/details/a", "https://drive.google.com/drive/folders/1", "https://www.noor-book.com/كتاب-النحو-pdf", "https://ebook.univeyes.com/105818"]) expect(isFile(u), u).toBe(false);
   });
 
   it("knows a sound file the browser plays from a page or a book", () => {
