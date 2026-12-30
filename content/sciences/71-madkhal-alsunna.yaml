@@ -148,7 +148,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://records.univeyes.net/academy/hadeeth0000/hadeeth02001/hadeeth2390.zip
+  - label: 'المقدمة'
+    url: https://drive.google.com/file/d/1yDra4hQszOqGsdTGwxip0m4-mmoboEPq/view
+  - label: 'الكتاب'
+    url: https://drive.google.com/file/d/1atlmVrVWrb-z2H1hYHaKQQQVgbd_S5M9/view
 - slug: hjya-alsna
   kind: book
   title: حجية السنة

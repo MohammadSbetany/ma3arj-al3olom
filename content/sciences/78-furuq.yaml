@@ -65,8 +65,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: تحميل PDF (مضغوط RAR)
-    url: https://saaid.org/book/downloadurl.php?type=rar&id=8490
+  - url: https://drive.google.com/file/d/1hy3LJd0Avc26gv8izyUqCdyDJH1DMTL0/view
 - slug: almaayaa-fy-alfqh
   kind: book
   title: المعاياة في الفقه

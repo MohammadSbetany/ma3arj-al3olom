@@ -193,8 +193,24 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: تحميل PDF (مضغوط RAR)
-    url: https://saaid.org/book/downloadurl.php?type=rar&id=13244
+  - label: 'العبادات'
+    url: https://drive.google.com/file/d/1ttvQxAuKhy9fGyTAY_CLwQecNtKDn5iL/view
+  - label: 'المعاملات المالية (1)'
+    url: https://drive.google.com/file/d/1xr-Jaq0XidzprdW7HT3eErHLLXuPKMuu/view
+  - label: 'المعاملات المالية (2)'
+    url: https://drive.google.com/file/d/1r6aIl-8-WRLiEs87XWVfU5318MBLa8wn/view
+  - label: 'فقه الأسرة'
+    url: https://drive.google.com/file/d/1cvKrgR6RFD1d-6m4nbtly7-wRM-8jQIa/view
+  - label: 'القضايا الطبية'
+    url: https://drive.google.com/file/d/1_uZSijNhE_10HRmc70qU-TJZReXYcSFP/view
+  - label: 'الأطعمة واللباس والزينة والآداب'
+    url: https://drive.google.com/file/d/1strQXq9FFsoTf1G_holrw2EyBgjlWv9x/view
+  - label: 'الأقليات المسلمة'
+    url: https://drive.google.com/file/d/1JKNZ70B3R6rR11sS_HWVPiuwJ1yDmSbO/view
+  - label: 'الجنايات والقضاء والعلاقات الدولية (1)'
+    url: https://drive.google.com/file/d/16diNfRTeUhdr9mXZkZ3qAL4hSqk_LIlN/view
+  - label: 'الجنايات والقضاء والعلاقات الدولية (2)'
+    url: https://drive.google.com/file/d/16gkz5WyQmAsxMdn6ej6oQ0E8MYCUK6ZT/view
 - slug: fqh-alzkaa
   kind: book
   title: فقه الزكاة

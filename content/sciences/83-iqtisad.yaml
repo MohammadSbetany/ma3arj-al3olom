@@ -507,7 +507,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://practice.univeyes.net/academy/fiqh00000/fiqh09001/fiqh09288.zip
+  - label: 'الجزء 1'
+    url: https://drive.google.com/file/d/1KYp42454Dv9QosjfkuNjO9nboIuEugRA/view
+  - label: 'الجزء 2'
+    url: https://drive.google.com/file/d/1D1nAZ0Q5fBLExpPJOX9-0jJgCTTSDl0d/view
 - slug: bya-altqsyt-wahkamh
   kind: book
   title: بيع التقسيط وأحكامه
@@ -531,7 +534,24 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://practice.univeyes.net/academy/fiqh00000/fiqh13001/fiqh13244.zip
+  - label: 'المقدمة'
+    url: https://drive.google.com/file/d/1zInE8Ph-zPK6f9L79LesKt61a0t7NO5h/view
+  - label: 'التمهيد'
+    url: https://drive.google.com/file/d/1FOt-Ae-DMhW17dVa1hJcy15EyOsXjdXX/view
+  - label: 'الباب الأول: الفصل الأول'
+    url: https://drive.google.com/file/d/1uYVvRR4Gz7N6FV6KdAFArxShxDs1jTLe/view
+  - label: 'الباب الأول: من الفصل الثاني'
+    url: https://drive.google.com/file/d/1GYhMkfxEjiWR1heRatq54UY4q02KHVub/view
+  - label: 'الباب الثاني: من الفصل الأول'
+    url: https://drive.google.com/file/d/1Lg-WeYlBO2pCrlisuKUSwWAjYUzKjZzn/view
+  - label: 'الباب الثاني: من الفصل الرابع'
+    url: https://drive.google.com/file/d/1D0Sosl0Conj1_44eEDTwPFUdMrtwTK7q/view
+  - label: 'الخاتمة والفهارس'
+    url: https://drive.google.com/file/d/1YmrYMkERNcFJR22RxU19Jdm217M65uHH/view
+  - label: 'فهرس الموضوعات'
+    url: https://drive.google.com/file/d/1Wmq2JmTmhlDSN01FNFDiDdHNv6n7nlwU/view
+  - label: 'ملخص البحث'
+    url: https://drive.google.com/file/d/1bZL4WVxF7Rmc_1psEIGU7oK-Z8nk4k5d/view
 - slug: alkhyar-wathrh-fy-alaqwd
   kind: book
   title: الخيار وأثره في العقود

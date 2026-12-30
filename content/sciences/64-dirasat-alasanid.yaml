@@ -109,8 +109,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: تحميل PDF (مضغوط RAR)
-    url: https://saaid.org/book/downloadurl.php?type=rar&id=8375
+  - url: https://drive.google.com/file/d/1pijBH6k-giv5YUmWLlwH43r53PXY6Ihg/view
 - slug: msnd-alimam-ahmd-bthqyq-alarnwwt
   kind: book
   title: مسند الإمام أحمد بتحقيق الأرنؤوط

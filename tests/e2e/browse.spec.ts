@@ -75,12 +75,18 @@ test("the iPhone's home-screen app sends downloads to Safari, and nobody else is
   };
   const app = await open(true), safari = await open(false);
   const button = (p: typeof app) => p.locator("main").getByRole("link", { name: /فتح الكتب|تنزيل الكتاب/ });
-  for (const [path, file] of [["/learn/book/adab-albhth-walmnazra", "https://saaid.org/book/downloadurl.php?type=pdf&id=18140"], ["/learn/book/almstfad-mn-qss-alqran", /^https:\/\/.*\.zip$/], ["/kitab", /^https:\/\/drive\.google\.com\/uc\?export=download/]] as const) {
+  for (const [path, file] of [["/learn/book/adab-albhth-walmnazra", "https://saaid.org/book/downloadurl.php?type=pdf&id=18140"], ["/learn/book/dlyl-alaqwl-alhayra-fy-kshf-almdhahb-almaasra", /^https:\/\/.*\.doc$/], ["/kitab", /^https:\/\/drive\.google\.com\/uc\?export=download/]] as const) {
     await safari.goto(path);
     await expect(button(safari)).toHaveAttribute("href", file);
     await app.goto(path);
     await expect(button(app)).toHaveAttribute("href", `x-safari-${await button(safari).getAttribute("href")}`);
   }
+  // Google Drive shows the file itself, so it opens the same way in both
+  for (const p of [safari, app]) {
+    await p.goto("/learn/book/sfqat-rabha");
+    await expect(button(p)).toHaveAttribute("href", /^https:\/\/drive\.google\.com\/file\/d\/[\w-]+\/view$/);
+  }
+  await app.goto("/kitab");
   await button(app).click();
   await expect(app.getByText("افتح الموقع في Safari لتنزيل هذا الكتاب.")).toBeVisible();
   await noOverflow(app);

@@ -96,8 +96,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: تحميل PDF (مضغوط RAR)
-    url: https://saaid.org/book/downloadurl.php?type=rar&id=6051
+  - url: https://drive.google.com/file/d/1qcCcECrTYKjVQko4BEoONoSm__M3DQzr/view
 - slug: drasa-nqdya-fy-alm-mshkl-alhdyth
   kind: book
   title: دراسة نقدية في علم مشكل الحديث

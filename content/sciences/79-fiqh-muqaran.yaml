@@ -784,5 +784,19 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: تحميل PDF (مضغوط RAR)
-    url: https://saaid.org/book/downloadurl.php?type=rar&id=15276
+  - label: 'الجزء 1: الطهارة - الصلاة'
+    url: https://drive.google.com/file/d/1Nby3LHU4jLjtc6DgIdw2JzvXjIQLfaPO/view
+  - label: 'الجزء 2'
+    url: https://drive.google.com/file/d/1xkonZvh_WTKBFSuYkC8nz0GYnvWBOuID/view
+  - label: 'الجزء 3: الحج والعمرة - الذبائح والصيد'
+    url: https://drive.google.com/file/d/1FNFDm8Sih_b6y_uy-3VIqOSuQd7Sz-1L/view
+  - label: 'الجزء 4: النظريات الفقهية والعقود'
+    url: https://drive.google.com/file/d/1AfbSoxgBQy0I0bvWa5_jOgoHpqjVOdDa/view
+  - label: 'الجزء 5: تتمة العقود - الملكية وتوابعها'
+    url: https://drive.google.com/file/d/13zU7bZuFVzqdfz8DVRKW_WMXPw9pal6G/view
+  - label: 'الجزء 6: الفقه العام'
+    url: https://drive.google.com/file/d/1_Ajyz20pk-1SgMZuid_2mEYjeyMyRN8y/view
+  - label: 'الجزء 7: الأحوال الشخصية'
+    url: https://drive.google.com/file/d/12pSb6-vDrUbFVtYwTMLCEc5CCzkykxu5/view
+  - label: 'الجزء 8: تتمة الأحوال الشخصية - الوصايا والوقف والميراث'
+    url: https://drive.google.com/file/d/1rZDFA60mtSSbOZIXCAkYQhrRxhuyD7hO/view

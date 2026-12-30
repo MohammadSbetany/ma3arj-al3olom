@@ -16,8 +16,10 @@ export function itemHref(i: ItemView, p: Progress): string {
 }
 
 const SAAID = /^https?:\/\/(?:www\.)?saaid\.org\/book\/(?:open\.php\?|downloadurl\.php\?type=(\w+)&).*\b(?:id|book)=(\d+)/;
+/** A file in Google Drive: Drive shows the PDF or Word file itself, on every device. */
+export const inDrive = (url: string) => /^https:\/\/drive\.google\.com\/file\/d\//.test(url);
 /** Whether an address gives the book itself: a file the browser opens, or downloads when it cannot. */
-export const isFile = (url: string) => SAAID.test(url) || /\.(pdf|rar|zip|docx?)$/i.test(new URL(url).pathname);
+export const isFile = (url: string) => SAAID.test(url) || inDrive(url) || /\.(pdf|rar|zip|docx?)$/i.test(new URL(url).pathname);
 /** Whether a browser can only download it: saaid.org sends every file that way, and an archive or a Word file cannot be shown. */
 export const mustDownload = (url: string) => SAAID.test(url) || /\.(rar|zip|docx?)$/i.test(new URL(url).pathname) || /^https:\/\/drive\.google\.com\/uc\?.*\bexport=download\b/.test(url);
 /** Whether an address is a sound file the browser plays itself. */

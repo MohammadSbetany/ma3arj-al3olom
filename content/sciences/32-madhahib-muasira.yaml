@@ -344,8 +344,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: تحميل PDF (مضغوط RAR)
-    url: https://saaid.org/book/downloadurl.php?type=rar&id=6705
+  - url: https://drive.google.com/file/d/1ASWzSlrMPBJt_3z1Ta3dqwk8xAcd8dZW/view
 - slug: ajnha-almkr-althlatha-wkhwafyha
   kind: book
   title: أجنحة المكر الثلاثة وخوافيها
@@ -362,7 +361,64 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://ideology.univeyes.net/academy/doctrine00000/doctrine03001/doctrine03995.zip
+  - label: 'القسم 1: عام'
+    url: https://drive.google.com/file/d/1mhsiWVnaPmgLY1p1Bi-csyh727a009ef/view
+  - label: 'القسم 2: التغريب'
+    url: https://drive.google.com/file/d/1xRDTkgYGEQgQTQw2Ybit2uM6_A4VN1TP/view
+  - label: 'القسم 3: العولمة'
+    url: https://drive.google.com/file/d/17ftyWncpzKdXitJO67fLzVMQOS0yuVgB/view
+  - label: 'القسم 4: العلمانية'
+    url: https://drive.google.com/file/d/1k5ItfU1KR_uEzXvHEgRg7FOtYUub1Sjy/view
+  - label: 'القسم 5: الشرق الأوسط الكبير'
+    url: https://drive.google.com/file/d/1fWYkVPcKyq6hetYurMqMG7HJG6hDOyqd/view
+  - label: 'القسم 6: التنصير'
+    url: https://drive.google.com/file/d/1-2-BC5S43TvlGXA6Lx2RPgGiVhNQzhqS/view
+  - label: 'القسم 7: الاستشراق'
+    url: https://drive.google.com/file/d/1AoblOsN07tcrUVLdDktgCpncCAupfNEj/view
+  - label: 'القسم 8: الماسونية'
+    url: https://drive.google.com/file/d/1wjjH-QbwemcO0frC9At2-UFhy6KZOm_S/view
+  - label: 'القسم 9: التطبيع والصلح مع اليهود'
+    url: https://drive.google.com/file/d/1D4LLfp2znBMlqFyAb9s5cFJZoIuCZ0AH/view
+  - label: 'القسم 10: الليبرالية'
+    url: https://drive.google.com/file/d/17l-aCCPP2yZ02htoY9FEnFqglTIomUEc/view
+  - label: 'القسم 11: الحداثة'
+    url: https://drive.google.com/file/d/1rDkvTf71n0e1IFMdZXfWOqan_P0LHsuj/view
+  - label: 'القسم 12: العصرانية'
+    url: https://drive.google.com/file/d/1N5Ucb_VQg3v66UWiPo5rs7Gy_bdyvIo0/view
+  - label: 'القسم 13: القاديانية'
+    url: https://drive.google.com/file/d/1I-yUMpsOOQ5aLV65zitY-FMA7-1zl0HA/view
+  - label: 'القسم 14: القومية'
+    url: https://drive.google.com/file/d/19GyLwAdTIZ4pxaBbknOnOgEiQgcH2JcL/view
+  - label: 'القسم 15: الشيوعية والماركسية'
+    url: https://drive.google.com/file/d/14c55tePZ1lzchmHT9zEk8kdS8LvUxqF2/view
+  - label: 'القسم 16: الإلحاد'
+    url: https://drive.google.com/file/d/1SnB15XKb1RC7U3P2gRCcboiKTjXadpIP/view
+  - label: 'القسم 17: عبدة الشيطان'
+    url: https://drive.google.com/file/d/1kon5VfDY4iuMi90ClQeurLQg-T4dQGwH/view
+  - label: 'القسم 18: الدعوة إلى الوطنية'
+    url: https://drive.google.com/file/d/1P6DPAkAh5K4EFtDK3askqGSa095E2u6l/view
+  - label: 'القسم 19: كشف الشخصيات'
+    url: https://drive.google.com/file/d/17DRir2Faepw5bqJhZIxQnLneOnQhx_cZ/view
+  - label: 'القسم 20: سراب الديمقراطية الخادع'
+    url: https://drive.google.com/file/d/1JokhCuNsmJKEaq_szwK3Mq-hTmkRhhBn/view
+  - label: 'القسم 21: العقلانية'
+    url: https://drive.google.com/file/d/1BC4z-3RRleAQCCr8gpO7bcnV9pvaIuGl/view
+  - label: 'القسم 22: قضية تحرير المرأة'
+    url: https://drive.google.com/file/d/1FYuiDXo63QY14E4F_aX5alU3AWBxAzEE/view
+  - label: 'القسم 23: القبيسيات'
+    url: https://drive.google.com/file/d/1FY_STv8I9Qhtmqx7MUF26B-JSC6rx-YO/view
+  - label: 'القسم 24: حوار الأديان'
+    url: https://drive.google.com/file/d/1LyCgNfRbsQo8GjOjtwfqwSsczgXVYaey/view
+  - label: 'القسم 25: حوار الحضارات أم صراعها؟'
+    url: https://drive.google.com/file/d/19SYbBxckcyKkAGrC227icOkOskXY4MoH/view
+  - label: 'القسم 26: الرد على الجفري'
+    url: https://drive.google.com/file/d/17uSMkSVSCYQvqTDOFOFBzUhhRbUISgzH/view
+  - label: 'القسم 27: فرقة الأحباش'
+    url: https://drive.google.com/file/d/1XIlYJT-af9GTK16NAllAs5j6aJzxVOuS/view
+  - label: 'القسم 28: الحرب الصليبية على الإسلام'
+    url: https://drive.google.com/file/d/1Ska9CPFu8lOEJjwPKLoG8HoieskxxlhA/view
+  - label: 'القسم 29: الحرب على الإسلام'
+    url: https://drive.google.com/file/d/1YZGh0oNC_mp00jLKEr_Kd4qvy833JUbW/view
 - slug: sabghat-kyf-ntaaml-ma-alshbhat-alfkrya-almaasra
   kind: book
   title: سابغات كيف نتعامل مع الشبهات الفكرية المعاصرة

@@ -165,8 +165,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: تحميل PDF (مضغوط RAR)
-    url: https://saaid.org/book/downloadurl.php?type=rar&id=9316
+  - url: https://drive.google.com/file/d/1yrVObRVcEs6pS0DPlgzqJ3Chvti4gnj8/view
 - slug: abrz-ass-altaaml-ma-alqran
   kind: book
   title: أبرز أسس التعامل مع القرآن
@@ -250,8 +249,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: تحميل PDF (مضغوط RAR)
-    url: https://saaid.org/book/downloadurl.php?type=rar&id=6740
+  - url: https://drive.google.com/file/d/1sehvGPShzjX63zNj32gI5NrbdQIvk_e7/view
 - slug: dwabt-aswlya-fy-tdbr-alqran
   kind: book
   title: ضوابط أصولية في تدبر القرآن
