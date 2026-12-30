@@ -101,3 +101,13 @@ def test_lessons_listed_backwards_are_put_in_order():
     assert ids(None) == "cxba"
     assert ids("number") == "abcx"
     assert ids(["a", "b"]) == "abcx"
+    # the number in square brackets, wherever it stands and even with the opening bracket missing
+    w = [{"id": i, "title": t} for i, t in (("c", "تتمة 02 [10]"), ("b", "[ 2] مبحث"), ("x", "إعلان"), ("a", "تتمة 04 1]"))]
+    assert "".join(x["id"] for x in curriculum.in_order(w, "bracket")) == "abcx"
+
+
+def test_a_video_that_is_no_lesson_is_left_out():
+    yt = {"playlists": {"PL": {"lessons": [{"id": "a", "title": "1"}, {"id": "song", "title": "نشيد"}, {"id": "b", "title": "2"}]}}, "videos": {}}
+    series = {"slug": "s", "kind": "video_series", "title": "س", "youtube_playlist": "PL", "lesson_skip": ["song"]}
+    science = {"slug": "x", "title": "ع", "stages": [], "resources": [series]}
+    assert [v["id"] for v in curriculum.payload([science], yt)["resources"][0]["lessons"]] == ["a", "b"]

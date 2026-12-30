@@ -129,9 +129,9 @@ resources:
   status: published
   links:
   - label: 'الجزء 1: الطهارة - الزكاة * 1 - 177'
-    url: https://archive.org/download/fp162509_202605/162509-2.pdf
-  - label: 'الجزء 2: الصيام - العتق: الصيام - العتق * 178 - 427'
     url: https://archive.org/download/fp162509_202605/162509-1.pdf
+  - label: 'الجزء 2: الصيام - العتق: الصيام - العتق * 178 - 427'
+    url: https://archive.org/download/fp162509_202605/162509-2.pdf
 - slug: shrh-ihkam-alahkam
   kind: video_series
   title: شرح إحكام الأحكام

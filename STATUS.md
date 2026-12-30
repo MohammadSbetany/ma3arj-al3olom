@@ -13,7 +13,7 @@ Version 0.1: built and tested on one computer. **Not ready for the public yet.**
 | Without a link | 42, shown as a title only |
 | Stages with the author's own text | 195 of 195 |
 | Tagged Shafi'i, shown since 2026-12-26 | 145 references and 4 whole sciences |
-| Lessons with their real titles and order | 5,685 |
+| Lessons with their real titles and order | 5,684 |
 
 Titles come from the links file made earlier from the book's PDF. The author's text, the order, the step numbers and the alternatives come from the PDF itself (pages 446 to 583). Lesson lists come from YouTube's own player and its oEmbed service.
 

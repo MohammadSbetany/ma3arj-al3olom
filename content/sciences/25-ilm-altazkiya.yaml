@@ -575,6 +575,7 @@ resources:
   rights: embed_only
   status: published
   youtube_playlist: PL01kYZIehH-qEAbKAJ9Lvmqj6HxDzO4ik
+  lesson_order: number
 - slug: bdaya-alhdaya
   kind: book
   title: بداية الهداية
