@@ -130,23 +130,21 @@ resources:
   status: published
   links:
   - label: 'الدرس 1'
-    url: https://archive.org/download/02_20261229_202612/%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D9%84%D8%BA%D8%A9/%D9%8501_%D9%81%D9%82%D8%A9_%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%85%D8%A9.MP3
+    url: https://archive.org/download/Fiqh_alloghah/001.mp3
   - label: 'الدرس 2'
-    url: https://archive.org/download/02_20261229_202612/%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D9%84%D8%BA%D8%A9/%D9%8502_%D9%81%D9%82%D8%A9_%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%AE%D8%B1%D8%A7%D9%8A%D9%94%D8%B7_%D8%A7%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81_%D8%A7%D9%84%D9%85%D8%B9%D8%AC%D9%85%D9%8A_%D8%B9%D9%86%D8%AF_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8.MP3
+    url: https://archive.org/download/Fiqh_alloghah/002.mp3
   - label: 'الدرس 3'
-    url: https://archive.org/download/02_20261229_202612/%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D9%84%D8%BA%D8%A9/%D9%8503_%D9%81%D9%82%D8%A9_%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B5%D9%88%D8%AA%D9%8A%D8%A9_%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B9%D9%8A%D9%86.MP3
+    url: https://archive.org/download/Fiqh_alloghah/003.mp3
   - label: 'الدرس 4'
-    url: https://archive.org/download/02_20261229_202612/%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D9%84%D8%BA%D8%A9/%D9%8504_%D9%81%D9%82%D9%87_%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%AC%D9%8A%D9%85.MP3
+    url: https://archive.org/download/Fiqh_alloghah/004.mp3
   - label: 'الدرس 5'
-    url: https://archive.org/download/02_20261229_202612/%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D9%84%D8%BA%D8%A9/%D9%8505_%D9%81%D9%82%D9%87_%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%AD%D8%AA%D9%89_%D8%AA%D8%A7%D8%AC_%D8%A7%D9%84%D8%B9%D8%B1%D9%88%D8%B3.MP3
+    url: https://archive.org/download/Fiqh_alloghah/005.mp3
   - label: 'الدرس 6'
-    url: https://archive.org/download/02_20261229_202612/%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D9%84%D8%BA%D8%A9/%D9%8506_%D9%81%D9%82%D9%87_%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%A7%D9%94%D8%A8%D9%86%D9%8A%D8%A9.MP3
+    url: https://archive.org/download/Fiqh_alloghah/006.mp3
   - label: 'الدرس 7'
-    url: https://archive.org/download/02_20261229_202612/%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D9%84%D8%BA%D8%A9/%D9%8507_%D9%81%D9%82%D9%87_%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D9%85%D8%B9%D8%A7%D8%AC%D9%85_%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%86%D9%8A.MP3
+    url: https://archive.org/download/Fiqh_alloghah/007.mp3
   - label: 'الدرس 8'
-    url: https://archive.org/download/02_20261229_202612/%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D9%84%D8%BA%D8%A9/%D9%8508_%D9%81%D9%82%D9%87_%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D9%85%D8%B9%D8%A7%D8%AC%D9%85_%D8%A7%D9%84%D9%85%D8%B5%D8%B7%D9%84%D8%AD%D8%A7%D8%AA.MP3
-  - label: 'الدرس 9'
-    url: https://archive.org/download/02_20261229_202612/%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D9%84%D8%BA%D8%A9/%D9%8509_%D9%81%D9%82%D9%87_%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D9%85%D8%B3%D8%A7%D9%8A%D9%94%D9%84_%D9%81%D9%8A_%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D9%85%D8%B9%D8%AC%D9%85.MP3
+    url: https://archive.org/download/Fiqh_alloghah/008.mp3
 - slug: almajm-alarby-nshath-wttwrh
   kind: book
   title: المعجم العربي نشأته وتطوره
