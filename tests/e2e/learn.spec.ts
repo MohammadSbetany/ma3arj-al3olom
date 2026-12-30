@@ -198,9 +198,9 @@ test("a video opened directly leads back to its section", async ({ page, context
 test("a series has one button for each volume, with its number", async ({ page }) => {
   await page.goto("/learn/book/mjmwa-alftawa");
   const list = page.getByRole("region", { name: "فتح الكتب" }).getByRole("link");
-  await expect(list).toHaveCount(9);
+  await expect(list).toHaveCount(37);
   await expect(list.nth(2)).toContainText("المجلد ٣");
-  await expect(list.nth(2)).toHaveAttribute("href", /\/03_151465-1\.pdf$/);
+  await expect(list.nth(2)).toHaveAttribute("href", /\/03_70717-1\.pdf$/);
   await expect(page.getByText("مقدمة")).toHaveCount(0);
 });
 

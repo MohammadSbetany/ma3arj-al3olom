@@ -106,9 +106,9 @@ describe("a title's page", () => {
 
   it("volumes come in their order, each with its own file", async () => {
     const links = openLinks((await getBook(VOLUMES))!.links);
-    expect(links).toHaveLength(9);
+    expect(links).toHaveLength(37);
     expect(links.every((l) => isFile(l.url) && l.part)).toBe(true);
-    expect(new Set(links.map((l) => l.url)).size).toBe(9);
+    expect(new Set(links.map((l) => l.url)).size).toBe(37);
   });
 
   it("a title without a link has a page that says so, and a series of sound files is shown like a book", async () => {

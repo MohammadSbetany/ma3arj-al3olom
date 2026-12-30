@@ -486,6 +486,26 @@ resources:
   rights: embed_only
   status: published
   youtube_playlist: PL4Tn64l1hKwln9Oghv29T_R-d_3ggwHKb
+  lesson_order:
+  - _ST3kLIcKIo
+  - Cr-WRBijOSQ
+  - '-gisGdSgom8'
+  - Em2C8UtIs2Q
+  - M57O-J-J4hc
+  - WmF2Spk3Myk
+  - aJmh84N_zYw
+  - OVOuoAnPN2Q
+  - '2zA2Ajf0YSY'
+  - '0e5PM0xJOvM'
+  - bnPakMT8YLk
+  - azPDYNltsZA
+  - wBh6MHXYKdM
+  - '6fSqgU87YJg'
+  - RHsDrLXd0Lg
+  - Wgbnu9D_5KE
+  - L-0bHaRmr3E
+  - ca-Y5MzYlPU
+  - SIdbSDtKCmI
 - slug: altdrybat-ala-alwrqat-fy-aswl-alfqh
   kind: book
   title: التدريبات على الورقات في أصول الفقه
@@ -541,6 +561,8 @@ resources:
   status: published
   link_note: 'شرح جمال بن محمود العدني، وهو من شروح عدة على الكتاب.'
   youtube_playlist: PLuTvspFrl_QM3qem-ZSr8ApXpoNNiSelK
+  lesson_skip:
+  - kQ8WNgR1jDc
 - slug: aswl-alfqh-alislamy
   kind: book
   title: أصول الفقه الإسلامي
@@ -734,6 +756,53 @@ resources:
   rights: embed_only
   status: published
   youtube_playlist: PL35A2B720E6EF5B5A
+  lesson_order:
+  - anB0bZy1Zu4
+  - Psu2bx9Q1tU
+  - jE5XW3ieKGw
+  - cv1jCF0hGO0
+  - cwUjYPWh1jk
+  - SN8SUJmvz28
+  - G4mJrQVzWmU
+  - HDZxnpqzbWU
+  - kjKm9bdP3zY
+  - BM1AoRLPKCw
+  - ZQSixkvKYBc
+  - XJqWRDS0PS4
+  - xtQ5tht-KXU
+  - HA0sObcZXR8
+  - ofLLV93PpSc
+  - iTbaS_RfK68
+  - _8gWifAElOs
+  - s_KnEJcNgeQ
+  - XIBZ3vwNhbc
+  - lFZaJ67dImE
+  - U7HBFGU8IXg
+  - xEqFXsF-oUU
+  - '9tQDcH6RUtE'
+  - oBRV_MpWSws
+  - RPC2B-J7wGg
+  - LRgy-wgx5Gw
+  - XZsjpEpzxGs
+  - Vtpe9XfS9NQ
+  - GNkGXLJRLaw
+  - D5dCT3bp_9U
+  - YenHtO30xtk
+  - eE374KXbJc8
+  - fzfteSIgtpw
+  - hAoxvMYpY7Q
+  - ZRX6Eut45ok
+  - '6Gzea6qlSX0'
+  - '4dDV3Jj1Ba0'
+  - zg1H_6mNGoo
+  - MFQVV-Rx6hU
+  - bPPY1TCp1jE
+  - QGg2YpmzujE
+  - l1uPCofLg6Y
+  - A3JBDVgn2uM
+  - z4Zn85Dzz8c
+  - n7vwHtyOEv8
+  - NyuxQ6TX0jU
 - slug: shrh-mnhaj-albydawy
   kind: video_series
   title: شرح منهاج البيضاوي
@@ -776,6 +845,7 @@ resources:
   rights: embed_only
   status: published
   youtube_playlist: PL4Tn64l1hKwmgm-oZ4VfnKWLO6TsPE90s
+  lesson_order: bracket
 - slug: aswl-alfqh
   kind: book
   title: أصول الفقه

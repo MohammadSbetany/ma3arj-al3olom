@@ -172,8 +172,7 @@ def test_each_volume_has_its_own_number():
                 continue
             names = [x["label"].split(":")[0].strip() for x in links]
             numbered = [n for n in names if re.fullmatch(r"(ج|مجلد|المجلد|الجزء) ?\d+", n)]
-            if r["slug"] != "mjmwa-alftawa":  # its volumes are printed in several parts
-                assert len(numbered) == len(set(numbered)), (r["slug"], names)
+            assert len(numbered) == len(set(numbered)), (r["slug"], names)
             assert "غلاف" not in " ".join(names), r["slug"]
 
 

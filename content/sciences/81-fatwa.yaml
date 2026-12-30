@@ -494,20 +494,76 @@ resources:
   status: published
   links:
   - label: 'المجلد 1'
-    url: https://archive.org/download/fp151463_202505/01_151463.pdf
+    url: https://archive.org/download/FP70716/01_70716-1.pdf
   - label: 'المجلد 2'
-    url: https://archive.org/download/fp151463_202505/02_151464.pdf
-  - label: 'المجلد 3: القسم الأول'
-    url: https://archive.org/download/fp151463_202505/03_151465-1.pdf
-  - label: 'المجلد 3: القسم الثاني : إقامة الدليل على إبطال التحليل'
-    url: https://archive.org/download/fp151463_202505/03_151465-2.pdf
-  - label: 'المجلد 4: القسم الأول'
-    url: https://archive.org/download/fp151463_202505/04_151466-1.pdf
-  - label: 'المجلد 4: القسم الثاني : الاختيارات العلمية'
-    url: https://archive.org/download/fp151463_202505/04_151466-2.pdf
-  - label: 'المجلد 5: القسم الأول : التسعينية'
-    url: https://archive.org/download/fp151463_202505/05_151467-1.pdf
-  - label: 'المجلد 5: القسم الثاني : السبعينية'
-    url: https://archive.org/download/fp151463_202505/05_151467-2.pdf
-  - label: 'المجلد 5: القسم الثالث : شرح العقيدة الأصبهانية'
-    url: https://archive.org/download/fp151463_202505/05_151467-3.pdf
+    url: https://archive.org/download/FP70716/02_70716-2.pdf
+  - label: 'المجلد 3'
+    url: https://archive.org/download/FP70716/03_70717-1.pdf
+  - label: 'المجلد 4'
+    url: https://archive.org/download/FP70716/04_70717-2.pdf
+  - label: 'المجلد 5'
+    url: https://archive.org/download/FP70716/05_70718-1.pdf
+  - label: 'المجلد 6'
+    url: https://archive.org/download/FP70716/06_70718-2.pdf
+  - label: 'المجلد 7'
+    url: https://archive.org/download/FP70716/07_70719-1.pdf
+  - label: 'المجلد 8'
+    url: https://archive.org/download/FP70716/08_70719-2.pdf
+  - label: 'المجلد 9'
+    url: https://archive.org/download/FP70716/09_70720-1.pdf
+  - label: 'المجلد 10'
+    url: https://archive.org/download/FP70716/10_70720-2.pdf
+  - label: 'المجلد 11'
+    url: https://archive.org/download/FP70716/11_70721-1.pdf
+  - label: 'المجلد 12'
+    url: https://archive.org/download/FP70716/12_70721-2.pdf
+  - label: 'المجلد 13'
+    url: https://archive.org/download/FP70716/13_70722-1.pdf
+  - label: 'المجلد 14'
+    url: https://archive.org/download/FP70716/14_70722-2.pdf
+  - label: 'المجلد 15'
+    url: https://archive.org/download/FP70716/15_70723-1.pdf
+  - label: 'المجلد 16'
+    url: https://archive.org/download/FP70716/16_70723-2.pdf
+  - label: 'المجلد 17'
+    url: https://archive.org/download/FP70716/17_70724-1.pdf
+  - label: 'المجلد 18'
+    url: https://archive.org/download/FP70716/18_70724-2.pdf
+  - label: 'المجلد 19'
+    url: https://archive.org/download/FP70716/19_70725-1.pdf
+  - label: 'المجلد 20'
+    url: https://archive.org/download/FP70716/20_70725-2.pdf
+  - label: 'المجلد 21'
+    url: https://archive.org/download/FP70716/21_70726-1.pdf
+  - label: 'المجلد 22'
+    url: https://archive.org/download/FP70716/22_70726-2.pdf
+  - label: 'المجلد 23'
+    url: https://archive.org/download/FP70716/23_70727-1.pdf
+  - label: 'المجلد 24'
+    url: https://archive.org/download/FP70716/24_70727-2.pdf
+  - label: 'المجلد 25'
+    url: https://archive.org/download/FP70716/25_70728-1.pdf
+  - label: 'المجلد 26'
+    url: https://archive.org/download/FP70716/26_70728-2.pdf
+  - label: 'المجلد 27'
+    url: https://archive.org/download/FP70716/27_70729-1.pdf
+  - label: 'المجلد 28'
+    url: https://archive.org/download/FP70716/28_70729-2.pdf
+  - label: 'المجلد 29'
+    url: https://archive.org/download/FP70716/29_70730-1.pdf
+  - label: 'المجلد 30'
+    url: https://archive.org/download/FP70716/30_70730-2.pdf
+  - label: 'المجلد 31'
+    url: https://archive.org/download/FP70716/31_70731-1.pdf
+  - label: 'المجلد 32'
+    url: https://archive.org/download/FP70716/32_70731-2.pdf
+  - label: 'المجلد 33'
+    url: https://archive.org/download/FP70716/33_70732-1.pdf
+  - label: 'المجلد 34'
+    url: https://archive.org/download/FP70716/34_70732-2.pdf
+  - label: 'المجلد 35'
+    url: https://archive.org/download/FP70716/35_70733.pdf
+  - label: 'المجلد 36'
+    url: https://archive.org/download/FP70716/36_70734.pdf
+  - label: 'المجلد 37'
+    url: https://archive.org/download/FP70716/37_70735.pdf

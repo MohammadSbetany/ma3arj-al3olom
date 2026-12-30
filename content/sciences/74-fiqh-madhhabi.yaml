@@ -478,6 +478,11 @@ resources:
   rights: embed_only
   status: published
   youtube_playlist: PLVRkdaga7WHHeGW9xhAZpQ_i-qn4ERwGZ
+  lesson_order:
+  - '20oQnyIvnmo'
+  - fKv6eEcVfOU
+  - RTb4vSBfPwI
+  - z_zC4EB6-6o
 - slug: fth-alqryb-almjyb-shrh-abn-qasm-alghzy-ala-mtn-a
   kind: book
   title: فتح القريب المجيب (شرح ابن قاسم الغزي على متن أبي شجاع)
@@ -496,6 +501,7 @@ resources:
   rights: embed_only
   status: published
   youtube_playlist: PLGbzILZDD0i8ftIp303MAc4K-I7nj363o
+  lesson_order: number
 - slug: altdhhyb-fy-adla-mtn-alghaya-waltqryb
   kind: book
   title: التذهيب في أدلة متن الغاية والتقريب
@@ -1531,3 +1537,4 @@ resources:
   status: published
   link_note: 'شرح الشيخ رشدي القلم، والمنشور منه يقف عند أوقات الصلاة.'
   youtube_playlist: PLqGjBcuNweqcMrw7Ttz6e9ksJ0XcboaYK
+  lesson_order: number

@@ -53,7 +53,7 @@ describe("what is checked", () => {
     expect(links.length).toBeGreaterThan(3000);
     expect(links.filter((u) => !wellFormed(u))).toEqual([]);
     expect(resources.flatMap((r) => r.lessons).filter((id) => !validVideoId(id))).toEqual([]);
-    expect(resources.find((r) => r.slug === "mjmwa-alftawa")?.links).toHaveLength(9);
+    expect(resources.find((r) => r.slug === "mjmwa-alftawa")?.links).toHaveLength(37);
     // a quote inside a title is doubled in SQL, and comes back as one
     expect(readSeed(`select import_resource('{"slug":"x","title":"it''s","links":[{"url":"https://a.test/1.pdf"}]}'::jsonb);\nselect import_people('[]'::jsonb);`))
       .toEqual([{ slug: "x", title: "it's", links: ["https://a.test/1.pdf"], lessons: [] }]);

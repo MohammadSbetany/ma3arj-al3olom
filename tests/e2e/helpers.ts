@@ -21,7 +21,7 @@ export const SLUG = {
   oneFile: "mrahl-ttwr-aldrs-alnhwy",
   /** a book that sits in the first stage of النحو and opens at its source */
   linked: "shrh-alajrwmya",
-  /** nine volumes, one file each */
+  /** 37 volumes, one file each */
   volumes: "mjmwa-alftawa",
   /** a title the book mentions, without a link yet */
   bare: "alasas-fy-alsrf",
