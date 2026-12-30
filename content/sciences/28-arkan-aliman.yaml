@@ -504,8 +504,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: تحميل PDF (مضغوط RAR)
-    url: https://saaid.org/book/downloadurl.php?type=rar&id=4719
+  - label: 'الكتاب المطبوع'
+    url: https://drive.google.com/file/d/1DTpWILjkpWtowLqa-jS6cZwo9jYCdZ5H/view
+  - label: 'نص الشرح (Word)'
+    url: https://drive.google.com/file/d/14QMQTKknCFIU0CuAc5M8jAqEFP5A_PjV/view
 - slug: shrh-alaqyda-althawya-almysr
   kind: book
   title: التوضيحات الجلية على شرح العقيدة الطحاوية
@@ -640,8 +642,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: تحميل PDF (مضغوط RAR)
-    url: https://saaid.org/book/downloadurl.php?type=rar&id=8845
+  - url: https://drive.google.com/file/d/1i8-qxX0XoiuGVwx6D9icy6LEWCYz0xFm/view
 - slug: dwabt-altkfyr-and-ahl-alsna-waljmaaa
   kind: book
   title: ضوابط التكفير عند أهل السنة والجماعة

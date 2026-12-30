@@ -268,8 +268,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: تحميل PDF (مضغوط RAR)
-    url: https://saaid.org/book/downloadurl.php?type=rar&id=8977
+  - url: https://drive.google.com/file/d/1t8Ke5FK6DNfi-Mp5aiJ5C5Np0XJ9OR1I/view
 - slug: almkhtsr-alwjyz-fy-mqasd-altshrya
   kind: book
   title: المختصر الوجيز في مقاصد التشريع
@@ -404,8 +403,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: تحميل PDF (مضغوط RAR)
-    url: https://saaid.org/book/downloadurl.php?type=rar&id=9307
+  - url: https://drive.google.com/file/d/1rbT9plKNHsI9RB3New04MrJ1Eyb-6aAH/view
 - slug: mqasd-almwafqat-altshyl-lktab-almqasd-mn-almwafq
   kind: book
   title: 'مقاصد الموافقات: التسهيل لكتاب المقاصد من الموافقات'

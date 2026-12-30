@@ -183,8 +183,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: تحميل PDF (مضغوط RAR)
-    url: https://saaid.org/book/downloadurl.php?type=pdf&id=12803
+  - label: 'المجلد 1'
+    url: https://drive.google.com/file/d/1tk8mExvCCdYgegNlodAhuwMLQleA2UVA/view
+  - label: 'المجلد 2'
+    url: https://drive.google.com/file/d/11QzyEHRUuyv_jK1lBBOizlvVZn8LzUcJ/view
 - slug: aswl-altfsyr-wqwaadh
   kind: book
   title: أصول التفسير وقواعده

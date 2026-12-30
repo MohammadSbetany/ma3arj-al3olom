@@ -125,8 +125,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: تحميل PDF (مضغوط RAR)
-    url: https://saaid.org/book/downloadurl.php?type=rar&id=9419
+  - url: https://drive.google.com/file/d/1-owNwzkM6sJEVHCrVNbBXnYF9nmzHPjJ/view
 - slug: almdkhl-ila-alm-aljrh-waltadyl
   kind: book
   title: المدخل إلى علم الجرح والتعديل
@@ -169,7 +168,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://legacy.univeyes.net/academy/hadith0000/hadith202001/2251-.zip
+  - url: https://drive.google.com/file/d/1A9xPTlnLIxIUNuA7C8NsFkAG64VSQSib/view
 - slug: mbahth-fy-alm-aljrh-waltadyl
   kind: book
   title: مباحث في علم الجرح والتعديل

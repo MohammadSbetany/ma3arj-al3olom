@@ -466,7 +466,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://belief.univeyes.net/academy/quraan00000/quran002001/quran02018.zip
+  - label: 'قسم الدراسة'
+    url: https://drive.google.com/file/d/1XOhs-OuVpbkw7QTVo459NnWPQTtcbwz5/view
+  - label: 'النص المحقق'
+    url: https://drive.google.com/file/d/1GP0UTRasnWHNsGEg_mOdKN3IeXt-tzJi/view
 - slug: ghyth-alnfa-fy-alqra-at-alsba
   kind: book
   title: غيث النفع في القراءات السبع
@@ -792,7 +795,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://belief.univeyes.net/academy/quraan00000/quran012002/Quraan12893.zip
+  - url: https://drive.google.com/file/d/1mby2fFO3036WLZulXHZ2tQIwDhytNOZ3/view
 - slug: almghny-fy-twjyh-alqra-at-alashr-almtwatra
   kind: book
   title: المغني في توجيه القراءات العشر المتواترة

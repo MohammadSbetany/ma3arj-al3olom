@@ -587,7 +587,16 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://practice.univeyes.net/academy/fiqh00000/fiqh17001/fiqh17709.zip
+  - label: 'الجزء 1'
+    url: https://drive.google.com/file/d/1zXCnOAsXtONfgHjJc7gVUNO--6dm5CA9/view
+  - label: 'الجزء 2'
+    url: https://drive.google.com/file/d/1paWeoqL_yyuivUuvNviatK58-fVkGXe4/view
+  - label: 'الجزء 3'
+    url: https://drive.google.com/file/d/1hTxsK7430GUb-sUonxexCHh88B7WhJvF/view
+  - label: 'الجزء 4'
+    url: https://drive.google.com/file/d/1L7t0orJc-Is3iBEChwKGFV4LhqFmbyHP/view
+  - label: 'الجزء 5'
+    url: https://drive.google.com/file/d/1zVCBL6izGW-_uhQNDjdyq4HwlDBXbLAn/view
 - slug: trq-aktsab-almlka-fy-aswl-alfqh
   kind: video
   title: طرق اكتساب الملكة في أصول الفقه
@@ -920,7 +929,48 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://practice.univeyes.net/academy/fiqh00000/fiqh10001/fiqh10099.zip
+  - label: 'الواجهة'
+    url: https://drive.google.com/file/d/1qjBRa7suGWaZn_9ktB5c-wWvqa8hHwuV/view
+  - label: 'الملخص'
+    url: https://drive.google.com/file/d/1xkNUYUbjjLgIEqLS-Vs6hG8HwKsIqssT/view
+  - label: 'المقدمة'
+    url: https://drive.google.com/file/d/1dSiUUeMQWEZxpVAaYs1PHGVlhs7-BoKI/view
+  - label: 'الفصل التمهيدي: المبحث الأول'
+    url: https://drive.google.com/file/d/1qCjTyZ4FnmsupIGQUG3wDsTRfzbevm5a/view
+  - label: 'الفصل التمهيدي: المبحث الثاني'
+    url: https://drive.google.com/file/d/1iqiw7_9odC98H4nhgeJAdVWZXk4LSYgR/view
+  - label: 'الفصل الأول: المبحث الأول'
+    url: https://drive.google.com/file/d/1-XvY3vZ64c_9eml2vl44rWHAN2Jizcza/view
+  - label: 'الفصل الأول: المبحث الثاني'
+    url: https://drive.google.com/file/d/1hkauUjoFrxyL30K91apdO71-QH0CnDmj/view
+  - label: 'الفصل الأول: المبحث الثالث'
+    url: https://drive.google.com/file/d/1dpfZ-pFdGKaF4wB4XC6iaynDcumWnklb/view
+  - label: 'الفصل الثاني: المبحث الأول'
+    url: https://drive.google.com/file/d/12IKotmVo1DlTSOytTkVXk8bgHFuBHkmq/view
+  - label: 'الفصل الثاني: المبحث الثاني'
+    url: https://drive.google.com/file/d/1rB-5Z3oCi1Q2OTuusq0vTEhmmwu3Pbgi/view
+  - label: 'الفصل الثاني: المبحث الثالث'
+    url: https://drive.google.com/file/d/1Y5DE9ja6zELiz5lGjOoiyYkXGBp5JygP/view
+  - label: 'الفصل الثاني: المبحث الرابع'
+    url: https://drive.google.com/file/d/1M0aYTdwxK8n1VbWYMR0zuymZpnmxt1MO/view
+  - label: 'الفصل الثاني: المبحث الخامس'
+    url: https://drive.google.com/file/d/1PwxbVgnqT_wYYepsfRH-5G_MgUiy1UMz/view
+  - label: 'الفصل الثالث'
+    url: https://drive.google.com/file/d/1LVcaFvhRhF11cSPcp_zmVTPixuDLSE14/view
+  - label: 'الفصل الرابع'
+    url: https://drive.google.com/file/d/15runxV8qdSY983mK23cjbvri3K4FnnmB/view
+  - label: 'الفصل الخامس: المبحث الأول'
+    url: https://drive.google.com/file/d/1zqZZubg1R7MhOupaTpGkPzn_oQx1v_Va/view
+  - label: 'الفصل الخامس: المبحث الثاني'
+    url: https://drive.google.com/file/d/1hIEVnhPXQyY08gaVs76k_JyEh79kSHkP/view
+  - label: 'الخاتمة'
+    url: https://drive.google.com/file/d/1EmdSSnQrvo_TeSwixEHajFYuVNP23pT0/view
+  - label: 'المصادر والمراجع'
+    url: https://drive.google.com/file/d/1ErzA_pcb_v891VqKdx8doOtcBHP_FEXN/view
+  - label: 'تراجم الأعلام'
+    url: https://drive.google.com/file/d/1Oq3670MFE1Kbt6qYlIihuQvoC0fzLJDJ/view
+  - label: 'المحتويات'
+    url: https://drive.google.com/file/d/1wy8lyhMBRWSzPhMGMbUIyMRaB6OpSikE/view
 - slug: mqasd-aswl-alfqh-wmbanyh
   kind: book
   title: مقاصد أصول الفقه ومبانيه
@@ -986,8 +1036,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: تحميل PDF (مضغوط RAR)
-    url: https://saaid.org/book/downloadurl.php?type=rar&id=8898
+  - label: 'المجلد 1'
+    url: https://drive.google.com/file/d/1ewKtDPeciDHjnnqWfX2NYoeEMzHzl9oo/view
+  - label: 'المجلد 2'
+    url: https://drive.google.com/file/d/18kCSbS2IGrDS5cps0WbljA5kzns4K90V/view
 - slug: ara-almatzla-alaswlya
   kind: book
   title: آراء المعتزلة الأصولية
@@ -995,8 +1047,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: تحميل PDF (مضغوط RAR)
-    url: https://saaid.org/book/downloadurl.php?type=rar&id=9148
+  - url: https://drive.google.com/file/d/1sufsETP0eBABZPpOYNZMGloYlnJ9yWNe/view
 - slug: alfqyh-walmtfqh
   kind: book
   title: الفقيه والمتفقه

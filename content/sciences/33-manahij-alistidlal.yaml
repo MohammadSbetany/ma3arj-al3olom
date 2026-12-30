@@ -78,8 +78,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: تحميل PDF (مضغوط RAR)
-    url: https://saaid.org/book/downloadurl.php?type=rar&id=8909
+  - url: https://drive.google.com/file/d/1WkWEj2teNhtivhSnCfRVjHE0lihaHVZr/view
 - slug: aladla-alaqlya-alnqlya-ala-aswl-alaatqad
   kind: book
   title: الأدلة العقلية النقلية على أصول الاعتقاد

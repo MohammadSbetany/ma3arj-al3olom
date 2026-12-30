@@ -279,8 +279,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: تحميل PDF (مضغوط RAR)
-    url: https://saaid.org/book/downloadurl.php?type=rar&id=9416
+  - url: https://drive.google.com/file/d/1nP5Cl4euprP2EGlKJG6HZBueYnF_bz5-/view
 - slug: altra-twshyh-lamya-alafaal
   kind: book
   title: الطرة توشيح لامية الأفعال
@@ -410,7 +409,10 @@ resources:
   status: published
   link_note: ملف مضغوط ZIP
   links:
-  - url: https://language.univeyes.net/academy/arabic00000/arabic007001/arabic07364.zip
+  - label: 'الجزء 1'
+    url: https://drive.google.com/file/d/1ocRHRpM-uCGkSFJ4RmTudE9pfUr-k9p4/view
+  - label: 'الجزء 2'
+    url: https://drive.google.com/file/d/1XHBxttsbty-Hrlrjd0fzdqLjRy4CtuJf/view
 - slug: almstqsa-fy-alm-altsryf
   kind: book
   title: المستقصى في علم التصريف

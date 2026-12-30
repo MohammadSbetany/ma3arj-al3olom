@@ -153,8 +153,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: تحميل PDF (مضغوط RAR)
-    url: https://saaid.org/book/downloadurl.php?type=rar&id=8495
+  - url: https://drive.google.com/file/d/1daZhSq5ytNd3OzGBoOiDaeKPJeeUHiUC/view
 - slug: mwswaa-alakhlaq
   kind: book
   title: موسوعة الأخلاق

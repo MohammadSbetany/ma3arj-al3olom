@@ -135,7 +135,12 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://belief.univeyes.net/academy/quraan00000/quran03002/quran03619.zip
+  - label: 'الجزءان 1 و2'
+    url: https://drive.google.com/file/d/1E03xYm5ejsBDLEYHh1EheY4BZTiK0OXw/view
+  - label: 'الجزءان 3 و4'
+    url: https://drive.google.com/file/d/1Ic1kWI4L5ReqqUclyxnseiZAxjIwFfZa/view
+  - label: 'الجزءان 5 و6'
+    url: https://drive.google.com/file/d/1ZU8Bf5EGXXv7PVvDwID1SerL6yKqXRFm/view
 - slug: awl-mra-atdbr-alqran
   kind: book
   title: أول مرة أتدبر القرآن

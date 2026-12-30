@@ -1558,7 +1558,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://belief.univeyes.net/academy/quraan00000/quran1006001/quran06779.zip
+  - label: 'كلمة الجامع'
+    url: https://drive.google.com/file/d/1laOIy8F_XTvZs8tNISxHS3C-aaKJTDKr/view
+  - label: 'الكتاب'
+    url: https://drive.google.com/file/d/1f4-w1XT4A0qtfUzOgYY5DkozftRm8oBu/view
 - slug: nhw-tfsyr-mwdway-lswr-alqran-alkrym
   kind: book
   title: نحو تفسير موضوعي لسور القرآن الكريم

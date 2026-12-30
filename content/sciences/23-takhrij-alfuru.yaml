@@ -134,8 +134,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: تحميل PDF (مضغوط RAR)
-    url: https://saaid.org/book/downloadurl.php?type=rar&id=9143
+  - url: https://drive.google.com/file/d/1lxrVOszmTESHTUa65npsBjTTbkfdanG9/view
 - slug: alaswl-walfrwa-hqyqthma-walfrq-bynhma
   kind: book
   title: الأصول والفروع حقيقتهما والفرق بينهما

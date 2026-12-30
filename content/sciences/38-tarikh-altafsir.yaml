@@ -108,8 +108,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: تحميل PDF (مضغوط RAR)
-    url: https://saaid.org/book/downloadurl.php?type=rar&id=6737
+  - url: https://drive.google.com/file/d/1smsF51fJZaB8jZwlGf-9KQih3IzsrN_I/view
 - slug: alm-altfsyr-aswlh-wqwaadh
   kind: book
   title: علم التفسير أصوله وقواعده

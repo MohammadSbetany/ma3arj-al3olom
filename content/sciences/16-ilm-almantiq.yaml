@@ -480,8 +480,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: تحميل PDF (مضغوط RAR)
-    url: https://saaid.org/book/downloadurl.php?type=rar&id=8487
+  - url: https://drive.google.com/file/d/1mE_pPWV_QMN4xqkkbC3xAkjNUrSfftqW/view
 - slug: dwabt-almarfa-waswl-alastdlal-walmnazra
   kind: book
   title: ضوابط المعرفة وأصول الاستدلال والمناظرة

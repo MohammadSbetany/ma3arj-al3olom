@@ -679,8 +679,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: تحميل PDF (مضغوط RAR)
-    url: https://saaid.org/book/downloadurl.php?type=rar&id=9284
+  - url: https://drive.google.com/file/d/1Tz7kIV-aRe30ijpq4oc4YsykUAsIANAS/view
 - slug: almnhj-alhrky-llsyra-alnbwya
   kind: book
   title: المنهج الحركي للسيرة النبوية

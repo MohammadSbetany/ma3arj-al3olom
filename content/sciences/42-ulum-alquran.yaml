@@ -391,7 +391,10 @@ resources:
   rights: unknown
   status: published
   links:
-  - url: https://belief.univeyes.net/academy/quraan00000/quran009001/quran09453.zip
+  - label: 'الجزء 1'
+    url: https://drive.google.com/file/d/1sFra6_PLNMAzh_D36TGwnFm3OgF45S5J/view
+  - label: 'الجزء 2'
+    url: https://drive.google.com/file/d/1qybF1XS_owY-asXhOu3iCCD7X-VnugZd/view
 - slug: mnahj-albhth-waltalyf-fy-alqss-alqrany
   kind: book
   title: مناهج البحث والتأليف في القصص القرآني

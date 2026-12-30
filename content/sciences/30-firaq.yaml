@@ -257,8 +257,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: تحميل PDF (مضغوط RAR)
-    url: https://saaid.org/book/downloadurl.php?type=rar&id=9704
+  - url: https://drive.google.com/file/d/1UgV0CNZCIh6CTuelZxA-_mwsg-ou4-QX/view
 - slug: almwswaa-almysra-fy-aladyan-walmdhahb-walahzab-a
   kind: book
   title: الموسوعة الميسرة في الأديان والمذاهب والأحزاب المعاصرة
@@ -367,8 +366,7 @@ resources:
   rights: unknown
   status: published
   links:
-  - label: تحميل PDF (مضغوط RAR)
-    url: https://saaid.org/book/downloadurl.php?type=rar&id=9204
+  - url: https://drive.google.com/file/d/1A1FEAqfeKbwrIz1wQ4IATHvvOjft-f16/view
 - slug: mwqf-abn-tymya-mn-alashaara
   kind: book
   title: موقف ابن تيمية من الأشاعرة
