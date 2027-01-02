@@ -28,12 +28,13 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
-        with: { node-version: 22 }
+        # package.json names pnpm, so setup-node would look for it to fill a cache; this job does not install it
+        with: { node-version: 22, package-manager-cache: false }
       # the script needs no package; it fails only for a dead link, never for one it could not check
       - run: node scripts/check-links.mjs --youtube "$YOUTUBE" --report links-report ${LIMIT:+--limit "$LIMIT"}
         env:
           YOUTUBE: ${{ inputs.youtube || 'first' }}
           LIMIT: ${{ inputs.limit > 0 && inputs.limit || '' }}
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with: { name: links-report, path: "links-report.*", if-no-files-found: ignore, retention-days: 30 }
